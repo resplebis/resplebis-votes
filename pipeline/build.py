@@ -222,11 +222,20 @@ def main() -> int:
         b = v.get("bill") or {}
         info = bills.get(b.get("key", "")) or {}
         amd_label, amd_text = amendment_info(v, amdts)
-        text = " ".join(x for x in [v.get("question", ""), v.get("title", ""), v.get("vote_title", ""),
-                                    v.get("legis", ""), amd_text, *(info.get("titles") or [info.get("title", "")])] if x)
-        subjects = {s.lower() for s in info.get("subjects", [])}
-        if info.get("policyArea"):
-            subjects.add(info["policyArea"].lower())
+        # Topic tagging. A bill's titles and official subjects describe the whole bill, so they
+        # only count for its main votes (passage, cloture, concurrence...). Amendment and
+        # procedural votes are tagged by their own text; otherwise every amendment to a large
+        # defense or spending bill would inherit all of that bill's topics.
+        own = [v.get("question", ""), v.get("vote_title", ""), amd_text]
+        if v.get("amendment") or not significant(v):
+            text = " ".join(x for x in own + ([v.get("title", "")] if v["ch"] == "s" and v.get("amendment") else []) if x)
+            subjects = set()
+        else:
+            text = " ".join(x for x in own + [v.get("title", ""), v.get("legis", ""),
+                                              *(info.get("titles") or [info.get("title", "")])] if x)
+            subjects = {s.lower() for s in info.get("subjects", [])}
+            if info.get("policyArea"):
+                subjects.add(info["policyArea"].lower())
         t = v["totals"]
         index[v["id"]] = {
             "id": v["id"], "ch": v["ch"], "c": v["congress"], "s": v["session"], "roll": v["roll"],
