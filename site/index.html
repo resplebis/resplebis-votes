@@ -49,13 +49,17 @@
     <section class="highlights" id="highlights-section" aria-labelledby="hl-h" hidden>
       <div class="hl-head">
         <h2 class="section-title" id="hl-h">Highlights</h2>
-        <p class="hl-dek">Votes Res Plebis is following: picked by our editors, or added automatically from the topics we track.</p>
+        <p class="hl-dek">Measures Res Plebis editors are following, with every roll call vote on them.</p>
       </div>
       <div class="hl-grid" id="highlights"></div>
     </section>
 
     <div class="layout">
-      <section class="card map-card" aria-label="Vote map">
+      <section class="card map-card" id="map-card" aria-label="Vote map">
+        <ol class="how" aria-label="How to use the map">
+          <li><span class="n" aria-hidden="true">1</span><span><b>Pick a vote</b> in All votes or the Watchlist below. The map switches to show it.</span></li>
+          <li><span class="n" aria-hidden="true">2</span><span><b>Click a state</b> to see how each of its senators and House members voted.</span></li>
+        </ol>
         <div class="map-shows" id="map-shows" aria-live="polite"><p>Loading votes…</p></div>
         <div class="map-box" id="map-box">
           <svg class="map loading" id="map" viewBox="0 0 975 610" role="img" aria-label="Map of the United States shaded by how each state's members voted"></svg>
@@ -79,7 +83,13 @@
         <section class="card state-card" id="state-panel" aria-live="polite"></section>
       </aside>
 
-      <section class="card votes-card" aria-labelledby="votes-h">
+      <section class="card watch-card" id="watch-section" aria-labelledby="watch-h" hidden>
+        <h2 class="section-title" id="watch-h">Watchlist</h2>
+        <p class="watch-dek">Added automatically when a vote’s official text matches a topic Res Plebis follows. No commentary.</p>
+        <div id="watchlist"></div>
+      </section>
+
+      <section class="card votes-card" id="votes-card" aria-labelledby="votes-h">
         <div class="votes-head">
           <h2 class="section-title" id="votes-h">All votes</h2>
           <div class="seg" role="group" aria-label="Filter by chamber">

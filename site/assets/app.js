@@ -114,29 +114,33 @@
   }
   function firstDate(steps, ch) { return steps.filter(id => BYID[id].ch === ch).map(id => BYID[id].date).sort()[0]; }
   function renderHighlights() {
-    const cards = HL.editor.concat(HL.watch);
-    $('#highlights-section').hidden = !cards.length;
-    $('#highlights').innerHTML = cards.map((c, i) => {
+    $('#highlights-section').hidden = !HL.editor.length;
+    $('#watch-section').hidden = !HL.watch.length;
+    $('.layout').classList.toggle('no-watch', !HL.watch.length);
+    $('#watchlist').innerHTML = HL.watch.map(c => {
+      const steps = c.steps.filter(id => BYID[id]);
+      const last = steps.length ? BYID[newestId(steps)] : null;
+      const topic = c.topic && TOPIC_NAME[c.topic] ? esc(TOPIC_NAME[c.topic]) : 'Watchlist';
+      const law = c.law ? '<p class="hl-law">Became law: ' + esc(c.law) + '</p>' : '';
+      return '<article class="watch-item' + (steps.includes(S.vote) ? ' is-on' : '') + '"><div class="kicker">' + topic + '</div>' +
+        '<h3 class="hl-title sm">' + esc((c.legis ? c.legis + ': ' : '') + c.title) + '</h3>' + stepsHtml(c) + law +
+        (last ? '<div class="btn-row"><button type="button" class="btn btn-ghost btn-sm" data-vote="' + last.id + '">Show the latest vote on the map</button></div>' : '') +
+        '</article>';
+    }).join('');
+    $('#highlights').innerHTML = HL.editor.map((c, i) => {
       const steps = c.steps.filter(id => BYID[id]);
       const last = steps.length ? BYID[newestId(steps)] : null;
       const topic = c.topic && TOPIC_NAME[c.topic] ? ' · ' + esc(TOPIC_NAME[c.topic]) : '';
       const law = c.law ? '<p class="hl-law">Became law: ' + esc(c.law) + '</p>' : '';
-      if (c.kind === 'editor') {
-        return '<article class="card hl-card editor' + (i === 0 ? ' hl-lead' : '') + '"><div>' +
-          '<div class="kicker">★ Editor’s highlight' + topic + '</div>' +
-          '<h3 class="hl-title">' + esc(c.headline) + '</h3>' +
-          (c.summary ? '<p class="summary"><span class="summary-label">Res Plebis summary</span>' + esc(c.summary) + '</p>' : '') +
-          (c.note ? '<p class="hl-note">' + esc(c.note) + '</p>' : '') + law +
-          (last ? '<div class="btn-row"><button type="button" class="btn btn-primary" data-vote="' + last.id + '" data-scroll="map">Show the latest vote on the map</button>' +
-            '<a class="btn btn-ghost" href="' + esc(safeUrl(last.src)) + '" target="_blank" rel="noopener">Official record ↗</a></div>'
-            : '<p class="pending">No roll call votes on this measure yet. They will appear here automatically.</p>') +
-          '</div><div>' + stepsHtml(c) + '</div></article>';
-      }
-      return '<article class="card hl-card"><div class="kicker">Watchlist' + topic + '</div>' +
-        '<h3 class="hl-title sm">' + esc((c.legis ? c.legis + ': ' : '') + c.title) + '</h3>' + stepsHtml(c) + law +
-        '<p class="hl-why">Added automatically: the official text matches this topic.</p>' +
-        (last ? '<div class="btn-row"><button type="button" class="btn btn-ghost" data-vote="' + last.id + '" data-scroll="map">Show on the map</button></div>' : '') +
-        '</article>';
+      return '<article class="card hl-card editor' + (i === 0 ? ' hl-lead' : '') + '"><div>' +
+        '<div class="kicker">★ Editor’s highlight' + topic + '</div>' +
+        '<h3 class="hl-title">' + esc(c.headline) + '</h3>' +
+        (c.summary ? '<p class="summary"><span class="summary-label">Res Plebis summary</span>' + esc(c.summary) + '</p>' : '') +
+        (c.note ? '<p class="hl-note">' + esc(c.note) + '</p>' : '') + law +
+        (last ? '<div class="btn-row"><button type="button" class="btn btn-primary" data-vote="' + last.id + '">Show the latest vote on the map</button>' +
+          '<a class="btn btn-ghost" href="' + esc(safeUrl(last.src)) + '" target="_blank" rel="noopener">Official record ↗</a></div>'
+          : '<p class="pending">No roll call votes on this measure yet. They will appear here automatically.</p>') +
+        '</div><div>' + stepsHtml(c) + '</div></article>';
     }).join('');
   }
 
@@ -238,7 +242,8 @@
     const m = BYID[S.vote];
     if (!m) { $('#map-shows').innerHTML = '<p>No vote selected.</p>'; return; }
     const mn = majorityNote(m);
-    $('#map-shows').innerHTML = '<div class="kicker">Map shows · ' + CHN[m.ch] + ' roll call ' + m.roll + ' · ' + apDate(m.date) + '</div>' +
+    $('#map-shows').innerHTML = '<div class="shows-top"><div class="kicker">Map shows · ' + CHN[m.ch] + ' roll call ' + m.roll + ' · ' + apDate(m.date) + '</div>' +
+      '<button type="button" class="linkish" data-jump>Pick another vote ↓</button></div>' +
       '<h2>' + esc(label(m)) + '</h2>' +
       '<p>' + esc(m.q) + ' · <b>' + resultLine(m) + '</b>' + (mn ? ' · ' + mn : '') + ' · <a href="' + esc(safeUrl(m.src)) + '" target="_blank" rel="noopener">Official record ↗</a></p>' +
       (CUR && CUR.id === m.id ? '<details class="table-view"><summary>Totals by party</summary>' + tallyBar(m) + partyTable(CUR) + '</details>' : '');
@@ -394,6 +399,12 @@
     }
     paintMap(); renderMapShows(); renderState();
   }
+  function smooth() { return matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'; }
+  function showMap() {
+    const r = $('#map-box').getBoundingClientRect();
+    if (r.top >= 0 && r.bottom <= window.innerHeight) return;   // already fully on screen
+    $('#map-card').scrollIntoView({behavior: smooth(), block: 'start'});
+  }
   function syncHash() { history.replaceState(null, '', '#' + (S.state || '') + '/' + (S.vote || '')); }
   function readHash() { const [st, id] = decodeURIComponent(location.hash.slice(1)).split('/'); return {st: NAMES[st] ? st : null, id: id || null}; }
 
@@ -401,7 +412,13 @@
   document.addEventListener('click', e => {
     const t = e.target;
     const vb = t.closest('[data-vote]');
-    if (vb) { selectVote(vb.dataset.vote); if (vb.dataset.scroll === 'map') document.querySelector('.map-card').scrollIntoView({behavior: 'smooth', block: 'start'}); return; }
+    // Picking a vote anywhere but the state panel brings the map into view, so readers see it change.
+    if (vb) { selectVote(vb.dataset.vote); if (!vb.closest('#state-panel')) showMap(); return; }
+    if (t.closest('[data-jump]')) {
+      const row = document.querySelector('.vote-row.is-selected');
+      (row || $('#votes-card')).scrollIntoView({behavior: smooth(), block: row ? 'center' : 'start'});
+      return;
+    }
     const tg = t.closest('[data-toggle]');
     if (tg) { const id = tg.dataset.toggle; S.open.has(id) ? S.open.delete(id) : S.open.add(id); renderState(); const b = document.querySelector('[data-toggle="' + id + '"]'); if (b) b.focus(); return; }
     const ch = t.closest('.chip-st');
