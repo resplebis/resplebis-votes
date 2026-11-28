@@ -33,7 +33,7 @@
   // ---------------------------------------------------------------- state
   const S = {state: null, vote: null, chamber: 'all', topic: 'all', q: '', shown: PAGE, all: false, open: new Set()};
   let META = {}, MEMBERS = [], TOPICS = [], TOPIC_NAME = {}, HL = {editor: [], watch: []}, HL_BY_ID = {};
-  let INDEX = [], BYID = {}, CUR = null, paths = {};
+  let INDEX = [], BYID = {}, CUR = null, paths = {}, OPEN_STATES = {};
   const voteCache = new Map(), stateCache = new Map(), stateData = new Map();
 
   // ---------------------------------------------------------------- helpers
@@ -299,6 +299,7 @@
       h += '<p class="state-sub">' + (st === 'PR' ? 'Represented in the House by a resident commissioner' : 'Represented in the House by a delegate') + '. No senators.</p>';
     } else {
       h += '<p class="state-sub">2 senators · ' + SEATS[st] + ' House seat' + (SEATS[st] > 1 ? 's' : '') + '</p>';
+      if (OPEN_STATES[st]) h += '<a class="st-link" href="' + esc(OPEN_STATES[st]) + '">Closer to home: ' + NAMES[st] + '’s state legislature ›</a>';
       if (m && CUR && CUR.id === m.id) {
         const t = counts(st);
         const notIn = membersOf(st, m.ch).filter(x => !CUR.pos[x.id]).length;
@@ -467,6 +468,11 @@
 
     fillSelect(); renderHighlights(); renderTopics(); renderVotes(); renderLegend(); renderState();
     drawMap(atlas); paintMap();
+    // States open on the state legislatures pages get a link in the state panel (optional).
+    getJSON('states/data/states.json').then(d => {
+      (d.states || []).forEach(r => { if (r.status === 'open' && /^\/states\/[a-z-]+\/$/.test(r.url)) OPEN_STATES[r.st] = r.url; });
+      renderState();
+    }).catch(() => {});
     if (S.vote) selectVote(S.vote);
     if (S.state) selectState(S.state, false);
   }

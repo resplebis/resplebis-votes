@@ -500,6 +500,7 @@ def main() -> int:
     ap.add_argument("--api-budget", type=int, default=4500, help="cap on Congress.gov calls per run")
     ap.add_argument("--skip-photos", action="store_true")
     ap.add_argument("--skip-bills", action="store_true")
+    ap.add_argument("--email-run", action="store_true", help="this run sends the morning watchlist email")
     args = ap.parse_args()
 
     data = Path(args.data)
@@ -542,7 +543,12 @@ def main() -> int:
     if latest > meta.get("latest_vote", ""):
         meta["latest_vote"] = latest
     write_json(data / "meta.json", meta, pretty=True)
-    write_json(data / "changes.json", {"run": meta["last_checked"], "votes": sorted(run.changed)}, pretty=True)
+    # New votes collect here until a run that sends the morning email, so votes picked up by an
+    # evening or editor-triggered run still reach the next morning's email.
+    prev = read_json(data / "changes.json", {}) or {}
+    carry = [] if prev.get("emailed", True) else prev.get("votes", [])
+    write_json(data / "changes.json", {"run": meta["last_checked"], "votes": sorted(set(carry) | set(run.changed)),
+                                       "emailed": args.email_run}, pretty=True)
     print(f"Done: {len(run.changed)} votes new or updated, {api.calls} Congress.gov calls, "
           f"{len(run.problems)} problems.", flush=True)
     return 2 if run.problems else 0

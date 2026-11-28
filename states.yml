@@ -1,0 +1,33 @@
+# STATE LEGISLATURES ROLLOUT ("Closer to Home", votes.resplebis.com/states)
+#
+# Which states are open on the national state map. Every state not listed here is shown
+# in gray as "Planned". The Rollout list on the page follows the order of this file.
+#
+# Fields:
+#   state   two-letter code (DC for the District of Columbia)
+#   status  open  = the state has its own page and can be clicked on the map
+#           next  = shown in gold as "Coming next"
+#   note    one short line shown under the state's name in the Rollout list
+#
+# A state can be "open" only once Res Plebis has built its data connection (Maryland today).
+# If a state is set to open too early, the update stops with a message and the site keeps
+# showing the previous version.
+#
+# How to edit on GitHub.com: open this file, click the pencil icon, make the change, then click
+# "Commit changes". The site updates within a few minutes. Full instructions: EDITING.md
+
+- state: MD
+  status: open
+  note: General Assembly · 47 districts · 188 lawmakers · 2027 session from Jan. 13
+
+- state: VA
+  status: next
+  note: General Assembly · 2027 session from Jan. 13
+
+- state: DC
+  status: next
+  note: D.C. Council · 8 wards and 5 citywide seats
+
+- state: DE
+  status: next
+  note: General Assembly · 2027 session from Jan. 12

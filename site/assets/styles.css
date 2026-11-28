@@ -259,3 +259,89 @@ footer.site{background:var(--maroon);color:var(--cream);font-size:13px}
 footer.site .wrap{padding-top:22px;padding-bottom:26px;display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between}
 footer.site .fbrand{font-family:var(--serif);font-size:20px;letter-spacing:.2em;font-weight:700}
 footer.site p{margin:0;max-width:720px;color:rgba(245,241,232,.88)}
+
+/* ---------------------------------------------------------------- section tabs (all pages) */
+.sections{background:var(--cream);border-bottom:1px solid var(--rule)}
+.sections .wrap{display:flex;gap:4px}
+.sections a{display:inline-block;padding:9px 14px 8px;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2);text-decoration:none;border-bottom:3px solid transparent}
+.sections a:hover{color:var(--maroon)}
+.sections a[aria-current="page"]{color:var(--maroon);border-bottom-color:var(--maroon)}
+footer.site .fcol{display:grid;gap:8px}
+footer.site .tips{font-size:14px;color:var(--cream)}
+footer.site .tips b{color:var(--gold);letter-spacing:.06em;margin-right:4px}
+footer.site .tips a{color:var(--cream)}
+.st-link{display:inline-block;margin-top:8px;font-size:14px;font-weight:700;text-decoration:none}
+.st-link:hover{text-decoration:underline}
+
+/* ---------------------------------------------------------------- state legislatures: shared */
+.crumb{margin:0 0 10px;font-size:14px}
+.crumb a{color:var(--cream);font-weight:600;text-decoration:none}
+.crumb a:hover{text-decoration:underline}
+.lookup{margin-top:18px;max-width:720px}
+.lookup label{display:block;font-size:13px;font-weight:600;color:var(--gold);letter-spacing:.06em;margin-bottom:6px}
+.lookup .row{display:flex;gap:8px;flex-wrap:wrap}
+.lookup input{flex:1 1 300px;font:inherit;font-size:16px;padding:11px 12px;border:1px solid #fff;border-radius:4px;background:#fff;color:var(--ink);min-width:0}
+.lookup button[type="submit"]{flex:none;background:var(--gold);color:#2B2210;border:1px solid var(--gold);border-radius:4px;padding:11px 18px;font-weight:700;font-size:15px;cursor:pointer}
+.lookup button[type="submit"]:hover{background:#D7BC88}
+.lookup .alt{margin-top:10px;font-size:14px;display:flex;flex-wrap:wrap;gap:4px 18px}
+.lookup .alt button{background:none;border:0;padding:0;color:var(--cream);font-weight:600;font-size:14px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.lookup .privacy{margin-top:10px;font-size:12.5px;color:rgba(245,241,232,.78);max-width:640px}
+.lookup .status{margin-top:10px;font-size:14px;min-height:1.2em;color:#fff}
+.answer{margin-top:12px;background:#fff;color:var(--ink);border-radius:6px;padding:12px 14px;max-width:720px;font-size:15px}
+.answer .btn{margin-top:8px}
+.phase{background:#fff;border:1px solid var(--rule);border-left:4px solid var(--maroon);border-radius:4px;padding:12px 16px;margin:0 0 20px;font-size:15px;color:var(--ink-2)}
+.phase b{color:var(--ink)}
+.transition{background:#fff;border:1px solid var(--rule);border-left:4px solid var(--gold);border-radius:4px;padding:10px 14px;font-size:14px;margin:0 0 16px;color:var(--ink-2)}
+.transition b{color:var(--ink)}
+
+/* national state map */
+.st-layout{display:grid;gap:20px}
+@media (min-width:960px){.st-layout{grid-template-columns:minmax(0,7fr) minmax(300px,4fr);align-items:start}}
+.us-card{padding:16px}
+@media (min-width:720px){.us-card{padding:20px}}
+.us-card svg.map .st{cursor:default}
+.us-card svg.map .st.open{cursor:pointer}
+.us-card svg.map .st.open:hover{fill:var(--maroon-700)}
+.roll{padding:18px}
+.roll h2{font-family:var(--serif);font-size:26px;margin:0 0 4px}
+.roll .dek{font-size:14px;color:var(--muted);margin:0 0 10px}
+.roll ol{list-style:none;margin:0;padding:0}
+.roll li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;align-items:center;padding:10px 0;border-top:1px solid var(--rule);font-size:15px}
+.roll li .what{font-size:13px;color:var(--muted);grid-column:1 / -1;margin-top:-2px}
+.roll a.go{font-weight:700;text-decoration:none}
+.pill{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:3px 9px;white-space:nowrap}
+.pill.next{background:var(--gold);color:#2B2210}
+.pill.planned{background:#EEE9DF;color:var(--muted)}
+.offer{padding:18px;margin-top:20px}
+.offer h2{font-family:var(--serif);font-size:24px;margin:0 0 10px}
+.offer-grid{display:grid;gap:14px}
+@media (min-width:720px){.offer-grid{grid-template-columns:repeat(3,1fr)}}
+.offer-grid div{background:var(--cream);border-radius:4px;padding:12px 14px;font-size:14px;color:var(--ink-2)}
+.offer-grid b{display:block;font-family:var(--serif);font-size:20px;color:var(--ink);margin-bottom:4px}
+
+/* state page */
+.zoom{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.zoom button{border:1px solid #CFC5B4;background:#fff;border-radius:999px;padding:5px 12px;font-size:13px;cursor:pointer}
+.zoom button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+svg.map path.ld{cursor:pointer}
+svg.map .lbl{font:700 var(--lf,9px) var(--sans);pointer-events:none;text-anchor:middle;dominant-baseline:central}
+svg.map .sel{fill:none;stroke:var(--maroon);stroke-linejoin:round;pointer-events:none}
+svg.map .you{fill:none;stroke:var(--ink);stroke-dasharray:3 2;pointer-events:none}
+.you-box{margin:10px 0 0;font-size:14px;background:var(--cream);border-radius:4px;padding:9px 11px;border-left:3px solid var(--maroon)}
+.member .sub{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;border:1px solid var(--rule);border-radius:3px;padding:0 5px;margin-left:4px;color:var(--ink-2);background:var(--cream)}
+.member.big{grid-template-columns:72px minmax(0,1fr) auto;align-items:start}
+.member.big .ph,.member.big .initials{width:72px;height:88px}
+.profile{grid-column:1 / 4;margin:8px 0 0;font-size:13.5px;color:var(--ink-2);display:grid;gap:8px}
+@media (min-width:600px){.profile{grid-template-columns:1fr 1fr}}
+.profile dt{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 2px}
+.profile dd{margin:0;line-height:1.4}
+.profile .links{grid-column:1 / -1;display:flex;flex-wrap:wrap;gap:6px 16px}
+.held-note{grid-column:2 / 4;font-size:12.5px;color:var(--muted);margin:2px 0 0}
+details.others{margin-top:12px;border-top:1px solid var(--rule);padding-top:8px}
+details.others summary{cursor:pointer;color:var(--maroon);font-weight:600;font-size:14px}
+.elected{margin-top:14px;background:var(--cream);border-radius:4px;padding:10px 12px;font-size:14px}
+.elected h4{margin:0 0 4px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-700)}
+.elected ul{margin:4px 0 0;padding-left:18px}
+.badge.E{background:#fff;color:var(--ink);border:1.5px solid var(--gold)}
+.badge.A{background:#fff;color:var(--muted);border:1.5px dashed #A99F94}
+.held-list{margin:6px 0 0;padding-left:18px}

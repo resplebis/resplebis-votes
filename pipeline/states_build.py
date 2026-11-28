@@ -1,0 +1,339 @@
+#!/usr/bin/env python3
+"""Build the state legislatures pages ("Closer to Home") into the site folder.
+
+    python pipeline/states_build.py --data data --out _site [--watch-out watch-states.json]
+
+Run after build.py (which writes the Congress pages and clears the folder first). Writes
+/states/ (the national map) and one page per open state, e.g. /states/maryland/.
+If states.yml or a state's highlights.yml or topics.yml has a mistake, the build stops with a
+plain-English message and nothing is published.
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import hashlib
+import json
+import re
+import shutil
+import sys
+from pathlib import Path
+
+import yaml
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import state_md  # noqa: E402
+from build import ConfigError, load_topics, load_yaml_list, tag_topics  # noqa: E402
+from common import read_json, write_json  # noqa: E402
+from states_common import NAMES, ROOT, StatesError, load_states  # noqa: E402
+
+CONNECTORS = {"MD": state_md}
+HISTORY = 60          # recent votes per member in the district files
+WATCH_DAYS = 45       # how long a watchlist card stays up after its latest vote
+WATCH_MAX = 6
+ORG = re.compile(r"^ELECTION OF|ADOPTION OF (THE )?RULES|\bRule \d+\b", re.I)
+AMEND = re.compile(r"^(FLA|Floor Amendment|Amendment)\b|Floor Amendment", re.I)
+KEY_STEP = re.compile(r"third reading|final passage|concur|conference|veto|overrid|adoption of the resolution", re.I)
+VOTE_REF = re.compile(r"^\s*(house|senate)\s+(\d{4}(?:s\d)?)\s*#?\s*(\d+)\s*$", re.I)
+
+
+def stamp(page: Path, out: Path) -> None:
+    """Add a content fingerprint to /assets/ CSS and JS links, so browsers never mix old and new files."""
+    html = page.read_text(encoding="utf-8")
+    for rel in sorted(set(re.findall(r'"/assets/([\w./-]+\.(?:css|js))"', html))):
+        f = out / "assets" / rel
+        if f.exists():
+            html = html.replace(f'"/assets/{rel}"', f'"/assets/{rel}?v={hashlib.sha256(f.read_bytes()).hexdigest()[:10]}"')
+    page.write_text(html, encoding="utf-8", newline="\n")
+
+
+def load_state_highlights(path: Path, st: str, topic_ids: list[str], bills_by_session: dict, today: dt.date) -> list[dict]:
+    if not path.exists():
+        return []
+    where0 = f"states/{st.lower()}/highlights.yml"
+    out, slugs = [], set()
+    for i, h in enumerate(load_yaml_list(path, "highlights") or [], 1):
+        where = f"{where0}, highlight {i}"
+        if not isinstance(h, dict):
+            raise ConfigError(f"{where}: expected fields like headline:, track: and added:.")
+        if h.get("hide") is True:
+            continue
+        headline = str(h.get("headline") or "").strip()
+        if not headline:
+            raise ConfigError(f"{where}: the headline is missing.")
+        where = f'{where0}, "{headline}"'
+        added = h.get("added")
+        try:
+            added_d = added if isinstance(added, dt.date) else dt.date.fromisoformat(str(added).strip())
+        except ValueError:
+            raise ConfigError(f"{where}: add the date you added it, like  added: {today.isoformat()}") from None
+        sv = str(h.get("session") or added_d.year).strip().lower()
+        if re.fullmatch(r"\d{4}(rs)?", sv):
+            session = f"{sv[:4]}rs"
+        elif re.fullmatch(r"\d{4}s\d", sv):
+            session = sv          # a special session, e.g. 2027s1
+        else:
+            raise ConfigError(f"{where}: session should be a year like 2027 (or 2027s1 for a special session).")
+        track = h.get("track") or []
+        track = [track] if isinstance(track, str) else track
+        keys = []
+        for t in track:
+            k = state_md.parse_bill(str(t))
+            if not k:
+                raise ConfigError(f'{where}: "{t}" is not a Maryland bill number this site understands. Examples: HB 1, SB 2, HJ 3.')
+            keys.append(f"{session}:{k}")
+            cross = (bills_by_session.get(session, {}).get(k) or {}).get("cross")
+            if cross:
+                keys.append(f"{session}:{cross}")
+        votes = []
+        for v in h.get("votes") or []:
+            m = VOTE_REF.match(str(v))
+            if not m:
+                raise ConfigError(f'{where}: the vote "{v}" should look like  House 2027 #62  or  Senate 2027 #100')
+            sess = m.group(2).lower() if "s" in m.group(2).lower() else f"{m.group(2)}rs"
+            votes.append(f"{sess}-{'h' if m.group(1).lower() == 'house' else 's'}-{int(m.group(3))}")
+        if not keys and not votes:
+            raise ConfigError(f"{where}: list at least one bill number under track: (or a roll call under votes:).")
+        topic = str(h.get("topic") or "").strip().lower() or None
+        if topic and topic not in topic_ids:
+            raise ConfigError(f'{where}: the topic "{topic}" is not in states/{st.lower()}/topics.yml. Use one of: {", ".join(topic_ids)}.')
+        sl = re.sub(r"[^a-z0-9]+", "-", str(h.get("short") or headline).lower()).strip("-")[:40] or f"h{i}"
+        while sl in slugs:
+            sl += "-2"
+        slugs.add(sl)
+        out.append({"id": sl, "headline": headline, "short": str(h.get("short") or "").strip(), "topic": topic,
+                    "keys": list(dict.fromkeys(keys)), "votes": votes, "added": added_d.isoformat(),
+                    "summary": str(h.get("summary") or "").strip(), "note": str(h.get("note") or "").strip()})
+    return out
+
+
+def build_state(st: str, mod, data: Path, out: Path, site: Path, today: dt.date, sessions_override, watch: list) -> dict:
+    cfg = mod.CONFIG
+    src = data / "states" / st.lower()
+    page_dir = out / "states" / cfg["slug"]
+    d = page_dir / "data"
+    (d / "votes").mkdir(parents=True, exist_ok=True)
+    (d / "history").mkdir(exist_ok=True)
+
+    edit = ROOT / "states" / st.lower()
+    topics = load_topics(edit / "topics.yml") if (edit / "topics.yml").exists() else []
+    term = cfg["term"]
+    if sessions_override:
+        sessions = [s.lower() for s in sessions_override]
+    else:
+        sessions = sorted(p.name for p in (src / "votes").glob("*") if p.is_dir()
+                          and term["first_year"] <= int(p.name[:4]) <= term["last_year"])
+    bills_by_session = {s: (read_json(src / "bills" / f"{s}.json", {}) or {}).get("bills", {}) for s in sessions}
+    for y in range(term["first_year"], term["last_year"] + 1):      # highlights may name a session not read yet
+        bills_by_session.setdefault(f"{y}rs", {})
+    highlights = load_state_highlights(edit / "highlights.yml", st, [t["id"] for t in topics], bills_by_session, today)
+
+    # ---- members
+    mdoc = read_json(src / "members.json", {}) or {}
+    members = {m["id"]: m for m in mdoc.get("members", [])}
+    photos = {p.stem for p in (src / "photos").glob("*.jpg")} if (src / "photos").exists() else set()
+    current = [m for m in members.values() if m.get("current")]
+    pub = []
+    for m in sorted(current, key=lambda m: (m["ch"] != "s", int(re.sub(r"\D", "", m["d"]) or 0), m["d"], m["last"])):
+        pub.append({k: m.get(k) for k in ("id", "name", "last", "ch", "d", "party", "county", "committees", "office",
+                                          "phone", "email", "since", "since_exact", "leader")} | {"photo": m["id"] in photos})
+    former = [{k: m.get(k) for k in ("id", "name", "last", "ch", "d", "party", "left")}
+              for m in members.values() if not m.get("current")]
+
+    # ---- votes
+    votes, held = [], []
+    meta = read_json(src / "meta.json", {}) or {}
+    def bills_of(s):
+        if s not in bills_by_session:
+            bills_by_session[s] = (read_json(src / "bills" / f"{s}.json", {}) or {}).get("bills", {})
+        return bills_by_session[s]
+
+    for s in sessions:
+        for p in sorted((src / "votes" / s).glob("*.json")):
+            v = read_json(p)
+            if not v or not v.get("id"):
+                continue
+            bs = v.get("bill_session") or s          # a veto override can take up last year's bill
+            bills = bills_of(bs)
+            kind = "bill" if v.get("bill") else "org" if ORG.search(v.get("q", "")) else None
+            if not kind:
+                continue          # quorum calls, honors and recognitions are not listed
+            b = bills.get(v.get("bill") or "", {})
+            amd = bool(AMEND.search(v.get("act") or v.get("q", "")))
+            sig = kind == "bill" and not amd and bool(KEY_STEP.search((v.get("act") or "") + " " + v.get("q", "")))
+            text = " ".join(x for x in (b.get("title"), b.get("synopsis"), v.get("q"), v.get("act")) if x)
+            subjects = {x.lower() for x in (b.get("broad") or []) + (b.get("narrow") or [])}
+            t = v["tot"]
+            votes.append({
+                "id": v["id"], "ch": v["ch"], "s": s, "seq": v["seq"], "date": v["date"],
+                "bill": state_md.bill_label(v["bill"]) if v.get("bill") else "", "key": v.get("bill") or "",
+                "title": b.get("title") or v.get("pdf_title") or "", "q": v.get("q", ""), "act": v.get("act", ""),
+                "res": v.get("res", ""), "tot": [t["Y"], t["N"], t["X"], t["E"], t["A"]],
+                "topics": tag_topics(text, subjects, topics) if kind == "bill" else [], "sig": sig, "amd": amd,
+                "src": v["src"], "cross": state_md.bill_label(b["cross"]) if b.get("cross") else "",
+                "url": cfg["links"]["bill"].format(bill=v["bill"].lower(), session=bs.upper()) if v.get("bill") else "",
+                "_pos": v.get("pos", {}), "_skey": f"{bs}:{v.get('bill')}",
+                "_d": v.get("d") or {mid: (members.get(mid) or {}).get("d") for mid in v.get("pos", {})},
+            })
+    for k, h in (meta.get("held") or {}).items():
+        if h.get("session") in sessions:
+            held.append({"ch": h["ch"], "seq": h["seq"], "url": h["url"], "why": h["why"]})
+    votes.sort(key=lambda v: (v["date"], v["seq"]), reverse=True)
+    index = {v["id"]: v for v in votes}
+
+    # ---- editor highlights
+    by_bill: dict[str, list] = {}
+    for v in votes:
+        if v["key"]:
+            by_bill.setdefault(v["_skey"], []).append(v["id"])
+    editor, in_editor = [], set()
+    for h in highlights:
+        ids = {i for k in h["keys"] for i in by_bill.get(k, [])} | {i for i in h["votes"] if i in index}
+        steps = sorted(ids, key=lambda i: (index[i]["date"], index[i]["ch"] != "h", index[i]["seq"]))
+        for i in steps:
+            index[i]["hl"] = h["id"]
+            if h["topic"] and h["topic"] not in index[i]["topics"]:
+                index[i]["topics"].append(h["topic"])
+            in_editor.add(i)
+        sess, key = h["keys"][0].split(":") if h["keys"] else (None, None)
+        b = bills_by_session.get(sess, {}).get(key, {}) if key else {}
+        chambers = {index[i]["ch"] for i in steps}
+        passed_one = any(index[i]["sig"] and index[i]["res"] == "Passed" for i in steps)
+        waiting = ("s" if chambers == {"h"} else "h") if len(chambers) == 1 and passed_one and not b.get("passed") else None
+        editor.append({"kind": "editor", "id": h["id"], "headline": h["headline"], "short": h["short"], "topic": h["topic"],
+                       "summary": h["summary"], "note": h["note"], "steps": steps, "added": h["added"], "waiting": waiting,
+                       "bill": state_md.bill_label(key) if key else "", "status": b.get("status", ""),
+                       "chapter": b.get("chapter", ""), "url": cfg["links"]["bill"].format(bill=key.lower(), session=sess.upper()) if key else ""})
+        if not steps:
+            print(f"Note ({st}): no roll call votes yet for highlight \"{h['headline']}\".")
+    editor.sort(key=lambda c: max([index[i]["date"] for i in c["steps"]] + [c["added"]]), reverse=True)
+
+    # ---- watchlist cards: bills with recent final-passage votes on a followed topic
+    window = (today - dt.timedelta(days=WATCH_DAYS)).isoformat()
+    groups: dict[str, list] = {}
+    for v in votes:
+        if v["id"] not in in_editor and v["sig"] and v["topics"]:
+            groups.setdefault(v["_skey"], []).append(v["id"])
+    watch_cards = []
+    for k, ids in groups.items():
+        newest = max(ids, key=lambda i: (index[i]["date"], index[i]["seq"]))
+        if index[newest]["date"] < window:
+            continue
+        steps = sorted(ids, key=lambda i: (index[i]["date"], index[i]["seq"]))[-8:]
+        sess, key = k.split(":")
+        b = bills_by_session.get(sess, {}).get(key, {})
+        topic = next(t["id"] for t in topics if t["id"] in index[newest]["topics"])
+        watch_cards.append({"kind": "watch", "id": f"w-{k}", "topic": topic, "bill": index[newest]["bill"],
+                            "title": index[newest]["title"], "steps": steps, "newest": index[newest]["date"],
+                            "status": b.get("status", ""), "chapter": b.get("chapter", "")})
+    watch_cards.sort(key=lambda c: c["newest"], reverse=True)
+    watch_cards = watch_cards[:WATCH_MAX]
+
+    # ---- members-elect (shown before the new legislature takes office, once results are official)
+    elected = None
+    transition = today.isoformat() < term["start"]
+    if transition:
+        e = read_json(src / "elected.json", {}) or {}
+        new_listed = any((m.get("since") or "") >= term["start"] for m in current)
+        if e.get("official") and not new_listed and any(e.get("s", {}).values()):
+            elected = {"s": e.get("s", {}), "h": e.get("h", {}), "s_url": e.get("s_url"), "h_url": e.get("h_url")}
+
+    # ---- write
+    page = page_dir / "index.html"
+    html = (site / "states" / "state.html").read_text(encoding="utf-8")
+    for k, val in {"ST": st, "SLUG": cfg["slug"], "NAME": cfg["name"], "BODY": cfg["body"], "CAPITAL": cfg["capital"]}.items():
+        html = html.replace("{{" + k + "}}", val)
+    page.write_text(html, encoding="utf-8", newline="\n")
+    stamp(page, out)
+    public = lambda v: {k: x for k, x in v.items() if not k.startswith("_")}  # noqa: E731
+    write_json(d / "votes.json", [public(v) for v in votes])
+    write_json(d / "members.json", {"current": pub, "former": former})
+    write_json(d / "topics.json", [{"id": t["id"], "name": t["name"]} for t in topics])
+    write_json(d / "highlights.json", {"editor": editor, "watch": watch_cards})
+    for v in votes:
+        write_json(d / "votes" / f"{v['id']}.json", public(v) | {"pos": v["_pos"], "d": v["_d"]})
+    by_ch = {c: [v["id"] for v in votes if v["ch"] == c] for c in ("h", "s")}
+    card_ids = {i for c in editor + watch_cards for i in c["steps"]}
+    # Each member's recent votes, filed under the district they represented on the day of each vote.
+    per: dict[str, dict] = {}
+    for c in ("h", "s"):
+        for vid in by_ch[c]:                  # newest first
+            v = index[vid]
+            for mid, code in v["_pos"].items():
+                n = re.sub(r"[A-C]$", "", v["_d"].get(mid) or "")
+                rows = per.setdefault(n, {}).setdefault(mid, [])
+                if len(rows) < HISTORY or vid in card_ids:
+                    rows.append([vid, code])
+    districts = {re.sub(r"[A-C]$", "", m["d"]) for m in members.values() if m.get("d")} | set(per)
+    for n in sorted(x for x in districts if x):
+        hist = per.get(n, {})
+        refs = {i for rows in hist.values() for i, _ in rows}
+        write_json(d / "history" / f"{n}.json", {"members": hist, "votes": {i: public(index[i]) for i in refs}})
+    if (src / "photos").exists():
+        shutil.copytree(src / "photos", d / "photos", ignore=shutil.ignore_patterns("_*"), dirs_exist_ok=True)
+    latest = votes[0]["date"] if votes else None
+    write_json(d / "state.json", {
+        "st": st, "name": cfg["name"], "body": cfg["body"], "capital": cfg["capital"], "chambers": cfg["chambers"],
+        "districts": cfg["districts"], "majority": cfg["majority"], "zooms": cfg["zooms"], "links": cfg["links"],
+        "geocoder": cfg["geocoder"], "districtLayer": cfg["district_layer"], "term": term,
+        "transition": transition, "elected": elected, "sessions": sessions, "held": held,
+        "lastChecked": meta.get("last_checked"), "latestVote": latest, "voteCount": len(votes),
+        "built": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(),
+    })
+
+    # ---- morning watchlist email: this run's new votes on followed topics or highlighted bills
+    changes = set((read_json(src / "changes.json", {}) or {}).get("votes", []))
+    fresh = (today - dt.timedelta(days=10)).isoformat()
+    names = {t["id"]: t["name"] for t in topics}
+    heads = {c["id"]: c["headline"] for c in editor}
+    for i in sorted(changes, key=lambda i: (index[i]["date"], index[i]["ch"], index[i]["seq"]) if i in index else ("", "", 0)):
+        v = index.get(i)
+        if v and v["date"] >= fresh and (v.get("hl") or (v["topics"] and v["sig"])):
+            watch.append(public(v) | {"state": st, "stateName": cfg["name"], "bodyName": cfg["body"], "slug": cfg["slug"],
+                                      "topicNames": [names[t] for t in v["topics"] if t in names],
+                                      "hlName": heads.get(v.get("hl"), ""), "chamberName": cfg["chambers"][v["ch"]]["name"]})
+    print(f"{st}: {len(votes)} votes listed, {len(pub)} members, {len(editor)} editor highlights, "
+          f"{len(watch_cards)} watchlist cards, {len(held)} tallies held back")
+    return {"url": f"/states/{cfg['slug']}/", "latestVote": latest, "votes": len(votes)}
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--data", required=True)
+    ap.add_argument("--out", required=True)
+    ap.add_argument("--site", default=str(ROOT / "site"))
+    ap.add_argument("--watch-out", help="write this run's new watchlist matches here (for the morning email)")
+    ap.add_argument("--sessions", nargs="*", help="show these sessions instead of the current term's (testing)")
+    ap.add_argument("--today", help="pretend today is this date (testing)")
+    args = ap.parse_args()
+    data, out, site = Path(args.data), Path(args.out), Path(args.site)
+    today = dt.date.fromisoformat(args.today) if args.today else dt.datetime.now(dt.timezone.utc).date()
+    try:
+        states = load_states(ROOT / "states.yml", CONNECTORS)
+        watch: list = []
+        built = {}
+        for st, info in states.items():
+            if info["status"] == "open":
+                built[st] = build_state(st, CONNECTORS[st], data, out, site, today, args.sessions, watch)
+    except (StatesError, ConfigError) as e:
+        print(f"::error::Not published. {e} The site still shows the previous version.")
+        return 1
+    except yaml.YAMLError as e:
+        print(f"::error::Not published. A state editor file could not be read ({e}). The site still shows the previous version.")
+        return 1
+    land = out / "states"
+    land.mkdir(parents=True, exist_ok=True)
+    shutil.copy(site / "states" / "index.html", land / "index.html")
+    (land / "state.html").unlink(missing_ok=True)      # the page template, copied over by build.py
+    stamp(land / "index.html", out)
+    rows = [{"st": st, "name": NAMES[st], "status": i["status"], "note": i["note"],
+             "url": built.get(st, {}).get("url", "")} for st, i in sorted(states.items(), key=lambda kv: kv[1]["order"])]
+    write_json(land / "data" / "states.json", {"states": rows, "built": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()})
+    if args.watch_out:
+        write_json(Path(args.watch_out), {"date": today.isoformat(), "matches": watch}, pretty=True)
+    print(f"Built /states/ with {len(built)} open state(s): {', '.join(built) or 'none'}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

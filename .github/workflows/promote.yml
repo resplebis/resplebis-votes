@@ -1,5 +1,5 @@
-# When the account owner ticks a box in a morning watchlist issue,
-# add that measure to highlights.yml and republish the site.
+# When the account owner ticks a box in a morning watchlist issue, add that measure to
+# highlights.yml (Congress) or states/<state>/highlights.yml, and republish the site.
 name: Add ticked watchlist votes to Highlights
 
 on:
@@ -31,7 +31,7 @@ jobs:
       - name: Install tools
         run: pip install pyyaml
 
-      - name: Add ticked votes to highlights.yml
+      - name: Add ticked votes to the highlights files
         id: promote
         run: python pipeline/promote.py "$GITHUB_EVENT_PATH" highlights.yml
 
@@ -44,8 +44,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add highlights.yml
+          git add highlights.yml states/
           git commit -q -m "Add to Highlights from the watchlist: $ADDED"
           git push -q
           gh workflow run update.yml --ref main
-          gh issue comment "$ISSUE" --body "Added to Highlights: $ADDED. The site will show it in a few minutes. To add a Res Plebis summary or change the headline, edit highlights.yml."
+          gh issue comment "$ISSUE" --body "Added to Highlights: $ADDED. The site will show it in a few minutes. To add a Res Plebis summary or change the headline, edit highlights.yml (Congress) or states/<state>/highlights.yml."

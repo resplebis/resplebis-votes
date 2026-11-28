@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Closer to Home · State Legislatures · Res Plebis</title>
+<meta name="description" content="Find the state lawmakers who represent you and see how they voted, from official records. Opening state by state, starting with Maryland.">
+<link rel="canonical" href="https://votes.resplebis.com/states/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Res Plebis">
+<meta property="og:title" content="Closer to Home: your state lawmakers · Res Plebis">
+<meta property="og:description" content="Find your state lawmakers and see how they voted, from official records. Opening state by state, starting with Maryland.">
+<meta property="og:url" content="https://votes.resplebis.com/states/">
+<meta property="og:image" content="https://votes.resplebis.com/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#7A1F2B">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/icon-32.png">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="preload" href="/assets/fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap">
+    <a class="brand" href="https://www.resplebis.com" aria-label="Res Plebis home">
+      <img class="rp" src="/assets/rp-mark.png" alt="" width="62" height="33">
+      <span class="vr" aria-hidden="true"></span>
+      <img class="wm" src="/assets/wordmark.png" alt="Res Plebis" width="130" height="16">
+    </a>
+    <div class="tagline">THE PEOPLE’S BUSINESS</div>
+  </div>
+</header>
+<nav class="sections" aria-label="Sections">
+  <div class="wrap"><a href="/">Congress</a><a href="/states/" aria-current="page">State Legislatures</a></div>
+</nav>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">State Legislatures</p>
+    <h1>Closer to Home</h1>
+    <hr class="goldrule">
+    <p>Congress is only part of the story. Many of the laws closest to daily life, from schools to taxes to policing, are made in state capitals. Find the state lawmakers who represent you and see how they voted.</p>
+    <form class="lookup" id="lookup">
+      <label for="addr">Any U.S. address</label>
+      <div class="row">
+        <input id="addr" type="text" placeholder="Street address and ZIP" autocomplete="street-address">
+        <button type="submit">Find my state lawmakers</button>
+      </div>
+      <p class="privacy">Your address goes straight from your browser to the U.S. Census Bureau’s address lookup. Res Plebis never sees or stores it.</p>
+    </form>
+    <div class="answer" id="answer" aria-live="polite" hidden></div>
+  </div>
+</section>
+
+<main id="main">
+  <div class="wrap">
+    <p class="phase"><b>Being phased in.</b> We are opening one state at a time, starting where Res Plebis reports most: Maryland first, then Virginia, D.C. and Delaware, then up and down the East Coast and on westward. Gray states are not open yet. Each one lights up on the map the day it is ready.</p>
+
+    <div class="st-layout">
+      <section class="card us-card" aria-labelledby="pick-h">
+        <div class="map-shows"><span class="kicker" style="color:var(--maroon)">Pick a state</span><h2 id="pick-h" style="font-size:17px;margin:4px 0 0">States in color are open. Click one to see its districts, lawmakers and votes.</h2></div>
+        <div class="map-box" id="map-box">
+          <svg class="map loading" id="map" viewBox="0 0 975 610" role="img" aria-label="Map of the United States showing which states are open"></svg>
+          <div class="tip" id="tip" role="presentation"></div>
+        </div>
+        <div class="legend"><span><span class="sw" style="background:var(--maroon)"></span>Open</span><span><span class="sw" style="background:var(--gold)"></span>Coming next</span><span><span class="sw" style="background:#E8E2D6"></span>Planned</span></div>
+        <p class="chips-label">Small states and D.C.</p>
+        <div class="chips" id="chips"></div>
+        <div class="find">
+          <label for="state-select">Open states</label>
+          <select id="state-select"><option value="">Choose a state…</option></select>
+        </div>
+      </section>
+
+      <aside class="card roll" aria-labelledby="roll-h">
+        <h2 id="roll-h">Rollout</h2>
+        <p class="dek">Updated as each state opens.</p>
+        <ol id="rollout"></ol>
+      </aside>
+    </div>
+
+    <section class="card offer" aria-labelledby="offer-h">
+      <h2 id="offer-h">On every state page</h2>
+      <div class="offer-grid">
+        <div><b>Your lawmakers</b>Enter an address to find your state senator and representatives, with committees and how to reach them.</div>
+        <div><b>A district map</b>Every district shaded by how its lawmakers voted on the vote you pick, like the Congress map.</div>
+        <div><b>Every floor vote</b>Each roll call from the official record, with editor highlights and a topic watchlist.</div>
+      </div>
+    </section>
+
+    <section class="card about" aria-labelledby="about-h">
+      <h2 id="about-h">About this data</h2>
+      <div class="about-grid">
+        <dl>
+          <dt>Sources</dt>
+          <dd>Each state page uses its own legislature’s official records and lists them. Address lookups use the U.S. Census Bureau’s geocoder. Map shapes: U.S. Census Bureau boundaries.</dd>
+        </dl>
+        <dl>
+          <dt>What these pages do not do</dt>
+          <dd>They report votes as recorded. They do not score, rate or rank lawmakers.</dd>
+        </dl>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fbrand">RES PLEBIS</div>
+    <div class="fcol">
+      <p class="tips"><b>Secure tips</b> Signal: resplebis.01 · Email: <a href="mailto:tips@resplebis.org">tips@resplebis.org</a></p>
+      <p>© 2026 Res Plebis. RES PLEBIS™, the RP logo and THE PEOPLE'S BUSINESS™ are trademarks. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/states.js" defer></script>
+</body>
+</html>

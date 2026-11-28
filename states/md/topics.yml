@@ -1,0 +1,151 @@
+# MARYLAND TOPIC WATCHLIST
+#
+# Works like the Congress topics.yml. Every morning, each Maryland roll call vote is checked
+# against these topics. A vote is tagged when any of a topic's words appear in the bill's
+# official title or synopsis, or when the General Assembly files the bill under one of the
+# listed subjects. Tagged final-passage votes show up as "Watchlist" cards for 45 days and go
+# into the morning watchlist email, in its Maryland section.
+#
+# How to edit (on GitHub.com: open this file, click the pencil icon, then "Commit changes"):
+#   words:       matched anywhere, capitals ignored ("deport" also matches "deportation")
+#   exact_case:  matched only with these exact capitals, as whole words (use for ICE, SNAP)
+#   subjects:    the General Assembly's own subject terms, spelled exactly as on its bill pages
+#                (the part before any "-see also-")
+#   exclude:     a vote is NOT tagged if its text contains one of these
+#
+# The "id" is used in links and in states/md/highlights.yml. Keep it short, lowercase, no
+# spaces, and don't change it once in use. Topics appear on the site in this order.
+
+- id: ice
+  name: Immigration & ICE
+  words:
+    - immigration and customs enforcement
+    - immigra
+    - deport
+    - 287(g)
+    - detainer
+    - sanctuar
+    - asylum
+    - refugee
+  exact_case: [ICE]
+  subjects:
+    - Immigrants and Citizenship
+  exclude: [ice cream]
+
+- id: budget
+  name: Budget & taxes
+  words:
+    - budget reconciliation
+    - budget bill
+  subjects:
+    - Operating Budget
+    - Capital Budget
+    - Budgets
+    - Capital Budgets
+    - Revenue and Taxes
+    - Taxes - Income
+    - Taxes - Property
+    - Taxes - Sales and Use
+    - Taxes - Miscellaneous
+    - Income Tax
+    - Sales and Use Tax
+
+- id: energy
+  name: Energy & utilities
+  words:
+    - electricity
+    - utility rates
+    - ratepayer
+  subjects:
+    - Utility Regulation
+    - Energy and Climate
+    - Utilities
+    - Public Service Commission
+    - Energy Matters
+    - Renewable Energy Sources
+    - Solar Energy
+    - Power Plants
+
+- id: environment
+  name: Environment
+  words:
+    - chesapeake bay
+    - climate
+  subjects:
+    - Environment
+    - Natural Resources - Generally
+    - Environmental Matters
+    - Chesapeake Bay
+    - Climate Resiliency
+    - Air Pollution
+    - Water Pollution
+
+- id: health
+  name: Health care
+  words:
+    - medicaid
+  subjects:
+    - Health - Insurance
+    - Health Care Facilities and Regulation
+    - Health Insurance
+    - Medical Assistance
+    - Hospitals
+    - Mental and Behavioral Health
+
+- id: housing
+  name: Housing
+  words:
+    - eviction
+    - tenant
+    - affordable housing
+  subjects:
+    - Housing and Community Development
+    - Housing
+    - Landlords and Tenants
+    - Leases and Rent
+    - Eviction
+
+- id: education
+  name: Education
+  words:
+    - blueprint for maryland's future
+  subjects:
+    - Primary and Secondary Education
+    - Higher Education
+    - Public Schools
+    - Teachers
+
+- id: elections
+  name: Elections
+  subjects:
+    - Elections
+    - Voting
+    - Ballots
+    - Campaign Financing
+    - Reapportionment and Redistricting
+
+- id: safety
+  name: Public safety & courts
+  words:
+    - firearm
+    - police
+  subjects:
+    - Public Safety
+    - Criminal Law - Procedures
+    - Criminal Law - Substantive Crimes
+    - Corrections
+    - Law Enforcement
+    - Guns
+    - Police Conduct
+    - Juvenile Justice and Delinquency
+
+- id: labor
+  name: Labor & jobs
+  words:
+    - minimum wage
+  subjects:
+    - Private Sector Labor and Industry
+    - Work, Labor, and Employment
+    - Collective Bargaining
+    - Unemployment Insurance
+    - Workers' Compensation

@@ -1,8 +1,12 @@
-# Res Plebis: Congressional Vote Map
+# Res Plebis: Congressional Vote Map and state legislatures
 
 **https://votes.resplebis.com**: pick a state to see its senators and House members and
 how each one voted on recent roll call votes. Editors highlight major votes; a topic
 watchlist flags new votes automatically. Strictly the official record: no scores or ratings.
+
+**https://votes.resplebis.com/states** ("Closer to Home"): the same for state legislatures,
+opened one state at a time (Maryland first). Enter an address to find your state lawmakers,
+see a district map shaded by how they voted, and every floor vote.
 
 Editors: see **[EDITING.md](EDITING.md)**.
 
@@ -32,13 +36,42 @@ which appends the measure to highlights.yml and republishes.
 
 The ProPublica Congress API is not used (it has shut down).
 
+## State legislatures
+
+```
+pipeline/states_update.py   runs each state's data connection (Maryland: pipeline/state_md.py)
+                            -> states/<st>/ on the "data" branch
+pipeline/states_build.py    -> /states/ (national map) and /states/<name>/ (one page per open state)
+states.yml                  the rollout: which states are open or coming next
+states/<st>/highlights.yml, states/<st>/topics.yml   per-state editor files
+site/states/                the national map page and the one state page template
+site/assets/state.js, states.js, maps/<st>.json      page scripts and district maps
+pipeline/make_state_map.py  makes a state's district map from Census shapes (run once per state)
+```
+
+Maryland sources (official and free; no keys):
+
+| What | Source |
+|---|---|
+| Members, committees, offices, photos | mgaleg.maryland.gov member pages |
+| Bills, subjects, cross-files | `mgaleg.maryland.gov/{session}/misc/billsmasterlist/legislation.json` |
+| Floor votes | Official tallies, PDF only: `mgaleg.maryland.gov/{SESSION}/votes/{house,senate}/NNNN.pdf`, read with pypdf. Published only when every name matches and the counts equal the printed totals. Outcomes come from the bill page. |
+| Members-elect (before Jan. 13, 2027) | State Board of Elections results pages, once official |
+| District boundaries | Maryland Department of Planning (2022 plan; also used for the backup address lookup). The map is drawn from the Census Bureau's shoreline-trimmed copy (TIGERweb 500K). |
+| Address lookup | U.S. Census geocoder (JSONP, since it sends no CORS headers), with Maryland iMAP's geocoder as backup |
+
+Adding a state: write `pipeline/state_<st>.py` with the same `CONFIG` and `update()` as
+Maryland's, add it to `CONNECTORS` in `states_update.py` and `states_build.py`, run
+`make_state_map.py`, add `states/<st>/topics.yml`, then set the state to `open` in states.yml.
+
 ## Repository layout
 
 | Path | What |
 |---|---|
 | `site/` | The page: `index.html`, `assets/app.js`, `assets/styles.css`, logos, font (Cormorant Garamond, SIL OFL; see `assets/fonts/OFL.txt`), map shapes |
 | `pipeline/` | Python 3.12 scripts (PyYAML, Pillow) |
-| `highlights.yml`, `topics.yml` | Editor-maintained lists |
+| `highlights.yml`, `topics.yml` | Editor-maintained lists (Congress) |
+| `states.yml`, `states/` | State legislatures rollout and per-state editor files |
 | `data` branch | Normalized vote records (`votes/`), `members.json`, `bills/`, `amendments/`, `photos/`, `meta.json` |
 
 The `data` branch is kept separate so a local clone of `main` stays small
@@ -51,6 +84,8 @@ pip install -r pipeline/requirements.txt
 export CONGRESS_GOV_API_KEY=...            # optional; without it House votes come from the Clerk's XML
 python pipeline/update.py --data ../votes-data --since 2026-11-01
 python pipeline/build.py --data ../votes-data --out ../votes-site
+python pipeline/states_update.py --data ../votes-data          # state legislatures (Maryland)
+python pipeline/states_build.py --data ../votes-data --out ../votes-site
 python -m http.server --directory ../votes-site 8000
 ```
 

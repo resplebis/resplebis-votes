@@ -73,21 +73,81 @@ and add or remove words. Instructions are at the top of that file. Current topic
 | `climate` | Climate & environment |
 | `trade` | Tariffs & trade |
 
-## 3. Run an update right now
+## 3. State legislatures ("Closer to Home")
+
+The state pages live at **https://votes.resplebis.com/states**: a U.S. map where open states
+are in color and clickable, each leading to its own page (Maryland:
+https://votes.resplebis.com/states/maryland). They work like the Congress page, with their
+own editor files.
+
+**Open a state or change the rollout list.** Edit
+https://github.com/resplebis/resplebis-votes/blob/main/states.yml. Each state has a
+`status` (`open` or `next`) and a one-line `note`. States not listed show in gray as
+"Planned". A state can be set to `open` only after Claude has built its data connection;
+if it is set too early, the update stops with a message and the site keeps the previous
+version.
+
+**Highlight a Maryland bill.** Same three ways as for Congress:
+
+- Tick its box in the **Maryland General Assembly** section of the morning watchlist email.
+- Ask Claude ("highlight the Maryland vote on HB 1").
+- Edit https://github.com/resplebis/resplebis-votes/blob/main/states/md/highlights.yml and
+  add a block like this:
+
+  ```yaml
+  - headline: Limits on what utilities can charge customers for executive pay
+    short: Utility pay limits
+    topic: energy
+    track: [HB 1]
+    added: 2027-01-20
+    summary: One to three plain-English sentences in Res Plebis's voice.
+  ```
+
+Maryland bill numbers look like `HB 1`, `SB 2`, `HJ 3` and restart every year, so the year in
+`added` picks the session (add `session: 2027` to name another year). Most Maryland bills
+have an identical "cross-filed" bill in the other chamber; the site follows it automatically,
+so one number is enough.
+
+**Change the Maryland topics.** Edit
+https://github.com/resplebis/resplebis-votes/blob/main/states/md/topics.yml. It works like
+`topics.yml`, except that `subjects` are the General Assembly's own subject terms, spelled as
+on its bill pages. Current topic ids: `ice` (Immigration & ICE), `budget` (Budget & taxes),
+`energy` (Energy & utilities), `environment`, `health` (Health care), `housing`,
+`education`, `elections`, `safety` (Public safety & courts), `labor` (Labor & jobs).
+
+**Good to know about the Maryland data.**
+
+- Floor votes come from the General Assembly's official tallies, which are published only as
+  PDF files. A tally is shown only when every name on it matches a lawmaker and the counts
+  add up to the printed totals. A tally that cannot be read that way (for example a scanned
+  copy) is held back: the morning run flags it once, and the page lists it under "Tallies not
+  shown yet" with a link to the official copy. Nothing needs doing unless that vote matters to
+  a story; then ask Claude to check it.
+- Outcomes (Passed, Rejected and so on) are taken from the bill's official page, not worked
+  out from the numbers.
+- Quorum calls and ceremonial votes (honors and recognitions) are not listed.
+- Until Jan. 13, 2027 the page shows the members serving now, plus who was elected in each
+  district once the State Board of Elections makes the results official. From Jan. 13 it
+  shows the new legislature as the General Assembly lists it.
+- From January through April the site also updates each evening, so a day's votes appear
+  that night. The watchlist email still comes once, in the morning.
+
+## 4. Run an update right now
 
 Go to https://github.com/resplebis/resplebis-votes/actions/workflows/update.yml, click
 **Run workflow**, then the green **Run workflow** button. It takes a few minutes.
 
-## 4. If GitHub emails you that a run failed
+## 5. If GitHub emails you that a run failed
 
 - The site keeps showing the last good version, so readers are never shown broken data.
 - Open the failed run from the email and read the red step. "Not published" means a typo
-  in highlights.yml or topics.yml; the message names the line. "Some sources had problems"
-  usually means Congress.gov or Senate.gov was briefly down; the next morning's run catches
+  in highlights.yml, topics.yml, states.yml or a file in states/; the message names the line.
+  "Some sources had problems" usually means Congress.gov, Senate.gov or the General Assembly's
+  site was briefly down, or a Maryland tally was held back (see above); the next run catches
   up on its own.
 - If it fails two days in a row, ask Claude to look at it.
 
-## 5. Keep in mind
+## 6. Keep in mind
 
 - The Congress.gov API key is stored as an encrypted GitHub secret named
   `CONGRESS_GOV_API_KEY` (Settings → Secrets and variables → Actions). To replace it,
