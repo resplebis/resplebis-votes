@@ -32,9 +32,8 @@ jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 120
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+    outputs:
+      fetch_code: ${{ steps.fetch.outputs.code }}
     steps:
       - name: Get the code
         uses: actions/checkout@v7
@@ -90,18 +89,30 @@ jobs:
         with:
           path: _site
 
-      - name: Publish
-        id: deploy
-        uses: actions/deploy-pages@v5
-
       - name: Morning watchlist email
         if: github.event_name != 'push'
         env:
           GH_TOKEN: ${{ github.token }}
         run: python pipeline/watchlist.py watch.json
 
+  # Publishing runs as its own job so the site package from the job above is registered first.
+  publish:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Publish
+        id: deploy
+        uses: actions/deploy-pages@v5
+
+  report:
+    needs: [update, publish]
+    if: needs.update.outputs.fetch_code == '2'
+    runs-on: ubuntu-latest
+    steps:
       - name: Flag source problems
-        if: steps.fetch.outputs.code == '2'
         run: |
           echo "::error::Some sources had problems. The site was still updated with everything that worked. See the 'Fetch new votes' step for details."
           exit 1
