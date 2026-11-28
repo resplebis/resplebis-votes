@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import hashlib
 import re
 import shutil
 import sys
@@ -305,6 +306,14 @@ def main() -> int:
     if out.exists():
         shutil.rmtree(out, ignore_errors=True)  # a local preview server may hold a folder open
     shutil.copytree(args.site, out, dirs_exist_ok=True)
+    # Stamp the stylesheet and script links with a fingerprint of their contents, so a browser
+    # that gets a new page also fetches the matching new CSS and JS instead of an older cached copy.
+    page = out / "index.html"
+    html = page.read_text(encoding="utf-8")
+    for rel in ("assets/styles.css", "assets/app.js"):
+        stamp = hashlib.sha256((out / rel).read_bytes()).hexdigest()[:10]
+        html = html.replace(f'"{rel}"', f'"{rel}?v={stamp}"')
+    page.write_text(html, encoding="utf-8", newline="\n")
     d = out / "data"
     (d / "votes").mkdir(parents=True, exist_ok=True)
     (d / "states").mkdir(exist_ok=True)
