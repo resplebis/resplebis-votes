@@ -1,5 +1,5 @@
 /* Res Plebis · Congressional Vote Map */
-@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/cormorant-garamond-700.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:300 700;font-display:swap;src:url(fonts/cormorant-garamond.woff2) format('woff2')}
 :root{
   --maroon:#7A1F2B; --maroon-700:#5F1722; --maroon-50:#F7ECEC;
   --cream:#F5F1E8; --cream-200:#ECE5D7; --gold:#C9A96E; --gold-700:#7C6230;
@@ -29,8 +29,8 @@ button{font:inherit;color:inherit}
 .brand .vr{width:1px;height:26px;background:var(--gold)}
 .brand img.wm{height:13px;width:auto;display:block}
 @media (min-width:720px){.brand img.rp{height:33px}.brand img.wm{height:16px}.brand{gap:14px}}
-.tagline{font-size:11px;letter-spacing:.32em;color:var(--maroon);font-weight:500;white-space:nowrap}
-@media (min-width:720px){.tagline{font-size:20px;letter-spacing:.2em}}
+.tagline{font-family:var(--serif);font-size:11px;letter-spacing:.32em;color:var(--maroon);font-weight:500;white-space:nowrap}
+@media (min-width:720px){.tagline{font-size:22px;letter-spacing:.1em}}
 @media (max-width:719px){.tagline{display:none}}
 
 /* hero */
