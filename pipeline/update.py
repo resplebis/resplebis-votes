@@ -26,6 +26,7 @@ import os
 import re
 import sys
 import threading
+import time
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
@@ -244,11 +245,13 @@ def update_house(run: Run, c: int, s: int) -> None:
         print(f"House {c}-{s}: {len(items)} roll calls listed, {len(todo)} new or updated", flush=True)
         with ThreadPoolExecutor(max_workers=6) as ex:
             futures = {ex.submit(house_from_api, run, c, s, it): it for it in todo}
-            for f in as_completed(futures):
+            for n, f in enumerate(as_completed(futures), 1):
                 try:
                     run.save_vote(f.result())
                 except Exception as e:
                     run.problem(f"House roll call {futures[f].get('rollCallNumber')} ({c}-{s}): {e}")
+                if n % 100 == 0:
+                    print(f"  House {c}-{s}: {n}/{len(todo)} read ({run.api.calls} Congress.gov calls so far)", flush=True)
         return
     # Fallback: walk the Clerk's numbered XML files after the last one we have.
     have = [int(p.stem.rsplit("-", 1)[1]) for p in (run.data / "votes").glob(f"h-{c}-{s}-*.json")]
@@ -277,7 +280,7 @@ def update_house(run: Run, c: int, s: int) -> None:
 # ---------------------------------------------------------------- Senate
 
 def senate_vote(run: Run, c: int, s: int, n: int) -> dict:
-    root = ET.fromstring(fetch(SENATE_XML.format(c=c, s=s, n=n), binary=True))
+    root = ET.fromstring(fetch(SENATE_XML.format(c=c, s=s, n=n), binary=True, retry_403=True, tries=5))
     g = lambda p: re.sub(r"\s+", " ", root.findtext(p) or "").strip()  # noqa: E731
     when = dt.datetime.strptime(g("vote_date"), "%B %d, %Y, %I:%M %p")
     doc_type, doc_name = g("document/document_type"), g("document/document_name")
@@ -337,13 +340,15 @@ def update_senate(run: Run, c: int, s: int) -> None:
             todo.append(n)
     todo = sorted(todo)[: run.args.max_new]
     print(f"Senate {c}-{s}: {len(todo)} roll calls to read", flush=True)
-    with ThreadPoolExecutor(max_workers=4) as ex:
-        futures = {ex.submit(senate_vote, run, c, s, n): n for n in todo}
-        for f in as_completed(futures):
-            try:
-                run.save_vote(f.result())
-            except Exception as e:
-                run.problem(f"Senate roll call {futures[f]} ({c}-{s}): {e}")
+    # One at a time with a short pause: senate.gov starts refusing (HTTP 403) when read in parallel.
+    for i, n in enumerate(todo, 1):
+        try:
+            run.save_vote(senate_vote(run, c, s, n))
+        except Exception as e:
+            run.problem(f"Senate roll call {n} ({c}-{s}): {e} (will retry tomorrow)")
+        if i % 200 == 0:
+            print(f"  Senate {c}-{s}: {i}/{len(todo)} read", flush=True)
+        time.sleep(0.25)
 
 
 # ---------------------------------------------------------------- bills & amendments
@@ -401,8 +406,10 @@ def update_bills(run: Run) -> None:
     with ThreadPoolExecutor(max_workers=4) as ex:
         futures = {ex.submit(one_bill, b): ("bills", b["key"]) for b in todo}
         futures.update({ex.submit(one_amdt, k, c, n): ("amendments", k) for k, c, n in amdt_todo})
-        for f in as_completed(futures):
+        for i, f in enumerate(as_completed(futures), 1):
             folder, key = futures[f]
+            if i % 100 == 0:
+                print(f"  Bills and amendments: {i}/{len(futures)} read ({run.api.calls} Congress.gov calls so far)", flush=True)
             try:
                 write_json(run.data / folder / f"{key}.json", f.result())
             except FetchError as e:

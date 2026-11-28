@@ -60,8 +60,10 @@ def _redact(text: str) -> str:
 
 
 def fetch(url: str, *, headers: dict | None = None, tries: int = 4, timeout: int = 45,
-          binary: bool = False, allow_404: bool = False, first_bytes: int | None = None):
-    """GET a URL with retries on 429 / 5xx / network errors."""
+          binary: bool = False, allow_404: bool = False, first_bytes: int | None = None,
+          retry_403: bool = False):
+    """GET a URL with retries on 429 / 5xx / network errors (and 403 when retry_403 is set:
+    senate.gov answers 403 for a while when it thinks requests come too fast)."""
     h = {"User-Agent": USER_AGENT}
     if first_bytes:
         h["Range"] = f"bytes=0-{first_bytes - 1}"
@@ -81,14 +83,16 @@ def fetch(url: str, *, headers: dict | None = None, tries: int = 4, timeout: int
         except urllib.error.HTTPError as e:
             if e.code == 404 and allow_404:
                 return None
-            if e.code in (400, 401, 403, 404, 410):
+            if e.code in (400, 401, 404, 410) or (e.code == 403 and not retry_403) or attempt == tries - 1:
                 raise FetchError(f"HTTP {e.code} for {_redact(url)}") from None
             last = f"HTTP {e.code}"
             retry_after = e.headers.get("Retry-After") if e.headers else None
             wait = int(retry_after) if retry_after and retry_after.isdigit() else 5 * 2 ** attempt
+            print(f"  waiting {min(wait, 120)}s after HTTP {e.code} from {_redact(url).split('?')[0]}", flush=True)
             time.sleep(min(wait, 120))
         except (urllib.error.URLError, TimeoutError, ConnectionError, OSError) as e:
             last = type(e).__name__
+            print(f"  retrying after {last} from {_redact(url).split('?')[0]}", flush=True)
             time.sleep(3 * 2 ** attempt)
     raise FetchError(f"{_redact(url)} failed after {tries} tries ({last})")
 
