@@ -1,0 +1,38 @@
+# EDITOR'S HIGHLIGHTS
+#
+# These lead the page, newest first. Each highlight follows a measure through every
+# roll call vote on it, in both chambers. When a new vote happens on a tracked bill,
+# it is added automatically the next morning.
+#
+# How to edit on GitHub.com: open this file, click the pencil icon, make the change,
+# then click "Commit changes". The site updates within a few minutes.
+# Full instructions with examples: EDITING.md
+#
+# Fields:
+#   headline   (required) what readers see as the card title
+#   short      (optional) a short name used in vote lists, e.g. BAAJA
+#   topic      (optional) one topic id from topics.yml, e.g. ice, israel, war, spending
+#   track      (required unless "votes" is used) every bill number the measure moves under,
+#              e.g. H.R. 2347, S. 5653, H.J.Res. 7. Congress often moves one bill's text
+#              inside another bill, so list both numbers when that happens.
+#   congress   (optional) which Congress the bill numbers belong to; defaults to the one
+#              in session on the "added" date. Bill numbers restart every two years.
+#   votes      (optional) extra roll calls to include by number, e.g. "Senate 2026 #270"
+#              or "House 2026 #87" (useful for nominations or votes with no bill number)
+#   summary    (optional) your plain-English summary. Shown as "Res Plebis summary".
+#   note       (optional) a short factual note shown under the summary
+#   added      (required) the date you added it, YYYY-MM-DD
+#   hide       (optional) set to true to take a highlight off the page without deleting it
+
+- headline: Bipartisan American Affordability and Jobs Act (BAAJA)
+  short: BAAJA
+  topic: energy
+  track: [H.R. 2347, S. 5653]
+  congress: 119
+  note: >-
+    Senators added BAAJA's text to H.R. 2347, a House-passed tax bill, as a full
+    substitute (S.Amdt. 6883). Official records list these votes under H.R. 2347.
+  # Draft summary for you to review. To publish it, delete the "#" and the space after it
+  # at the start of the next line and fix anything you want to change:
+  # summary: The Senate passed BAAJA 62-33 on Nov. 19 after six procedural votes. The bill changes federal permitting rules, including environmental reviews under NEPA, historic-preservation reviews and approvals for power lines.
+  added: 2026-11-27

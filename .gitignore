@@ -1,0 +1,10 @@
+# Local-only files. Vote data lives on the "data" branch on GitHub, never in this folder.
+data/
+_site/
+mockup/
+.claude/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini

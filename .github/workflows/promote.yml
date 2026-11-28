@@ -1,0 +1,51 @@
+# When the account owner ticks a box in a morning watchlist issue,
+# add that measure to highlights.yml and republish the site.
+name: Add ticked watchlist votes to Highlights
+
+on:
+  issues:
+    types: [edited]
+
+permissions:
+  contents: write    # commit highlights.yml
+  issues: write      # reply on the issue
+  actions: write     # start the publish workflow
+
+concurrency:
+  group: promote
+  cancel-in-progress: false
+
+jobs:
+  promote:
+    if: contains(github.event.issue.labels.*.name, 'watchlist') && github.event.sender.login == github.repository_owner
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Install tools
+        run: pip install pyyaml
+
+      - name: Add ticked votes to highlights.yml
+        id: promote
+        run: python pipeline/promote.py "$GITHUB_EVENT_PATH" highlights.yml
+
+      - name: Save and publish
+        if: steps.promote.outputs.added != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ADDED: ${{ steps.promote.outputs.added }}
+          ISSUE: ${{ github.event.issue.number }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add highlights.yml
+          git commit -q -m "Add to Highlights from the watchlist: $ADDED"
+          git push -q
+          gh workflow run update.yml --ref main
+          gh issue comment "$ISSUE" --body "Added to Highlights: $ADDED. The site will show it in a few minutes. To add a Res Plebis summary or change the headline, edit highlights.yml."

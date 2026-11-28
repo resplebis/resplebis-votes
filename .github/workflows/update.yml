@@ -1,0 +1,104 @@
+# Every morning: fetch new roll call votes, save them to the "data" branch,
+# rebuild the site and publish it to votes.resplebis.com.
+# Also runs when highlights.yml, topics.yml or the site code changes on main,
+# and on demand from the Actions tab ("Run workflow").
+name: Update votes and publish
+
+on:
+  schedule:
+    - cron: "15 10 * * *"   # 10:15 UTC = 5:15 a.m. Eastern (6:15 a.m. in daylight time)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "site/**"
+      - "pipeline/**"
+      - "highlights.yml"
+      - "topics.yml"
+      - ".github/workflows/update.yml"
+
+permissions:
+  contents: write    # save vote data to the data branch
+  pages: write       # publish the site
+  id-token: write    # required by GitHub Pages
+  issues: write      # open the morning watchlist issue
+
+concurrency:
+  group: update-and-publish
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v7
+
+      - name: Get the saved vote data
+        uses: actions/checkout@v7
+        with:
+          ref: data
+          path: data
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pipeline/requirements.txt
+
+      - name: Install tools
+        run: pip install -r pipeline/requirements.txt
+
+      - name: Fetch new votes
+        id: fetch
+        env:
+          CONGRESS_GOV_API_KEY: ${{ secrets.CONGRESS_GOV_API_KEY }}
+        run: |
+          set +e
+          python pipeline/update.py --data data
+          code=$?
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          # 2 = some sources had problems; keep going and publish what worked, then flag it at the end
+          if [ "$code" -ne 0 ] && [ "$code" -ne 2 ]; then exit "$code"; fi
+
+      - name: Save the vote data
+        working-directory: data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "No data changes."; exit 0; fi
+          git commit -q -m "Vote data update $(date -u +%Y-%m-%d)"
+          git push -q origin HEAD:data
+
+      - name: Build the site
+        run: python pipeline/build.py --data data --out _site --watch-out watch.json
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v6
+
+      - name: Package the site
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+      - name: Publish
+        id: deploy
+        uses: actions/deploy-pages@v5
+
+      - name: Morning watchlist email
+        if: github.event_name != 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python pipeline/watchlist.py watch.json
+
+      - name: Flag source problems
+        if: steps.fetch.outputs.code == '2'
+        run: |
+          echo "::error::Some sources had problems. The site was still updated with everything that worked. See the 'Fetch new votes' step for details."
+          exit 1

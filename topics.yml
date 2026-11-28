@@ -1,0 +1,250 @@
+# TOPIC WATCHLIST
+#
+# Every morning, each roll call vote is checked against these topics. A vote is tagged
+# with a topic when any of the topic's words appear in its official text (the vote
+# question, bill titles, amendment descriptions) or when Congress.gov files the bill
+# under one of the listed subjects. Tagged votes get a topic filter on the site, show up
+# as "Watchlist" cards for 45 days, and go into the morning watchlist email.
+#
+# How to edit (on GitHub.com: open this file, click the pencil icon, then "Commit changes"):
+#   words:       matched anywhere, capitals ignored ("deport" also matches "deportation")
+#   exact_case:  matched only with these exact capitals, as whole words (use for ICE, SNAP)
+#   subjects:    official Congress.gov subject terms or policy areas, spelled exactly
+#   exclude:     a vote is NOT tagged if its text contains one of these
+#
+# The "id" is used in links and in highlights.yml. Keep it short, lowercase, no spaces,
+# and don't change it once in use. Topics appear on the site in this order.
+
+- id: ice
+  name: Immigration & ICE
+  words:
+    - immigration and customs enforcement
+    - customs and border protection
+    - border patrol
+    - homeland security
+    - deport
+    - detention
+    - detain
+    - immigra
+    - asylum
+    - refugee
+    - sanctuar
+    - border wall
+    - alien
+  exact_case: [ICE, DHS, CBP]
+  subjects:
+    - Immigration
+    - Immigration status and procedures
+    - Border security and unlawful immigration
+    - Refugees, asylum, displaced persons
+    - Detention of persons
+    - Department of Homeland Security
+  exclude: [alien species]
+
+- id: israel
+  name: Israel & Gaza
+  words:
+    - israel
+    - gaza
+    - palestin
+    - west bank
+    - iron dome
+    - hamas
+    - hezbollah
+    - UNRWA
+    - foreign military sale
+    - arms sale
+  subjects:
+    - Israel
+    - Palestinians
+    - West Bank
+    - Gaza
+    - Arab-Israeli relations
+
+- id: war
+  name: War powers & defense
+  words:
+    - war powers
+    - armed forces from hostilities
+    - authorization for use of military force
+    - national defense authorization
+    - department of defense appropriations
+    - defense appropriations
+    - military construction
+    - department of war
+  exact_case: [NDAA, AUMF]
+  subjects:
+    - War and emergency powers
+    - Military operations and strategy
+    - Department of Defense
+    - Defense spending
+    - Military procurement, research, weapons development
+
+- id: spending
+  name: Spending & budget
+  words:
+    - appropriations
+    - continuing resolution
+    - congressional budget
+    - provide for reconciliation
+    - reconciliation pursuant
+    - debt limit
+    - public debt limit
+    - rescission
+    - government shutdown
+  subjects:
+    - Appropriations
+    - Budget process
+    - Budget deficits and national debt
+    - Continuing appropriations measures
+
+- id: energy
+  name: Energy & permitting
+  words:
+    - permitting
+    - national environmental policy act
+    - environmental review
+    - transmission
+    - pipeline
+    - oil and gas
+    - offshore drilling
+    - liquefied natural gas
+    - energy
+  exact_case: [NEPA, LNG]
+  subjects:
+    - Energy
+    - Electric power generation and transmission
+    - Oil and gas
+    - Environmental assessment, monitoring, research
+
+- id: health
+  name: Health care & Medicaid
+  words:
+    - medicaid
+    - medicare
+    - affordable care act
+    - health insurance
+    - health care
+    - prescription drug
+    - premium tax credit
+    - abortion
+    - reproductive
+    - planned parenthood
+    - vaccin
+  exact_case: [ACA, CHIP]
+  subjects:
+    - Health
+    - Medicaid
+    - Medicare
+    - Health care coverage and access
+    - Health care costs and insurance
+    - Health insurance
+    - Prescription drugs
+    - Abortion
+    - Family planning and birth control
+
+- id: food
+  name: SNAP & food aid
+  words:
+    - supplemental nutrition assistance
+    - food stamp
+    - food assistance
+    - school lunch
+    - school breakfast
+    - nutrition program
+    - women, infants, and children
+  exact_case: [SNAP, WIC]
+  subjects:
+    - Food assistance and relief
+    - Child nutrition
+    - Nutrition and diet
+
+- id: voting
+  name: Voting rights & elections
+  words:
+    - voting rights
+    - right to vote
+    - voter registration
+    - voter identification
+    - voter eligibility
+    - election integrity
+    - federal elections
+    - election administration
+    - ballot
+    - redistricting
+    - gerrymander
+    - safeguard american voter
+    - campaign finance
+  subjects:
+    - Elections, voting, political campaign regulation
+    - Voting rights
+    - Election Assistance Commission
+    - Federal Election Commission (FEC)
+  exclude: [Election of the Speaker]
+
+- id: labor
+  name: Labor & workers
+  words:
+    - minimum wage
+    - collective bargaining
+    - labor union
+    - unions
+    - national labor relations
+    - overtime
+    - workplace safety
+    - occupational safety
+    - federal employees
+    - worker
+    - wage
+    - unemployment compensation
+    - right-to-work
+  exact_case: [NLRB, OSHA, PRO Act]
+  subjects:
+    - Labor and Employment
+    - Labor-management relations
+    - Wages and earnings
+    - Worker safety and health
+    - Unemployment
+  exclude: [wage war]
+
+- id: climate
+  name: Climate & environment
+  words:
+    - climate
+    - greenhouse
+    - emission
+    - environmental protection agency
+    - clean air
+    - clean water
+    - endangered species
+    - carbon
+    - renewable
+    - wildfire
+  exact_case: [EPA]
+  subjects:
+    - Environmental Protection
+    - Climate change and greenhouse gases
+    - Air quality
+    - Water quality
+    - Endangered and threatened species
+    - Alternative and renewable resources
+
+- id: trade
+  name: Tariffs & trade
+  words:
+    - tariff
+    - trade agreement
+    - trade act
+    - duty-free
+    - customs duties
+    - international emergency economic powers
+    - imports
+    - importation
+    - exports
+  exact_case: [IEEPA, USMCA, AGOA]
+  subjects:
+    - Foreign Trade and International Finance
+    - Tariffs
+    - Trade restrictions
+    - Trade agreements and negotiations
+    - Free trade and trade barriers
