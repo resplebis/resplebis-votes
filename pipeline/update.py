@@ -373,7 +373,9 @@ def update_bills(run: Run) -> None:
     todo = []
     for key, b in bills.items():
         old = read_json(run.data / "bills" / f"{key}.json")
-        if old is None or (b["last"] >= cutoff and old.get("fetched", "") < stale):
+        # Bills saved before Nov 28, 2026 kept only the first page of subjects (19); re-read those once.
+        cut_short = old is not None and not old.get("subjectsAll") and len(old.get("subjects") or []) >= 19
+        if old is None or cut_short or (b["last"] >= cutoff and old.get("fetched", "") < stale):
             todo.append(b)
     todo.sort(key=lambda b: b["last"], reverse=True)
     amdt_todo = [(k, c, n) for k, (c, n) in amdts.items() if not (run.data / "amendments" / f"{k}.json").exists()]
@@ -383,7 +385,7 @@ def update_bills(run: Run) -> None:
         t = BILL_TYPES[b["code"]][1]
         base = f"bill/{b['congress']}/{t}/{b['number']}"
         info = run.api.get(base).get("bill", {})
-        subj = run.api.get(f"{base}/subjects").get("subjects", {})
+        subj = run.api.get(f"{base}/subjects", limit=250).get("subjects", {})
         titles = run.api.get(f"{base}/titles", limit=100).get("titles", [])
         names = []
         for x in [info.get("title")] + [t.get("title") for t in titles]:
@@ -393,6 +395,7 @@ def update_bills(run: Run) -> None:
             "key": b["key"], "title": info.get("title", ""), "titles": names[:30],
             "policyArea": (info.get("policyArea") or {}).get("name", ""),
             "subjects": [x.get("name") for x in subj.get("legislativeSubjects", []) if x.get("name")],
+            "subjectsAll": True,
             "laws": [f"{x.get('type', '')} {x.get('number', '')}".strip() for x in info.get("laws", []) or []],
             "latestAction": info.get("latestAction") or {},
             "fetched": now_utc(),
