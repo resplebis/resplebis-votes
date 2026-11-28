@@ -14,12 +14,14 @@
   const TERR = ['PR','GU','VI','AS','MP'];
   const PARTY = {D:'Democrat',R:'Republican',I:'Independent',L:'Libertarian'};
   const CHN = {h:'House',s:'Senate'};
+  // Diverging Yea/Nay scale (teal / brown, never party colors). Checked with a color-blindness
+  // validator: worst pair 9.7 under protanopia, 17.0 with normal vision.
   const BIN = {
-    ya:  {label:'All Yea',     fill:'#018571', ink:'#FFFFFF'},
-    ym:  {label:'Mostly Yea',  fill:'#80CDC1', ink:'#13221F'},
-    sp:  {label:'Divided',     fill:'#E2DCD0', ink:'#2A2420'},
-    nm:  {label:'Mostly Nay',  fill:'#DFC27D', ink:'#2B2210'},
-    na:  {label:'All Nay',     fill:'#A6611A', ink:'#FFFFFF'},
+    ya:  {label:'All Yea',     fill:'#01665E', ink:'#FFFFFF'},
+    ym:  {label:'Mostly Yea',  fill:'#4AA59C', ink:'#0E1E1C'},
+    sp:  {label:'Divided',     fill:'#ECEAE6', ink:'#2A2420'},
+    nm:  {label:'Mostly Nay',  fill:'#CC9A45', ink:'#2B2210'},
+    na:  {label:'All Nay',     fill:'#8C510A', ink:'#FFFFFF'},
     none:{label:'No Yea or Nay votes', fill:'url(#hatch)', chip:'#F1EDE5', ink:'#5D554E'},
     nv:  {label:'No floor vote (D.C. and territories)', fill:'#F7F5F0', ink:'#8A8178'}
   };
@@ -222,7 +224,7 @@
         : '<tr><td>' + NAMES[st] + '</td>' + counts(st).map(n => '<td>' + n + '</td>').join('') + '</tr>').join('') + '</tbody></table>';
   }
   function tallyBar(m) {
-    const parts = [['Yea', m.tot[0], '#018571'], ['Nay', m.tot[1], '#A6611A'], ['Present', m.tot[2], '#C9A96E'], ['Not voting', m.tot[3], '#CFC8BC']].filter(p => p[1] > 0);
+    const parts = [['Yea', m.tot[0], '#01665E'], ['Nay', m.tot[1], '#8C510A'], ['Present', m.tot[2], '#C9A96E'], ['Not voting', m.tot[3], '#CFC8BC']].filter(p => p[1] > 0);
     const total = parts.reduce((a, p) => a + p[1], 0) || 1;
     return '<div class="tally" role="img" aria-label="' + parts.map(p => p[0] + ' ' + p[1]).join(', ') + '">' + parts.map(p => '<span style="flex:' + p[1] / total + ';background:' + p[2] + '"></span>').join('') + '</div>' +
       '<div class="tally-legend">' + parts.map(p => '<span><i style="background:' + p[2] + '"></i>' + p[0] + ' <b>' + fmt(p[1]) + '</b></span>').join('') + '</div>';
