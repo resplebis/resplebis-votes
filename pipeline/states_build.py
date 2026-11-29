@@ -30,6 +30,7 @@ from states_common import NAMES, ROOT, StatesError, load_states  # noqa: E402
 HISTORY = 60          # recent votes per member in the district files
 WATCH_DAYS = 45       # how long a watchlist card stays up after its latest vote
 WATCH_MAX = 6
+DIVIDED = 0.10        # morning email: a topic vote is listed when at least this share voted the other way
 ORG = re.compile(r"^ELECTION OF|ADOPTION OF (THE )?RULES|\bRule \d+\b", re.I)
 AMEND = re.compile(r"^(FLA|Floor Amendment|Amendment)\b|Floor Amendment", re.I)
 KEY_STEP = re.compile(r"third reading|final passage|concur|conference|veto|overrid|adoption of the resolution", re.I)
@@ -297,14 +298,22 @@ def build_state(st: str, mod, data: Path, out: Path, site: Path, today: dt.date,
         "built": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(),
     } | (mod.public_config(meta) if hasattr(mod, "public_config") else {}))
 
-    # ---- morning watchlist email: this run's new votes on followed topics or highlighted bills
+    # ---- morning watchlist email: this run's new votes on highlighted bills, and divided votes on
+    # followed topics. State legislatures pass hundreds of bills a week near-unanimously during
+    # session, so a topic vote is emailed only when at least DIVIDED of the Yea and Nay votes went
+    # the other way. Every vote is still on the site.
     changes = set((read_json(src / "changes.json", {}) or {}).get("votes", []))
     fresh = (today - dt.timedelta(days=10)).isoformat()
     names = {t["id"]: t["name"] for t in topics}
     heads = {c["id"]: c["headline"] for c in editor}
+
+    def divided(v: dict) -> bool:
+        y, n = v["tot"][0], v["tot"][1]
+        return y + n > 0 and min(y, n) >= DIVIDED * (y + n)
+
     for i in sorted(changes, key=lambda i: (index[i]["date"], index[i]["ch"], index[i]["seq"]) if i in index else ("", "", 0)):
         v = index.get(i)
-        if v and v["date"] >= fresh and (v.get("hl") or (v["topics"] and v["sig"])):
+        if v and v["date"] >= fresh and (v.get("hl") or (v["topics"] and v["sig"] and divided(v))):
             watch.append(public(v) | {"state": st, "stateName": cfg["name"], "bodyName": cfg["body"], "slug": cfg["slug"],
                                       "topicNames": [names[t] for t in v["topics"] if t in names],
                                       "hlName": heads.get(v.get("hl"), ""), "chamberName": cfg["chambers"][v["ch"]]["name"]})

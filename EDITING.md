@@ -131,6 +131,11 @@ on its bill pages. Current topic ids: `ice` (Immigration & ICE), `budget` (Budge
   shows the new legislature as the General Assembly lists it.
 - From January through April the site also updates each evening, so a day's votes appear
   that night. The watchlist email still comes once, in the morning.
+- The email's state sections list only divided topic votes (at least 10% voted the other
+  way), up to three per topic, closest first, with a line saying how many more are on the
+  state's page. Votes on bills already in Highlights are always listed. Every vote stays on
+  the site. Claude can change the 10% (`DIVIDED` in `pipeline/states_build.py`) or the three
+  (`STATE_PER_TOPIC` in `pipeline/watchlist.py`). The Congress section is unchanged.
 
 **Virginia** (https://votes.resplebis.com/states/virginia) works the same way, with its own
 files: https://github.com/resplebis/resplebis-votes/blob/main/states/va/highlights.yml and

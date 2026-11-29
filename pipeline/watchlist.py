@@ -19,6 +19,7 @@ import urllib.request
 
 MON = ["Jan.", "Feb.", "March", "April", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."]
 SITE = "https://votes.resplebis.com"
+STATE_PER_TOPIC = 3   # state legislature votes listed per topic in the email (the rest are on the state's page)
 
 
 def ap_date(iso: str, year: bool = True) -> str:
@@ -61,7 +62,9 @@ def state_lines(smatches: list) -> list[str]:
     for st, items in by_state.items():
         name = items[0].get("stateName", st)
         page = f"{SITE}/states/{items[0].get('slug', st.lower())}/"
-        lines += [f"## {clean(items[0].get('bodyName') or name + ' legislature')}", ""]
+        lines += [f"## {clean(items[0].get('bodyName') or name + ' legislature')}", "",
+                  f"_Divided votes only (at least 10% voted the other way), up to {STATE_PER_TOPIC} per topic, closest first. "
+                  f"Every vote is on the [{clean(name)} page]({page})._", ""]
 
         def line(m: dict) -> str:
             step = re.sub(rf"\s*{re.escape(m.get('res') or '@@')}\s*$", "", m.get("act") or m.get("q", ""))
@@ -80,12 +83,18 @@ def state_lines(smatches: list) -> list[str]:
                 by_topic.setdefault(m["topicNames"][0], []).append(m)
         for topic, ms in by_topic.items():
             lines += [f"### {clean(name)}: {topic}", ""]
-            for m in ms:
+            # Closest votes first (smallest gap between Yea and Nay), then the newest.
+            ms = sorted(ms, key=lambda m: (abs(m["tot"][0] - m["tot"][1]) / max(1, m["tot"][0] + m["tot"][1]), m["date"]))
+            rest = len(ms) - STATE_PER_TOPIC
+            for m in ms[:STATE_PER_TOPIC]:
                 marker = json.dumps({"state": st, "id": m["id"], "session": m["s"], "bill": m.get("bill", ""),
                                      "topic": m["topics"][0], "title": clean(m.get("title", ""))[:140]},
                                     ensure_ascii=True).replace("--", "—")
                 also = m["topicNames"][1:]
                 lines.append(f"- [ ] " + line(m) + (f" · also: {', '.join(also)}" if also else "") + f" <!-- hl:{marker} -->")
+            if rest > 0:
+                lines.append(f"- _…and {rest} more divided {'vote' if rest == 1 else 'votes'} on this topic: "
+                             f"see the [{clean(name)} page]({page}) (pick “{topic}” under All votes)._")
             lines.append("")
     return lines
 
