@@ -22,6 +22,7 @@ import io
 import re
 import time
 import unicodedata
+import urllib.error
 import urllib.parse
 
 from common import FetchError, fetch, read_json, write_json
@@ -137,6 +138,12 @@ def session_key(session: str) -> str:
     return m.group(1) if m else ""
 
 
+def item_key(code: str):
+    """A bill-list entry's bill. 'HB 5 w/ HA 1' and 'HB 5 -HA 1' (the bill with or without an
+    amendment, listed as their own entries) belong to HB 5."""
+    return parse_bill(code) or parse_bill(re.split(r"\s+(?:w/|-)", code or "")[0])
+
+
 def area_key(ch: str, d: str) -> str:
     return f"{ch}{d}"
 
@@ -166,8 +173,14 @@ def vote_date(local: str, stamp: str) -> str:
     return (t - dt.timedelta(hours=4 if 3 <= t.month <= 10 else 5)).date().isoformat()
 
 
+BUDGET_MINUTES = 60        # Delaware's share of the daily job; the rest is picked up on the next run
+MAX_FAILURES = 8           # consecutive failed requests before Delaware stops for the day
+
+
 class Run:
     def __init__(self, data, today: dt.date, args):
+        self.started = time.monotonic()
+        self.failures = 0
         self.dir = data / "states" / "de"
         self.today = today
         self.args = args
@@ -198,8 +211,8 @@ class Run:
                     with urllib.request.urlopen(req, timeout=90) as r:
                         if "/Error" in r.geturl():
                             raise FetchError(f"{path} answered with its error page")
-                        body = r.read().decode("utf-8")
-                        d = json.loads(body) if body.strip() else {"Data": [], "Total": 0}
+                        text = r.read().decode("utf-8")
+                        d = json.loads(text) if text.strip() else {"Data": [], "Total": 0}
                     break
                 except (OSError, ValueError) as e:
                     if attempt == 3:
@@ -345,6 +358,25 @@ def name_matches(people: list, short: str) -> list:
     return [m for m in people if last and fold(m.get("last")) == last and fold(m.get("first") or m.get("name")).startswith(first)]
 
 
+def page_slug(person_id) -> str:
+    """The name the site uses in a member's page address ('MinorBrown', 'DShort'), from its own link."""
+    import urllib.request
+
+    class _Stop(urllib.request.HTTPRedirectHandler):
+        def redirect_request(self, *a, **k):
+            return None
+    try:
+        urllib.request.build_opener(_Stop).open(urllib.request.Request(
+            f"{SITE}/LegislatorDetail?personId={person_id}", headers={"User-Agent": "votes-map-bot/1.0"}), timeout=60)
+    except urllib.error.HTTPError as e:
+        loc = e.headers.get("Location") or ""
+        m = re.match(r"^/AssemblyMember/\d+/([^/?#]+)", loc)
+        return urllib.parse.unquote(m.group(1)) if m else ""
+    except OSError:
+        return ""
+    return ""
+
+
 def former_member(run: Run, members: dict, ga: int, ch: str, short: str):
     """A name on an older roll call that is not a current member: read their page for that Assembly."""
     mid = f"{ch}-{ga}-{re.sub(r'[^a-z0-9]+', '-', fold(short)).strip('-')}"
@@ -354,6 +386,12 @@ def former_member(run: Run, members: dict, ga: int, ch: str, short: str):
         det = parse_member_page(run.get(f"{SITE}/AssemblyMember/{ga}/{urllib.parse.quote(short)}"))
     except FetchError:
         return None
+    same = [x for x in members.values() if x.get("current") and det.get("name")
+            and fold(x["name"]).replace(".", "") == fold(det["name"]).replace(".", "")]
+    if same and same[0].get("ch") == ch:
+        # A current member (the roll call wrote their name differently): their record, not a new one.
+        same[0]["served"] = sorted(set(same[0].get("served") or []) | {ga})
+        return same[0]
     if det.get("ch") != ch or not det.get("d"):
         return det if det.get("name") else None          # now in the other chamber: placed by the roll call
     parts = det["name"].split(" ")
@@ -384,11 +422,12 @@ def assemblies(run: Run) -> list[int]:
     term = CONFIG["term"]
     try:
         page = run.get(SITE + "/RollCall")
-        gas = sorted({int(x) for x in re.findall(r'<option value="(\d{3})">', page)})
-    except FetchError:
-        gas = []
-    gas = [g for g in gas if term["first_year"] <= 1719 + 2 * g <= term["last_year"]] or [153]
-    return gas
+        gas = {int(x) for x in re.findall(r'<option[^>]*\bvalue="(\d{3})"', page)}
+    except FetchError as e:
+        run.problem(f"the list of General Assemblies could not be read ({e}); used the one sitting now")
+        gas = set()
+    gas.add((run.today.year - 1719) // 2)          # 2026 -> 153 (the 154th's members are listed from November 2026)
+    return sorted(g for g in gas if term["first_year"] <= 1719 + 2 * g <= term["last_year"])
 
 
 def update_votes(run: Run, ga: int, members: dict, meta: dict) -> None:
@@ -396,31 +435,36 @@ def update_votes(run: Run, ga: int, members: dict, meta: dict) -> None:
     state = meta.setdefault("bills_seen", {}).setdefault(session, {})
     held = meta.setdefault("held", {})
     if int(session[:4]) + 1 < run.today.year and run.today.weekday() != 0 and state and not run.args.sessions:
-        return          # an earlier Assembly: re-checked on Mondays for late corrections
+        return          # an earlier Assembly: its bill list is re-checked on Mondays
     try:
         items = run.grid("/json/AllLegislation/GetAllLegislation", f"&selectedGA%5B0%5D={ga}&sponsorName=&fromIntroDate=&toIntroDate=&coSponsorCheck=false")
     except FetchError as e:
         run.problem(f"bill list for GA {ga} could not be read ({e}); kept the saved votes")
         return
     bills = {}
-    titles = {parse_bill(b.get("LegislationDisplayCode") or ""): (b.get("ShortTitle") or b.get("LongTitle") or "").strip() for b in items}
+    titles = {parse_bill(b.get("LegislationDisplayCode") or ""): (b.get("ShortTitle") or b.get("LongTitle") or "").strip()
+              for b in items if parse_bill(b.get("LegislationDisplayCode") or "")}
     for b in items:
         key = parse_bill(b.get("LegislationDisplayCode") or "")
         if not key:
-            continue
+            continue          # an amended version of a bill: its votes are filed under the bill
         parent = parse_bill(b.get("AmendmentParentLegislationDisplayCode") or "")
         own = (b.get("ShortTitle") or b.get("LongTitle") or "").strip()
         bills[key] = {"title": own or (f"Amendment to {bill_label(parent)}: {titles.get(parent, '')}".rstrip(": ") if parent else ""), "synopsis": (b.get("Synopsis") or "")[:600],
                       "status": (b.get("StatusName") or "").strip(), "chapter": "", "passed": (b.get("StatusName") or "") in ("Signed", "Passed"),
                       "sponsor": (b.get("Sponsor") or "").strip(), "lid": b.get("LegislationId"),
                       "url": f"{SITE}/BillDetail?LegislationId={b.get('LegislationId')}", "long": (b.get("LongTitle") or "")[:300]}
-    write_json(run.dir / "bills" / f"{session}.json", {"session": session, "checked": run.today.isoformat(), "bills": bills})
+    path = run.dir / "bills" / f"{session}.json"
+    if not bills and path.exists() and (read_json(path, {}) or {}).get("bills"):
+        run.problem(f"the bill list for GA {ga} came back empty; kept the saved list and votes")
+        return
+    write_json(path, {"session": session, "checked": run.today.isoformat(), "bills": bills})
     folder = run.dir / "votes" / session
     folder.mkdir(parents=True, exist_ok=True)
     by_chamber = {ch: [m for m in members.values() if m.get("ch") == ch] for ch in ("h", "s")}
     checked = new = 0
     for b in items:
-        key = parse_bill(b.get("LegislationDisplayCode") or "")
+        key = item_key(b.get("LegislationDisplayCode") or "")
         lid = b.get("LegislationId")
         if not key or not lid:
             continue
@@ -429,10 +473,18 @@ def update_votes(run: Run, ga: int, members: dict, meta: dict) -> None:
             continue          # nothing new on this bill since it was last checked
         if checked >= run.args.max_new:
             break             # the rest on the next run
+        if time.monotonic() - run.started > BUDGET_MINUTES * 60:
+            run.problem(f"GA {ga}: stopped after {BUDGET_MINUTES} minutes; the remaining bills are read on the next run")
+            break
+        if run.failures >= MAX_FAILURES:
+            run.problem(f"GA {ga}: the website stopped answering ({run.failures} failed requests in a row); the rest is read on the next run")
+            break
         try:
             reports = run.grid(f"/json/BillDetail/GetVotingReportsByLegislationId?legislationId={lid}", page_size=100)
+            run.failures = 0
         except FetchError as e:
-            run.problem(f"{bill_label(key)} roll calls could not be read ({e})")
+            run.failures += 1
+            run.problem(f"{bill_label(key)} roll calls could not be read ({e}); will retry")
             continue
         checked += 1
         ok = True
@@ -447,7 +499,9 @@ def update_votes(run: Run, ga: int, members: dict, meta: dict) -> None:
                 continue
             try:
                 detail = (run.post("/json/RollCall/GetRollCallVoteByRollCallId", {"rollCallId": rid}) or {}).get("Model") or {}
+                run.failures = 0
             except FetchError as e:
+                run.failures += 1
                 run.problem(f"roll call {rid} ({bill_label(key)}) could not be read ({e}); will retry")
                 ok = False
                 continue
@@ -459,17 +513,16 @@ def update_votes(run: Run, ga: int, members: dict, meta: dict) -> None:
                 if not code:
                     why = f"vote value {v.get('SelectVoteTypeCode')!r} is new to this page"
                     break
-                cands = name_matches(by_chamber[ch], short)
-                cands = [m for m in cands if m.get("current") or m.get("ga") == ga]
-                if ga < max(assemblies_cache(run)) :
-                    cands = [m for m in cands if not m.get("since") or m["since"] <= date] or []
+                cands = list({m["id"]: m for m in name_matches(by_chamber[ch], short)}.values())
+                cands = [m for m in cands if (m.get("current") and ga in m.get("served", [ga]))
+                         or m.get("ga") == ga or (not m.get("current") and (m.get("left") or "") > date)]
                 m = cands[0] if len(cands) == 1 else None
                 if not m and not cands:
                     m = former_member(run, members, ga, ch, short)
                     if m and "id" not in m:
                         pending.append((short, code, m))
                         continue
-                    if m:
+                    if m and all(x["id"] != m["id"] for x in by_chamber[ch]):
                         by_chamber[ch].append(m)
                 if not m:
                     why = f"the name {short!r} could not be matched to one member"
@@ -500,6 +553,7 @@ def update_votes(run: Run, ga: int, members: dict, meta: dict) -> None:
                 held[hk] = {"since": (held.get(hk) or {}).get("since", run.today.isoformat()), "ch": ch, "seq": rid, "session": session,
                             "url": f"{SITE}/json/RollCallController/GenerateRollCallPdf?rollCallId={rid}&chamberId={rc.get('ChamberId')}",
                             "why": why, "label": f"{bill_label(key)} ({date})"}
+                ok = False          # read this bill again on the next run
                 continue
             held.pop(hk, None)
             res = (rc.get("RollCallResultTypeName") or detail.get("RollCallStatus") or "").strip()
@@ -538,8 +592,54 @@ def update(data, today: dt.date, args) -> Run:
     gas = [int(s[-3:]) for s in args.sessions] if args.sessions else assemblies_cache(run)
     _GAS[:] = sorted(set(_GAS) | set(gas))
     members = update_members(run, max(_GAS))
-    for ga in gas:
-        update_votes(run, ga, members, meta)
+    try:
+        if not any(m.get("current") for m in members.values()):
+            run.problem("no member list yet; roll calls not read")
+        else:
+            served_in(run, members, [g for g in _GAS if g < max(_GAS)])
+            for ga in gas:
+                update_votes(run, ga, members, meta)
+    finally:
+        finish(run, members, meta)
+    return run
+
+
+def served_in(run: Run, members: dict, earlier: list) -> None:
+    """For each current member, which earlier Assemblies they sat in (their page for that Assembly
+    names them), so an older roll call's last name is not given to a newer member who shares it."""
+    current_ga = max(_GAS)
+    for m in members.values():
+        if not m.get("current"):
+            continue
+        served = set(m.get("served") or [current_ga]) | {current_ga}
+        for ga in earlier:
+            if ga in served or ga in (m.get("not_served") or []):
+                continue
+            if not m.get("slug"):
+                time.sleep(0.15)
+                m["slug"] = page_slug(m["id"][1:])
+                if not m["slug"]:
+                    continue          # try again on the next run
+            try:
+                det = parse_member_page(run.get(f"{SITE}/AssemblyMember/{ga}/{urllib.parse.quote(m['slug'])}"))
+            except FetchError:
+                continue          # try again on the next run
+            if det.get("name") and fold(det["name"]).replace(".", "") == fold(m["name"]).replace(".", ""):
+                served.add(ga)
+            else:
+                m.setdefault("not_served", []).append(ga)      # another member's page, or none
+        m["served"] = sorted(served)
+    path = run.dir / "members.json"
+    doc = read_json(path, {}) or {}
+    by_id = {x["id"]: x for x in doc.get("members", [])}
+    for mid, m in members.items():
+        if mid in by_id:
+            by_id[mid].update({k: m[k] for k in ("served", "not_served", "slug") if k in m})
+    write_json(path, {"checked": doc.get("checked"), "members": list(by_id.values())}, pretty=True)
+
+
+def finish(run: Run, members: dict, meta: dict) -> None:
+    """Save what this run learned, even if it stopped part way."""
     doc = read_json(run.dir / "members.json", {}) or {}
     have = {m["id"] for m in doc.get("members", [])}
     extra = [m for m in members.values() if m["id"] not in have]
@@ -551,5 +651,4 @@ def update(data, today: dt.date, args) -> Run:
     prev = read_json(run.dir / "changes.json", {}) or {}
     carry = [] if prev.get("emailed", True) else prev.get("votes", [])
     write_json(run.dir / "changes.json", {"run": meta["last_checked"], "votes": sorted(set(carry) | set(run.changed)),
-                                          "emailed": bool(getattr(args, "email_run", False))}, pretty=True)
-    return run
+                                          "emailed": bool(getattr(run.args, "email_run", False))}, pretty=True)

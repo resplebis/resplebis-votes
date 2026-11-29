@@ -53,10 +53,10 @@ def promote_states(picks: list, root: Path) -> list[str]:
                 continue
             if ga_of:
                 try:
-                    added = dt.date.fromisoformat(str(h.get("added"))[:10])
+                    added_d = dt.date.fromisoformat(str(h.get("added"))[:10])
                 except ValueError:
-                    added = dt.date.today()
-                year = ga_key(ga_of(h.get("session"), added) or "")
+                    added_d = dt.date.today()
+                year = ga_key(ga_of(h.get("session"), added_d) or "")
             else:
                 year = "" if own_session else session_key(h.get("session") or str(h.get("added") or "")[:4])
             for t in (h.get("track") or []) if not isinstance(h.get("track"), str) else [h["track"]]:
