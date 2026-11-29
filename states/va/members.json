@@ -1,0 +1,4248 @@
+{
+ "checked": "2026-11-29",
+ "members": [
+  {
+   "id": "H0386",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Jessica L. Anderson",
+   "last": "Anderson",
+   "first": "Jessica L.",
+   "d": "71",
+   "county": "Counties of James City (part) and New Kent (part); City of Williamsburg",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0386.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2026-01-14",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 804",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1071",
+   "email": "DelJAnderson@house.virginia.gov",
+   "committees": [
+    "Counties, Cities and Towns",
+    "Public Safety",
+    "Education"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0353",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Bonita G. Anthony",
+   "last": "Anthony",
+   "first": "Bonita G.",
+   "d": "92",
+   "county": "Cities of Chesapeake (part) and Norfolk (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0353.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2024-01-10",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 1002",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1092",
+   "email": "DelBAnthony@house.virginia.gov",
+   "committees": [
+    "Finance",
+    "Privileges and Elections",
+    "Transportation",
+    "Labor and Commerce"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0311",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Alex Q. Askew",
+   "last": "Askew",
+   "first": "Alex Q.",
+   "d": "95",
+   "county": "Cities of Norfolk (part) and Virginia Beach (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0311.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2024-01-10",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 910",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1095",
+   "email": "DelAAskew@house.virginia.gov",
+   "committees": [
+    "Counties, Cities and Towns",
+    "Education",
+    "Appropriations"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0253",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Terry L. Austin",
+   "last": "Austin",
+   "first": "Terry L.",
+   "d": "37",
+   "county": "Alleghany County, Botetourt County, Buena Vista, Covington, Craig County, Lexington, Rockbridge County",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0253.jpg",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2014-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 807",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1037",
+   "email": "DelTAustin@house.virginia.gov",
+   "committees": [
+    "Rules",
+    "Appropriations",
+    "Transportation",
+    "General Laws"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0333",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Jason S. Ballard",
+   "last": "Ballard",
+   "first": "Jason S.",
+   "d": "42",
+   "county": "Counties of Giles, Montgomery (part), and Pulaski (part); City of Radford",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0333.jpg",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2022-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 710",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1042",
+   "email": "DelJBallard@house.virginia.gov",
+   "committees": [
+    "Courts of Justice",
+    "Transportation",
+    "Labor and Commerce"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0334",
+   "ch": "h",
+   "d": "5",
+   "party": "D",
+   "name": "Elizabeth B. Bennett-Parker",
+   "last": "Bennett-Parker",
+   "first": "Elizabeth B.",
+   "current": false,
+   "source": "LIS 2026 session member page"
+  },
+  {
+   "id": "H0267",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Robert S. Bloxom, Jr.",
+   "last": "Bloxom",
+   "first": "Robert S.",
+   "d": "100",
+   "county": "Counties of Accomack and Northampton; City of Virginia Beach (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0267.jpg",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2014-02-26",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 711",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1000",
+   "email": "DelRBloxom@house.virginia.gov",
+   "committees": [
+    "Privileges and Elections",
+    "Appropriations",
+    "General Laws",
+    "Agriculture, Chesapeake and Natural Resources"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0177",
+   "ch": "h",
+   "d": "11",
+   "party": "D",
+   "name": "David L. Bulova",
+   "last": "Bulova",
+   "first": "David L.",
+   "current": false,
+   "source": "LIS 2026 session member page"
+  },
+  {
+   "id": "H0403",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Gretchen M. Bulova",
+   "last": "Bulova",
+   "first": "Gretchen M.",
+   "d": "11",
+   "county": "County of Fairfax (part); City of Fairfax",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0403.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2026-01-19",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 1016",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1011",
+   "email": "DelGBulova@house.virginia.gov",
+   "committees": [
+    "Finance",
+    "Education",
+    "Privileges and Elections"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0354",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Katrina E. Callsen",
+   "last": "Callsen",
+   "first": "Katrina E.",
+   "d": "54",
+   "county": "County of Albemarle (part); City of Charlottesville",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0354.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2024-01-10",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 819",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1054",
+   "email": "DelKCallsen@house.virginia.gov",
+   "committees": [
+    "Finance",
+    "Courts of Justice",
+    "Privileges and Elections",
+    "General Laws"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0387",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Karen Robins Carnegie",
+   "last": "Carnegie",
+   "first": "Karen Robins",
+   "d": "89",
+   "county": "Cities of Chesapeake (part) and Suffolk (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0387.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2026-01-14",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 902",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1089",
+   "email": "DelKCarnegie@house.virginia.gov",
+   "committees": [
+    "Privileges and Elections",
+    "Courts of Justice",
+    "Public Safety"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0212",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Betsy B. Carr",
+   "last": "Carr",
+   "first": "Betsy B.",
+   "d": "78",
+   "county": "City of Richmond (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0212.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2010-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 1232",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1078",
+   "email": "DelBCarr@house.virginia.gov",
+   "committees": [
+    "Appropriations (Vice Chair)",
+    "General Laws",
+    "Transportation",
+    "Rules"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0388",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Stacey A. Carroll",
+   "last": "Carroll",
+   "first": "Stacey A.",
+   "d": "64",
+   "county": "County of Stafford (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0388.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2026-01-14",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 817",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1064",
+   "email": "DelSCarroll@house.virginia.gov",
+   "committees": [
+    "Finance",
+    "Privileges and Elections",
+    "General Laws"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0335",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Mike A. Cherry",
+   "last": "Cherry",
+   "first": "Mike A.",
+   "d": "74",
+   "county": "County of Chesterfield (part); City of Colonial Heights",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0335.jpg",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2022-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 706",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1074",
+   "email": "DelMCherry@house.virginia.gov",
+   "committees": [
+    "Education",
+    "Health and Human Services",
+    "Privileges and Elections"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0336",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Nadarius E. Clark",
+   "last": "Clark",
+   "first": "Nadarius E.",
+   "d": "84",
+   "county": "Counties of Chesapeake (part) and Isle of Wight (part); Cities of Franklin and Suffolk (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0336.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2024-01-10",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 906",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1084",
+   "email": "DelNClark@house.virginia.gov",
+   "committees": [
+    "Agriculture, Chesapeake and Natural Resources (Vice Chair)",
+    "Public Safety",
+    "Education",
+    "Labor and Commerce"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0355",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Laura Jane Cohen",
+   "last": "Cohen",
+   "first": "Laura Jane",
+   "d": "15",
+   "county": "County of Fairfax (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0355.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2024-01-10",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 1003",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1015",
+   "email": "DelLJCohen@house.virginia.gov",
+   "committees": [
+    "Counties, Cities and Towns",
+    "Health and Human Services",
+    "Labor and Commerce"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0314",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Joshua G. Cole",
+   "last": "Cole",
+   "first": "Joshua G.",
+   "d": "65",
+   "county": "Counties of Spotsylvania (part) and Stafford (part); City of Fredericksburg",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0314.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2024-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 913",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1065",
+   "email": "DelJCole@house.virginia.gov",
+   "committees": [
+    "Privileges and Elections",
+    "General Laws",
+    "Health and Human Services"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0389",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Nicole Cole",
+   "last": "Cole",
+   "first": "Nicole",
+   "d": "66",
+   "county": "Counties of Caroline (part) and Spotsylvania (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0389.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2026-01-14",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 818",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1066",
+   "email": "DelNCole@house.virginia.gov",
+   "committees": [
+    "Finance",
+    "Counties, Cities and Towns",
+    "Health and Human Services"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0295",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Kelly K. Convirs-Fowler",
+   "last": "Convirs-Fowler",
+   "first": "Kelly K.",
+   "d": "96",
+   "county": "City of Virginia Beach (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0295.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2018-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 912",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1096",
+   "email": "DelKConvirs-Fowler@house.virginia.gov",
+   "committees": [
+    "Privileges and Elections (Vice Chair)",
+    "Labor and Commerce",
+    "Education"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0390",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Mitchell Cornett",
+   "last": "Cornett",
+   "first": "Mitchell",
+   "d": "46",
+   "county": "Counties of Grayson, Pulaski (part), Smyth, and Wythe",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0390.jpg",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2026-01-14",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 704",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1046",
+   "email": "DelMCornett@house.virginia.gov",
+   "committees": [
+    "Public Safety",
+    "Health and Human Services"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0356",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Rae C. Cousins",
+   "last": "Cousins",
+   "first": "Rae C.",
+   "d": "79",
+   "county": "City of Richmond (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0356.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2024-01-10",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 1111",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1079",
+   "email": "DelRCousins@house.virginia.gov",
+   "committees": [
+    "Courts of Justice",
+    "Public Safety",
+    "Education",
+    "Labor and Commerce"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0357",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Will P. Davis",
+   "last": "Davis",
+   "first": "Will P.",
+   "d": "39",
+   "county": "Counties of Franklin and Roanoke (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0357.jpg",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2024-01-10",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 717",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1039",
+   "email": "DelWDavis@house.virginia.gov",
+   "committees": [
+    "Courts of Justice",
+    "Finance"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0294",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Karrie K. Delaney",
+   "last": "Delaney",
+   "first": "Karrie K.",
+   "d": "9",
+   "county": "County of Fairfax (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0294.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2018-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 1112",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1009",
+   "email": "DelKDelaney@house.virginia.gov",
+   "committees": [
+    "Transportation (Chair)",
+    "Courts of Justice",
+    "General Laws"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0391",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Lindsey Dougherty",
+   "last": "Dougherty",
+   "first": "Lindsey",
+   "d": "75",
+   "county": "Counties of Chesterfield (part) and Prince George (part); City of Hopewell",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0391.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2026-01-14",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 1004",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1075",
+   "email": "DelLDougherty@house.virginia.gov",
+   "committees": [
+    "Finance",
+    "Communications, Technology and Innovation",
+    "Education"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0392",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Mark C. Downey",
+   "last": "Downey",
+   "first": "Mark C.",
+   "d": "69",
+   "county": "Counties of Gloucester (part), James City (part), and York (part); City of Newport News (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0392.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2026-01-14",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 803",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1069",
+   "email": "DelMDowney@house.virginia.gov",
+   "committees": [
+    "Counties, Cities and Towns",
+    "Health and Human Services"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0360",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Michael Feggans",
+   "last": "Feggans",
+   "first": "Michael",
+   "d": "97",
+   "county": "City of Virginia Beach (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0360.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2024-01-10",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 1104",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1097",
+   "email": "DelMFeggans@house.virginia.gov",
+   "committees": [
+    "Labor and Commerce",
+    "Public Safety",
+    "Transportation"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0259",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Hyland F. Fowler, Jr.",
+   "last": "Fowler",
+   "first": "Hyland F.",
+   "d": "59",
+   "county": "Counties of Hanover (part), Henrico (part), and Louisa (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0259.jpg",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2014-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 1108",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1059",
+   "email": "DelBFowler@house.virginia.gov",
+   "committees": [
+    "Finance",
+    "General Laws",
+    "Agriculture, Chesapeake and Natural Resources"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0393",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Lily V. Franklin",
+   "last": "Franklin",
+   "first": "Lily V.",
+   "d": "41",
+   "county": "Counties of Montgomery (part) and Roanoke (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0393.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2026-01-14",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 721",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1041",
+   "email": "DelLFranklin@house.virginia.gov",
+   "committees": [
+    "Communications, Technology and Innovation",
+    "Agriculture, Chesapeake and Natural Resources",
+    "General Laws"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0404",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Margaret Angela Franklin",
+   "last": "Franklin",
+   "first": "Margaret Angela",
+   "d": "23",
+   "county": "Counties of Prince William (part) and Stafford (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0404.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2026-01-19",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 816",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1023",
+   "email": "DelMFranklin@house.virginia.gov",
+   "committees": [
+    "Finance",
+    "Counties, Cities and Towns"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0361",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Debra D. Gardner",
+   "last": "Gardner",
+   "first": "Debra D.",
+   "d": "76",
+   "county": "County of Chesterfield (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0361.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2024-01-10",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 1105",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1076",
+   "email": "DelDGardner@house.virginia.gov",
+   "committees": [
+    "Finance",
+    "Health and Human Services",
+    "Public Safety"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0362",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Thomas A. Garrett, Jr.",
+   "last": "Garrett",
+   "first": "Thomas A.",
+   "d": "56",
+   "county": "Counties of Appomattox, Buckingham, Cumberland, Fluvanna (part), Goochland (part), Louisa (part), and Prince Edward (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0362.jpg",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2024-01-10",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 1005",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1056",
+   "email": "DelTGarrett@house.virginia.gov",
+   "committees": [
+    "Education",
+    "Finance",
+    "Communications, Technology and Innovation"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0349",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Jackie Hope Glass",
+   "last": "Glass",
+   "first": "Jackie Hope",
+   "d": "93",
+   "county": "City of Norfolk (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0349.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2022-01-12",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 1011",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1093",
+   "email": "DelJGlass@house.virginia.gov",
+   "committees": [
+    "Privileges and Elections",
+    "Communications, Technology and Innovation",
+    "Transportation",
+    "Agriculture, Chesapeake and Natural Resources"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0364",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Timothy P. Griffin",
+   "last": "Griffin",
+   "first": "Timothy P.",
+   "d": "53",
+   "county": "Counties of Amherst, Bedford (part), and Nelson (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0364.jpg",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2024-01-10",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 1020",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1053",
+   "email": "DelTGriffin@house.virginia.gov",
+   "committees": [],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0297",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Elizabeth R. Guzman",
+   "last": "Guzman",
+   "first": "Elizabeth R.",
+   "d": "22",
+   "county": "County of Prince William (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0297.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2026-01-14",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 920",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1022",
+   "email": "DelEGuzman@house.virginia.gov",
+   "committees": [
+    "Education",
+    "Transportation",
+    "General Laws"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0394",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Karen Fleming Hamilton",
+   "last": "Hamilton",
+   "first": "Karen Fleming",
+   "d": "62",
+   "county": "Counties of Culpeper (part), Greene, Madison, and Orange (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0394.jpg",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2026-01-14",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 716",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1062",
+   "email": "DelKHamilton@house.virginia.gov",
+   "committees": [
+    "Communications, Technology and Innovation",
+    "Public Safety"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0285",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "C. E. (Cliff) Hayes, Jr.",
+   "last": "Hayes",
+   "first": "C. E. (Cliff)",
+   "d": "91",
+   "county": "Cities of Chesapeake (part) and Portsmouth (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0285.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2016-11-22",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 909",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1091",
+   "email": "DelCHayes@house.virginia.gov",
+   "committees": [
+    "Communications, Technology and Innovation (Chair)",
+    "Appropriations",
+    "Health and Human Services",
+    "Rules"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0317",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Dan Helmer",
+   "last": "Helmer",
+   "first": "Dan",
+   "d": "10",
+   "county": "County of Fairfax (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0317.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2020-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 1013",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1010",
+   "email": "DelDHelmer@house.virginia.gov",
+   "committees": [
+    "Counties, Cities and Towns (Chair)",
+    "Labor and Commerce",
+    "Public Safety",
+    "Rules"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0365",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Rozia A. Henson, Jr.",
+   "last": "Henson",
+   "first": "Rozia A.",
+   "d": "19",
+   "county": "Counties of Fairfax (part) and Prince William (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0365.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2024-01-10",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 919",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1019",
+   "email": "DelRHenson@house.virginia.gov",
+   "committees": [
+    "Privileges and Elections",
+    "Communications, Technology and Innovation",
+    "Health and Human Services"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0366",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Phil M. Hernandez",
+   "last": "Hernandez",
+   "first": "Phil M.",
+   "d": "94",
+   "county": "City of Norfolk (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0366.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2024-01-10",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 1103",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1094",
+   "email": "DelPHernandez@house.virginia.gov",
+   "committees": [
+    "Finance (Vice Chair)",
+    "Courts of Justice",
+    "Agriculture, Chesapeake and Natural Resources",
+    "General Laws"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0208",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Charniele L. Herring",
+   "last": "Herring",
+   "first": "Charniele L.",
+   "d": "4",
+   "county": "County of Fairfax (part); City of Alexandria (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0208.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2009-01-26",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 1402",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1004",
+   "email": "DelCHerring@house.virginia.gov",
+   "committees": [
+    "Rules (Vice Chair)",
+    "Agriculture, Chesapeake and Natural Resources",
+    "Health and Human Services",
+    "Appropriations"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0238",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "M. Keith Hodges",
+   "last": "Hodges",
+   "first": "M. Keith",
+   "d": "68",
+   "county": "Counties of Essex, Gloucester (part), King and Queen, King William, Mathews, and Middlesex",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0238.jpg",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2012-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 1007",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1068",
+   "email": "DelKHodges@house.virginia.gov",
+   "committees": [
+    "Health and Human Services",
+    "Counties, Cities and Towns",
+    "Appropriations"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0219",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Patrick A. Hope",
+   "last": "Hope",
+   "first": "Patrick A.",
+   "d": "1",
+   "county": "County of Arlington (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0219.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2010-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 709",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1001",
+   "email": "DelPHope@house.virginia.gov",
+   "committees": [
+    "Courts of Justice (Chair)",
+    "Public Safety",
+    "Health and Human Services",
+    "Rules"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0368",
+   "ch": "h",
+   "d": "77",
+   "party": "D",
+   "name": "Michael J. Jones",
+   "last": "Jones",
+   "first": "Michael J.",
+   "current": false,
+   "source": "LIS 2026 session member page"
+  },
+  {
+   "id": "H0369",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Hillary Pugh Kent",
+   "last": "Kent",
+   "first": "Hillary Pugh",
+   "d": "67",
+   "county": "Counties of Caroline (part), King George, Lancaster, Northumberland, Richmond, and Westmoreland",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0369.jpg",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2024-01-10",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 718",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1067",
+   "email": "DelHKent@house.virginia.gov",
+   "committees": [
+    "Education",
+    "Agriculture, Chesapeake and Natural Resources"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0370",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Karen Keys-Gamarra",
+   "last": "Keys-Gamarra",
+   "first": "Karen",
+   "d": "7",
+   "county": "County of Fairfax (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0370.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2024-01-10",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 1001",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1007",
+   "email": "DelKKeys-Gamarra@house.virginia.gov",
+   "committees": [
+    "Finance",
+    "Counties, Cities and Towns",
+    "Communications, Technology and Innovation",
+    "Courts of Justice"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0056",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Terry G. Kilgore",
+   "last": "Kilgore",
+   "first": "Terry G.",
+   "d": "45",
+   "county": "Counties of Dickenson (part), Lee, Scott, and Wise; City of Norton",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0056.jpg",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "1994-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 1401",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1045",
+   "email": "DelTKilgore@house.virginia.gov",
+   "committees": [
+    "Rules",
+    "Labor and Commerce",
+    "Courts of Justice"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0330",
+   "ch": "h",
+   "d": "23",
+   "party": "D",
+   "name": "Candi Mundon King",
+   "last": "King",
+   "first": "Candi Mundon",
+   "current": false,
+   "source": "LIS 2026 session member page"
+  },
+  {
+   "id": "H0206",
+   "ch": "h",
+   "d": "98",
+   "party": "R",
+   "name": "Barry D. Knight",
+   "last": "Knight",
+   "first": "Barry D.",
+   "current": false,
+   "source": "LIS 2026 session member page"
+  },
+  {
+   "id": "H0281",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Paul E. Krizek",
+   "last": "Krizek",
+   "first": "Paul E.",
+   "d": "16",
+   "county": "County of Fairfax (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0281.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2016-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 1010",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1016",
+   "email": "DelPKrizek@house.virginia.gov",
+   "committees": [
+    "General Laws (Chair)",
+    "Privileges and Elections",
+    "Appropriations",
+    "Agriculture, Chesapeake and Natural Resources"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0371",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Amy J. Laufer",
+   "last": "Laufer",
+   "first": "Amy J.",
+   "d": "55",
+   "county": "Counties of Albemarle (part), Fluvanna (part), Louisa (part), and Nelson (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0371.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2024-01-10",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 1008",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1055",
+   "email": "DelALaufer@house.virginia.gov",
+   "committees": [
+    "Agriculture, Chesapeake and Natural Resources",
+    "Education",
+    "Appropriations"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0372",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Destiny L. LeVere Bolling",
+   "last": "LeVere Bolling",
+   "first": "Destiny L.",
+   "d": "80",
+   "county": "County of Henrico (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0372.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2024-01-10",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 1101",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1080",
+   "email": "DelDLeVereBolling@house.virginia.gov",
+   "committees": [
+    "Labor and Commerce",
+    "Privileges and Elections",
+    "Education"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0262",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "James A. (Jay) Leftwich, Jr.",
+   "last": "Leftwich",
+   "first": "James A. (Jay)",
+   "d": "90",
+   "county": "City of Chesapeake (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0262.jpg",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2014-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 809",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1090",
+   "email": "DelJLeftwich@house.virginia.gov",
+   "committees": [
+    "Privileges and Elections",
+    "Courts of Justice"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0239",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Alfonso H. Lopez",
+   "last": "Lopez",
+   "first": "Alfonso H.",
+   "d": "3",
+   "county": "County of Arlington (part); City of Alexandria (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0239.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2012-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 1014",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1003",
+   "email": "DelALopez@house.virginia.gov",
+   "committees": [
+    "Agriculture, Chesapeake and Natural Resources (Chair)",
+    "Labor and Commerce",
+    "Communications, Technology and Innovation",
+    "Public Safety"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0340",
+   "ch": "h",
+   "d": "20",
+   "party": "D",
+   "name": "Michelle Lopes Maldonado",
+   "last": "Maldonado",
+   "first": "Michelle Lopes",
+   "current": false,
+   "source": "LIS 2026 session member page"
+  },
+  {
+   "id": "H0374",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Fernando J. Martinez",
+   "last": "Martinez",
+   "first": "Fernando J.",
+   "d": "29",
+   "county": "County of Loudoun (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0374.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2024-01-10",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 904",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1029",
+   "email": "DelMMartinez@house.virginia.gov",
+   "committees": [
+    "Counties, Cities and Towns",
+    "Communications, Technology and Innovation",
+    "Agriculture, Chesapeake and Natural Resources"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0395",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "John C McAuliff",
+   "last": "McAuliff",
+   "first": "John C",
+   "d": "30",
+   "county": "Counties of Fauquier (part) and Loudoun (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0395.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2026-01-14",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 720",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1030",
+   "email": "DelJMcAuliff@house.virginia.gov",
+   "committees": [
+    "Privileges and Elections",
+    "Agriculture, Chesapeake and Natural Resources"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0375",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Adele Y. McClure",
+   "last": "McClure",
+   "first": "Adele Y.",
+   "d": "2",
+   "county": "County of Arlington (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0375.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2024-01-10",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 1102",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1002",
+   "email": "DelAMcClure@house.virginia.gov",
+   "committees": [
+    "Public Safety (Vice Chair)",
+    "Transportation",
+    "General Laws"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0405",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Garrett McGuire",
+   "last": "McGuire",
+   "first": "Garrett",
+   "d": "17",
+   "county": "County of Fairfax (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0405.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2026-01-21",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 1018",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1017",
+   "email": "DelGMcGuire@house.virginia.gov",
+   "committees": [
+    "Communications, Technology and Innovation",
+    "Counties, Cities and Towns",
+    "Health and Human Services"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0350",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Ellen H. McLaughlin",
+   "last": "McLaughlin",
+   "first": "Ellen H.",
+   "d": "36",
+   "county": "Counties of Augusta (part) and Rockbridge (part); Cities of Staunton and Waynesboro",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0350.jpg",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2023-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 805",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1036",
+   "email": "DelEMcLaughlin@house.virginia.gov",
+   "committees": [
+    "Rules",
+    "Counties, Cities and Towns",
+    "General Laws",
+    "Appropriations"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0308",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Joseph P. McNamara",
+   "last": "McNamara",
+   "first": "Joseph P.",
+   "d": "40",
+   "county": "County of Roanoke (part); Cities of Roanoke (part) and Salem",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0308.jpg",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2018-11-26",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 813",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1040",
+   "email": "DelJMcNamara@house.virginia.gov",
+   "committees": [
+    "Communications, Technology and Innovation",
+    "Counties, Cities and Towns",
+    "Finance"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0406",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "R. Kirk McPike",
+   "last": "McPike",
+   "first": "R. Kirk",
+   "d": "5",
+   "county": "City of Alexandria (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0406.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 901",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1005",
+   "email": "DelKMcPike@house.virginia.gov",
+   "committees": [
+    "Finance",
+    "Public Safety"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0207",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Delores L. McQuinn",
+   "last": "McQuinn",
+   "first": "Delores L.",
+   "d": "81",
+   "county": "Counties of Charles City, Chesterfield (part), and Henrico (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0207.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2009-01-14",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 914",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1081",
+   "email": "DelDMcQuinn@house.virginia.gov",
+   "committees": [
+    "Education",
+    "Appropriations",
+    "Transportation"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0396",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Leslie Chambers Mehta",
+   "last": "Mehta",
+   "first": "Leslie Chambers",
+   "d": "73",
+   "county": "County of Chesterfield (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0396.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2026-01-14",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 821",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1073",
+   "email": "DelLMehta@house.virginia.gov",
+   "committees": [
+    "Courts of Justice",
+    "Transportation"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0224",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "James W. (Will) Morefield",
+   "last": "Morefield",
+   "first": "James W. (Will)",
+   "d": "43",
+   "county": "Counties of Bland, Buchanan, Dickenson (part), Russell (part), and Tazewell",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0224.jpg",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2010-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 808",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1043",
+   "email": "DelJMorefield@house.virginia.gov",
+   "committees": [
+    "Counties, Cities and Towns",
+    "General Laws",
+    "Appropriations"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0397",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "May Nivar",
+   "last": "Nivar",
+   "first": "May",
+   "d": "57",
+   "county": "Counties of Goochland (part) and Henrico (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0397.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2026-01-14",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 918",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1057",
+   "email": "DelMNivar@house.virginia.gov",
+   "committees": [
+    "Counties, Cities and Towns",
+    "Labor and Commerce"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0242",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Israel D. O'Quinn",
+   "last": "O'Quinn",
+   "first": "Israel D.",
+   "d": "44",
+   "county": "Counties of Russell (part) and Washington; City of Bristol",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0242.jpg",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2012-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 713",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1044",
+   "email": "DeliOquinn@house.virginia.gov",
+   "committees": [
+    "Privileges and Elections",
+    "Labor and Commerce",
+    "Rules",
+    "Transportation"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0377",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Delores Oates",
+   "last": "Oates",
+   "first": "Delores",
+   "d": "31",
+   "county": "Counties of Clarke, Frederick (part), and Warren (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0377.jpg",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2024-01-10",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 703",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1031",
+   "email": "DelDOates@house.virginia.gov",
+   "committees": [
+    "Public Safety",
+    "Communications, Technology and Innovation"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0398",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Justin L. Pence",
+   "last": "Pence",
+   "first": "Justin L.",
+   "d": "33",
+   "county": "Counties of Page, Rockingham (part), Shenandoah, and Warren (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0398.jpg",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2026-01-14",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 701",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1033",
+   "email": "DelJPence@house.virginia.gov",
+   "committees": [
+    "Communications, Technology and Innovation",
+    "Courts of Justice"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0384",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Eric J. Phillips",
+   "last": "Phillips",
+   "first": "Eric J.",
+   "d": "48",
+   "county": "Counties of Henry (part) and Pittsylvania (part); City of Martinsville",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0384.jpg",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2024-01-10",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 702",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1048",
+   "email": "DelEPhillips@house.virginia.gov",
+   "committees": [
+    "Public Safety",
+    "Transportation",
+    "Privileges and Elections"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0399",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Kimberly Pope Adams",
+   "last": "Pope Adams",
+   "first": "Kimberly",
+   "d": "82",
+   "county": "Counties of Dinwiddie (part), Prince George (part), and Surry; City of Petersburg",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0399.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2026-01-14",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 820",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1082",
+   "email": "DelKPopeAdams@house.virginia.gov",
+   "committees": [
+    "Finance",
+    "Agriculture, Chesapeake and Natural Resources",
+    "Transportation"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0284",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Marcia S. (Cia) Price",
+   "last": "Price",
+   "first": "Marcia S. (Cia)",
+   "d": "85",
+   "county": "City of Newport News (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0284.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2016-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 911",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1085",
+   "email": "DelMPrice@house.virginia.gov",
+   "committees": [
+    "Privileges and Elections (Chair)",
+    "Health and Human Services",
+    "General Laws",
+    "Appropriations"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0266",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Sam Rasoul",
+   "last": "Rasoul",
+   "first": "Sam",
+   "d": "38",
+   "county": "City of Roanoke (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0266.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2014-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 1107",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1038",
+   "email": "DelSRasoul@house.virginia.gov",
+   "committees": [
+    "Education (Chair)",
+    "Public Safety",
+    "Health and Human Services"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0380",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Atoosa R. Reaser",
+   "last": "Reaser",
+   "first": "Atoosa R.",
+   "d": "27",
+   "county": "County of Loudoun (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0380.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2024-01-10",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 1019",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1027",
+   "email": "DelAReaser@house.virginia.gov",
+   "committees": [
+    "Courts of Justice",
+    "Education",
+    "General Laws"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0301",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "David A. Reid",
+   "last": "Reid",
+   "first": "David A.",
+   "d": "28",
+   "county": "County of Loudoun (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0301.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2018-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 1110",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1028",
+   "email": "DelDReid@house.virginia.gov",
+   "committees": [
+    "Transportation (Vice Chair)",
+    "Privileges and Elections",
+    "Appropriations"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0407",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Andrew Rice",
+   "last": "Rice",
+   "first": "Andrew",
+   "d": "98",
+   "county": "City of Virginia Beach (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0407.jpg",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2026-03-17",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 917",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1098",
+   "email": "DelARice@house.virginia.gov",
+   "committees": [
+    "Counties, Cities and Towns",
+    "Transportation"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0321",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Chris Runion",
+   "last": "Runion",
+   "first": "Chris",
+   "d": "35",
+   "county": "Counties of Augusta (part), Bath, Highland, and Rockingham (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0321.jpg",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2020-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 708",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1035",
+   "email": "DelCRunion@house.virginia.gov",
+   "committees": [
+    "Finance",
+    "Labor and Commerce"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0402",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Charles H. Schmidt, Jr.",
+   "last": "Schmidt",
+   "first": "Charles H.",
+   "d": "77",
+   "county": "County of Chesterfield (part); City of Richmond (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0402.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2026-01-17",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 916",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1077",
+   "email": "DelCSchmidt@house.virginia.gov",
+   "committees": [
+    "Communications, Technology and Innovation",
+    "Courts of Justice"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0322",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Don Scott",
+   "last": "Scott",
+   "first": "Don",
+   "d": "88",
+   "county": "City of Portsmouth (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0322.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": "h",
+   "since": "2020-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 1403",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1088",
+   "email": "DelDScott@house.virginia.gov",
+   "committees": [
+    "Rules (Chair)"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0342",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Phillip A. Scott",
+   "last": "Scott",
+   "first": "Phillip A.",
+   "d": "63",
+   "county": "Counties of Orange (part) and Spotsylvania (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0342.jpg",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2022-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 712",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1063",
+   "email": "DelPScott@house.virginia.gov",
+   "committees": [
+    "Education",
+    "Privileges and Elections",
+    "Health and Human Services"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0351",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Holly M. Seibold",
+   "last": "Seibold",
+   "first": "Holly M.",
+   "d": "12",
+   "county": "County of Fairfax (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0351.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2023-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 811",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1012",
+   "email": "DelHSeibold@house.virginia.gov",
+   "committees": [
+    "General Laws (Vice Chair)",
+    "Communications, Technology and Innovation",
+    "Public Safety"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0343",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Briana D. Sewell",
+   "last": "Sewell",
+   "first": "Briana D.",
+   "d": "25",
+   "county": "County of Prince William (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0343.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2022-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 905",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1025",
+   "email": "DelBSewell@house.virginia.gov",
+   "committees": [
+    "Counties, Cities and Towns (Vice Chair)",
+    "Education",
+    "Transportation",
+    "Appropriations"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0344",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Irene Shin",
+   "last": "Shin",
+   "first": "Irene",
+   "d": "8",
+   "county": "Fairfax County, Herndon",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0344.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2022-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 1115",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1008",
+   "email": "DelIShin@house.virginia.gov",
+   "committees": [
+    "Communications, Technology and Innovation (Vice Chair)",
+    "Counties, Cities and Towns",
+    "Labor and Commerce",
+    "Health and Human Services"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0172",
+   "ch": "h",
+   "d": "17",
+   "party": "D",
+   "name": "Mark D. Sickles",
+   "last": "Sickles",
+   "first": "Mark D.",
+   "current": false,
+   "source": "LIS 2026 session member page"
+  },
+  {
+   "id": "H0264",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Marcus B. Simon",
+   "last": "Simon",
+   "first": "Marcus B.",
+   "d": "13",
+   "county": "County of Fairfax (part); City of Falls Church",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0264.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2014-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 1114",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1013",
+   "email": "DelMSimon@house.virginia.gov",
+   "committees": [
+    "Public Safety (Chair)",
+    "Courts of Justice",
+    "General Laws",
+    "Rules"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0323",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Shelly A. Simonds",
+   "last": "Simonds",
+   "first": "Shelly A.",
+   "d": "70",
+   "county": "City of Newport News (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0323.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2020-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 1106",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1070",
+   "email": "DelSSimonds@house.virginia.gov",
+   "committees": [
+    "Education (Vice Chair)",
+    "Counties, Cities and Towns",
+    "Agriculture, Chesapeake and Natural Resources",
+    "Appropriations"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0385",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "JJ Singh",
+   "last": "Singh",
+   "first": "JJ",
+   "d": "26",
+   "county": "County of Loudoun (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0385.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2025-01-13",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 1017",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1026",
+   "email": "DelJSingh@house.virginia.gov",
+   "committees": [
+    "Privileges and Elections",
+    "Communications, Technology and Innovation",
+    "Labor and Commerce"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0269",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Richard C. (Rip) Sullivan, Jr.",
+   "last": "Sullivan",
+   "first": "Richard C. (Rip)",
+   "d": "6",
+   "county": "County of Fairfax (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0269.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2014-09-12",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 908",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1006",
+   "email": "DelRSullivan@house.virginia.gov",
+   "committees": [
+    "Labor and Commerce (Vice Chair)",
+    "Finance",
+    "Courts of Justice",
+    "Rules"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0345",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Anne Ferrell H. Tata",
+   "last": "Tata",
+   "first": "Anne Ferrell H.",
+   "d": "99",
+   "county": "City of Virginia Beach (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0345.jpg",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2022-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 719",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1099",
+   "email": "DelAFTata@house.virginia.gov",
+   "committees": [
+    "Education",
+    "Counties, Cities and Towns"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0382",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Josh Thomas",
+   "last": "Thomas",
+   "first": "Josh",
+   "d": "21",
+   "county": "County of Prince William (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0382.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2024-01-10",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 903",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1021",
+   "email": "DelJThomas@house.virginia.gov",
+   "committees": [
+    "Public Safety",
+    "Transportation",
+    "Appropriations"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0400",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Virgil Gene Thornton, Sr.",
+   "last": "Thornton",
+   "first": "Virgil Gene",
+   "d": "86",
+   "county": "County of York (part); Cities of Hampton (part) and Poquoson",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0400.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2026-01-14",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 802",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1086",
+   "email": "DelVThornton@house.virginia.gov",
+   "committees": [
+    "Counties, Cities and Towns",
+    "Agriculture, Chesapeake and Natural Resources",
+    "Courts of Justice"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0227",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Luke E. Torian",
+   "last": "Torian",
+   "first": "Luke E.",
+   "d": "24",
+   "county": "County of Prince William (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0227.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2010-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 1223",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1024",
+   "email": "DelLTorian@house.virginia.gov",
+   "committees": [
+    "Appropriations (Chair)",
+    "General Laws",
+    "Rules"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0305",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Kathy KL Tran",
+   "last": "Tran",
+   "first": "Kathy KL",
+   "d": "18",
+   "county": "County of Fairfax (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0305.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2018-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 1113",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1018",
+   "email": "DelKTran@house.virginia.gov",
+   "committees": [
+    "Health and Human Services (Vice Chair)",
+    "Agriculture, Chesapeake and Natural Resources",
+    "Rules",
+    "Appropriations"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0408",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Sonia Vásquez Luna",
+   "last": "Vásquez Luna",
+   "first": "Sonia",
+   "d": "20",
+   "county": "County of Prince William (part); Cities of Manassas and Manassas Park",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0408.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2026-11-05",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 921",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1020",
+   "email": "DelSVasquezLuna@house.virginia.gov",
+   "committees": [
+    "Finance",
+    "Communications, Technology and Innovation"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0347",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Howard Otto Wachsmann, Jr.",
+   "last": "Wachsmann",
+   "first": "Howard Otto",
+   "d": "83",
+   "county": "Counties of Brunswick, Dinwiddie (part), Greensville, Isle of Wight (part), Southampton, and Sussex; City of Emporia",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0347.jpg",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2022-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 810",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1083",
+   "email": "DelOWachsmann@house.virginia.gov",
+   "committees": [
+    "Communications, Technology and Innovation",
+    "Privileges and Elections",
+    "Health and Human Services"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0325",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Wendell S. Walker",
+   "last": "Walker",
+   "first": "Wendell S.",
+   "d": "52",
+   "county": "County of Campbell (part); City of Lynchburg",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0325.jpg",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2020-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 812",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1052",
+   "email": "DelWWalker@house.virginia.gov",
+   "committees": [
+    "Health and Human Services",
+    "Finance"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0173",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Jeion A. Ward",
+   "last": "Ward",
+   "first": "Jeion A.",
+   "d": "87",
+   "county": "City of Hampton (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0173.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2004-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 1009",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1087",
+   "email": "DelJWard@house.virginia.gov",
+   "committees": [
+    "Labor and Commerce (Chair)",
+    "Transportation",
+    "Rules",
+    "Communications, Technology and Innovation"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0124",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "R. Lee Ware",
+   "last": "Ware",
+   "first": "R. Lee",
+   "d": "72",
+   "county": "Counties of Amelia, Chesterfield (part), Nottoway, and Powhatan",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0124.jpg",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "1998-01-16",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 707",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1072",
+   "email": "DelLWare@house.virginia.gov",
+   "committees": [
+    "Rules",
+    "Finance",
+    "Agriculture, Chesapeake and Natural Resources"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0108",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Vivian E. Watts",
+   "last": "Watts",
+   "first": "Vivian E.",
+   "d": "14",
+   "county": "County of Fairfax (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0108.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "1982-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 907",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1014",
+   "email": "DelVWatts@house.virginia.gov",
+   "committees": [
+    "Finance (Chair)",
+    "Rules",
+    "Courts of Justice",
+    "Transportation"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0247",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Michael J. Webert",
+   "last": "Webert",
+   "first": "Michael J.",
+   "d": "61",
+   "county": "Counties of Culpeper (part), Fauquier (part), and Rappahannock",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0247.jpg",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2012-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 714",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1061",
+   "email": "DelMWebert@house.virginia.gov",
+   "committees": [
+    "Rules",
+    "Public Safety",
+    "Labor and Commerce",
+    "Agriculture, Chesapeake and Natural Resources"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0401",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Madison Whittle",
+   "last": "Whittle",
+   "first": "Madison",
+   "d": "49",
+   "county": "Counties of Halifax (part) and Pittsylvania (part); City of Danville",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0401.jpg",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2026-01-14",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 1021",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1049",
+   "email": "DelMWhittle@house.virginia.gov",
+   "committees": [
+    "Courts of Justice",
+    "Education"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0329",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "William D. (Bill) Wiley",
+   "last": "Wiley",
+   "first": "William D. (Bill)",
+   "d": "32",
+   "county": "County of Frederick (part); City of Winchester",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0329.jpg",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2020-11-19",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 1006",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1032",
+   "email": "DelBWiley@house.virginia.gov",
+   "committees": [
+    "Transportation",
+    "General Laws",
+    "Appropriations"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0327",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Rodney T. Willett",
+   "last": "Willett",
+   "first": "Rodney T.",
+   "d": "58",
+   "county": "County of Henrico (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0327.jpg",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2020-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 1012",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1058",
+   "email": "DelRWillett@house.virginia.gov",
+   "committees": [
+    "Health and Human Services (Chair)",
+    "Agriculture, Chesapeake and Natural Resources",
+    "Appropriations"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0348",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Wren M. Williams",
+   "last": "Williams",
+   "first": "Wren M.",
+   "d": "47",
+   "county": "Counties of Carroll, Floyd, Henry (part), and Patrick; City of Galax",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0348.jpg",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2022-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 705",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1047",
+   "email": "DelWWilliams@house.virginia.gov",
+   "committees": [
+    "Courts of Justice",
+    "Labor and Commerce",
+    "Health and Human Services"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0231",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Tony O. Wilt",
+   "last": "Wilt",
+   "first": "Tony O.",
+   "d": "34",
+   "county": "County of Rockingham (part); City of Harrisonburg",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0231.jpg",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2010-06-24",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 814",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1034",
+   "email": "DelTWilt@house.virginia.gov",
+   "committees": [
+    "Public Safety",
+    "Agriculture, Chesapeake and Natural Resources",
+    "Labor and Commerce"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0136",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Thomas C. Wright, Jr.",
+   "last": "Wright",
+   "first": "Thomas C.",
+   "d": "50",
+   "county": "Counties of Charlotte, Halifax (part), Lunenburg, Mecklenburg, and Prince Edward (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0136.jpg",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2001-01-03",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 1109",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1050",
+   "email": "DelTWright@house.virginia.gov",
+   "committees": [
+    "Agriculture, Chesapeake and Natural Resources",
+    "Communications, Technology and Innovation"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0328",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Scott A. Wyatt",
+   "last": "Wyatt",
+   "first": "Scott A.",
+   "d": "60",
+   "county": "Counties of Hanover (part) and New Kent (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0328.jpg",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2020-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 806",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1060",
+   "email": "DelSWyatt@house.virginia.gov",
+   "committees": [
+    "Transportation",
+    "Counties, Cities and Towns",
+    "Appropriations"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "H0383",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "name": "Eric Zehr",
+   "last": "Zehr",
+   "first": "Eric",
+   "d": "51",
+   "county": "Counties of Bedford (part), Campbell (part), and Pittsylvania (part)",
+   "img": "https://house.vga.virginia.gov/delegate_photos/H0383.jpg",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "leader": null,
+   "since": "2024-01-10",
+   "since_exact": true,
+   "office": [
+    "General Assembly Building, Room 801",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-1051",
+   "email": "DelEZehr@house.virginia.gov",
+   "committees": [
+    "Public Safety",
+    "Education"
+   ],
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0115",
+   "first_seen": "2026-11-29",
+   "page": "S115",
+   "ch": "s",
+   "name": "Lashrecse D. Aird",
+   "last": "Aird",
+   "first": "Lashrecse D.",
+   "d": "13",
+   "party": "D",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/Aird13",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Local Government (Chair)",
+    "Education and Health",
+    "Finance and Appropriations",
+    "Transportation",
+    "Rules"
+   ],
+   "county": "All of Charles City County, Prince George County, Surry County, Sussex County, Hopewell City and Petersburg City. Parts of Dinwiddie County and Henrico County.",
+   "since": "2024-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 615",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7513",
+   "email": "senatoraird@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0114",
+   "first_seen": "2026-11-29",
+   "page": "S114",
+   "ch": "s",
+   "name": "Lamont Bagby",
+   "last": "Bagby",
+   "first": "Lamont",
+   "d": "14",
+   "party": "D",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/Bagby14",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Transportation (Chair)",
+    "Commerce and Labor",
+    "Education and Health",
+    "Finance and Appropriations",
+    "Rules"
+   ],
+   "county": "Parts of Henrico County and Richmond City.",
+   "since": "2023-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 601",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7514",
+   "email": "senatorbagby@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0135",
+   "first_seen": "2026-11-29",
+   "page": "S135",
+   "ch": "s",
+   "name": "Elizabeth Bennett-Parker",
+   "last": "Bennett-Parker",
+   "first": "Elizabeth",
+   "d": "39",
+   "party": "D",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/Bennett-Parker39",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Agriculture, Conservation and Natural Resources",
+    "Local Government",
+    "Privileges and Elections",
+    "Transportation"
+   ],
+   "county": "All of Alexandria City. Parts of Arlington County and Fairfax County.",
+   "since": "2026-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 616",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7539",
+   "email": "senatorbennett-parker@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0106",
+   "first_seen": "2026-11-29",
+   "page": "S106",
+   "ch": "s",
+   "name": "Jennifer B. Boysko",
+   "last": "Boysko",
+   "first": "Jennifer B.",
+   "d": "38",
+   "party": "D",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/Boysko38",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Commerce and Labor",
+    "Courts of Justice",
+    "Education and Health",
+    "Finance and Appropriations",
+    "Transportation"
+   ],
+   "county": "Parts of Fairfax County.",
+   "since": "2019-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 613",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7538",
+   "email": "senatorboysko@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0132",
+   "first_seen": "2026-11-29",
+   "page": "S132",
+   "ch": "s",
+   "name": "Luther H. Cifers III",
+   "last": "Cifers",
+   "first": "Luther H.",
+   "d": "10",
+   "party": "R",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/Cifers10",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Local Government",
+    "Privileges and Elections",
+    "Transportation"
+   ],
+   "county": "All of Amelia County, Appomattox County, Buckingham County, Cumberland County, Fluvanna County, Goochland County and Powhatan County. Parts of Hanover County, Louisa County and Prince Edward County.",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 620",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7510",
+   "email": "senatorcifers@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0118",
+   "first_seen": "2026-11-29",
+   "page": "S118",
+   "ch": "s",
+   "name": "Christie New Craig",
+   "last": "Craig",
+   "first": "Christie New",
+   "d": "19",
+   "party": "R",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/Craig19",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Education and Health",
+    "General Laws and Technology",
+    "Rules"
+   ],
+   "county": "Parts of Chesapeake City and Virginia Beach City.",
+   "since": "2024-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 508",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7519",
+   "email": "senatorcraig@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0096",
+   "first_seen": "2026-11-29",
+   "page": "S96",
+   "ch": "s",
+   "name": "Bill DeSteph",
+   "last": "DeSteph",
+   "first": "Bill",
+   "d": "20",
+   "party": "R",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/DeSteph20",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Commerce and Labor",
+    "Privileges and Elections",
+    "Rehabilitation and Social Services",
+    "Transportation"
+   ],
+   "county": "All of Accomack County and Northampton County. Parts of Norfolk City and Virginia Beach City.",
+   "since": "2016-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 608",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7520",
+   "email": "senatordesteph@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0062",
+   "first_seen": "2026-11-29",
+   "page": "S62",
+   "ch": "s",
+   "name": "R. Creigh Deeds",
+   "last": "Deeds",
+   "first": "R. Creigh",
+   "d": "11",
+   "party": "D",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/Deeds11",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Commerce and Labor (Chair)",
+    "Courts of Justice",
+    "Finance and Appropriations",
+    "Privileges and Elections",
+    "Rules"
+   ],
+   "county": "All of Albemarle County, Amherst County, Nelson County and Charlottesville City. Parts of Louisa County.",
+   "since": "2001-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 612",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7511",
+   "email": "senatordeeds@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0119",
+   "first_seen": "2026-11-29",
+   "page": "S119",
+   "ch": "s",
+   "name": "J.D. \"Danny\" Diggs",
+   "last": "Diggs",
+   "first": "J.D. \"Danny\"",
+   "d": "24",
+   "party": "R",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/Diggs24",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Local Government",
+    "Privileges and Elections",
+    "Transportation"
+   ],
+   "county": "All of York County, Poquoson City and Williamsburg City. Parts of James City County and Newport News City.",
+   "since": "2024-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 503",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7524",
+   "email": "senatordiggs@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0120",
+   "first_seen": "2026-11-29",
+   "page": "S120",
+   "ch": "s",
+   "name": "Tara A. Durant",
+   "last": "Durant",
+   "first": "Tara A.",
+   "d": "27",
+   "party": "R",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/Durant27",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Education and Health",
+    "Local Government",
+    "Privileges and Elections"
+   ],
+   "county": "All of Fredericksburg City. Parts of Spotsylvania County and Stafford County.",
+   "since": "2024-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 505",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7527",
+   "email": "senatordurant@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0085",
+   "ch": "s",
+   "d": "39",
+   "party": "D",
+   "name": "Adam P. Ebbin",
+   "last": "Ebbin",
+   "first": "Adam P.",
+   "current": false,
+   "source": "LIS 2026 session member page"
+  },
+  {
+   "id": "S0086",
+   "first_seen": "2026-11-29",
+   "page": "S86",
+   "ch": "s",
+   "name": "Barbara A. Favola",
+   "last": "Favola",
+   "first": "Barbara A.",
+   "d": "40",
+   "party": "D",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/Favola40",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Education and Health (Chair)",
+    "Courts of Justice",
+    "Finance and Appropriations",
+    "Rehabilitation and Social Services",
+    "Rules"
+   ],
+   "county": "Parts of Arlington County.",
+   "since": "2012-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 509",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7540",
+   "email": "senatorfavola@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0117",
+   "first_seen": "2026-11-29",
+   "page": "S117",
+   "ch": "s",
+   "name": "Jennifer D. Carroll Foy",
+   "last": "Foy",
+   "first": "Jennifer D. Carroll",
+   "d": "33",
+   "party": "D",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/Carroll%20Foy33",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Courts of Justice",
+    "General Laws and Technology",
+    "Privileges and Elections",
+    "Rehabilitation and Social Services"
+   ],
+   "county": "Parts of Fairfax County and Prince William County.",
+   "since": "2024-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 501",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7533",
+   "email": "senatorcarrollfoy@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0121",
+   "first_seen": "2026-11-29",
+   "page": "S121",
+   "ch": "s",
+   "name": "Timmy French",
+   "last": "French",
+   "first": "Timmy",
+   "d": "1",
+   "party": "R",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/French1",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Agriculture, Conservation and Natural Resources",
+    "General Laws and Technology",
+    "Rehabilitation and Social Services"
+   ],
+   "county": "All of Clarke County, Frederick County, Shenandoah County, Warren County and Winchester City.",
+   "since": "2024-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 603",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7501",
+   "email": "senatorfrench@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0130",
+   "first_seen": "2026-11-29",
+   "page": "S130",
+   "ch": "s",
+   "name": "Angelia Williams Graves",
+   "last": "Graves",
+   "first": "Angelia Williams",
+   "d": "21",
+   "party": "D",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/Williams%20Graves21",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Agriculture, Conservation and Natural Resources",
+    "General Laws and Technology",
+    "Local Government",
+    "Privileges and Elections",
+    "Rehabilitation and Social Services"
+   ],
+   "county": "Parts of Norfolk City.",
+   "since": "2024-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 507",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7521",
+   "email": "senatorwilliamsgraves@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0112",
+   "first_seen": "2026-11-29",
+   "page": "S112",
+   "ch": "s",
+   "name": "T. Travis Hackworth",
+   "last": "Hackworth",
+   "first": "T. Travis",
+   "d": "5",
+   "party": "R",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/Hackworth5",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Agriculture, Conservation and Natural Resources",
+    "Local Government",
+    "Privileges and Elections",
+    "Transportation"
+   ],
+   "county": "All of Bland County, Giles County, Pulaski County, Smyth County, Tazewell County and Radford City. Parts of Montgomery County and Wythe County.",
+   "since": "2021-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 512",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7505",
+   "email": "senatorhackworth@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0108",
+   "ch": "s",
+   "d": "15",
+   "party": "D",
+   "name": "Ghazala F. Hashmi",
+   "last": "Hashmi",
+   "first": "Ghazala F.",
+   "current": false,
+   "source": "LIS 2026 session member page"
+  },
+  {
+   "id": "S0122",
+   "first_seen": "2026-11-29",
+   "page": "S122",
+   "ch": "s",
+   "name": "Christopher T. Head",
+   "last": "Head",
+   "first": "Christopher T.",
+   "d": "3",
+   "party": "R",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/Head3",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Education and Health",
+    "General Laws and Technology",
+    "Rehabilitation and Social Services"
+   ],
+   "county": "All of Alleghany County, Botetourt County, Craig County, Rockbridge County, Buena Vista City, Covington City, Lexington City, Staunton City and Waynesboro City. Parts of Augusta County and Roanoke County.",
+   "since": "2024-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 619",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7503",
+   "email": "senatorhead@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0134",
+   "first_seen": "2026-11-29",
+   "page": "S134",
+   "ch": "s",
+   "name": "Michael J. Jones",
+   "last": "Jones",
+   "first": "Michael J.",
+   "d": "15",
+   "party": "D",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/Jones15",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Courts of Justice",
+    "Privileges and Elections",
+    "Rehabilitation and Social Services",
+    "Transportation"
+   ],
+   "county": "Parts of Chesterfield County and Richmond City.",
+   "since": "2026-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 604",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "804-698-7515",
+   "email": "senatorjones@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0116",
+   "first_seen": "2026-11-29",
+   "page": "S116",
+   "ch": "s",
+   "name": "Emily M. Jordan",
+   "last": "Jordan",
+   "first": "Emily M.",
+   "d": "17",
+   "party": "R",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/Jordan17",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "General Laws and Technology",
+    "Privileges and Elections",
+    "Rehabilitation and Social Services"
+   ],
+   "county": "All of Brunswick County, Greensville County, Isle of Wight County, Southampton County, Emporia City, Franklin City and Suffolk City. Parts of Dinwiddie County and Portsmouth City.",
+   "since": "2024-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 521",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7517",
+   "email": "senatorjordan@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0067",
+   "first_seen": "2026-11-29",
+   "page": "S67",
+   "ch": "s",
+   "name": "Mamie E. Locke",
+   "last": "Locke",
+   "first": "Mamie E.",
+   "d": "23",
+   "party": "D",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/Locke23",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Rules (Chair)",
+    "Commerce and Labor",
+    "Education and Health",
+    "Finance and Appropriations",
+    "General Laws and Technology"
+   ],
+   "county": "All of Hampton City. Parts of Newport News City.",
+   "since": "2004-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 1407",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7523",
+   "email": "senatorlocke@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0019",
+   "first_seen": "2026-11-29",
+   "page": "S19",
+   "ch": "s",
+   "name": "L. Louise Lucas",
+   "last": "Lucas",
+   "first": "L. Louise",
+   "d": "18",
+   "party": "D",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/Lucas18",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Finance and Appropriations (Chair)",
+    "Commerce and Labor",
+    "Education and Health",
+    "Rules"
+   ],
+   "county": "Parts of Chesapeake City and Portsmouth City.",
+   "since": "1992-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 1404",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7518",
+   "email": "senatorlucas@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0080",
+   "first_seen": "2026-11-29",
+   "page": "S80",
+   "ch": "s",
+   "name": "David W. Marsden",
+   "last": "Marsden",
+   "first": "David W.",
+   "d": "35",
+   "party": "D",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/Marsden35",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Agriculture, Conservation and Natural Resources (Chair)",
+    "Commerce and Labor",
+    "General Laws and Technology",
+    "Transportation",
+    "Rules"
+   ],
+   "county": "Parts of Fairfax County.",
+   "since": "2010-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 610",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7535",
+   "email": "senatormarsden@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0069",
+   "first_seen": "2026-11-29",
+   "page": "S69",
+   "ch": "s",
+   "name": "Ryan T. McDougle",
+   "last": "McDougle",
+   "first": "Ryan T.",
+   "d": "26",
+   "party": "R",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/McDougle26",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Commerce and Labor",
+    "Courts of Justice",
+    "Finance and Appropriations",
+    "Rehabilitation and Social Services",
+    "Rules"
+   ],
+   "county": "All of Gloucester County, Mathews County and New Kent County. Parts of Hanover County, James City County and King and Queen County.",
+   "since": "2006-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 1406",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7526",
+   "email": "senatormcdougle@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0098",
+   "first_seen": "2026-11-29",
+   "page": "S98",
+   "ch": "s",
+   "name": "Jeremy S. McPike",
+   "last": "McPike",
+   "first": "Jeremy S.",
+   "d": "29",
+   "party": "D",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/McPike29",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "General Laws and Technology (Chair)",
+    "Commerce and Labor",
+    "Finance and Appropriations",
+    "Local Government",
+    "Rules"
+   ],
+   "county": "Parts of Prince William County and Stafford County.",
+   "since": "2016-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 607",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7529",
+   "email": "senatormcpike@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0131",
+   "first_seen": "2026-11-29",
+   "page": "S131",
+   "ch": "s",
+   "name": "Tammy Brankley Mulchi",
+   "last": "Mulchi",
+   "first": "Tammy Brankley",
+   "d": "9",
+   "party": "R",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/Mulchi9",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Agriculture, Conservation and Natural Resources",
+    "Privileges and Elections",
+    "Transportation"
+   ],
+   "county": "All of Charlotte County, Halifax County, Lunenburg County, Mecklenburg County, Nottoway County, Pittsylvania County and Danville City. Parts of Prince Edward County.",
+   "since": "2024-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 502",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7509",
+   "email": "senatormulchi@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0068",
+   "first_seen": "2026-11-29",
+   "page": "S68",
+   "ch": "s",
+   "name": "Mark D. Obenshain",
+   "last": "Obenshain",
+   "first": "Mark D.",
+   "d": "2",
+   "party": "R",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/Obenshain2",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Agriculture, Conservation and Natural Resources",
+    "Commerce and Labor",
+    "Courts of Justice",
+    "Finance and Appropriations"
+   ],
+   "county": "All of Bath County, Highland County, Page County, Rockingham County and Harrisonburg City. Parts of Augusta County.",
+   "since": "2004-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 609",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7502",
+   "email": "senatorobenshain@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0105",
+   "first_seen": "2026-11-29",
+   "page": "S105",
+   "ch": "s",
+   "name": "Mark J. Peake",
+   "last": "Peake",
+   "first": "Mark J.",
+   "d": "8",
+   "party": "R",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/Peake8",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Commerce and Labor",
+    "Courts of Justice",
+    "Education and Health",
+    "Rehabilitation and Social Services"
+   ],
+   "county": "All of Bedford County, Campbell County and Lynchburg City.",
+   "since": "2017-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 605",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7508",
+   "email": "senatorpeake@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0124",
+   "first_seen": "2026-11-29",
+   "page": "S124",
+   "ch": "s",
+   "name": "Stella G. Pekarsky",
+   "last": "Pekarsky",
+   "first": "Stella G.",
+   "d": "36",
+   "party": "D",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/Pekarsky36",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Agriculture, Conservation and Natural Resources",
+    "Education and Health",
+    "General Laws and Technology",
+    "Local Government"
+   ],
+   "county": "Parts of Fairfax County.",
+   "since": "2024-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 621",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7536",
+   "email": "senatorpekarsky@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0125",
+   "first_seen": "2026-11-29",
+   "page": "S125",
+   "ch": "s",
+   "name": "Russet W. Perry",
+   "last": "Perry",
+   "first": "Russet W.",
+   "d": "31",
+   "party": "D",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/Perry31",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Agriculture, Conservation and Natural Resources",
+    "Courts of Justice",
+    "Education and Health",
+    "Privileges and Elections"
+   ],
+   "county": "Parts of Fauquier County and Loudoun County.",
+   "since": "2024-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 506",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7531",
+   "email": "senatorperry@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0111",
+   "first_seen": "2026-11-29",
+   "page": "S111",
+   "ch": "s",
+   "name": "Todd E. Pillion",
+   "last": "Pillion",
+   "first": "Todd E.",
+   "d": "6",
+   "party": "R",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/Pillion6",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Education and Health",
+    "Finance and Appropriations",
+    "General Laws and Technology",
+    "Rules"
+   ],
+   "county": "All of Buchanan County, Dickenson County, Lee County, Russell County, Scott County, Washington County, Wise County, Bristol City and Norton City.",
+   "since": "2020-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 513",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7506",
+   "email": "senatorpillion@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0088",
+   "first_seen": "2026-11-29",
+   "page": "S88",
+   "ch": "s",
+   "name": "Bryce E. Reeves",
+   "last": "Reeves",
+   "first": "Bryce E.",
+   "d": "28",
+   "party": "R",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/Reeves28",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Finance and Appropriations",
+    "General Laws and Technology",
+    "Local Government",
+    "Rehabilitation and Social Services"
+   ],
+   "county": "All of Culpeper County, Greene County, Madison County, Orange County and Rappahannock County. Parts of Fauquier County and Spotsylvania County.",
+   "since": "2012-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 614",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7528",
+   "email": "senatorreeves@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0126",
+   "first_seen": "2026-11-29",
+   "page": "S126",
+   "ch": "s",
+   "name": "Danica A. Roem",
+   "last": "Roem",
+   "first": "Danica A.",
+   "d": "30",
+   "party": "D",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/Roem30",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Agriculture, Conservation and Natural Resources",
+    "General Laws and Technology",
+    "Local Government",
+    "Rehabilitation and Social Services",
+    "Transportation"
+   ],
+   "county": "All of Manassas City and Manassas Park City. Parts of Prince William County.",
+   "since": "2024-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 520",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7530",
+   "email": "senatorroem@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0113",
+   "first_seen": "2026-11-29",
+   "page": "S113",
+   "ch": "s",
+   "name": "Aaron R. Rouse",
+   "last": "Rouse",
+   "first": "Aaron R.",
+   "d": "22",
+   "party": "D",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/Rouse22",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Privileges and Elections (Chair)",
+    "Commerce and Labor",
+    "Finance and Appropriations",
+    "General Laws and Technology",
+    "Rules"
+   ],
+   "county": "Parts of Virginia Beach City.",
+   "since": "2023-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 519",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7522",
+   "email": "senatorrouse@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0127",
+   "first_seen": "2026-11-29",
+   "page": "S127",
+   "ch": "s",
+   "name": "Saddam Azlan Salim",
+   "last": "Salim",
+   "first": "Saddam Azlan",
+   "d": "37",
+   "party": "D",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/Salim37",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Agriculture, Conservation and Natural Resources",
+    "Courts of Justice",
+    "Privileges and Elections",
+    "Rehabilitation and Social Services"
+   ],
+   "county": "All of Fairfax City and Falls Church City. Parts of Fairfax County.",
+   "since": "2024-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 618",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7537",
+   "email": "senatorsalim@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0133",
+   "first_seen": "2026-11-29",
+   "page": "S133",
+   "ch": "s",
+   "name": "Kannan Srinivasan",
+   "last": "Srinivasan",
+   "first": "Kannan",
+   "d": "32",
+   "party": "D",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/Srinivasan32",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Agriculture, Conservation and Natural Resources",
+    "Courts of Justice",
+    "Local Government",
+    "Transportation"
+   ],
+   "county": "Parts of Loudoun County.",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 504",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7532",
+   "email": "senatorsrinivasan@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0082",
+   "first_seen": "2026-11-29",
+   "page": "S82",
+   "ch": "s",
+   "name": "William M. Stanley Jr.",
+   "last": "Stanley",
+   "first": "William M.",
+   "d": "7",
+   "party": "R",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/Stanley7",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Agriculture, Conservation and Natural Resources",
+    "Commerce and Labor",
+    "Courts of Justice",
+    "Local Government"
+   ],
+   "county": "All of Carroll County, Floyd County, Franklin County, Grayson County, Henry County, Patrick County, Galax City and Martinsville City. Parts of Wythe County.",
+   "since": "2011-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 514",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7507",
+   "email": "senatorstanley@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0078",
+   "first_seen": "2026-11-29",
+   "page": "S78",
+   "ch": "s",
+   "name": "Richard H. Stuart",
+   "last": "Stuart",
+   "first": "Richard H.",
+   "d": "25",
+   "party": "R",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/Stuart25",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Agriculture, Conservation and Natural Resources",
+    "Commerce and Labor",
+    "Courts of Justice",
+    "Finance and Appropriations"
+   ],
+   "county": "All of Caroline County, Essex County, King George County, King William County, Lancaster County, Middlesex County, Northumberland County, Richmond County and Westmoreland County. Parts of King and Queen County and Spotsylvania County.",
+   "since": "2008-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 510",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7525",
+   "email": "senatorstuart@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0099",
+   "first_seen": "2026-11-29",
+   "page": "S99",
+   "ch": "s",
+   "name": "Glen H. Sturtevant Jr.",
+   "last": "Sturtevant",
+   "first": "Glen H.",
+   "d": "12",
+   "party": "R",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/Sturtevant12",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Courts of Justice",
+    "Local Government",
+    "Transportation"
+   ],
+   "county": "All of Colonial Heights City. Parts of Chesterfield County.",
+   "since": "2016-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 611",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7512",
+   "email": "senatorsturtevant@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0101",
+   "first_seen": "2026-11-29",
+   "page": "S101",
+   "ch": "s",
+   "name": "David R. Suetterlein",
+   "last": "Suetterlein",
+   "first": "David R.",
+   "d": "4",
+   "party": "R",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/Suetterlein4",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Agriculture, Conservation and Natural Resources",
+    "Education and Health",
+    "Transportation",
+    "Rules"
+   ],
+   "county": "All of Roanoke City and Salem City. Parts of Montgomery County and Roanoke County.",
+   "since": "2016-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 606",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7504",
+   "email": "senatorsuetterlein@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0100",
+   "first_seen": "2026-11-29",
+   "page": "S100",
+   "ch": "s",
+   "name": "Scott A. Surovell",
+   "last": "Surovell",
+   "first": "Scott A.",
+   "d": "34",
+   "party": "D",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/Surovell34",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Courts of Justice (Chair)",
+    "Commerce and Labor",
+    "Finance and Appropriations",
+    "Rehabilitation and Social Services",
+    "Rules"
+   ],
+   "county": "Parts of Fairfax County.",
+   "since": "2016-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 1405",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7534",
+   "email": "senatorsurovell@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "S0129",
+   "first_seen": "2026-11-29",
+   "page": "S129",
+   "ch": "s",
+   "name": "Schuyler T. VanValkenburg",
+   "last": "VanValkenburg",
+   "first": "Schuyler T.",
+   "d": "16",
+   "party": "D",
+   "img": "https://apps.senate.virginia.gov/Senator/images/member_photos/VanValkenburg16",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Rehabilitation and Social Services (Chair)",
+    "Education and Health",
+    "General Laws and Technology",
+    "Local Government",
+    "Rules"
+   ],
+   "county": "Parts of Henrico County.",
+   "since": "2024-01-01",
+   "since_exact": false,
+   "office": [
+    "General Assembly Building, Room 602",
+    "201 North 9th Street, Richmond, VA 23219"
+   ],
+   "phone": "(804) 698-7516",
+   "email": "senatorvanvalkenburg@senate.virginia.gov",
+   "leader": null,
+   "details_checked": "2026-11-29"
+  }
+ ]
+}
