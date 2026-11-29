@@ -1,6 +1,6 @@
-# TEMPORARY, for building the D.C. Council connector: when the dc-council branch is pushed,
-# print the shape of the Council's LIMS data (no key is ever printed). Publishes nothing and
-# saves nothing. Deleted before the D.C. page goes live.
+# TEMPORARY, for building the D.C. Council connector: when the dc-council branch is pushed, read
+# the Council's votes into a scratch folder and keep that folder as a run artifact (public Council
+# records only; the key is never printed or saved). Publishes nothing. Deleted before launch.
 name: D.C. data check (temporary)
 
 on:
@@ -13,7 +13,7 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
@@ -22,7 +22,12 @@ jobs:
           cache: pip
           cache-dependency-path: pipeline/requirements.txt
       - run: pip install -r pipeline/requirements.txt
-      - name: Read D.C. data (shape only)
+      - name: Read D.C. data
         env:
           DC_LIMS_API_KEY: ${{ secrets.DC_LIMS_API_KEY }}
-        run: python pipeline/states_update.py --data /tmp/dc-data --state DC --skip-photos --probe
+        run: python pipeline/states_update.py --data /tmp/dc-data --state DC || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dc-data
+          path: /tmp/dc-data/states/dc
+          retention-days: 3

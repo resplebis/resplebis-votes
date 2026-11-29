@@ -355,15 +355,193 @@ def probe(run: Run) -> None:
     print("title samples:", [t for t, _ in titles.most_common(25)], flush=True)
 
 
+VOTE_CODE = {"yes": "Y", "no": "N", "present": "X", "recused": "E", "absent": "A"}
+CEREMONIAL = re.compile(r"\b(Recognition|Commemorati\w*|Appreciation|Congratulatory|Memorial|Honoring)\s+(Day\s+)?Resolution\b", re.I)
+# Final votes (watchlist cards and the morning email). Consent-agenda items are routine and left out of both.
+KEY_STEP = re.compile(r"^final reading(?!.*consent)", re.I)
+AMEND = re.compile(r"amendment|substitute", re.I)
+# Members who voted this Council Period but are no longer on the Council's member list: seat from the
+# Council's records (all three served in citywide seats while all eight ward seats were filled).
+FORMER = {
+    "kenyan-r-mcduffie": ("Kenyan R. McDuffie", "AL", "I"),
+    "robert-c-white": ("Robert C. White, Jr.", "AL", "D"),
+    "doni-crawford": ("Doni Crawford", "AL", ""),
+}
+
+
+def council_periods(run: Run) -> list[tuple[int, str]]:
+    """This term's Council Periods that have begun: [(26, "2025cp26"), ...]."""
+    term, today = CONFIG["term"], run.today.isoformat()
+    out = []
+    for c in api(run, "/CouncilPeriods"):
+        start = str(c.get("startDate") or "")[:10]
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2}", start) and term["first_year"] <= int(start[:4]) <= term["last_year"] and start <= today:
+            cp = int(c["councilPeriodId"])
+            out.append((cp, f"{start[:4]}cp{cp}"))
+    return sorted(out)
+
+
+def vote_rows(run: Run, cp: int) -> tuple[list, int]:
+    """Every member's vote this Council Period, 5,000 rows a page. LIMS counts pages from 0."""
+    size, rows, page, total = 5000, [], 0, None
+    while True:
+        got = api(run, f"/LegislationVoteDetails/{size}/{page}", body={"councilPeriodId": cp})
+        if total is None:
+            total = int((got[0].get("totalCount") if got else 0) or 0)
+            if got and page == 0:
+                # Find out whether the second number counts rows or pages (the help page does not say).
+                probe = api(run, f"/LegislationVoteDetails/{size}/{size}", body={"councilPeriodId": cp}) if total > size else []
+                step = size if probe else 1
+        rows += got
+        if not got or len(rows) >= total or len(got) < size:
+            break
+        page += step
+        if page > 400 * step:
+            break
+    return rows, total
+
+
+def update_bill_info(run: Run, cp: int, session: str) -> dict:
+    """Title, status, committee and act/law numbers for bills and resolutions (LIMS bulk data, refreshed daily)."""
+    path = run.dir / "bills" / f"{session}.json"
+    saved = (read_json(path, {}) or {}).get("bills", {})
+    bills = {}
+    for cat in (1, 6):          # Bill, Resolution
+        try:
+            items = api(run, f"/BulkData/{cat}/{cp}", body={})
+        except Exception as e:
+            run.problem(f"bill list ({'bills' if cat == 1 else 'resolutions'}) for Council Period {cp} could not be read ({type(e).__name__}); kept the saved list")
+            return saved
+        for b in items or []:
+            key = parse_bill(b.get("legislationNumber") or "")
+            if not key:
+                continue
+            status = (b.get("status") or "").strip()
+            act = (b.get("lawNumber") or b.get("actResNumber") or "").strip()
+            bills[key] = {"title": (b.get("title") or "").strip(), "status": status + (f" ({act})" if act and act not in status else ""),
+                          "chapter": "", "passed": status.lower() in ("enacted", "adopted", "law", "approved"),
+                          "subjects": [s.strip() for s in re.split(r";|\s{2,}", b.get("committeeReferral") or "") if s.strip()],
+                          "sponsor": (b.get("introducedBy") or "").strip(), "kind": (b.get("legislationSubCategory") or "").strip()}
+    if bills or not path.exists():
+        write_json(path, {"session": session, "checked": run.today.isoformat(), "bills": bills})
+    print(f"D.C. legislation {session}: {len(bills)}", flush=True)
+    return bills or saved
+
+
 def update_votes(run: Run, members: dict, meta: dict) -> None:
     if not os.environ.get("DC_LIMS_API_KEY", "").strip():
-        print("D.C. votes: no LIMS developer key yet (GitHub secret DC_LIMS_API_KEY); votes not read", flush=True)
+        run.problem("no LIMS developer key (GitHub secret DC_LIMS_API_KEY); Council votes not read")
         return
     if getattr(run.args, "probe", False):
         probe(run)
         return
-    # The vote reader is built from the probe's output once the key is in place.
-    print("D.C. votes: reader not built yet", flush=True)
+    by_slug = {m["id"]: m for m in members.values()}
+    for mid, (name, d, party) in FORMER.items():
+        if mid not in by_slug:
+            parts = re.sub(r",? (Jr|Sr)\.?$", "", name).split(" ")
+            by_slug[mid] = members[mid] = {"id": mid, "ch": "c", "name": name, "last": parts[-1], "first": " ".join(parts[:-1]),
+                                           "d": d, "party": party, "current": False, "title": "Councilmember",
+                                           "source": "Council records (LIMS member list)"}
+    unknown = set(meta.get("unknown_members") or [])
+    try:
+        periods = council_periods(run)
+    except Exception as e:
+        run.problem(f"Council Periods could not be read ({type(e).__name__}); kept the saved votes")
+        return
+    for cp, session in periods:
+        bills = update_bill_info(run, cp, session)
+        try:
+            rows, total = vote_rows(run, cp)
+        except Exception as e:
+            run.problem(f"Council Period {cp} votes could not be read ({type(e).__name__}); kept the saved votes")
+            continue
+        if total and len(rows) < total:
+            run.problem(f"Council Period {cp}: {len(rows)} of {total} vote records read; kept the saved votes")
+            continue
+        groups: dict[tuple, list] = {}
+        for r in rows:
+            k = (parse_bill(r.get("legislationNumber") or "") or "", str(r.get("voteDateForSearch") or "")[:10],
+                 re.sub(r"\s+", " ", (r.get("description") or "").strip()), (r.get("voteType") or "").strip(),
+                 (r.get("voteResult") or "").strip())
+            if k[0] and k[1]:
+                groups.setdefault(k, []).append(r)
+        # Stable numbers: each vote keeps the number it was first given (saved in meta.json).
+        registry = meta.setdefault("ids", {}).setdefault(session, {})
+        nxt = max(registry.values(), default=0) + 1
+        for k in sorted(groups, key=lambda k: (k[1], k[0], k[2])):
+            ks = "|".join(k)
+            if ks not in registry:
+                registry[ks], nxt = nxt, nxt + 1
+        folder = run.dir / "votes" / session
+        folder.mkdir(parents=True, exist_ok=True)
+        seen, saved, skipped, doubled = set(), 0, 0, 0
+        for k, g in groups.items():
+            num, day, desc, vtype, result = k
+            title = (bills.get(num) or {}).get("title") or (g[0].get("title") or "").strip()
+            if CEREMONIAL.search(title):
+                skipped += 1
+                continue
+            pos, d = {}, {}
+            names = [re.sub(r"\s+", " ", (r.get("councilMember") or "").strip()) for r in g]
+            if len(set(names)) != len(names):
+                doubled += 1          # two records for one member: cannot tell which is which
+                continue
+            for name, r in zip(names, g):
+                code = VOTE_CODE.get((r.get("memberVote") or "").strip().lower())
+                mid = slug(name)
+                m = by_slug.get(mid) or next((x for x in by_slug.values() if x.get("last") and slug(x["last"]) in mid
+                                              and mid.startswith(slug(x.get("first", "x"))[:1])), None)
+                if not code:
+                    continue
+                if not m:
+                    if name not in unknown:
+                        run.problem(f"{name} voted on {day} but is not on the Council's member list; their seat is unknown "
+                                    f"(add them to FORMER in pipeline/state_dc.py)")
+                        unknown.add(name)
+                    continue
+                pos[m["id"]] = code
+                past = next((p for p in m.get("past") or [] if (not p.get("since") or p["since"] <= day) and day < p["until"]), None)
+                d[m["id"]] = past["d"] if past else m.get("d")
+            if not pos:
+                continue
+            tot = {"Y": 0, "N": 0, "X": 0, "E": 0, "A": 0}
+            for c in pos.values():
+                tot[c] += 1
+            consent = bool(re.search(r",\s*CC$", desc))
+            step = re.sub(r",\s*CC$", "", desc)
+            step = re.sub(r"\bReading\b", "reading", step)
+            act = step + (" on the consent agenda" if consent else "") + (" (voice vote)" if vtype.lower().startswith("voice") else " (roll call)")
+            seq = registry["|".join(k)]
+            rec = {"id": f"{session}-c-{seq}", "ch": "c", "session": session, "seq": seq, "date": day, "bill": num, "q": "",
+                   "act": act, "res": result, "tot": tot, "src": f"{LIMS}/Legislation/{num}", "pos": pos, "d": d}
+            seen.add(rec["id"])
+            p = folder / f"c-{seq:05d}.json"
+            old = read_json(p, None)
+            if old != rec:
+                write_json(p, rec)
+                if old is None:
+                    run.changed.append(rec["id"])
+                saved += 1
+        if doubled:
+            run.problem(f"Council Period {cp}: {doubled} votes list a member twice and were left out")
+        before = ((meta.get("sessions") or {}).get(session) or {}).get("votes") or 0
+        if before and len(seen) < before * 0.9:
+            run.problem(f"{session}: LIMS lists {len(seen)} votes, down from {before}; kept the saved votes")
+            continue
+        for p in folder.glob("*.json"):
+            rec = read_json(p, {}) or {}
+            if rec.get("id") and rec["id"] not in seen:
+                p.unlink()
+        meta.setdefault("sessions", {})[session] = {"votes": len(seen), "checked": run.today.isoformat()}
+        print(f"D.C. {session}: {len(seen)} votes ({saved} new or changed, {skipped} ceremonial skipped; {len(rows)} member records)", flush=True)
+    meta["unknown_members"] = sorted(unknown)
+    # Former members seeded above go into members.json so the page can name them.
+    doc = read_json(run.dir / "members.json", {}) or {}
+    have = {m["id"] for m in doc.get("members", [])}
+    extra = [m for m in members.values() if m["id"] not in have]
+    if extra:
+        doc["members"] = doc.get("members", []) + extra
+        write_json(run.dir / "members.json", doc, pretty=True)
 
 
 # ---------------------------------------------------------------- entry point
