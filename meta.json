@@ -1,5 +1,5 @@
 {
- "last_checked": "2026-11-29T17:20:33+00:00",
+ "last_checked": "2026-11-29T17:27:59+00:00",
  "sessions": [
   "119-1",
   "119-2"
@@ -7,8 +7,6 @@
  "vote_files": 1627,
  "new_or_updated": 0,
  "congress_api_calls": 5,
- "problems": [
-  "Senate votes 119-1: HTTP 403 for https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_1.xml"
- ],
+ "problems": [],
  "latest_vote": "2026-11-20"
 }
