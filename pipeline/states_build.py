@@ -68,7 +68,11 @@ def load_state_highlights(path: Path, st: str, mod, topic_ids: list[str], bills_
         except ValueError:
             raise ConfigError(f"{where}: add the date you added it, like  added: {today.isoformat()}") from None
         sv = str(h.get("session") or added_d.year).strip().lower()
-        if re.fullmatch(r"\d{4}(rs)?", sv):
+        if hasattr(mod, "highlight_session"):          # Delaware: General Assemblies (session: 153)
+            session = mod.highlight_session(h.get("session"), added_d)
+            if not session:
+                raise ConfigError(f"{where}: session should be a General Assembly number like 153, or a year like 2026.")
+        elif re.fullmatch(r"\d{4}(rs)?", sv):
             session = f"{sv[:4]}rs"
         elif re.fullmatch(r"\d{4}s\d", sv):
             session = sv          # a special session, e.g. 2027s1
@@ -130,7 +134,8 @@ def build_state(st: str, mod, data: Path, out: Path, site: Path, today: dt.date,
         bills_by_session.setdefault(f"{y}rs", {})
     highlights = load_state_highlights(edit / "highlights.yml", st, mod, [t["id"] for t in topics], bills_by_session, today)
     label_of = mod.bill_label
-    url_of = getattr(mod, "bill_url", None) or (lambda key, s: cfg["links"]["bill"].format(bill=key.lower(), session=s.upper()))
+    url_of = getattr(mod, "bill_url", None) or (lambda key, s: (bills_by_session.get(s, {}).get(key) or {}).get("url")
+                                                 or cfg["links"]["bill"].format(bill=key.lower(), session=s.upper()))
     # Where each member's recent votes are filed: by district number when the House districts sit inside
     # the Senate districts (Maryland: 42A, 42B and 42C are in District 42), else by chamber and district.
     area = getattr(mod, "area_key", None) or (lambda ch, d: re.sub(r"[A-C]$", "", d or ""))

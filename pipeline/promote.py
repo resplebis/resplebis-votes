@@ -42,13 +42,23 @@ def promote_states(picks: list, root: Path) -> list[str]:
         parse_bill = CONNECTORS[st].parse_bill
         # D.C. numbers carry their Council Period (B26-0123): tracked by number alone, no session line.
         own_session = getattr(CONNECTORS[st], "session_of_bill", None)
+        # Delaware: General Assembly numbers (session: 153) instead of years.
+        ga_key = getattr(CONNECTORS[st], "session_key", None)
+        ga_of = getattr(CONNECTORS[st], "highlight_session", None)
         path = root / "states" / st.lower() / "highlights.yml"
         text = path.read_text(encoding="utf-8") if path.exists() else ""
         tracked = set()
         for h in yaml.safe_load(text) or []:
             if not isinstance(h, dict):
                 continue
-            year = "" if own_session else session_key(h.get("session") or str(h.get("added") or "")[:4])
+            if ga_of:
+                try:
+                    added = dt.date.fromisoformat(str(h.get("added"))[:10])
+                except ValueError:
+                    added = dt.date.today()
+                year = ga_key(ga_of(h.get("session"), added) or "")
+            else:
+                year = "" if own_session else session_key(h.get("session") or str(h.get("added") or "")[:4])
             for t in (h.get("track") or []) if not isinstance(h.get("track"), str) else [h["track"]]:
                 k = parse_bill(str(t))
                 if k:
@@ -56,7 +66,7 @@ def promote_states(picks: list, root: Path) -> list[str]:
         blocks = []
         for p in (x for x in picks if x["state"] == st):
             key = parse_bill(p.get("bill", ""))
-            year = "" if own_session else session_key(p.get("session", ""))
+            year = ga_key(p.get("session", "")) if ga_key else "" if own_session else session_key(p.get("session", ""))
             if not key or (not year and not own_session) or (year, key) in tracked:
                 continue
             tracked.add((year, key))

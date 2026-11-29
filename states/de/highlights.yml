@@ -1,0 +1,32 @@
+# DELAWARE EDITOR'S HIGHLIGHTS (votes.resplebis.com/states/delaware)
+#
+# Works like the Congress highlights.yml. These lead the Delaware page, newest first. Each
+# highlight follows a bill through every floor vote on it, in both chambers. When a new vote
+# happens on a tracked bill, it is added automatically the next morning.
+#
+# How to edit on GitHub.com: open this file, click the pencil icon, make the change, then
+# click "Commit changes". The site updates within a few minutes. Full instructions: EDITING.md
+#
+# Fields:
+#   headline   (required) what readers see as the card title
+#   short      (optional) a short name used in vote lists
+#   topic      (optional) one topic id from states/de/topics.yml, e.g. ice, budget, energy
+#   track      (required) the bill number(s), e.g. HB 1, SB 2, HCR 3. A substitute bill is
+#              its own number: write it as on the bill page, e.g. HS 1 for HB 5.
+#   session    (optional) the General Assembly the numbers belong to, e.g. 153 (2025-2026) or
+#              154 (2027-2028); a year works too. Defaults to the Assembly sitting on the date
+#              in "added". Bill numbers restart with each General Assembly.
+#   summary    (optional) your plain-English summary. Shown as "Res Plebis summary".
+#   note       (optional) a short factual note shown under the summary
+#   added      (required) the date you added it, YYYY-MM-DD
+#   hide       (optional) set to true to take a highlight off the page without deleting it
+#
+# Example (delete the # signs to use it):
+#
+# - headline: The state's capital budget for fiscal 2027
+#   short: Capital budget
+#   topic: budget
+#   track: [HB 500]
+#   session: 153
+#   added: 2026-12-01
+#   summary: One to three plain-English sentences in Res Plebis's voice.

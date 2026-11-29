@@ -10,7 +10,7 @@
 #   note    one short line shown under the state's name in the Rollout list
 #
 # A state can be "open" only once Res Plebis has built its data connection (Maryland,
-# Virginia and D.C. today).
+# Virginia, D.C. and Delaware today).
 # If a state is set to open too early, the update stops with a message and the site keeps
 # showing the previous version.
 #
@@ -30,5 +30,5 @@
   note: D.C. Council · 8 wards and 5 citywide seats · votes since January 2025
 
 - state: DE
-  status: next
-  note: General Assembly · 2027 session from Jan. 12
+  status: open
+  note: General Assembly · 62 lawmakers · votes since January 2025 · 2027 session from Jan. 12

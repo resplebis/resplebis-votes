@@ -175,6 +175,23 @@ Differences worth knowing:
 - Council Period 27 (from Jan. 2, 2027) is picked up automatically. Before Period 28 (2029), Claude
   needs to extend the term in `pipeline/state_dc.py`; the daily run flags it if not.
 
+**Delaware** (https://votes.resplebis.com/states/delaware) has its own
+https://github.com/resplebis/resplebis-votes/blob/main/states/de/highlights.yml and
+https://github.com/resplebis/resplebis-votes/blob/main/states/de/topics.yml (same topic ids).
+Differences worth knowing:
+
+- Like Virginia, the 41 House and 21 Senate districts are drawn separately: House and Senate maps,
+  and an address gives one representative and one senator.
+- Bill numbers restart with each General Assembly, so `session:` is the Assembly number:
+  `session: 153` (2025-2026) or `session: 154` (2027-2028). A substitute is its own number,
+  written as on the bill page: `track: [HS 1 for HB 5]`.
+- Votes come from the General Assembly's website, bill by bill: each bill's roll calls and each
+  member's vote. A roll call is shown only when every name matches a member and the votes add up
+  to its totals; otherwise it is listed under "Votes not shown yet" with a link to the official PDF.
+- Delaware roll calls do not say which step they were (they are nearly all passage votes); each
+  shows the share of votes it needed. Senate confirmation votes are not included yet.
+- The page shows the 153rd General Assembly (2025-2026) and the 154th (from 2027).
+
 ## 4. Run an update right now
 
 Go to https://github.com/resplebis/resplebis-votes/actions/workflows/update.yml, click

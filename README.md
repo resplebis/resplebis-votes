@@ -78,6 +78,14 @@ D.C. Council sources:
 | Members | dccouncil.gov Councilmember pages; members who left before the pipeline first ran are in `FORMER` in `state_dc.py` |
 | Ward map, lookup | Census TIGERweb 500K (D.C. wards are the Census "upper" districts), Census geocoder; backup "use my location" uses DC GIS Ward 2022 |
 
+Delaware sources (legis.delaware.gov, the data feeds its own pages use; no key):
+
+| What | Source |
+|---|---|
+| Bills | `POST /json/AllLegislation/GetAllLegislation` (form post with `selectedGA[0]=153`), paged |
+| Roll calls | `POST /json/BillDetail/GetVotingReportsByLegislationId?legislationId=…` (empty body = none), then `POST /json/RollCall/GetRollCallVoteByRollCallId` (`rollCallId`). The site's all-roll-calls grid was failing in November 2026, so votes are read bill by bill; only bills whose status time changed are re-read. |
+| Members | `POST /json/House/GetRepresentatives`, `/json/Senate/GetSenators` (current Assembly); member pages `/LegislatorDetail?personId=…` (email, service dates, portrait as base64). Members of an earlier Assembly who left: `/AssemblyMember/{GA}/{LastName}`. A member who moved to the other chamber is placed by elimination on that Assembly's roll calls (the only district no other member holds). |
+
 Adding a state: write `pipeline/state_<st>.py` with a `CONFIG` and `update()` like Maryland's
 or Virginia's (plus `parse_bill`, `bill_label`, and optionally `bill_url`, `area_key`,
 `public_config`, `KEY_STEP`, `AMEND`), add it to `pipeline/state_connectors.py`, run
