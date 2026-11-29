@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{BODY}}: your lawmakers and how they voted · Closer to Home · Res Plebis</title>
-<meta name="description" content="Find your {{NAME}} state lawmakers by address and see how they voted on floor votes in {{CAPITAL}}, from official records. Updated daily.">
+<meta name="description" content="Find your {{NAME}} {{LAWMAKERS}} by address and see how they voted {{WHERE}}, from official records. Updated daily.">
 <link rel="canonical" href="https://votes.resplebis.com/states/{{SLUG}}/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Res Plebis">
 <meta property="og:title" content="{{BODY}}: your lawmakers and how they voted · Res Plebis">
-<meta property="og:description" content="Enter an address to find your {{NAME}} state lawmakers and see how they voted, from official records.">
+<meta property="og:description" content="Enter an address to find your {{NAME}} {{LAWMAKERS}} and see how they voted, from official records.">
 <meta property="og:url" content="https://votes.resplebis.com/states/{{SLUG}}/">
 <meta property="og:image" content="https://votes.resplebis.com/assets/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -41,16 +41,16 @@
     <p class="eyebrow">Closer to Home · {{NAME}}</p>
     <h1>{{BODY}}</h1>
     <hr class="goldrule">
-    <p>Find your state lawmakers, how to reach them, and how they voted in {{CAPITAL}}.</p>
+    <p>Find your {{LAWMAKERS}}, how to reach them, and how they voted {{WHERE}}.</p>
     <form class="lookup" id="lookup">
       <label for="addr">Your {{NAME}} address</label>
       <div class="row">
         <input id="addr" type="text" placeholder="Street address and ZIP" autocomplete="street-address">
         <button type="submit">Find my lawmakers</button>
       </div>
-      <div class="alt"><button type="button" id="geo-btn">Use my location</button><button type="button" id="pick-btn">Pick a district on the map</button></div>
+      <div class="alt"><button type="button" id="geo-btn">Use my location</button><button type="button" id="pick-btn">Pick a {{UNIT}} on the map</button></div>
       <p class="status" id="lk-status" aria-live="polite"></p>
-      <p class="privacy">Your address goes straight from your browser to the U.S. Census Bureau’s address lookup (or, if that does not answer, the State of {{NAME}}’s). “Use my location” is checked against the official district map the same way. Res Plebis never sees or stores either.</p>
+      <p class="privacy">Your address goes straight from your browser to the U.S. Census Bureau’s address lookup{{BACKUP}}. “Use my location” is checked against the official {{UNIT}} map the same way. Res Plebis never sees or stores either.</p>
     </form>
     <p class="meta" id="updated">Official records from the {{BODY}} · Updated daily</p>
   </div>
@@ -63,7 +63,7 @@
     <section class="highlights" id="highlights-section" aria-labelledby="hl-h" hidden>
       <div class="hl-head">
         <h2 class="section-title" id="hl-h">Highlights</h2>
-        <p class="hl-dek">Bills Res Plebis editors are following in {{CAPITAL}}, with every floor vote on them.</p>
+        <p class="hl-dek">Bills Res Plebis editors are following {{WHERE}}, with every {{VOTE}} on them.</p>
       </div>
       <div class="hl-grid" id="highlights"></div>
     </section>
@@ -72,19 +72,19 @@
       <section class="card map-card" id="map-card" aria-label="District map">
         <ol class="how" aria-label="How to use the map">
           <li><span class="n" aria-hidden="true">1</span><span><b>Pick a vote</b> in All votes or the Watchlist below. The map switches to show it.</span></li>
-          <li><span class="n" aria-hidden="true">2</span><span><b>Click a district</b>, or enter your address above, to see its lawmakers.</span></li>
+          <li><span class="n" aria-hidden="true">2</span><span><b>Click a {{UNIT}}</b>, or enter your address above, to see its lawmakers.</span></li>
         </ol>
         <div class="map-shows" id="map-shows" aria-live="polite"><p>Loading…</p></div>
         <div class="zoom" id="zoom" role="group" aria-label="Zoom the map"></div>
         <div class="map-box" id="map-box">
-          <svg class="map loading" id="map" role="img" aria-label="Map of {{NAME}} legislative districts"></svg>
+          <svg class="map loading" id="map" role="img" aria-label="Map of {{NAME}} {{UNITS}}"></svg>
           <div class="tip" id="tip" role="presentation"></div>
         </div>
         <div class="legend" id="legend"></div>
         <p class="legend-note" id="legend-note"></p>
         <div class="find">
-          <label for="dist-select">Find a district</label>
-          <select id="dist-select"><option value="">Choose a district…</option></select>
+          <label for="dist-select">Find a {{UNIT}}</label>
+          <select id="dist-select"><option value="">Choose a {{UNIT}}…</option></select>
         </div>
         <details class="table-view">
           <summary>View this map as a table</summary>

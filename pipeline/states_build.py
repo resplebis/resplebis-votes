@@ -81,10 +81,12 @@ def load_state_highlights(path: Path, st: str, mod, topic_ids: list[str], bills_
             k = mod.parse_bill(str(t))
             if not k:
                 raise ConfigError(f'{where}: "{t}" is not a {mod.CONFIG["name"]} bill number this site understands. Examples: HB 1, SB 2, HJ 3.')
-            keys.append(f"{session}:{k}")
-            cross = (bills_by_session.get(session, {}).get(k) or {}).get("cross")
+            # D.C. numbers carry their Council Period (B26-0123), so the number alone names the session.
+            s_k = mod.session_of_bill(k) if hasattr(mod, "session_of_bill") else session
+            keys.append(f"{s_k}:{k}")
+            cross = (bills_by_session.get(s_k, {}).get(k) or {}).get("cross")
             if cross:
-                keys.append(f"{session}:{cross}")
+                keys.append(f"{s_k}:{cross}")
         votes = []
         for v in h.get("votes") or []:
             m = VOTE_REF.match(str(v))
@@ -142,7 +144,7 @@ def build_state(st: str, mod, data: Path, out: Path, site: Path, today: dt.date,
     pub = []
     for m in sorted(current, key=lambda m: (m["ch"] != "s", int(re.sub(r"\D", "", m["d"]) or 0), m["d"], m["last"])):
         pub.append({k: m.get(k) for k in ("id", "name", "last", "ch", "d", "party", "county", "committees", "office",
-                                          "phone", "email", "since", "since_exact", "leader")} | {"photo": m["id"] in photos})
+                                          "phone", "email", "since", "since_exact", "leader", "title", "url")} | {"photo": m["id"] in photos})
     former = [{k: m.get(k) for k in ("id", "name", "last", "ch", "d", "party", "left")}
               for m in members.values() if not m.get("current")]
 
@@ -215,7 +217,8 @@ def build_state(st: str, mod, data: Path, out: Path, site: Path, today: dt.date,
         b = bills_by_session.get(sess, {}).get(key, {}) if key else {}
         chambers = {index[i]["ch"] for i in steps}
         passed_one = any(index[i]["sig"] and index[i]["res"] == "Passed" for i in steps)
-        waiting = ("s" if chambers == {"h"} else "h") if len(chambers) == 1 and passed_one and not b.get("passed") else None
+        bicameral = len(cfg["chambers"]) == 2
+        waiting = ("s" if chambers == {"h"} else "h") if bicameral and len(chambers) == 1 and passed_one and not b.get("passed") else None
         editor.append({"kind": "editor", "id": h["id"], "headline": h["headline"], "short": h["short"], "topic": h["topic"],
                        "summary": h["summary"], "note": h["note"], "steps": steps, "added": h["added"], "waiting": waiting,
                        "bill": label_of(key) if key else "", "status": b.get("status", ""),
@@ -257,7 +260,10 @@ def build_state(st: str, mod, data: Path, out: Path, site: Path, today: dt.date,
     # ---- write
     page = page_dir / "index.html"
     html = (site / "states" / "state.html").read_text(encoding="utf-8")
-    for k, val in {"ST": st, "SLUG": cfg["slug"], "NAME": cfg["name"], "BODY": cfg["body"], "CAPITAL": cfg["capital"]}.items():
+    # Page wording; a state's CONFIG["page"] can change any of it (D.C.: Councilmembers, wards).
+    words = {"LAWMAKERS": "state lawmakers", "WHERE": f"in {cfg['capital']}", "UNIT": "district", "UNITS": "legislative districts",
+             "VOTE": "floor vote", "BACKUP": f" (or, if that does not answer, the State of {cfg['name']}’s)"} | cfg.get("page", {})
+    for k, val in {"ST": st, "SLUG": cfg["slug"], "NAME": cfg["name"], "BODY": cfg["body"], "CAPITAL": cfg["capital"]}.items() | words.items():
         html = html.replace("{{" + k + "}}", val)
     page.write_text(html, encoding="utf-8", newline="\n")
     stamp(page, out)

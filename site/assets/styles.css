@@ -323,6 +323,10 @@ footer.site .tips a{color:var(--cream)}
 .zoom{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .zoom button{border:1px solid #CFC5B4;background:#fff;border-radius:999px;padding:5px 12px;font-size:13px;cursor:pointer}
 .zoom button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.citywide{margin-top:10px;font-size:14px}
+.citywide ul{list-style:none;margin:4px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:4px 16px}
+.citywide li{display:flex;justify-content:space-between;align-items:center;gap:8px;border-bottom:1px dotted #DDD5C8;padding:3px 0}
+.chamber.c{color:#3D4F63}
 .zoom .layers{display:inline-flex;border:1px solid var(--maroon);border-radius:999px;overflow:hidden;margin-right:8px}
 .zoom .layers button{border:0;border-radius:0;font-weight:600;color:var(--maroon)}
 .zoom .layers button[aria-pressed="true"]{background:var(--maroon);color:#fff}

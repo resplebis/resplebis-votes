@@ -1,0 +1,28 @@
+# TEMPORARY, for building the D.C. Council connector: when the dc-council branch is pushed,
+# print the shape of the Council's LIMS data (no key is ever printed). Publishes nothing and
+# saves nothing. Deleted before the D.C. page goes live.
+name: D.C. data check (temporary)
+
+on:
+  push:
+    branches: [dc-council]
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pipeline/requirements.txt
+      - run: pip install -r pipeline/requirements.txt
+      - name: Read D.C. data (shape only)
+        env:
+          DC_LIMS_API_KEY: ${{ secrets.DC_LIMS_API_KEY }}
+        run: python pipeline/states_update.py --data /tmp/dc-data --state DC --skip-photos --probe

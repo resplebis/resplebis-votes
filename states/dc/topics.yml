@@ -1,0 +1,131 @@
+# D.C. COUNCIL TOPIC WATCHLIST
+#
+# Works like the Congress topics.yml. Every morning, each new D.C. Council vote is checked
+# against these topics. A vote is tagged when any of a topic's words appear in the
+# legislation's official title, or when it was referred to one of the listed committees.
+# Tagged final votes show up as "Watchlist" cards for 45 days and go into the morning
+# watchlist email, in its D.C. section.
+#
+# How to edit (on GitHub.com: open this file, click the pencil icon, then "Commit changes"):
+#   words:       matched anywhere, capitals ignored ("deport" also matches "deportation")
+#   exact_case:  matched only with these exact capitals, as whole words (use for ICE, MPD)
+#   subjects:    a Council committee the legislation was referred to, spelled as in LIMS
+#                (for example "Committee on Housing")
+#   exclude:     a vote is NOT tagged if its text contains one of these
+#
+# The "id" is used in links and in states/dc/highlights.yml. Keep it short, lowercase, no
+# spaces, and don't change it once in use. Topics appear on the site in this order.
+
+- id: ice
+  name: Immigration & ICE
+  words:
+    - immigration and customs enforcement
+    - immigra
+    - deport
+    - 287(g)
+    - detainer
+    - sanctuar
+    - asylum
+    - refugee
+  exact_case: [ICE]
+  exclude: [ice cream]
+
+- id: budget
+  name: Budget & taxes
+  words:
+    - budget support act
+    - budget request act
+    - local budget act
+    - income tax
+    - property tax
+    - sales tax
+
+- id: energy
+  name: Energy & utilities
+  words:
+    - electric
+    - utility
+    - utilities
+    - Public Service Commission
+    - solar
+    - renewable energy
+    - Pepco
+    - Washington Gas
+
+- id: environment
+  name: Environment
+  words:
+    - climate
+    - environment
+    - tree canopy
+    - stormwater
+    - Anacostia
+    - emissions
+    - pollution
+
+- id: health
+  name: Health care
+  words:
+    - medicaid
+    - hospital
+    - Healthcare Alliance
+    - health insurance
+    - behavioral health
+    - mental health
+  subjects:
+    - Committee on Health
+
+- id: housing
+  name: Housing
+  words:
+    - eviction
+    - tenant
+    - landlord
+    - affordable housing
+    - rent stabilization
+    - rental housing
+  subjects:
+    - Committee on Housing
+
+- id: education
+  name: Education
+  words:
+    - public school
+    - charter school
+    - DCPS
+    - teacher
+    - Office of the State Superintendent of Education
+    - University of the District of Columbia
+
+- id: elections
+  name: Elections
+  words:
+    - election
+    - voter
+    - ballot
+    - campaign finance
+    - ranked choice
+    - Board of Elections
+
+- id: safety
+  name: Public safety & courts
+  words:
+    - police
+    - firearm
+    - juvenile
+    - crime
+    - Metropolitan Police Department
+  exact_case: [MPD]
+  subjects:
+    - Committee on the Judiciary and Public Safety
+
+- id: labor
+  name: Labor & jobs
+  words:
+    - minimum wage
+    - tipped
+    - paid leave
+    - paid family leave
+    - collective bargaining
+    - labor union
+    - wage theft

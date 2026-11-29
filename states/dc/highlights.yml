@@ -1,0 +1,30 @@
+# D.C. COUNCIL EDITOR'S HIGHLIGHTS (votes.resplebis.com/states/dc)
+#
+# Works like the Congress highlights.yml. These lead the D.C. page, newest first. Each
+# highlight follows a bill or resolution through every recorded Council vote on it. When a
+# new vote happens on tracked legislation, it is added automatically the next morning.
+#
+# How to edit on GitHub.com: open this file, click the pencil icon, make the change, then
+# click "Commit changes". The site updates within a few minutes. Full instructions: EDITING.md
+#
+# Fields:
+#   headline   (required) what readers see as the card title
+#   short      (optional) a short name used in vote lists
+#   topic      (optional) one topic id from states/dc/topics.yml, e.g. ice, budget, housing
+#   track      (required) the legislation number(s) as the Council writes them, e.g. B26-0123
+#              or PR26-0456. The number includes the Council Period (26 = 2025-2026), so no
+#              session is needed. Emergency, temporary and permanent versions of the same
+#              measure have different numbers; list each one you want followed.
+#   summary    (optional) your plain-English summary. Shown as "Res Plebis summary".
+#   note       (optional) a short factual note shown under the summary
+#   added      (required) the date you added it, YYYY-MM-DD
+#   hide       (optional) set to true to take a highlight off the page without deleting it
+#
+# Example (delete the # signs to use it):
+#
+# - headline: Changes to the District's rent stabilization law
+#   short: Rent stabilization
+#   topic: housing
+#   track: [B26-0123]
+#   added: 2026-12-01
+#   summary: One to three plain-English sentences in Res Plebis's voice.

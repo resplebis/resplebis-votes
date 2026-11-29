@@ -28,15 +28,18 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import fetch, write_json  # noqa: E402
 
-FIPS = {"MD": "24", "VA": "51", "DE": "10"}
+FIPS = {"MD": "24", "VA": "51", "DE": "10", "DC": "11"}
 LAYER = "https://tigerweb.geo.census.gov/arcgis/rest/services/Generalized_ACS2024/Legislative/MapServer/{n}/query"
 LOWER, UPPER = 9, 8   # 2024 State Legislative Districts - Lower / Upper, 500K
 ROOT = Path(__file__).resolve().parent.parent
 
 
+OFFSET = 0.0012      # line simplification in degrees; a small place like D.C. needs less: --offset 0.0002
+
+
 def features(n: int, fips: str) -> list:
     q = urllib.parse.urlencode({"where": f"STATE='{fips}'", "outFields": "BASENAME", "outSR": 4326,
-                                "maxAllowableOffset": 0.0012, "geometryPrecision": 4, "f": "geojson"})
+                                "maxAllowableOffset": OFFSET, "geometryPrecision": 5, "f": "geojson"})
     return json.loads(fetch(LAYER.format(n=n) + "?" + q))["features"]
 
 
@@ -45,8 +48,11 @@ def polys(g: dict) -> list:
 
 
 def main() -> int:
+    global OFFSET
     st = sys.argv[1].upper()
     separate = "--separate" in sys.argv[2:]
+    if "--offset" in sys.argv:
+        OFFSET = float(sys.argv[sys.argv.index("--offset") + 1])
     layers = {"h": features(LOWER, FIPS[st])}
     if separate:
         layers["s"] = features(UPPER, FIPS[st])

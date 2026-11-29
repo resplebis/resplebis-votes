@@ -40,13 +40,15 @@ def promote_states(picks: list, root: Path) -> list[str]:
             print(f"Skipped ticked votes for {st}: no data connection for that state.")
             continue
         parse_bill = CONNECTORS[st].parse_bill
+        # D.C. numbers carry their Council Period (B26-0123): tracked by number alone, no session line.
+        own_session = getattr(CONNECTORS[st], "session_of_bill", None)
         path = root / "states" / st.lower() / "highlights.yml"
         text = path.read_text(encoding="utf-8") if path.exists() else ""
         tracked = set()
         for h in yaml.safe_load(text) or []:
             if not isinstance(h, dict):
                 continue
-            year = session_key(h.get("session") or str(h.get("added") or "")[:4])
+            year = "" if own_session else session_key(h.get("session") or str(h.get("added") or "")[:4])
             for t in (h.get("track") or []) if not isinstance(h.get("track"), str) else [h["track"]]:
                 k = parse_bill(str(t))
                 if k:
@@ -54,14 +56,14 @@ def promote_states(picks: list, root: Path) -> list[str]:
         blocks = []
         for p in (x for x in picks if x["state"] == st):
             key = parse_bill(p.get("bill", ""))
-            year = session_key(p.get("session", ""))
-            if not key or not year or (year, key) in tracked:
+            year = "" if own_session else session_key(p.get("session", ""))
+            if not key or (not year and not own_session) or (year, key) in tracked:
                 continue
             tracked.add((year, key))
             blocks.append(f"\n- headline: {json.dumps(p.get('title') or p['bill'], ensure_ascii=False)}\n  topic: {p['topic']}\n"
-                          f"  track: [{p['bill']}]\n  session: {year}\n  added: {today}\n"
+                          f"  track: [{p['bill']}]\n" + (f"  session: {year}\n" if year else "") + f"  added: {today}\n"
                           f"  # summary: add a Res Plebis summary here (delete the # to publish it)\n")
-            added.append(f"{st} {p['bill']} ({year})")
+            added.append(f"{st} {p['bill']}" + (f" ({year})" if year else ""))
         if blocks:
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(text.rstrip("\n") + "\n" + "".join(blocks), encoding="utf-8")

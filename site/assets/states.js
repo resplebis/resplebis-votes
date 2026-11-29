@@ -95,7 +95,7 @@
       // Virginia-style pages (House and Senate districts drawn separately) take both districts: #h78-s14
       const sep = INFO[st] && INFO[st].layout === 'separate';
       const place = sep ? (up && lo ? 'h' + n(lo) + '-s' + n(up) : lo ? 'h' + n(lo) : up ? 's' + n(up) : '') : n(lo) || n(up);
-      if (s === 'open' && INFO[st].url) h += '<br><a class="btn btn-primary" href="' + esc(INFO[st].url) + '#' + encodeURIComponent(place) + '">See your ' + esc(name) + ' lawmakers ›</a>';
+      if (s === 'open' && INFO[st].url) h += '<br><a class="btn btn-primary" href="' + esc(INFO[st].url) + '#' + encodeURIComponent(place) + '">' + (st === 'DC' ? 'See your D.C. Councilmembers ›' : 'See your ' + esc(name) + ' lawmakers ›') + '</a>';
       else h += '<br>' + esc(name) + (s === 'next' ? ' is coming next.' : ' is not open yet.') + ' In the meantime: <a href="/">your members of Congress ›</a>';
       ans.innerHTML = h;
     }).catch(() => { ans.textContent = 'The Census address service did not answer. Please try again in a minute.'; });

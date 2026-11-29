@@ -31,6 +31,7 @@ def main() -> int:
     ap.add_argument("--skip-photos", action="store_true")
     ap.add_argument("--today", help="pretend today is this date (testing)")
     ap.add_argument("--email-run", action="store_true", help="this run sends the morning watchlist email")
+    ap.add_argument("--probe", action="store_true", help="print the shape of a source's answers (building a new connector)")
     args = ap.parse_args()
     today = dt.date.fromisoformat(args.today) if args.today else dt.datetime.now(dt.timezone.utc).date()
     try:
