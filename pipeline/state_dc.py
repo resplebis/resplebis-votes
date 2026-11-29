@@ -416,10 +416,12 @@ def vote_rows(run: Run, cp: int) -> tuple[list, int]:
     """Every member's vote this Council Period. One request when LIMS allows it (its pages are not
     always in the same order, so rows could repeat or go missing across pages); otherwise 5,000 rows
     a page, counted from page 0."""
-    whole = api(run, "/LegislationVoteDetails/100000/0", body={"councilPeriodId": cp})
-    total = int((whole[0].get("totalCount") if whole else 0) or 0)
-    if not whole or len(whole) >= total:
-        return whole, total
+    for big in (50000, 25000):
+        whole = api(run, f"/LegislationVoteDetails/{big}/0", body={"councilPeriodId": cp})
+        total = int((whole[0].get("totalCount") if whole else 0) or 0)
+        if whole and len(whole) >= total:
+            print(f"  read {len(whole)} member votes in one request", flush=True)
+            return whole, total
     size, rows, page, total = 5000, [], 0, None
     while True:
         got = api(run, f"/LegislationVoteDetails/{size}/{page}", body={"councilPeriodId": cp})
@@ -494,6 +496,10 @@ def update_votes(run: Run, members: dict, meta: dict) -> None:
             continue
         if total and len(rows) < total:
             run.problem(f"Council Period {cp}: {len(rows)} of {total} vote records read; kept the saved votes")
+            continue
+        if not rows and run.today.isoformat() >= f"{session[:4]}-03-01":
+            # Weeks into a Council Period there are always votes: an empty answer is a problem, not news.
+            run.problem(f"Council Period {cp}: LIMS returned no vote records; kept the saved votes")
             continue
         groups: dict[tuple, list] = {}
         for r in rows:
