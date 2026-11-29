@@ -621,8 +621,11 @@
   function renderAbout() {
     // Each state's wording comes from its data connection (pipeline/state_<st>.py, CONFIG["about"]).
     const A = CFG.about || {};
-    const held = CFG.held.length ? '<dt>Tallies not shown yet</dt><dd>These official tallies could not be read automatically (for example, scanned copies) and are left out until they can be checked: ' +
-      CFG.held.map(h => '<a href="' + esc(safeUrl(h.url)) + '" target="_blank" rel="noopener">' + esc(chName(h.ch)) + ' tally ' + h.seq + '</a>').join(', ') + '.</dd>' : '';
+    const labelled = CFG.held.some(h => h.label);
+    const held = CFG.held.length ? '<dt>' + (labelled ? 'Votes not shown yet' : 'Tallies not shown yet') + '</dt><dd>' +
+      (labelled ? 'In these official records one member is listed twice for the same vote, so it cannot be shown member by member. They are left out until they can be checked: '
+        : 'These official tallies could not be read automatically (for example, scanned copies) and are left out until they can be checked: ') +
+      CFG.held.map(h => '<a href="' + esc(safeUrl(h.url)) + '" target="_blank" rel="noopener">' + esc(h.label || chName(h.ch) + ' tally ' + h.seq) + '</a>').join(', ') + '.</dd>' : '';
     $('#about').innerHTML = '<dl><dt>Sources</dt><dd>' + (A.sources || '') + '</dd>' +
       '<dt>' + esc(A.districts_title || 'Districts') + '</dt><dd>' + (A.districts || '') + '</dd>' +
       '<dt>How highlights work</dt><dd>Editor’s highlights are chosen by Res Plebis editors and may include a summary by our staff. Watchlist items are added automatically when a bill’s official subjects or title match a topic we follow, and carry no commentary.</dd></dl>' +

@@ -474,17 +474,28 @@ def update_votes(run: Run, members: dict, meta: dict) -> None:
                 registry[ks], nxt = nxt, nxt + 1
         folder = run.dir / "votes" / session
         folder.mkdir(parents=True, exist_ok=True)
-        seen, saved, skipped, doubled = set(), 0, 0, 0
+        seen, saved, skipped = set(), 0, 0
+        held = meta.setdefault("held", {})
+        for key in [h for h in held if h.startswith(session + ":")]:
+            held[key]["seen"] = False
         for k, g in groups.items():
             num, day, desc, vtype, result = k
             title = (bills.get(num) or {}).get("title") or (g[0].get("title") or "").strip()
-            if CEREMONIAL.search(title):
+            if num.startswith("CER") or CEREMONIAL.search(title):
                 skipped += 1
                 continue
             pos, d = {}, {}
             names = [re.sub(r"\s+", " ", (r.get("councilMember") or "").strip()) for r in g]
             if len(set(names)) != len(names):
-                doubled += 1          # two records for one member: cannot tell which is which
+                # Two records for one member under one vote (two same-day votes recorded alike): the
+                # page cannot tell them apart, so they are listed with a link to the official record.
+                seq = registry["|".join(k)]
+                hk = f"{session}:c-{seq}"
+                if hk not in held:
+                    run.problem(f"{num} {desc} on {day}: the Council's record lists a member twice; left out and listed on the page")
+                held[hk] = {"since": (held.get(hk) or {}).get("since", run.today.isoformat()), "ch": "c", "seq": seq,
+                            "session": session, "url": f"{LIMS}/Legislation/{num}", "seen": True,
+                            "why": f"{num}, {desc} on {day}: the record lists a member twice", "label": f"{num} ({day})"}
                 continue
             for name, r in zip(names, g):
                 code = VOTE_CODE.get((r.get("memberVote") or "").strip().lower())
@@ -510,7 +521,7 @@ def update_votes(run: Run, members: dict, meta: dict) -> None:
             consent = bool(re.search(r",\s*CC$", desc))
             step = re.sub(r",\s*CC$", "", desc)
             step = re.sub(r"\bReading\b", "reading", step)
-            act = step + (" on the consent agenda" if consent else "") + (" (voice vote)" if vtype.lower().startswith("voice") else " (roll call)")
+            act = (step or "Vote") + (" on the consent agenda" if consent else "") + (" (voice vote)" if vtype.lower().startswith("voice") else " (roll call)")
             seq = registry["|".join(k)]
             rec = {"id": f"{session}-c-{seq}", "ch": "c", "session": session, "seq": seq, "date": day, "bill": num, "q": "",
                    "act": act, "res": result, "tot": tot, "src": f"{LIMS}/Legislation/{num}", "pos": pos, "d": d}
@@ -522,8 +533,8 @@ def update_votes(run: Run, members: dict, meta: dict) -> None:
                 if old is None:
                     run.changed.append(rec["id"])
                 saved += 1
-        if doubled:
-            run.problem(f"Council Period {cp}: {doubled} votes list a member twice and were left out")
+        for key in [h for h, v in held.items() if h.startswith(session + ":") and not v.get("seen")]:
+            del held[key]          # the Council corrected the record
         before = ((meta.get("sessions") or {}).get(session) or {}).get("votes") or 0
         if before and len(seen) < before * 0.9:
             run.problem(f"{session}: LIMS lists {len(seen)} votes, down from {before}; kept the saved votes")
