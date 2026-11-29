@@ -77,6 +77,7 @@ jobs:
         id: fetch_states
         env:
           EMAIL_RUN: ${{ github.event_name == 'workflow_dispatch' || github.event.schedule == '15 10 * * *' }}
+          DC_LIMS_API_KEY: ${{ secrets.DC_LIMS_API_KEY }}   # D.C. Council data service key (sent only to lims.dccouncil.gov)
         run: |
           set +e
           python pipeline/states_update.py --data data $([ "$EMAIL_RUN" = true ] && echo --email-run)

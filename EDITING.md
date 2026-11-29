@@ -156,6 +156,25 @@ Maryland). Differences worth knowing:
 - The page covers the current two-year term, starting with the 2026 session. Both chambers are
   elected in November 2027; Claude needs to update the term before the 2028 session.
 
+**D.C. Council** (https://votes.resplebis.com/states/dc) has its own
+https://github.com/resplebis/resplebis-votes/blob/main/states/dc/highlights.yml and
+https://github.com/resplebis/resplebis-votes/blob/main/states/dc/topics.yml (same topic ids).
+Differences worth knowing:
+
+- One chamber, 13 members: 8 ward members (on the map) and 5 elected citywide (four at-large
+  members and the Chairman), listed with every vote. An address gives a resident all six.
+- Legislation numbers include the Council Period, so `track:` needs no session:
+  `track: [B26-0123]` or `track: [PR26-0456]`. Emergency, temporary and permanent versions of
+  a measure have different numbers; list each one you want followed.
+- Votes come from the Council's LIMS data service, which needs the developer key saved in
+  GitHub as `DC_LIMS_API_KEY`. If the key stops working, the run flags it and the page keeps
+  the votes it has. The key belongs to whoever registered it at lims.dccouncil.gov.
+- Most Council votes are voice votes, but LIMS records each member's vote; each vote says
+  whether it was a voice vote or a roll call. Consent-agenda items are listed but are not
+  watchlist cards or email items. Ceremonial resolutions (CER numbers) are not listed.
+- New Council Periods start every two years (Period 27 on Jan. 2, 2027); the page picks them up
+  on its own.
+
 ## 4. Run an update right now
 
 Go to https://github.com/resplebis/resplebis-votes/actions/workflows/update.yml, click

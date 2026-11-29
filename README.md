@@ -70,6 +70,14 @@ Virginia sources (official and free; no keys):
 | District map | Census TIGERweb 500K House and Senate layers (the 2021 Supreme Court of Virginia plan), drawn as two layers: `make_state_map.py VA --separate` |
 | Address lookup | U.S. Census geocoder, with the Virginia Geographic Information Network's geocoder and TIGERweb district layers as backup |
 
+D.C. Council sources:
+
+| What | Source |
+|---|---|
+| Votes, legislation | LIMS public API (`lims.dccouncil.gov/api/v2/PublicData`): `LegislationVoteDetails` (every member's vote, paged 5,000 rows at a time; the page number counts from 0), `BulkData/{1,6}/{period}` (bills, resolutions), `CouncilPeriods`. Needs a free developer key, sent as a Bearer token from the `DC_LIMS_API_KEY` secret. The LIMS website's robots.txt disallows crawling, so only the API is used. Votes have no id in LIMS; each (legislation, date, action, type, result) gets a stable number kept in `meta.json`. |
+| Members | dccouncil.gov Councilmember pages; members who left before the pipeline first ran are in `FORMER` in `state_dc.py` |
+| Ward map, lookup | Census TIGERweb 500K (D.C. wards are the Census "upper" districts), Census geocoder; backup "use my location" uses DC GIS Ward 2022 |
+
 Adding a state: write `pipeline/state_<st>.py` with a `CONFIG` and `update()` like Maryland's
 or Virginia's (plus `parse_bill`, `bill_label`, and optionally `bill_url`, `area_key`,
 `public_config`, `KEY_STEP`, `AMEND`), add it to `pipeline/state_connectors.py`, run
@@ -97,7 +105,7 @@ pip install -r pipeline/requirements.txt
 export CONGRESS_GOV_API_KEY=...            # optional; without it House votes come from the Clerk's XML
 python pipeline/update.py --data ../votes-data --since 2026-11-01
 python pipeline/build.py --data ../votes-data --out ../votes-site
-python pipeline/states_update.py --data ../votes-data          # state legislatures (Maryland, Virginia)
+python pipeline/states_update.py --data ../votes-data          # state legislatures (MD, VA; D.C. needs DC_LIMS_API_KEY)
 python pipeline/states_build.py --data ../votes-data --out ../votes-site
 python -m http.server --directory ../votes-site 8000
 ```

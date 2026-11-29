@@ -69,7 +69,9 @@ CONFIG = {
                      "and represent every resident. Your Councilmembers are your ward’s member plus the five citywide members. Near a ward line, the "
                      "<a href=\"https://www.dcboe.org/\" rel=\"noopener\">Board of Elections</a> shows the ward on your voter record.",
         "terms": "<b>Yes / No:</b> a recorded yes or no (shown as Yea and Nay, as for the state legislatures). <b>Present</b>, <b>Recused</b> and <b>Absent</b>: "
-                 "as recorded by the Council. <b>Not in office:</b> the member was not serving when the vote happened. Outcomes are as recorded in LIMS.",
+                 "as recorded by the Council. <b>Not in office:</b> the member was not serving when the vote happened. Outcomes (Approved, Failed…) are as recorded in LIMS. "
+                 "Most Council votes are voice votes; the Council still records how each member voted, and a member can ask to be recorded as voting no or present. "
+                 "Each vote says whether it was a voice vote or a roll call. Routine items adopted together are marked as on the consent agenda.",
         "listed": "Every recorded vote of the full Council on a bill or resolution, at its legislative meetings. Ceremonial resolutions are not listed. "
                   "Committee votes are not included yet.",
         "who": "Party is shown as listed on the Council’s website.",

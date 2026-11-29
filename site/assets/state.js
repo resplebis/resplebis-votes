@@ -248,7 +248,7 @@
       svg.setAttribute('viewBox', [x0 - w * .04, y0 - h * .04, w * 1.08, h * 1.08].map(n => n.toFixed(1)).join(' '));
     }
     $('#zoom').innerHTML = (SEP ? '<span class="layers" role="group" aria-label="Which districts to show">' + ['h', 's'].map(ch => '<button type="button" data-layer="' + ch + '" aria-pressed="' + (S.layer === ch) + '">' + chWord(ch) + ' districts</button>').join('') + '</span>' : '') +
-      ZOOMS.map((z, k) => '<button type="button" data-z="' + k + '" aria-pressed="' + (k === i) + '">' + esc(z[0]) + '</button>').join('');
+      (ZOOMS.length > 1 ? ZOOMS.map((z, k) => '<button type="button" data-z="' + k + '" aria-pressed="' + (k === i) + '">' + esc(z[0]) + '</button>').join('') : '');
     paintMap();
   }
   function zoomFor(sd) {
@@ -319,7 +319,7 @@
     const hd = histData.get(areaOf(m));
     if (!hd) return '<p class="note" style="grid-column:1 / 4">Loading recent votes…</p>';
     const rows = (hd.members[m.id] || []).filter(([id]) => hd.votes[id]);
-    if (!rows.length) return '<p class="note" style="grid-column:1 / 4">No recorded floor votes yet.</p>';
+    if (!rows.length) return '<p class="note" style="grid-column:1 / 4">No recorded ' + (WARDS ? '' : 'floor ') + 'votes yet.</p>';
     return '<ul class="history">' + rows.slice(0, 25).map(([id, c]) => { const v = hd.votes[id];
       return '<li><button type="button" data-vote="' + id + '"><span class="d">' + apDate(v.date, false) + ' · </span>' + esc(v.blk && v.blk.length > 1 ? stepLabel(v) + ' · ' + label(v) : v.bill ? v.bill + ': ' + stepLabel(v) + ' · ' + v.title : sentence(v.q)) + '</button>' + badge(c, true) + '</li>'; }).join('') + '</ul>';
   }

@@ -274,11 +274,11 @@ def build_state(st: str, mod, data: Path, out: Path, site: Path, today: dt.date,
     write_json(d / "highlights.json", {"editor": editor, "watch": watch_cards})
     for v in votes:
         write_json(d / "votes" / f"{v['id']}.json", public(v) | {"pos": v["_pos"], "d": v["_d"]})
-    by_ch = {c: [v["id"] for v in votes if v["ch"] == c] for c in ("h", "s")}
+    by_ch = {c: [v["id"] for v in votes if v["ch"] == c] for c in cfg["chambers"]}
     card_ids = {i for c in editor + watch_cards for i in c["steps"]}
     # Each member's recent votes, filed under the district they represented on the day of each vote.
     per: dict[str, dict] = {}
-    for c in ("h", "s"):
+    for c in cfg["chambers"]:
         for vid in by_ch[c]:                  # newest first
             v = index[vid]
             for mid, code in v["_pos"].items():
