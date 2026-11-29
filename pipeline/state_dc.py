@@ -413,7 +413,13 @@ def council_periods(run: Run) -> list[tuple[int, str]]:
 
 
 def vote_rows(run: Run, cp: int) -> tuple[list, int]:
-    """Every member's vote this Council Period, 5,000 rows a page. LIMS counts pages from 0."""
+    """Every member's vote this Council Period. One request when LIMS allows it (its pages are not
+    always in the same order, so rows could repeat or go missing across pages); otherwise 5,000 rows
+    a page, counted from page 0."""
+    whole = api(run, "/LegislationVoteDetails/100000/0", body={"councilPeriodId": cp})
+    total = int((whole[0].get("totalCount") if whole else 0) or 0)
+    if not whole or len(whole) >= total:
+        return whole, total
     size, rows, page, total = 5000, [], 0, None
     while True:
         got = api(run, f"/LegislationVoteDetails/{size}/{page}", body={"councilPeriodId": cp})
@@ -496,6 +502,19 @@ def update_votes(run: Run, members: dict, meta: dict) -> None:
                  (r.get("voteResult") or "").strip())
             if k[0] and k[1]:
                 groups.setdefault(k, []).append(r)
+        # Two votes on the same measure, day and step, recorded identically (e.g. two "Amendment
+        # (Mendelson)" votes): every member appears the same number of times with the same vote.
+        # They are shown as separate votes; anything less regular is held back below.
+        for k in list(groups):
+            g = groups[k]
+            by_name: dict[str, list] = {}
+            for r in g:
+                by_name.setdefault(re.sub(r"\s+", " ", (r.get("councilMember") or "").strip()), []).append(r)
+            n = {len(v) for v in by_name.values()}
+            if len(n) == 1 and (c := n.pop()) > 1 and all(len({(x.get("memberVote") or "") for x in v}) == 1 for v in by_name.values()):
+                del groups[k]
+                for i in range(c):
+                    groups[k + (f"#{i + 1}",)] = [v[i] for v in by_name.values()]
         # Stable numbers: each vote keeps the number it was first given (saved in meta.json).
         registry = meta.setdefault("ids", {}).setdefault(session, {})
         nxt = max(registry.values(), default=0) + 1
@@ -517,7 +536,7 @@ def update_votes(run: Run, members: dict, meta: dict) -> None:
         for key in [h for h in held if h.startswith(session + ":")]:
             held[key]["seen"] = False
         for k, g in groups.items():
-            num, day, desc, vtype, result = k
+            num, day, desc, vtype, result = k[:5]
             title = (bills.get(num) or {}).get("title") or (g[0].get("title") or "").strip()
             if num.startswith("CER") or CEREMONIAL.search(title):
                 skipped += 1
