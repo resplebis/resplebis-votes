@@ -1,0 +1,5511 @@
+{
+ "checked": "2026-11-29",
+ "members": [
+  {
+   "id": "acevero01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Acevero",
+   "first": "Gabriel",
+   "name": "Gabriel Acevero",
+   "d": "39",
+   "county": "Montgomery County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/acevero01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Appropriations Committee"
+   ],
+   "office": [
+    "415 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3001",
+   "email": "gabriel.acevero@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "adams01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Adams",
+   "first": "Christopher T.",
+   "name": "Christopher T. Adams",
+   "d": "37B",
+   "county": "Caroline, Dorchester, Talbot, and Wicomico Counties",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/adams01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Economic Matters Committee"
+   ],
+   "office": [
+    "405 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3343",
+   "email": "christopher.adams@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2014. Member of the House since January 14, 2015.",
+   "since": "2015-01-14",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "addison01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Addison",
+   "first": "Jackie",
+   "name": "Jackie Addison",
+   "d": "45",
+   "county": "Baltimore City",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/addison01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Ways and Means Committee"
+   ],
+   "office": [
+    "216 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3551",
+   "email": "jackie.addison@house.maryland.gov",
+   "tenure": "",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "allen01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Allen",
+   "first": "Nick",
+   "name": "Nick Allen",
+   "d": "8",
+   "county": "Baltimore County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/allen01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Environment and Transportation Committee"
+   ],
+   "office": [
+    "305 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3365",
+   "email": "nick.allen@house.maryland.gov",
+   "tenure": "Member of the House of Delegates since January 11, 2023.",
+   "since": "2023-01-11",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "alston01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Alston",
+   "first": "Tiffany T.",
+   "name": "Tiffany T. Alston",
+   "d": "24",
+   "county": "Prince George's County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/alston01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Health Committee"
+   ],
+   "office": [
+    "219 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3139",
+   "email": "tiffany.alston@house.maryland.gov",
+   "tenure": "Member of the House of Delegates, 2011-2012.",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "amprey01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Amprey",
+   "first": "Marlon",
+   "name": "Marlon Amprey",
+   "d": "40",
+   "county": "Baltimore City",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/amprey01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Economic Matters Committee"
+   ],
+   "office": [
+    "314 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3520",
+   "email": "marlon.amprey@house.maryland.gov",
+   "tenure": "Member of the Maryland House of Delegates since January 13, 2021.",
+   "since": "2021-01-13",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "anderson01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Anderson",
+   "first": "H. Kevin",
+   "name": "H. Kevin Anderson",
+   "d": "38A",
+   "county": "Somerset, Worcester, and Wicomico Counties",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/anderson01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Environment and Transportation Committee"
+   ],
+   "office": [
+    "309 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3433",
+   "email": "H.Kevin.Anderson@house.maryland.gov",
+   "tenure": "Member of the Maryland House of Delegates since December 9, 2025.",
+   "since": "2025-12-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "arentz01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Arentz",
+   "first": "Steven J.",
+   "name": "Steven J. Arentz",
+   "d": "36",
+   "county": "Kent, Queen Anne's, Cecil, and Caroline Counties",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/arentz01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Economic Matters Committee"
+   ],
+   "office": [
+    "308 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3543",
+   "email": "steven.arentz@house.maryland.gov",
+   "tenure": "Appointed November 8, 2013, and sworn in on November 19, 2013",
+   "since": "2013-11-19",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "arikan01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Arikan",
+   "first": "Lauren",
+   "name": "Lauren Arikan",
+   "d": "7B",
+   "county": "Harford County",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/arikan01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Judiciary Committee"
+   ],
+   "office": [
+    "414 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3334",
+   "email": "lauren.arikan@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2018.",
+   "since": "2019-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "bagnall01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Bagnall",
+   "first": "Heather",
+   "name": "Heather Bagnall",
+   "d": "33C",
+   "county": "Anne Arundel County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/bagnall01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Health Committee (Chair)",
+    "Rules and Executive Nominations Committee"
+   ],
+   "office": [
+    "241 Taylor House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3406",
+   "email": "heather.bagnall@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2018.",
+   "since": "2019-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "baker04",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Baker",
+   "first": "Terry L.",
+   "name": "Terry L. Baker",
+   "d": "1C",
+   "county": "Allegany and Washington Counties",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/baker04.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Environment and Transportation Committee"
+   ],
+   "office": [
+    "323 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3321",
+   "email": "terry.baker@house.maryland.gov",
+   "tenure": "",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "barnes",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Barnes",
+   "first": "Ben",
+   "name": "Ben Barnes",
+   "d": "21",
+   "county": "Prince George's and Anne Arundel Counties",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/barnes.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Appropriations Committee (Chair)",
+    "Rules and Executive Nominations Committee"
+   ],
+   "office": [
+    "121 Taylor House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3046",
+   "email": "ben.barnes@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates, 2006. Member of the House since 2007.",
+   "since": "2007-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "bartlett02",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Bartlett",
+   "first": "J. Sandy",
+   "name": "J. Sandy Bartlett",
+   "d": "32",
+   "county": "Anne Arundel County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/bartlett02.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Judiciary Committee (Chair)",
+    "Rules and Executive Nominations Committee"
+   ],
+   "office": [
+    "101 Taylor House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3370",
+   "email": "sandy.bartlett@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "beauchamp01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Beauchamp",
+   "first": "Barry",
+   "name": "Barry Beauchamp",
+   "d": "38B",
+   "county": "Wicomico County",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/beauchamp01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Appropriations Committee"
+   ],
+   "office": [
+    "310 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3431",
+   "email": "barry.beauchamp@house.maryland.gov",
+   "tenure": "Member of the Maryland House of Delegates since September 10, 2024.",
+   "since": "2024-09-10",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "behler01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Behler",
+   "first": "Dylan",
+   "name": "Dylan Behler",
+   "d": "30A",
+   "county": "Anne Arundel County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/behler01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Environment and Transportation Committee"
+   ],
+   "office": [
+    "154 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3045",
+   "email": "dylan.behler@house.maryland.gov",
+   "tenure": "Member of the Maryland House of Delegates since February 6, 2025.",
+   "since": "2025-02-06",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "bhandari01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Bhandari",
+   "first": "Harry",
+   "name": "Harry Bhandari",
+   "d": "8",
+   "county": "Baltimore County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/bhandari01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Economic Matters Committee"
+   ],
+   "office": [
+    "303 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3526",
+   "email": "harry.bhandari@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "boafo01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Boafo",
+   "first": "Adrian",
+   "name": "Adrian Boafo",
+   "d": "23",
+   "county": "Prince George's County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/boafo01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Economic Matters Committee"
+   ],
+   "office": [
+    "225 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3047",
+   "email": "adrian.boafo@house.maryland.gov",
+   "tenure": "",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "bouchat01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Bouchat",
+   "first": "Christopher Eric",
+   "name": "Christopher Eric Bouchat",
+   "d": "5",
+   "county": "Frederick and Carroll Counties",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/bouchat01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Judiciary Committee"
+   ],
+   "office": [
+    "321 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3200",
+   "email": "christopher.bouchat@house.maryland.gov",
+   "tenure": "Member of the House of Delegates since January 11, 2023.",
+   "since": "2023-01-11",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "boyce01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Boyce",
+   "first": "Regina T.",
+   "name": "Regina T. Boyce",
+   "d": "43A",
+   "county": "Baltimore City",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/boyce01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Environment and Transportation Committee"
+   ],
+   "office": [
+    "304 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3476",
+   "email": "regina.boyce@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019, representing District 43; representing District 43A since January 11, 2023.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "buckel01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Buckel",
+   "first": "Jason C.",
+   "name": "Jason C. Buckel",
+   "d": "1B",
+   "county": "Allegany County",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/buckel01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Rules and Executive Nominations Committee",
+    "Ways and Means Committee"
+   ],
+   "office": [
+    "201 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3404",
+   "email": "Jason.Buckel@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2014. Member since 2015.",
+   "since": "2015-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "cardin01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Cardin",
+   "first": "Jon S.",
+   "name": "Jon S. Cardin",
+   "d": "11B",
+   "county": "Baltimore County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/cardin01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Judiciary Committee"
+   ],
+   "office": [
+    "426 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3054",
+   "email": "jon.cardin@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2002. Member of the House 2003-2015 representing District 11.",
+   "since": "2003-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "chang01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Chang",
+   "first": "Mark S.",
+   "name": "Mark S. Chang",
+   "d": "32",
+   "county": "Anne Arundel County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/chang01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Appropriations Committee"
+   ],
+   "office": [
+    "160 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3511",
+   "email": "Mark.Chang@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2014. Member of the House since 2015.",
+   "since": "2015-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "charkoudian01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Charkoudian",
+   "first": "Lorig",
+   "name": "Lorig Charkoudian",
+   "d": "20",
+   "county": "Montgomery County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/charkoudian01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Economic Matters Committee (Vice Chair)",
+    "Rules and Executive Nominations Committee"
+   ],
+   "office": [
+    "231 Taylor House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3423",
+   "email": "lorig.charkoudian@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "chisholm01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Chisholm",
+   "first": "Brian",
+   "name": "Brian Chisholm",
+   "d": "31",
+   "county": "Anne Arundel County",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/chisholm01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Government, Labor, and Elections Committee"
+   ],
+   "office": [
+    "412 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3206",
+   "email": "brian.chisholm@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2018.",
+   "since": "2019-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "ciliberti01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Ciliberti",
+   "first": "Barrie S.",
+   "name": "Barrie S. Ciliberti",
+   "d": "4",
+   "county": "Frederick County",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/ciliberti01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Government, Labor, and Elections Committee"
+   ],
+   "office": [
+    "226 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3080",
+   "email": "Barrie.Ciliberti@house.maryland.gov",
+   "tenure": "Member of the House of Delegates 1995 to 1999, representing District 39, Montgomery County.",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "clippinger",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Clippinger",
+   "first": "Luke",
+   "name": "Luke Clippinger",
+   "d": "46",
+   "county": "Baltimore City",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/clippinger.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Government, Labor, and Elections Committee",
+    "Rules and Executive Nominations Committee"
+   ],
+   "office": [
+    "362 Taylor House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3303",
+   "email": "luke.clippinger@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates, 2010. Member of the House since 2011.",
+   "since": "2011-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "coley01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Coley",
+   "first": "Derrick",
+   "name": "Derrick Coley",
+   "d": "24",
+   "county": "Prince George's County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/coley01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Ways and Means Committee"
+   ],
+   "office": [
+    "317 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3691",
+   "email": "derrick.coley@house.maryland.gov",
+   "tenure": "Member of the Maryland House of Delegates since January 13, 2026.",
+   "since": "2026-01-13",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "conaway",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Conaway",
+   "first": "Frank M., Jr.",
+   "name": "Frank M., Jr. Conaway",
+   "d": "40",
+   "county": "Baltimore City",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/conaway.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Judiciary Committee"
+   ],
+   "office": [
+    "315 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3189",
+   "email": "frank.conaway@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates, 2006. Member of the House since 2007.",
+   "since": "2007-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "crosby01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Crosby",
+   "first": "Brian M.",
+   "name": "Brian M. Crosby",
+   "d": "29B",
+   "county": "St. Mary's County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/crosby01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Economic Matters Committee"
+   ],
+   "office": [
+    "220 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3227",
+   "email": "brian.crosby@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "crutchfield01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Crutchfield",
+   "first": "Charlotte",
+   "name": "Charlotte Crutchfield",
+   "d": "19",
+   "county": "Montgomery County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/crutchfield01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Government, Labor, and Elections Committee"
+   ],
+   "office": [
+    "403 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3485",
+   "email": "charlotte.crutchfield@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2018.",
+   "since": "2019-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "cullison",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Cullison",
+   "first": "Bonnie",
+   "name": "Bonnie Cullison",
+   "d": "19",
+   "county": "Montgomery County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/cullison.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Health Committee (Vice Chair)",
+    "Rules and Executive Nominations Committee"
+   ],
+   "office": [
+    "241 Taylor House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3883",
+   "email": "bonnie.cullison@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates, 2010. Member of the House since 2011.",
+   "since": "2011-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "davis02",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Davis",
+   "first": "Debra",
+   "name": "Debra Davis",
+   "d": "28",
+   "county": "Charles County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/davis02.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Judiciary Committee (Vice Chair)",
+    "Rules and Executive Nominations Committee"
+   ],
+   "office": [
+    "101 Taylor House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3337",
+   "email": "debra.davis@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "ebersole01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Ebersole",
+   "first": "Eric",
+   "name": "Eric Ebersole",
+   "d": "44A",
+   "county": "Baltimore County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/ebersole01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Ways and Means Committee"
+   ],
+   "office": [
+    "305 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3328",
+   "email": "Eric.Ebersole@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2014. Member of the House since 2015.",
+   "since": "2015-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "edelson01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Edelson",
+   "first": "Mark",
+   "name": "Mark Edelson",
+   "d": "46",
+   "county": "Baltimore City",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/edelson01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Appropriations Committee"
+   ],
+   "office": [
+    "316 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3291",
+   "email": "mark.edelson@house.maryland.gov",
+   "tenure": "Member of the House since January 11, 2023.",
+   "since": "2023-01-11",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "embry01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Embry",
+   "first": "Elizabeth",
+   "name": "Elizabeth Embry",
+   "d": "43A",
+   "county": "Baltimore City",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/embry01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Judiciary Committee"
+   ],
+   "office": [
+    "316 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3638",
+   "email": "elizabeth.embry@house.maryland.gov",
+   "tenure": "Member of the House of Delegates since January 11, 2023.",
+   "since": "2023-01-11",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "fair01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Fair",
+   "first": "Kris",
+   "name": "Kris Fair",
+   "d": "3",
+   "county": "Frederick County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/fair01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Government, Labor, and Elections Committee"
+   ],
+   "office": [
+    "306 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3472",
+   "email": "kris.fair@house.maryland.gov",
+   "tenure": "Member of the House of Delegates since January 11, 2023.",
+   "since": "2023-01-11",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "feldmark01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Feldmark",
+   "first": "Jessica",
+   "name": "Jessica Feldmark",
+   "d": "12A",
+   "county": "Howard County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/feldmark01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Ways and Means Committee (Vice Chair)",
+    "Rules and Executive Nominations Committee"
+   ],
+   "office": [
+    "131 Taylor House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3205",
+   "email": "jessica.feldmark@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "fennell01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Fennell",
+   "first": "Diana M.",
+   "name": "Diana M. Fennell",
+   "d": "47A",
+   "county": "Prince George's County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/fennell01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Economic Matters Committee"
+   ],
+   "office": [
+    "410 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3478",
+   "email": "Diana.Fennell@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2014. Member of the House since 2015.",
+   "since": "2015-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "fisher",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Fisher",
+   "first": "Mark N.",
+   "name": "Mark N. Fisher",
+   "d": "27C",
+   "county": "Calvert County",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/fisher.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Government, Labor, and Elections Committee"
+   ],
+   "office": [
+    "422 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3231",
+   "email": "mark.fisher@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates, 2010. Member of the House January 12, 2011 to January 14, 2015, representing District 27B, Calvert County. Representing District 27C, Calvert County, from January 14, 2015.",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "foley01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Foley",
+   "first": "Linda",
+   "name": "Linda Foley",
+   "d": "15",
+   "county": "Montgomery County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/foley01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Environment and Transportation Committee"
+   ],
+   "office": [
+    "220 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3052",
+   "email": "linda.foley@house.maryland.gov",
+   "tenure": "Member of the Maryland House of Delegates since December 17, 2021. First elected to the House in November 2022.",
+   "since": "2021-12-17",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "forbes01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Forbes",
+   "first": "Catherine M.",
+   "name": "Catherine M. Forbes",
+   "d": "43B",
+   "county": "Baltimore County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/forbes01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Appropriations Committee"
+   ],
+   "office": [
+    "304 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3487",
+   "email": "catherine.forbes@house.maryland.gov",
+   "tenure": "Member of the House of Delegates since October 29, 2019, representing District 42A. First elected to the House in 2022, representing District 43B.",
+   "since": "2019-10-29",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "fraser01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Fraser-Hidalgo",
+   "first": "David",
+   "name": "David Fraser-Hidalgo",
+   "d": "15",
+   "county": "Montgomery County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/fraser01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Environment and Transportation Committee"
+   ],
+   "office": [
+    "350 Taylor House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3186",
+   "email": "david.fraser.hidalgo@house.maryland.gov",
+   "tenure": "Appointed to the Maryland House of Delegates October 16, 2013. Sworn in October 21, 2013. First elected to the House in 2014.",
+   "since": "2015-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "ghrist01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Ghrist",
+   "first": "Jefferson L.",
+   "name": "Jefferson L. Ghrist",
+   "d": "36",
+   "county": "Kent, Queen Anne's, Cecil, and Caroline Counties",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/ghrist01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Appropriations Committee",
+    "Rules and Executive Nominations Committee"
+   ],
+   "office": [
+    "430 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3555",
+   "email": "Jeff.Ghrist@house.maryland.gov",
+   "tenure": "First elected to the House of Delegates in 2014. Member of the House since 2015.",
+   "since": "2015-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "grammer01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Grammer",
+   "first": "Robin L., Jr.",
+   "name": "Robin L., Jr. Grammer",
+   "d": "6",
+   "county": "Baltimore County",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/grammer01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Environment and Transportation Committee"
+   ],
+   "office": [
+    "416 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3298",
+   "email": "Robin.Grammer@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2014. Member since 2015.",
+   "since": "2015-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "griffith02",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Griffith",
+   "first": "Mike",
+   "name": "Mike Griffith",
+   "d": "35A",
+   "county": "Cecil and Harford Counties",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/griffith02.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Ways and Means Committee"
+   ],
+   "office": [
+    "423 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3444",
+   "email": "mike.griffith@house.maryland.gov",
+   "tenure": "Member of the Maryland House of Delegates since January 7, 2020.",
+   "since": "2020-01-07",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "guyton01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Guyton",
+   "first": "Michele",
+   "name": "Michele Guyton",
+   "d": "42B",
+   "county": "Baltimore County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/guyton01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Environment and Transportation Committee (Vice Chair)",
+    "Rules and Executive Nominations Committee"
+   ],
+   "office": [
+    "251 Taylor House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3793",
+   "email": "michele.guyton@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "guzzone01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Guzzone",
+   "first": "Pam Lanman",
+   "name": "Pam Lanman Guzzone",
+   "d": "13",
+   "county": "Howard County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/guzzone01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Health Committee"
+   ],
+   "office": [
+    "216 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3083",
+   "email": "pam.guzzone@house.maryland.gov",
+   "tenure": "",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "harlan01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Harlan",
+   "first": "Alexander M.",
+   "name": "Alexander M. Harlan",
+   "d": "42A",
+   "county": "Baltimore County",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/harlan01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Judiciary Committee"
+   ],
+   "office": [
+    "320 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3258",
+   "email": "Alexander.Harlan@house.maryland.gov",
+   "tenure": "Member of the Maryland House of Delegates since August 3, 2026.",
+   "since": "2026-08-03",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "harrison01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Harrison",
+   "first": "Andrea Fletcher",
+   "name": "Andrea Fletcher Harrison",
+   "d": "24",
+   "county": "Prince George's County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/harrison01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Appropriations Committee"
+   ],
+   "office": [
+    "207 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3919",
+   "email": "andreafletcher.harrison@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "hartman01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Hartman",
+   "first": "Wayne A.",
+   "name": "Wayne A. Hartman",
+   "d": "38C",
+   "county": "Wicomico and Worcester Counties",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/hartman01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Ways and Means Committee"
+   ],
+   "office": [
+    "213 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3356",
+   "email": "wayne.hartman@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "healey",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Healey",
+   "first": "Anne",
+   "name": "Anne Healey",
+   "d": "22",
+   "county": "Prince George's County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/healey.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Rules and Executive Nominations Committee (Chair)",
+    "Environment and Transportation Committee"
+   ],
+   "office": [
+    "361 Taylor House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3961",
+   "email": "anne.healey@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates, 1990. Member of the House since 1991.",
+   "since": "1991-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "hill02",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Hill",
+   "first": "Terri L.",
+   "name": "Terri L. Hill",
+   "d": "12A",
+   "county": "Howard County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/hill02.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Health Committee"
+   ],
+   "office": [
+    "404 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3378",
+   "email": "Terri.Hill@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2014. Member of the House since 2015.",
+   "since": "2015-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "hinebaugh01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Hinebaugh",
+   "first": "Jim, Jr.",
+   "name": "Jim, Jr. Hinebaugh",
+   "d": "1A",
+   "county": "Garrett and Allegany Counties",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/hinebaugh01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Appropriations Committee"
+   ],
+   "office": [
+    "323 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3435",
+   "email": "jim.hinebaugh@house.maryland.gov",
+   "tenure": "",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "holmes",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Holmes",
+   "first": "Marvin E., Jr.",
+   "name": "Marvin E., Jr. Holmes",
+   "d": "23",
+   "county": "Prince George's County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/holmes.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Rules and Executive Nominations Committee (Vice Chair)",
+    "Environment and Transportation Committee"
+   ],
+   "office": [
+    "364 Taylor House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3310",
+   "email": "marvin.holmes@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates, 2002. Member of the House since 2003.",
+   "since": "2003-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "hornberger01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Hornberger",
+   "first": "Kevin B.",
+   "name": "Kevin B. Hornberger",
+   "d": "35B",
+   "county": "Cecil County",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/hornberger01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Ways and Means Committee"
+   ],
+   "office": [
+    "325 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3284",
+   "email": "Kevin.Hornberger@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2014. Member since 2015.",
+   "since": "2015-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "howard01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Howard",
+   "first": "Seth A.",
+   "name": "Seth A. Howard",
+   "d": "30B",
+   "county": "Anne Arundel County",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/howard01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Economic Matters Committee"
+   ],
+   "office": [
+    "159 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3439",
+   "email": "Seth.Howard@house.maryland.gov",
+   "tenure": "First elected to the House of Delegates in 2014. Member of the House since 2015",
+   "since": "2015-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "hutchinson01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Hutchinson",
+   "first": "Thomas S.",
+   "name": "Thomas S. Hutchinson",
+   "d": "37B",
+   "county": "Caroline, Dorchester, Talbot, and Wicomico Counties",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/hutchinson01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Health Committee"
+   ],
+   "office": [
+    "308 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3582",
+   "email": "tom.hutchinson@house.maryland.gov",
+   "tenure": "",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "ivey01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Ivey",
+   "first": "Julian",
+   "name": "Julian Ivey",
+   "d": "47A",
+   "county": "Prince George's County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/ivey01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Appropriations Committee"
+   ],
+   "office": [
+    "205 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3326",
+   "email": "julian.ivey@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "jacobs%20j",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Jacobs",
+   "first": "Jay A.",
+   "name": "Jay A. Jacobs",
+   "d": "36",
+   "county": "Kent, Queen Anne's, Cecil, and Caroline Counties",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/jacobs%20j.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Environment and Transportation Committee"
+   ],
+   "office": [
+    "309 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3449",
+   "email": "jay.jacobs@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates, 2010. Member of the House since 2011.",
+   "since": "2011-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "johnson02",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Johnson",
+   "first": "Andre V., Jr.",
+   "name": "Andre V., Jr. Johnson",
+   "d": "34A",
+   "county": "Harford County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/johnson02.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Economic Matters Committee"
+   ],
+   "office": [
+    "311 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3801",
+   "email": "andre.johnson@house.maryland.gov",
+   "tenure": "",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "johnson01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Johnson",
+   "first": "Steve",
+   "name": "Steve Johnson",
+   "d": "34A",
+   "county": "Harford County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/johnson01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Health Committee"
+   ],
+   "office": [
+    "311 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3280",
+   "email": "steve.johnson@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "jones",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Jones",
+   "first": "Adrienne A.",
+   "name": "Adrienne A. Jones",
+   "d": "10",
+   "county": "Baltimore County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/jones.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Appropriations Committee"
+   ],
+   "office": [
+    "350 Taylor House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3237",
+   "email": "adrienne.jones@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates, 1998. Member of the House since 1997: appointed October 15 and sworn in October 21, 1997.",
+   "since": "1997-10-21",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "jones01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Jones",
+   "first": "Dana",
+   "name": "Dana Jones",
+   "d": "30A",
+   "county": "Anne Arundel County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/jones01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Appropriations Committee"
+   ],
+   "office": [
+    "161 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3211",
+   "email": "dana.jones@house.maryland.gov",
+   "tenure": "Member of the Maryland House of Delegates since May 1, 2020.",
+   "since": "2020-05-01",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "kaiser",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Kaiser",
+   "first": "Anne R.",
+   "name": "Anne R. Kaiser",
+   "d": "14",
+   "county": "Montgomery County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/kaiser.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Appropriations Committee (Vice Chair)",
+    "Rules and Executive Nominations Committee"
+   ],
+   "office": [
+    "121 Taylor House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3036",
+   "email": "anne.kaiser@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates, 2002. Member of the House since 2003.",
+   "since": "2003-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "kaufman01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Kaufman",
+   "first": "Aaron M.",
+   "name": "Aaron M. Kaufman",
+   "d": "18",
+   "county": "Montgomery County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/kaufman01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Health Committee"
+   ],
+   "office": [
+    "363 Taylor House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3314",
+   "email": "aaron.kaufman@house.maryland.gov",
+   "tenure": "",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "kerr01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Kerr",
+   "first": "Kenneth",
+   "name": "Kenneth Kerr",
+   "d": "3",
+   "county": "Frederick County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/kerr01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Government, Labor, and Elections Committee (Vice Chair)",
+    "Rules and Executive Nominations Committee"
+   ],
+   "office": [
+    "209 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3240",
+   "email": "ken.kerr@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "kipke",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Kipke",
+   "first": "Nicholaus R.",
+   "name": "Nicholaus R. Kipke",
+   "d": "31",
+   "county": "Anne Arundel County",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/kipke.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Health Committee",
+    "Rules and Executive Nominations Committee"
+   ],
+   "office": [
+    "165 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3421",
+   "email": "nicholaus.kipke@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates, 2006. Member of the House January 10, 2007 to January 14 2015, representing District 31, Anne Arundel County. Representing District 31B, Anne Arundel County, beginning January 14, 2015.",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "korman01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Korman",
+   "first": "Marc",
+   "name": "Marc Korman",
+   "d": "16",
+   "county": "Montgomery County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/korman01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Environment and Transportation Committee (Chair)",
+    "Rules and Executive Nominations Committee"
+   ],
+   "office": [
+    "251 Taylor House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3649",
+   "email": "Marc.Korman@house.maryland.gov",
+   "tenure": "First elected to the House of Delegates in 2014. Member of the House since 2015.",
+   "since": "2015-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "lehman01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Lehman",
+   "first": "Mary A.",
+   "name": "Mary A. Lehman",
+   "d": "21",
+   "county": "Prince George's and Anne Arundel Counties",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/lehman01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Government, Labor, and Elections Committee"
+   ],
+   "office": [
+    "163 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3114",
+   "email": "mary.lehman@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "lewis01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Lewis",
+   "first": "Robbyn",
+   "name": "Robbyn Lewis",
+   "d": "46",
+   "county": "Baltimore City",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/lewis01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Environment and Transportation Committee"
+   ],
+   "office": [
+    "424 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3772",
+   "email": "robbyn.lewis@house.maryland.gov",
+   "tenure": "Appointed to the Maryland House of Delegates, December 29, 2016. Member of the House since January 10, 2017.",
+   "since": "2017-01-10",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "long02",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Long",
+   "first": "Jeffrie E., Jr.",
+   "name": "Jeffrie E., Jr. Long",
+   "d": "27B",
+   "county": "Calvert and Prince George's Counties",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/long02.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Environment and Transportation Committee"
+   ],
+   "office": [
+    "209 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3398",
+   "email": "jeffrie.long@house.maryland.gov",
+   "tenure": "",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "long01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Long",
+   "first": "Robert B.",
+   "name": "Robert B. Long",
+   "d": "6",
+   "county": "Baltimore County",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/long01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Ways and Means Committee"
+   ],
+   "office": [
+    "320 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3458",
+   "email": "Bob.Long@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2014. Member since 2015.",
+   "since": "2015-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "lopez01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Lopez",
+   "first": "Lesley J.",
+   "name": "Lesley J. Lopez",
+   "d": "39",
+   "county": "Montgomery County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/lopez01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Health Committee"
+   ],
+   "office": [
+    "210 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3021",
+   "email": "lesley.lopez@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "martinez01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Martinez",
+   "first": "Ashanti",
+   "name": "Ashanti Martinez",
+   "d": "22",
+   "county": "Prince George's County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/martinez01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Health Committee"
+   ],
+   "office": [
+    "151 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3652",
+   "email": "ashanti.martinez@house.maryland.gov",
+   "tenure": "Member of the Maryland House of Delegates since February 24, 2023.",
+   "since": "2023-02-24",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "mccaskill01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "McCaskill",
+   "first": "Aletheia",
+   "name": "Aletheia McCaskill",
+   "d": "44B",
+   "county": "Baltimore County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/mccaskill01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Appropriations Committee"
+   ],
+   "office": [
+    "326 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3692",
+   "email": "aletheia.mccaskill@house.maryland.gov",
+   "tenure": "Member of the House of Delegates since January 11, 2023.",
+   "since": "2023-01-11",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "mccomas",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "McComas",
+   "first": "Susan K.",
+   "name": "Susan K. McComas",
+   "d": "34B",
+   "county": "Harford County",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/mccomas.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Judiciary Committee"
+   ],
+   "office": [
+    "411 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3272",
+   "email": "susan.mccomas@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates, 2002. Member of the House January 8, 2003 to January 14, 2015, representing District 35B, Harford County. Representing District 34B, Harford County, beginning January 14, 2015.",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "metzgar01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Metzgar",
+   "first": "Ric",
+   "name": "Ric Metzgar",
+   "d": "6",
+   "county": "Baltimore County",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/metzgar01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Appropriations Committee"
+   ],
+   "office": [
+    "413 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3332",
+   "email": "Ric.Metzgar@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2014. Member since 2015.",
+   "since": "2015-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "miller03",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Miller",
+   "first": "April",
+   "name": "April Miller",
+   "d": "4",
+   "county": "Frederick County",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/miller03.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Ways and Means Committee"
+   ],
+   "office": [
+    "226 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3288",
+   "email": "april.miller@house.maryland.gov",
+   "tenure": "",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "mireku01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Mireku-North",
+   "first": "Bernice",
+   "name": "Bernice Mireku-North",
+   "d": "14",
+   "county": "Montgomery County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/mireku01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Ways and Means Committee"
+   ],
+   "office": [
+    "222 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3539",
+   "email": "bernice.mireku-north@house.maryland.gov",
+   "tenure": "Appointed to the Maryland House of Delegates on January 6, 2023. Member of the House of Delegates since January 11, 2023.",
+   "since": "2023-01-11",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "moon01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Moon",
+   "first": "David",
+   "name": "David Moon",
+   "d": "20",
+   "county": "Montgomery County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/moon01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Judiciary Committee",
+    "Rules and Executive Nominations Committee"
+   ],
+   "office": [
+    "350 Taylor House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3474",
+   "email": "David.Moon@house.maryland.gov",
+   "tenure": "First elected to the House of Delegates in 2014. Member of the House since 2015.",
+   "since": "2015-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "moreno01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Moreno",
+   "first": "Gabriel M.",
+   "name": "Gabriel M. Moreno",
+   "d": "13",
+   "county": "Howard County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/moreno01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Judiciary Committee"
+   ],
+   "office": [
+    "225 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3471",
+   "email": "gabriel.moreno@house.maryland.gov",
+   "tenure": "Member of the Maryland House of Delegates since January 13, 2026.",
+   "since": "2026-01-13",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "morgan02",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Morgan",
+   "first": "Matthew",
+   "name": "Matthew Morgan",
+   "d": "29A",
+   "county": "St. Mary's County",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/morgan02.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Health Committee"
+   ],
+   "office": [
+    "310 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3170",
+   "email": "Matt.Morgan@house.maryland.gov",
+   "tenure": "First elected to the House of Delegates in 2014. Member of the House since 2015.",
+   "since": "2015-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "morgan03",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Morgan",
+   "first": "Todd B.",
+   "name": "Todd B. Morgan",
+   "d": "29C",
+   "county": "Calvert and St. Mary's Counties",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/morgan03.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Environment and Transportation Committee"
+   ],
+   "office": [
+    "215 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3319",
+   "email": "todd.morgan@house.maryland.gov",
+   "tenure": "",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "nawrocki01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Nawrocki",
+   "first": "Ryan",
+   "name": "Ryan Nawrocki",
+   "d": "7A",
+   "county": "Baltimore County",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/nawrocki01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Environment and Transportation Committee"
+   ],
+   "office": [
+    "322 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3289",
+   "email": "ryan.nawrocki@house.maryland.gov",
+   "tenure": "Member of the House of Delegates since January 11, 2023.",
+   "since": "2023-01-11",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "nkongolo01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Nkongolo",
+   "first": "LaToya",
+   "name": "LaToya Nkongolo",
+   "d": "31",
+   "county": "Anne Arundel County",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/nkongolo01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Judiciary Committee"
+   ],
+   "office": [
+    "156 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3510",
+   "email": "latoya.nkongolo@house.maryland.gov",
+   "tenure": "Member of the Maryland House of Delegates since January 10, 2025.",
+   "since": "2025-01-10",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "odom01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Odom",
+   "first": "Darrell",
+   "name": "Darrell Odom",
+   "d": "27A",
+   "county": "Charles and Prince George's Counties",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/odom01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Environment and Transportation Committee"
+   ],
+   "office": [
+    "206 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3257",
+   "email": "darrell.odom@house.maryland.gov",
+   "tenure": "Member of the Maryland House of Delegates since January 13, 2026.",
+   "since": "2026-01-13",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "palakovich01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Palakovich Carr",
+   "first": "Julie",
+   "name": "Julie Palakovich Carr",
+   "d": "17",
+   "county": "Montgomery County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/palakovich01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Ways and Means Committee"
+   ],
+   "office": [
+    "202 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3037",
+   "email": "julie.palakovichcarr@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "pasteur01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Pasteur",
+   "first": "Cheryl E.",
+   "name": "Cheryl E. Pasteur",
+   "d": "11A",
+   "county": "Baltimore County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/pasteur01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Ways and Means Committee"
+   ],
+   "office": [
+    "306 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3448",
+   "email": "cheryl.pasteur@house.maryland.gov",
+   "tenure": "Member of the House of Delegates since January 11, 2023.",
+   "since": "2023-01-11",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "patterson02",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Patterson",
+   "first": "Edith J.",
+   "name": "Edith J. Patterson",
+   "d": "28",
+   "county": "Charles County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/patterson02.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Ways and Means Committee"
+   ],
+   "office": [
+    "429 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3247",
+   "email": "Edith.Patterson@house.maryland.gov",
+   "tenure": "First elected to the House of Delegates in 2014. Member of the House since 2015.",
+   "since": "2015-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "pena",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Peña-Melnyk",
+   "first": "Joseline A.",
+   "name": "Joseline A. Peña-Melnyk",
+   "d": "21",
+   "county": "Prince George's and Anne Arundel Counties",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/pena.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [],
+   "office": [
+    "H-101 State House",
+    "100 State Circle",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3800",
+   "email": "joseline.pena.melnyk@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates, 2006. Member of the House since 2007.",
+   "since": "2007-01-01",
+   "since_exact": false,
+   "leader": "h",
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "phillips02",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Phillips",
+   "first": "N. Scott",
+   "name": "N. Scott Phillips",
+   "d": "10",
+   "county": "Baltimore County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/phillips02.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Judiciary Committee"
+   ],
+   "office": [
+    "319 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3358",
+   "email": "n.scott.phillips@house.maryland.gov",
+   "tenure": "",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "pippy01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Pippy",
+   "first": "Jesse T.",
+   "name": "Jesse T. Pippy",
+   "d": "4",
+   "county": "Frederick County",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/pippy01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Economic Matters Committee",
+    "Rules and Executive Nominations Committee"
+   ],
+   "office": [
+    "212 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3118",
+   "email": "jesse.pippy@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "pruski01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Pruski",
+   "first": "Andrew C.",
+   "name": "Andrew C. Pruski",
+   "d": "33A",
+   "county": "Anne Arundel County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/pruski01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Economic Matters Committee"
+   ],
+   "office": [
+    "164 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3340",
+   "email": "andrew.pruski@house.maryland.gov",
+   "tenure": "",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "qi01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Qi",
+   "first": "Lily",
+   "name": "Lily Qi",
+   "d": "15",
+   "county": "Montgomery County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/qi01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Economic Matters Committee"
+   ],
+   "office": [
+    "223 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3090",
+   "email": "lily.qi@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "queen01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Queen",
+   "first": "Pam",
+   "name": "Pam Queen",
+   "d": "14",
+   "county": "Montgomery County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/queen01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Economic Matters Committee"
+   ],
+   "office": [
+    "427 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3380",
+   "email": "pam.queen@house.maryland.gov",
+   "tenure": "Appointed to the Maryland House of Delegates February 25, 2016. Member of the House since February 26, 2016. First elected to the House in 2018.",
+   "since": "2016-02-26",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "reilly01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Reilly",
+   "first": "Teresa E.",
+   "name": "Teresa E. Reilly",
+   "d": "35A",
+   "county": "Cecil and Harford Counties",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/reilly01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Health Committee",
+    "Rules and Executive Nominations Committee"
+   ],
+   "office": [
+    "325 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3278",
+   "email": "Teresa.Reilly@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2014. Member of the House since 2015.",
+   "since": "2015-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "roberson01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Roberson",
+   "first": "Kent",
+   "name": "Kent Roberson",
+   "d": "25",
+   "county": "Prince George's County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/roberson01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Ways and Means Committee"
+   ],
+   "office": [
+    "219 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3557",
+   "email": "kent.roberson@house.maryland.gov",
+   "tenure": "Member of the Maryland House of Delegates since May 30, 2023.",
+   "since": "2023-05-30",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "roberts01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Roberts",
+   "first": "Denise",
+   "name": "Denise Roberts",
+   "d": "25",
+   "county": "Prince George's County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/roberts01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Economic Matters Committee"
+   ],
+   "office": [
+    "204 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3707",
+   "email": "denise.roberts@house.maryland.gov",
+   "tenure": "Member of the Maryland House of Delegates since January 8, 2024.",
+   "since": "2024-01-08",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "rogers01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Rogers",
+   "first": "Mike",
+   "name": "Mike Rogers",
+   "d": "32",
+   "county": "Anne Arundel County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/rogers01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Economic Matters Committee"
+   ],
+   "office": [
+    "162 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3372",
+   "email": "mike.rogers@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "rose01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Rose",
+   "first": "April",
+   "name": "April Rose",
+   "d": "5",
+   "county": "Frederick and Carroll Counties",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/rose01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Economic Matters Committee"
+   ],
+   "office": [
+    "213 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3070",
+   "email": "April.Rose@house.maryland.gov",
+   "tenure": "Appointed to the Maryland House of Delegates on March 13, 2015. Sworn in on March 16, 2015.",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "rosenberg",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Rosenberg",
+   "first": "Samuel I.",
+   "name": "Samuel I. Rosenberg",
+   "d": "41",
+   "county": "Baltimore City",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/rosenberg.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Health Committee"
+   ],
+   "office": [
+    "365 Taylor House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3297",
+   "email": "samuel.rosenberg@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates, 1982. Member of the House since 1983.",
+   "since": "1983-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "ross01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Ross",
+   "first": "Kim",
+   "name": "Kim Ross",
+   "d": "8",
+   "county": "Baltimore County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/ross01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Health Committee"
+   ],
+   "office": [
+    "303 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3766",
+   "email": "kim.ross@house.maryland.gov",
+   "tenure": "Member of the Maryland House of Delegates since March 3, 2025.",
+   "since": "2025-03-03",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "ruff01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Ruff",
+   "first": "Malcolm P.",
+   "name": "Malcolm P. Ruff",
+   "d": "41",
+   "county": "Baltimore City",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/ruff01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Appropriations Committee"
+   ],
+   "office": [
+    "314 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3283",
+   "email": "malcolm.ruff@house.maryland.gov",
+   "tenure": "Member of the Maryland House of Delegates since July 6, 2023.",
+   "since": "2023-07-06",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "ruth01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Ruth",
+   "first": "Sheila",
+   "name": "Sheila Ruth",
+   "d": "44B",
+   "county": "Baltimore County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/ruth01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Government, Labor, and Elections Committee"
+   ],
+   "office": [
+    "326 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3802",
+   "email": "sheila.ruth@house.maryland.gov",
+   "tenure": "Member of the Maryland House of Delegates since January 31, 2020.",
+   "since": "2020-01-31",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "sample01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Sample-Hughes",
+   "first": "Sheree",
+   "name": "Sheree Sample-Hughes",
+   "d": "37A",
+   "county": "Dorchester and Wicomico Counties",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/sample01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Government, Labor, and Elections Committee"
+   ],
+   "office": [
+    "313 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3427",
+   "email": "Sheree.Sample.Hughes@house.maryland.gov",
+   "tenure": "First elected to the House of Delegates in 2014. Member of the House since 2015.",
+   "since": "2015-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "schindler01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Schindler",
+   "first": "Matthew J.",
+   "name": "Matthew J. Schindler",
+   "d": "2B",
+   "county": "Washington County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/schindler01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Government, Labor, and Elections Committee"
+   ],
+   "office": [
+    "221 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3125",
+   "email": "matthew.schindler@house.maryland.gov",
+   "tenure": "Member of the Maryland House of Delegates since January 7, 2025.",
+   "since": "2025-01-07",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "schmidt01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Schmidt",
+   "first": "Stuart Michael, Jr.",
+   "name": "Stuart Michael, Jr. Schmidt",
+   "d": "33B",
+   "county": "Anne Arundel County",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/schmidt01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Government, Labor, and Elections Committee"
+   ],
+   "office": [
+    "157 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3110",
+   "email": "stuart.schmidt@house.maryland.gov",
+   "tenure": "Member of the House of Delegates since January 11, 2023",
+   "since": "2023-01-11",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "shetty01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Shetty",
+   "first": "Emily",
+   "name": "Emily Shetty",
+   "d": "18",
+   "county": "Montgomery County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/shetty01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Appropriations Committee",
+    "Rules and Executive Nominations Committee"
+   ],
+   "office": [
+    "350 Taylor House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3181",
+   "email": "emily.shetty@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "simmons01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Simmons",
+   "first": "Gary",
+   "name": "Gary Simmons",
+   "d": "12B",
+   "county": "Anne Arundel County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/simmons01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Judiciary Committee"
+   ],
+   "office": [
+    "152 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3581",
+   "email": "gary.simmons@house.maryland.gov",
+   "tenure": "Member of the House of Delegates since January 11, 2023.",
+   "since": "2023-01-11",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "simpson01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Simpson",
+   "first": "Karen",
+   "name": "Karen Simpson",
+   "d": "3",
+   "county": "Frederick County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/simpson01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Judiciary Committee"
+   ],
+   "office": [
+    "221 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3436",
+   "email": "karen.simpson@house.maryland.gov",
+   "tenure": "",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "smith03",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Smith",
+   "first": "Stephanie",
+   "name": "Stephanie Smith",
+   "d": "45",
+   "county": "Baltimore City",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/smith03.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Appropriations Committee"
+   ],
+   "office": [
+    "307 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3486",
+   "email": "stephanie.smith@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2018",
+   "since": "2019-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "solomon01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Solomon",
+   "first": "Jared",
+   "name": "Jared Solomon",
+   "d": "18",
+   "county": "Montgomery County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/solomon01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Government, Labor, and Elections Committee"
+   ],
+   "office": [
+    "312 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3130",
+   "email": "jared.solomon@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2018.",
+   "since": "2019-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "spiegel01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Spiegel",
+   "first": "Ryan",
+   "name": "Ryan Spiegel",
+   "d": "17",
+   "county": "Montgomery County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/spiegel01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Appropriations Committee"
+   ],
+   "office": [
+    "223 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3792",
+   "email": "ryan.spiegel@house.maryland.gov",
+   "tenure": "Member of the Maryland House of Delegates since July 6, 2023.",
+   "since": "2023-07-06",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "stein",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Stein",
+   "first": "Dana",
+   "name": "Dana Stein",
+   "d": "11B",
+   "county": "Baltimore County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/stein.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Environment and Transportation Committee"
+   ],
+   "office": [
+    "301 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3527",
+   "email": "dana.stein@house.maryland.gov",
+   "tenure": "Member of the House of Delegates June 25, 2002 to January 8, 2003. Elected to the House of Delegates, 2006. Member of the House since 2007.",
+   "since": "2007-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "stewart01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Stewart",
+   "first": "Vaughn",
+   "name": "Vaughn Stewart",
+   "d": "19",
+   "county": "Montgomery County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/stewart01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Government, Labor, and Elections Committee"
+   ],
+   "office": [
+    "151 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3528",
+   "email": "vaughn.stewart@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "stinnett01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Stinnett",
+   "first": "Sean A.",
+   "name": "Sean A. Stinnett",
+   "d": "41",
+   "county": "Baltimore City",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/stinnett01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Judiciary Committee"
+   ],
+   "office": [
+    "350 Taylor House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3268",
+   "email": "sean.stinnett@house.maryland.gov",
+   "tenure": "Member of the Maryland House of Delegates since March 3, 2025",
+   "since": "2025-03-03",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "stonko01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Stonko",
+   "first": "Joshua J.",
+   "name": "Joshua J. Stonko",
+   "d": "42C",
+   "county": "Carroll County",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/stonko01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Appropriations Committee"
+   ],
+   "office": [
+    "215 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3833",
+   "email": "joshua.stonko@house.maryland.gov",
+   "tenure": "",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "szeliga",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Szeliga",
+   "first": "Kathy",
+   "name": "Kathy Szeliga",
+   "d": "7A",
+   "county": "Baltimore County",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/szeliga.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Health Committee",
+    "Rules and Executive Nominations Committee"
+   ],
+   "office": [
+    "322 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3698",
+   "email": "kathy.szeliga@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates, 2010. Member of the House since 2011.",
+   "since": "2011-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "taveras01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Taveras",
+   "first": "Deni",
+   "name": "Deni Taveras",
+   "d": "47B",
+   "county": "Prince George's County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/taveras01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Health Committee"
+   ],
+   "office": [
+    "206 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3101",
+   "email": "deni.taveras@house.maryland.gov",
+   "tenure": "",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "taylor03",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Taylor",
+   "first": "Kym",
+   "name": "Kym Taylor",
+   "d": "23",
+   "county": "Prince George's County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/taylor03.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Judiciary Committee"
+   ],
+   "office": [
+    "203 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3331",
+   "email": "kym.taylor@house.maryland.gov",
+   "tenure": "",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "terrasa01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Terrasa",
+   "first": "Jen",
+   "name": "Jen Terrasa",
+   "d": "13",
+   "county": "Howard County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/terrasa01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Government, Labor, and Elections Committee"
+   ],
+   "office": [
+    "217 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3246",
+   "email": "jen.terrasa@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "toles01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Toles",
+   "first": "Karen",
+   "name": "Karen Toles",
+   "d": "25",
+   "county": "Prince George's County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/toles01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Appropriations Committee"
+   ],
+   "office": [
+    "203 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3524",
+   "email": "karen.toles@house.maryland.gov",
+   "tenure": "Member of the Maryland General Assembly since January 12, 2022. First elected to the House in November 2022.",
+   "since": "2022-01-12",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "tomlinson01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Tomlinson",
+   "first": "Chris",
+   "name": "Chris Tomlinson",
+   "d": "5",
+   "county": "Frederick and Carroll Counties",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/tomlinson01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Government, Labor, and Elections Committee"
+   ],
+   "office": [
+    "321 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3359",
+   "email": "chris.tomlinson@house.maryland.gov",
+   "tenure": "Member of the House of Delegates since January 11, 2023.",
+   "since": "2023-01-11",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "turner01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Turner",
+   "first": "Veronica",
+   "name": "Veronica Turner",
+   "d": "26",
+   "county": "Prince George's County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/turner01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Economic Matters Committee"
+   ],
+   "office": [
+    "205 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3212",
+   "email": "veronica.turner@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates, 2002. Member of the House 2003 to 2015.",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "valderrama",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Valderrama",
+   "first": "Kriselda",
+   "name": "Kriselda Valderrama",
+   "d": "26",
+   "county": "Prince George's County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/valderrama.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Economic Matters Committee (Chair)",
+    "Rules and Executive Nominations Committee"
+   ],
+   "office": [
+    "231 Taylor House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3210",
+   "email": "kris.valderrama@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates, 2006. Member of the House since 2007.",
+   "since": "2007-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "valentine01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Valentine",
+   "first": "William",
+   "name": "William Valentine",
+   "d": "2A",
+   "county": "Washington and Frederick Counties",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/valentine01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Judiciary Committee"
+   ],
+   "office": [
+    "324 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3636",
+   "email": "william.valentine@house.maryland.gov",
+   "tenure": "Member of the House of Delegates since January 11, 2023.",
+   "since": "2023-01-11",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "vogel01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Vogel",
+   "first": "Joe",
+   "name": "Joe Vogel",
+   "d": "17",
+   "county": "Montgomery County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/vogel01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Ways and Means Committee"
+   ],
+   "office": [
+    "224 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3103",
+   "email": "joe.vogel@house.maryland.gov",
+   "tenure": "",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "watson02",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Watson",
+   "first": "Courtney",
+   "name": "Courtney Watson",
+   "d": "9B",
+   "county": "Howard County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/watson02.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Appropriations Committee"
+   ],
+   "office": [
+    "214 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3077",
+   "email": "courtney.watson@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "wells02",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Wells",
+   "first": "Melissa",
+   "name": "Melissa Wells",
+   "d": "40",
+   "county": "Baltimore City",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/wells02.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Government, Labor, and Elections Committee (Chair)",
+    "Rules and Executive Nominations Committee"
+   ],
+   "office": [
+    "142 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3545",
+   "email": "melissa.wells@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "white01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "White Holland",
+   "first": "Jennifer",
+   "name": "Jennifer White Holland",
+   "d": "10",
+   "county": "Baltimore County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/white01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Health Committee"
+   ],
+   "office": [
+    "319 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3744",
+   "email": "jennifer.white@house.maryland.gov",
+   "tenure": "",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "wilkins01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Wilkins",
+   "first": "Jheanelle K.",
+   "name": "Jheanelle K. Wilkins",
+   "d": "20",
+   "county": "Montgomery County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/wilkins01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Ways and Means Committee (Chair)",
+    "Rules and Executive Nominations Committee"
+   ],
+   "office": [
+    "131 Taylor House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3493",
+   "email": "jheanelle.wilkins@house.maryland.gov",
+   "tenure": "Appointed to the Maryland House of Delegates December 29, 2016. Member of the House since January 25, 2017.",
+   "since": "2017-01-25",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "williams01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Williams",
+   "first": "Nicole A.",
+   "name": "Nicole A. Williams",
+   "d": "22",
+   "county": "Prince George's County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/williams01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Judiciary Committee"
+   ],
+   "office": [
+    "207 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3058",
+   "email": "nicole.williams@house.maryland.gov",
+   "tenure": "Member of the House of Delegates since December 6, 2019. First elected to the House of Delegates in November 2022. Member of the House of Delegates since January 11, 2023.",
+   "since": "2019-12-06",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "wilson",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Wilson",
+   "first": "C. T.",
+   "name": "C. T. Wilson",
+   "d": "28",
+   "county": "Charles County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/wilson.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Government, Labor, and Elections Committee",
+    "Rules and Executive Nominations Committee"
+   ],
+   "office": [
+    "425 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3325",
+   "email": "ct.wilson@house.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates, 2010. Member of the House since 2011.",
+   "since": "2011-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "wims01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Wims",
+   "first": "Greg",
+   "name": "Greg Wims",
+   "d": "39",
+   "county": "Montgomery County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/wims01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Ways and Means Committee"
+   ],
+   "office": [
+    "224 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3039",
+   "email": "greg.wims@house.maryland.gov",
+   "tenure": "Member of the Maryland House of Delegates since May 2, 2023.",
+   "since": "2023-05-02",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "wivell01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Wivell",
+   "first": "William J.",
+   "name": "William J. Wivell",
+   "d": "2A",
+   "county": "Washington and Frederick Counties",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/wivell01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Economic Matters Committee"
+   ],
+   "office": [
+    "324 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3447",
+   "email": "william.wivell@house.maryland.gov",
+   "tenure": "Appointed to the House of Delegates, March 13, 2015. Sworn in March 16, 2015.",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "wolek01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Wolek",
+   "first": "Sarah",
+   "name": "Sarah Wolek",
+   "d": "16",
+   "county": "Montgomery County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/wolek01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Appropriations Committee"
+   ],
+   "office": [
+    "222 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3642",
+   "email": "sarah.wolek@house.maryland.gov",
+   "tenure": "Member of the Maryland House of Delegates since April 3, 2023.",
+   "since": "2023-04-03",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "woods01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Woods",
+   "first": "Jamila J.",
+   "name": "Jamila J. Woods",
+   "d": "26",
+   "county": "Prince George's County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/woods01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Judiciary Committee"
+   ],
+   "office": [
+    "206 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3544",
+   "email": "jamila.woods@house.maryland.gov",
+   "tenure": "",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "woorman01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Woorman",
+   "first": "Teresa",
+   "name": "Teresa Woorman",
+   "d": "16",
+   "county": "Montgomery County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/woorman01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Health Committee"
+   ],
+   "office": [
+    "210 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3454",
+   "email": "teresa.woorman@house.maryland.gov",
+   "tenure": "Member of the Maryland House of Delegates since August 12, 2024.",
+   "since": "2024-08-12",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "wu01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Wu",
+   "first": "Chao",
+   "name": "Chao Wu",
+   "d": "9A",
+   "county": "Howard and Montgomery Counties",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/wu01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Government, Labor, and Elections Committee"
+   ],
+   "office": [
+    "217 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3556",
+   "email": "chao.wu@house.maryland.gov",
+   "tenure": "",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "young05",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Young",
+   "first": "Caylin",
+   "name": "Caylin Young",
+   "d": "45",
+   "county": "Baltimore City",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/young05.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Ways and Means Committee"
+   ],
+   "office": [
+    "317 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3429",
+   "email": "caylin.young@house.maryland.gov",
+   "tenure": "Member of the House of Delegates since January 11, 2023.",
+   "since": "2023-01-11",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "ziegler01",
+   "first_seen": "2026-11-29",
+   "ch": "h",
+   "last": "Ziegler",
+   "first": "Natalie",
+   "name": "Natalie Ziegler",
+   "d": "9A",
+   "county": "Howard and Montgomery Counties",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/ziegler01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Environment and Transportation Committee"
+   ],
+   "office": [
+    "214 Lowe House Office Building",
+    "6 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3352",
+   "email": "natalie.ziegler@house.maryland.gov",
+   "tenure": "",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "attar02",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Attar",
+   "first": "Dalya",
+   "name": "Dalya Attar",
+   "d": "41",
+   "county": "Baltimore City",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/attar02.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Education, Energy, and the Environment Committee"
+   ],
+   "office": [
+    "122 James Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3697",
+   "email": "dalya.attar@senate.maryland.gov",
+   "tenure": "Member of the Maryland Senate since January 24, 2025.",
+   "since": "2025-01-24",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "augustine01",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Augustine",
+   "first": "Malcolm",
+   "name": "Malcolm Augustine",
+   "d": "47",
+   "county": "Prince George's County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/augustine01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Budget and Taxation Committee",
+    "Executive Nominations Committee"
+   ],
+   "office": [
+    "214 James Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3745",
+   "email": "malcolm.augustine@senate.maryland.gov",
+   "tenure": "First elected to the Senate in 2018. Member of the Senate since January 9, 2019.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "bailey01",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Bailey",
+   "first": "Jack",
+   "name": "Jack Bailey",
+   "d": "29",
+   "county": "Calvert and St. Mary's Counties",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/bailey01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Budget and Taxation Committee"
+   ],
+   "office": [
+    "401 James Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3673",
+   "email": "jack.bailey@senate.maryland.gov",
+   "tenure": "First elected to the Maryland Senate in 2018. Member of the Senate since January 9, 2019.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "beidle01",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Beidle",
+   "first": "Pamela",
+   "name": "Pamela Beidle",
+   "d": "32",
+   "county": "Anne Arundel County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/beidle01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Finance Committee (Chair)",
+    "Executive Nominations Committee",
+    "Rules Committee"
+   ],
+   "office": [
+    "3 East Miller Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3593",
+   "email": "pamela.beidle@senate.maryland.gov",
+   "tenure": "First elected to the Maryland Senate in 2018. Member of the Senate since January 9, 2019.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "benson",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Benson",
+   "first": "Joanne C.",
+   "name": "Joanne C. Benson",
+   "d": "24",
+   "county": "Prince George's County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/benson.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Budget and Taxation Committee"
+   ],
+   "office": [
+    "201 James Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3148",
+   "email": "joanne.benson@senate.maryland.gov",
+   "tenure": "First elected to the Senate in 2010. Member of the Senate since 2011.",
+   "since": "2011-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "brooks02",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Brooks",
+   "first": "Benjamin",
+   "name": "Benjamin Brooks",
+   "d": "10",
+   "county": "Baltimore County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/brooks02.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Executive Nominations Committee (Chair)",
+    "Education, Energy, and the Environment Committee",
+    "Rules Committee"
+   ],
+   "office": [
+    "303 James Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3606",
+   "email": "benjamin.brooks@senate.maryland.gov",
+   "tenure": "Member of the Maryland House of Delegates, 2015-2023.",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "carozza02",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Carozza",
+   "first": "Mary Beth",
+   "name": "Mary Beth Carozza",
+   "d": "38",
+   "county": "Somerset, Worcester, and Wicomico Counties",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/carozza02.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Education, Energy, and the Environment Committee",
+    "Executive Nominations Committee"
+   ],
+   "office": [
+    "316 James Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3645",
+   "email": "marybeth.carozza@senate.maryland.gov",
+   "tenure": "First elected to the Maryland Senate in 2018. Member of the Senate since January 9, 2019.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "charles02",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Charles",
+   "first": "Nick",
+   "name": "Nick Charles",
+   "d": "25",
+   "county": "Prince George's County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/charles02.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Judicial Proceedings Committee"
+   ],
+   "office": [
+    "202 James Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3127",
+   "email": "nick.charles@senate.maryland.gov",
+   "tenure": "Member of the Maryland Senate since December 5, 2023. Member of the Maryland House of Delegates 2019-2023.",
+   "since": "2023-12-05",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "corderman02",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Corderman",
+   "first": "Paul D.",
+   "name": "Paul D. Corderman",
+   "d": "2",
+   "county": "Washington and Frederick Counties",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/corderman02.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Budget and Taxation Committee"
+   ],
+   "office": [
+    "403 James Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3903",
+   "email": "paul.corderman@senate.maryland.gov",
+   "tenure": "Member of the Maryland Senate since September 1, 2020. First elected to the Senate in November 2022.",
+   "since": "2020-09-01",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "ellis01",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Ellis",
+   "first": "Arthur",
+   "name": "Arthur Ellis",
+   "d": "28",
+   "county": "Charles County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/ellis01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Rules Committee (Vice Chair)",
+    "Finance Committee"
+   ],
+   "office": [
+    "301 James Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3616",
+   "email": "arthur.ellis@senate.maryland.gov",
+   "tenure": "First elected to the Maryland Senate in 2018. Member of the Senate since January 9, 2019.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "feldman",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Feldman",
+   "first": "Brian J.",
+   "name": "Brian J. Feldman",
+   "d": "15",
+   "county": "Montgomery County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/feldman.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Education, Energy, and the Environment Committee (Chair)",
+    "Executive Nominations Committee",
+    "Rules Committee"
+   ],
+   "office": [
+    "2 West Miller Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3169",
+   "email": "brian.feldman@senate.maryland.gov",
+   "tenure": "Member of the Maryland Senate since September 17, 2013.",
+   "since": "2013-09-17",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "ferguson",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Ferguson",
+   "first": "Bill",
+   "name": "Bill Ferguson",
+   "d": "46",
+   "county": "Baltimore City",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/ferguson.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Executive Nominations Committee",
+    "Rules Committee"
+   ],
+   "office": [
+    "H-107 State House",
+    "100 State Circle",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3600",
+   "email": "bill.ferguson@senate.maryland.gov",
+   "tenure": "First elected to the Senate in 2010. Member of the Senate since 2011.",
+   "since": "2011-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "folden02",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Folden",
+   "first": "William G.",
+   "name": "William G. Folden",
+   "d": "4",
+   "county": "Frederick County",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/folden02.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Judicial Proceedings Committee"
+   ],
+   "office": [
+    "414 James Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3704",
+   "email": "william.folden@senate.maryland.gov",
+   "tenure": "Member of the Maryland House of Delegates, representing District 3B, 2015-2019",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "gallion01",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Gallion",
+   "first": "Jason C.",
+   "name": "Jason C. Gallion",
+   "d": "35",
+   "county": "Harford and Cecil Counties",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/gallion01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Education, Energy, and the Environment Committee"
+   ],
+   "office": [
+    "420 James Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3603",
+   "email": "jason.gallion@senate.maryland.gov",
+   "tenure": "First elected to the Maryland Senate in 2018. Member of the Senate since January 9, 2019.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "gile01",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Gile",
+   "first": "Dawn",
+   "name": "Dawn Gile",
+   "d": "33",
+   "county": "Anne Arundel County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/gile01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Finance Committee"
+   ],
+   "office": [
+    "3 East Miller Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3568",
+   "email": "dawn.gile@senate.maryland.gov",
+   "tenure": "",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "guzzone",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Guzzone",
+   "first": "Guy",
+   "name": "Guy Guzzone",
+   "d": "13",
+   "county": "Howard County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/guzzone.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Budget and Taxation Committee (Chair)",
+    "Executive Nominations Committee",
+    "Rules Committee"
+   ],
+   "office": [
+    "3 West Miller Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3572",
+   "email": "guy.guzzone@senate.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates, 2006. Member of the House, 2007 - 2015.",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "harris03",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Harris",
+   "first": "Kevin M.",
+   "name": "Kevin M. Harris",
+   "d": "27",
+   "county": "Prince George's, Charles and Calvert Counties",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/harris03.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Education, Energy, and the Environment Committee"
+   ],
+   "office": [
+    "302 James Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3700",
+   "email": "kevin.harris@senate.maryland.gov",
+   "tenure": "Member of the Maryland House of Delegates 2023-2025.",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "hayes02",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Hayes",
+   "first": "Antonio",
+   "name": "Antonio Hayes",
+   "d": "40",
+   "county": "Baltimore City",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/hayes02.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Finance Committee (Vice Chair)",
+    "Executive Nominations Committee"
+   ],
+   "office": [
+    "223 James Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3656",
+   "email": "antonio.hayes@senate.maryland.gov",
+   "tenure": "First elected to the Maryland Senate in 2018. Member of the Senate since January 9, 2019.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "henson02",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Henson",
+   "first": "Shaneka",
+   "name": "Shaneka Henson",
+   "d": "30",
+   "county": "Anne Arundel County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/henson02.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Judicial Proceedings Committee"
+   ],
+   "office": [
+    "203 James Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3578",
+   "email": "shaneka.henson@senate.maryland.gov",
+   "tenure": "Member of the Maryland House of Delegates May 16, 2019 to January 8, 2025.",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "hershey",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Hershey",
+   "first": "Stephen S., Jr.",
+   "name": "Stephen S., Jr. Hershey",
+   "d": "36",
+   "county": "Kent, Queen Anne's, Cecil, and Caroline Counties",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/hershey.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Executive Nominations Committee",
+    "Finance Committee",
+    "Rules Committee"
+   ],
+   "office": [
+    "423 James Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3639",
+   "email": "steve.hershey@senate.maryland.gov",
+   "tenure": "Appointed to the Maryland Senate September 18, 2013. Sworn in October 1, 2013. First elected to the Maryland Senate in 2014.",
+   "since": "2015-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "hester01",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Hester",
+   "first": "Katie Fry",
+   "name": "Katie Fry Hester",
+   "d": "9",
+   "county": "Howard and Montgomery Counties",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/hester01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Rules Committee (Chair)",
+    "Education, Energy, and the Environment Committee"
+   ],
+   "office": [
+    "304 James Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3671",
+   "email": "katiefry.hester@senate.maryland.gov",
+   "tenure": "First elected to the Maryland Senate in 2018. Member of the Senate since January 9, 2019.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "hettleman02",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Hettleman",
+   "first": "Shelly",
+   "name": "Shelly Hettleman",
+   "d": "11",
+   "county": "Baltimore County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/hettleman02.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Budget and Taxation Committee"
+   ],
+   "office": [
+    "220 James Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3131",
+   "email": "shelly.hettleman@senate.maryland.gov",
+   "tenure": "Member of the Maryland Senate since February 3, 2020.",
+   "since": "2020-02-03",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "jackson04",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Jackson",
+   "first": "Carl",
+   "name": "Carl Jackson",
+   "d": "8",
+   "county": "Baltimore County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/jackson04.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Finance Committee"
+   ],
+   "office": [
+    "102 James Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3620",
+   "email": "carl.jackson@senate.maryland.gov",
+   "tenure": "Member of the Maryland Senate since February 5, 2025. Member of the Maryland House of Delegates 2019-2025.",
+   "since": "2025-02-05",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "james01",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "James",
+   "first": "Mary-Dulany",
+   "name": "Mary-Dulany James",
+   "d": "34",
+   "county": "Harford County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/james01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Executive Nominations Committee",
+    "Judicial Proceedings Committee"
+   ],
+   "office": [
+    "103 James Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3158",
+   "email": "marydulany.james@senate.maryland.gov",
+   "tenure": "Member of the Maryland House of Delegates, 1999 to 2015 representing District 34A.",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "jennings",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Jennings",
+   "first": "J.B.",
+   "name": "J.B. Jennings",
+   "d": "7",
+   "county": "Baltimore and Harford Counties",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/jennings.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Budget and Taxation Committee",
+    "Rules Committee"
+   ],
+   "office": [
+    "323 James Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3706",
+   "email": "jb.jennings@senate.maryland.gov",
+   "tenure": "First elected to the Senate in 2010. Member of the Senate since 2011.",
+   "since": "2011-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "kagan01",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Kagan",
+   "first": "Cheryl C.",
+   "name": "Cheryl C. Kagan",
+   "d": "17",
+   "county": "Montgomery County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/kagan01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Education, Energy, and the Environment Committee (Vice Chair)"
+   ],
+   "office": [
+    "2 West Miller Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3134",
+   "email": "Cheryl.Kagan@senate.maryland.gov",
+   "tenure": "Member of the House of Delegates January 11, 1995 to January 8, 2003, representing District 17, Montgomery County.",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "king",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "King",
+   "first": "Nancy J.",
+   "name": "Nancy J. King",
+   "d": "39",
+   "county": "Montgomery County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/king.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Budget and Taxation Committee",
+    "Executive Nominations Committee",
+    "Rules Committee"
+   ],
+   "office": [
+    "123 James Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3686",
+   "email": "nancy.king@senate.maryland.gov",
+   "tenure": "Member of the Senate since 2007. Sworn in on September 5, 2007.",
+   "since": "2007-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "kramer02",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Kramer",
+   "first": "Benjamin F.",
+   "name": "Benjamin F. Kramer",
+   "d": "19",
+   "county": "Montgomery County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/kramer02.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Finance Committee"
+   ],
+   "office": [
+    "401 Miller Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3151",
+   "email": "Ben.Kramer@senate.maryland.gov",
+   "tenure": "First elected to the Maryland Senate in 2018. Member of the Senate since January 9, 2019.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "lam02",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Lam",
+   "first": "Clarence K.",
+   "name": "Clarence K. Lam",
+   "d": "12",
+   "county": "Anne Arundel and Howard Counties",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/lam02.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Finance Committee"
+   ],
+   "office": [
+    "420 Miller Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3653",
+   "email": "clarence.lam@senate.maryland.gov",
+   "tenure": "First elected to the Maryland Senate in 2018. Member of the Senate since January 9, 2019.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "young04",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Lewis Young",
+   "first": "Karen",
+   "name": "Karen Lewis Young",
+   "d": "3",
+   "county": "Frederick County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/young04.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Budget and Taxation Committee"
+   ],
+   "office": [
+    "3 West Miller Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3575",
+   "email": "karen.lewisyoung@senate.maryland.gov",
+   "tenure": "Member of the Maryland House of Delegates, representing District 3A, 2015-2023.",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "love02",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Love",
+   "first": "Sara",
+   "name": "Sara Love",
+   "d": "16",
+   "county": "Montgomery County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/love02.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Judicial Proceedings Committee"
+   ],
+   "office": [
+    "222 James Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3124",
+   "email": "sara.love@senate.maryland.gov",
+   "tenure": "Member of the Maryland Senate since June 13, 2024.",
+   "since": "2024-06-13",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "mautz02",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Mautz",
+   "first": "Johnny",
+   "name": "Johnny Mautz",
+   "d": "37",
+   "county": "Caroline, Dorchester, Talbot, and Wicomico Counties",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/mautz02.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Finance Committee"
+   ],
+   "office": [
+    "402 James Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3590",
+   "email": "johnny.mautz@senate.maryland.gov",
+   "tenure": "Member of the Maryland House of Delegates- 2015-2023.",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "mccray02",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "McCray",
+   "first": "Cory V.",
+   "name": "Cory V. McCray",
+   "d": "45",
+   "county": "Baltimore City",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/mccray02.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Budget and Taxation Committee",
+    "Executive Nominations Committee"
+   ],
+   "office": [
+    "221 James Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3165",
+   "email": "cory.mccray@senate.maryland.gov",
+   "tenure": "First elected to the Maryland Senate in 2018. Member of the Senate since January 9, 2019.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "mckay02",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "McKay",
+   "first": "Mike",
+   "name": "Mike McKay",
+   "d": "1",
+   "county": "Garrett, Allegany, and Washington Counties",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/mckay02.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Executive Nominations Committee",
+    "Judicial Proceedings Committee"
+   ],
+   "office": [
+    "416 James Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3565",
+   "email": "mike.mckay@senate.maryland.gov",
+   "tenure": "First elected to the Maryland Senate in 2022. Member of the Senate since January 11, 2023.",
+   "since": "2023-01-11",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "muse01",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Muse",
+   "first": "C. Anthony",
+   "name": "C. Anthony Muse",
+   "d": "26",
+   "county": "Prince George's County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/muse01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Executive Nominations Committee (Vice Chair)",
+    "Judicial Proceedings Committee"
+   ],
+   "office": [
+    "422 Miller Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3092",
+   "email": "anthony.muse@senate.maryland.gov",
+   "tenure": "Member of the Senate 2007-2019.",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "ready01",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Ready",
+   "first": "Justin",
+   "name": "Justin Ready",
+   "d": "5",
+   "county": "Frederick and Carroll Counties",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/ready01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Executive Nominations Committee",
+    "Finance Committee",
+    "Rules Committee"
+   ],
+   "office": [
+    "315 James Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3683",
+   "email": "justin.ready@senate.maryland.gov",
+   "tenure": "First elected to the Maryland House of Delegates, 2010. Member of the House 2011-2015. Resigned from the House of Delegates, February 2, 2015. Appointed to the Senate and sworn in on February 2, 2015.",
+   "since": "2015-02-02",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "rosapepe",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Rosapepe",
+   "first": "Jim",
+   "name": "Jim Rosapepe",
+   "d": "21",
+   "county": "Prince George's and Anne Arundel Counties",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/rosapepe.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Budget and Taxation Committee (Vice Chair)",
+    "Executive Nominations Committee"
+   ],
+   "office": [
+    "101 James Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3141",
+   "email": "jim.rosapepe@senate.maryland.gov",
+   "tenure": "First elected to the Senate in 2006. Member of the Senate since 2007.",
+   "since": "2007-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "salling01",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Salling",
+   "first": "Johnny Ray",
+   "name": "Johnny Ray Salling",
+   "d": "6",
+   "county": "Baltimore County",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/salling01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Budget and Taxation Committee"
+   ],
+   "office": [
+    "321 James Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3587",
+   "email": "johnnyray.salling@senate.maryland.gov",
+   "tenure": "First elected to the Senate in 2014. Member of the Senate since 2015.",
+   "since": "2015-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "simonaire",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Simonaire",
+   "first": "Bryan W.",
+   "name": "Bryan W. Simonaire",
+   "d": "31",
+   "county": "Anne Arundel County",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/simonaire.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Education, Energy, and the Environment Committee"
+   ],
+   "office": [
+    "320 James Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3658",
+   "email": "bryan.simonaire@senate.maryland.gov",
+   "tenure": "First elected to the Senate in 2006. Member of the Senate since 2007.",
+   "since": "2007-01-01",
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "smith02",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Smith",
+   "first": "William C., Jr.",
+   "name": "William C., Jr. Smith",
+   "d": "20",
+   "county": "Montgomery County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/smith02.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Judicial Proceedings Committee (Chair)",
+    "Executive Nominations Committee",
+    "Rules Committee"
+   ],
+   "office": [
+    "2 East Miller Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3634",
+   "email": "will.smith@senate.maryland.gov",
+   "tenure": "Member of the Maryland House of Delegates 2014-2016.",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "sydnor02",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Sydnor",
+   "first": "Charles E., III",
+   "name": "Charles E., III Sydnor",
+   "d": "44",
+   "county": "Baltimore County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/sydnor02.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Executive Nominations Committee",
+    "Judicial Proceedings Committee"
+   ],
+   "office": [
+    "216 James Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3612",
+   "email": "charles.sydnor@senate.maryland.gov",
+   "tenure": "",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "waldstreicher1",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Waldstreicher",
+   "first": "Jeff",
+   "name": "Jeff Waldstreicher",
+   "d": "18",
+   "county": "Montgomery County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/waldstreicher1.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Judicial Proceedings Committee (Vice Chair)"
+   ],
+   "office": [
+    "2 East Miller Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3137",
+   "email": "jeff.waldstreicher@senate.maryland.gov",
+   "tenure": "First elected to the Maryland Senate in 2018. Member of the Senate since January 9, 2019.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "washington02",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Washington",
+   "first": "Alonzo T.",
+   "name": "Alonzo T. Washington",
+   "d": "22",
+   "county": "Prince George's County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/washington02.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Finance Committee"
+   ],
+   "office": [
+    "314 James Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3155",
+   "email": "alonzo.washington@senate.maryland.gov",
+   "tenure": "Member of the Maryland House of Delegates December 19, 2012 to January 30, 2023.",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "washington01",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Washington",
+   "first": "Mary",
+   "name": "Mary Washington",
+   "d": "43",
+   "county": "Baltimore City and Baltimore County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/washington01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Education, Energy, and the Environment Committee"
+   ],
+   "office": [
+    "104 James Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3145",
+   "email": "mary.washington@senate.maryland.gov",
+   "tenure": "First elected to the Maryland Senate in 2018. Member of the Senate since January 9, 2019.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "watson04",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Watson",
+   "first": "Ron",
+   "name": "Ron Watson",
+   "d": "23",
+   "county": "Prince George's County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/watson04.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Education, Energy, and the Environment Committee"
+   ],
+   "office": [
+    "121 James Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3631",
+   "email": "ron.watson@senate.maryland.gov",
+   "tenure": "Member of the Senate since August 31, 2021. Member of the House of Delegates representing District 23B from January 9, 2019 to August 31, 2021.",
+   "since": "2021-08-31",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "west02",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "West",
+   "first": "Chris",
+   "name": "Chris West",
+   "d": "42",
+   "county": "Baltimore and Carroll Counties",
+   "party": "R",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/west02.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Judicial Proceedings Committee"
+   ],
+   "office": [
+    "322 James Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3648",
+   "email": "chris.west@senate.maryland.gov",
+   "tenure": "First elected to the Maryland Senate in 2018. Member of the Senate since January 9, 2019.",
+   "since": "2019-01-09",
+   "since_exact": true,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  },
+  {
+   "id": "zucker01",
+   "first_seen": "2026-11-29",
+   "ch": "s",
+   "last": "Zucker",
+   "first": "Craig J.",
+   "name": "Craig J. Zucker",
+   "d": "14",
+   "county": "Montgomery County",
+   "party": "D",
+   "img": "https://mgaleg.maryland.gov/2027RS/images/zucker01.jpg",
+   "current": true,
+   "last_seen": "2026-11-29",
+   "committees": [
+    "Budget and Taxation Committee",
+    "Executive Nominations Committee"
+   ],
+   "office": [
+    "120 James Senate Office Building",
+    "11 Bladen Street",
+    "Annapolis, MD 21401"
+   ],
+   "phone": "410-841-3625",
+   "email": "craig.zucker@senate.maryland.gov",
+   "tenure": "Appointed to the Maryland Senate February 3, 2016. Sworn in February 4, 2016.",
+   "since": null,
+   "since_exact": false,
+   "leader": null,
+   "details_checked": "2026-11-29"
+  }
+ ]
+}
