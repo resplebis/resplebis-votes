@@ -22,7 +22,9 @@ import json
 import os
 import re
 import time
+import urllib.error
 import urllib.parse
+import urllib.request
 
 from common import FetchError, fetch, read_json, write_json
 
@@ -45,7 +47,7 @@ CONFIG = {
     "term": {"start": "2025-01-02", "first_year": 2025, "last_year": 2028, "elected": 2026, "election": "2026-11-03"},
     "majority": {"c": 7},
     "zooms": [],
-    "words": {},
+    "words": {"X": "Present", "E": "Recused", "A": "Absent"},
     "tally": [["X", "present"], ["E", "recused"], ["A", "absent"]],
     "links": {
         "official": SITE + "/",
@@ -289,17 +291,37 @@ def update_photos(run: Run, members: dict) -> None:
 
 # ---------------------------------------------------------------- votes (LIMS public API)
 
-def api(run: Run, path: str, body=None):
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, *args, **kwargs):
+        return None          # never follow a redirect with the key: report it instead
+
+
+_OPENER = urllib.request.build_opener(_NoRedirect)
+
+
+def api(run: Run, path: str, body=None, tries: int = 4):
+    """GET (or POST, with a body) to the LIMS public API. The key goes only to lims.dccouncil.gov:
+    it is sent as an unredirected header and redirects are refused. Retries server errors and
+    timeouts; error messages name the path only."""
     key = os.environ.get("DC_LIMS_API_KEY", "").strip()
-    headers = {"Authorization": f"Bearer {key}", "Accept": "application/json"}
-    if body is not None:
-        import urllib.request
-        time.sleep(0.15)
-        req = urllib.request.Request(API + path, data=json.dumps(body).encode(), method="POST",
-                                     headers=headers | {"Content-Type": "application/json", "User-Agent": "votes-map-bot/1.0"})
-        with urllib.request.urlopen(req, timeout=120) as r:
-            return json.loads(r.read().decode("utf-8"))
-    return json.loads(run.get(API + path, headers=headers))
+    last = ""
+    for attempt in range(tries):
+        time.sleep(0.15 if not attempt else 3 * 2 ** attempt)
+        req = urllib.request.Request(API + path, method="POST" if body is not None else "GET",
+                                     data=json.dumps(body).encode() if body is not None else None,
+                                     headers={"Accept": "application/json", "User-Agent": "votes-map-bot/1.0",
+                                              **({"Content-Type": "application/json"} if body is not None else {})})
+        req.add_unredirected_header("Authorization", f"Bearer {key}")
+        try:
+            with _OPENER.open(req, timeout=120) as r:
+                return json.loads(r.read().decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            last = f"HTTP {e.code}"
+            if e.code in (400, 401, 403, 404) or 300 <= e.code < 400:
+                break
+        except (urllib.error.URLError, TimeoutError, ConnectionError, OSError, json.JSONDecodeError) as e:
+            last = type(e).__name__
+    raise FetchError(f"LIMS {path.split('/')[1] if '/' in path else path}: {last}")
 
 
 def probe(run: Run) -> None:
@@ -377,8 +399,15 @@ def council_periods(run: Run) -> list[tuple[int, str]]:
     out = []
     for c in api(run, "/CouncilPeriods"):
         start = str(c.get("startDate") or "")[:10]
-        if re.fullmatch(r"\d{4}-\d{2}-\d{2}", start) and term["first_year"] <= int(start[:4]) <= term["last_year"] and start <= today:
-            cp = int(c["councilPeriodId"])
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", start) or start > today:
+            continue
+        cp = int(c["councilPeriodId"])
+        if int(start[:4]) > term["last_year"]:
+            run.problem(f"Council Period {cp} has begun but is past the page's term (through {term['last_year']}); "
+                        f"update CONFIG['term'] in pipeline/state_dc.py")
+        elif int(start[:4]) >= term["first_year"]:
+            if session_of_bill(f"B{cp}-0001") != f"{start[:4]}cp{cp}":
+                run.problem(f"Council Period {cp} starts {start}, not the year session_of_bill expects; highlights may not match")
             out.append((cp, f"{start[:4]}cp{cp}"))
     return sorted(out)
 
@@ -470,8 +499,15 @@ def update_votes(run: Run, members: dict, meta: dict) -> None:
         # Stable numbers: each vote keeps the number it was first given (saved in meta.json).
         registry = meta.setdefault("ids", {}).setdefault(session, {})
         nxt = max(registry.values(), default=0) + 1
+        alike: dict[tuple, int] = {}
+        for k in groups:
+            alike[k[:4]] = alike.get(k[:4], 0) + 1
+
+        def id_key(k: tuple) -> str:
+            return "|".join(k if alike[k[:4]] > 1 else k[:4])
+
         for k in sorted(groups, key=lambda k: (k[1], k[0], k[2])):
-            ks = "|".join(k)
+            ks = id_key(k)
             if ks not in registry:
                 registry[ks], nxt = nxt, nxt + 1
         folder = run.dir / "votes" / session
@@ -491,13 +527,24 @@ def update_votes(run: Run, members: dict, meta: dict) -> None:
             if len(set(names)) != len(names):
                 # Two records for one member under one vote (two same-day votes recorded alike): the
                 # page cannot tell them apart, so they are listed with a link to the official record.
-                seq = registry["|".join(k)]
+                seq = registry[id_key(k)]
                 hk = f"{session}:c-{seq}"
                 if hk not in held:
                     run.problem(f"{num} {desc} on {day}: the Council's record lists a member twice; left out and listed on the page")
                 held[hk] = {"since": (held.get(hk) or {}).get("since", run.today.isoformat()), "ch": "c", "seq": seq,
                             "session": session, "url": f"{LIMS}/Legislation/{num}", "seen": True,
                             "why": f"{num}, {desc} on {day}: the record lists a member twice", "label": f"{num} ({day})"}
+                continue
+            odd = sorted({v for v in {(r.get("memberVote") or "").strip() for r in g} if v and v.lower() not in VOTE_CODE})
+            if odd:
+                seq = registry[id_key(k)]
+                hk = f"{session}:c-{seq}"
+                if hk not in held:
+                    run.problem(f"{num} {desc} on {day}: vote value(s) {odd} are new to this page; left out and listed on the page "
+                                f"(add them to VOTE_CODE in pipeline/state_dc.py)")
+                held[hk] = {"since": (held.get(hk) or {}).get("since", run.today.isoformat()), "ch": "c", "seq": seq,
+                            "session": session, "url": f"{LIMS}/Legislation/{num}", "seen": True,
+                            "why": f"{num}, {desc} on {day}: a vote recorded as {', '.join(odd)}", "label": f"{num} ({day})"}
                 continue
             for name, r in zip(names, g):
                 code = VOTE_CODE.get((r.get("memberVote") or "").strip().lower())
@@ -524,7 +571,7 @@ def update_votes(run: Run, members: dict, meta: dict) -> None:
             step = re.sub(r",\s*CC$", "", desc)
             step = re.sub(r"\bReading\b", "reading", step)
             act = (step or "Vote") + (" on the consent agenda" if consent else "") + (" (voice vote)" if vtype.lower().startswith("voice") else " (roll call)")
-            seq = registry["|".join(k)]
+            seq = registry[id_key(k)]
             rec = {"id": f"{session}-c-{seq}", "ch": "c", "session": session, "seq": seq, "date": day, "bill": num, "q": "",
                    "act": act, "res": result, "tot": tot, "src": f"{LIMS}/Legislation/{num}", "pos": pos, "d": d}
             seen.add(rec["id"])
@@ -535,12 +582,14 @@ def update_votes(run: Run, members: dict, meta: dict) -> None:
                 if old is None:
                     run.changed.append(rec["id"])
                 saved += 1
-        for key in [h for h, v in held.items() if h.startswith(session + ":") and not v.get("seen")]:
-            del held[key]          # the Council corrected the record
         before = ((meta.get("sessions") or {}).get(session) or {}).get("votes") or 0
         if before and len(seen) < before * 0.9:
             run.problem(f"{session}: LIMS lists {len(seen)} votes, down from {before}; kept the saved votes")
+            for v in held.values():
+                v["seen"] = True
             continue
+        for key in [h for h, v in held.items() if h.startswith(session + ":") and not v.get("seen")]:
+            del held[key]          # the Council corrected the record
         for p in folder.glob("*.json"):
             rec = read_json(p, {}) or {}
             if rec.get("id") and rec["id"] not in seen:

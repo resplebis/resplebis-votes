@@ -172,8 +172,8 @@ Differences worth knowing:
 - Most Council votes are voice votes, but LIMS records each member's vote; each vote says
   whether it was a voice vote or a roll call. Consent-agenda items are listed but are not
   watchlist cards or email items. Ceremonial resolutions (CER numbers) are not listed.
-- New Council Periods start every two years (Period 27 on Jan. 2, 2027); the page picks them up
-  on its own.
+- Council Period 27 (from Jan. 2, 2027) is picked up automatically. Before Period 28 (2029), Claude
+  needs to extend the term in `pipeline/state_dc.py`; the daily run flags it if not.
 
 ## 4. Run an update right now
 

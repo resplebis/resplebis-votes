@@ -494,7 +494,8 @@
   // Links: Maryland "#42A/2026rs-h-62" (subdistrict or district, then a vote); Virginia "#h78-s14/…"
   // (an address's two districts) or "#h78" / "#s14" (one district).
   function syncHash() {
-    const place = SEP ? (S.you ? 'h' + S.you.h + '-s' + S.you.s : S.dist || '') : (S.you || S.dist || '');
+    // D.C.: "#6" is the reader's own ward (from an address); "#w6" a ward picked on the map or list.
+    const place = SEP ? (S.you ? 'h' + S.you.h + '-s' + S.you.s : S.dist || '') : WARDS ? (S.you || (S.dist ? 'w' + S.dist : '')) : (S.you || S.dist || '');
     history.replaceState(null, '', '#' + place + (S.vote ? '/' + S.vote : ''));
   }
   function readHash() {
@@ -504,6 +505,7 @@
       if (m && L.h[m[1]] && L.s[m[2]]) return {you: {h: m[1], s: m[2]}, n: null, id: id || null};
       return {you: null, n: one && L[one[1]][one[2]] ? one[1] + one[2] : null, id: id || null};
     }
+    if (WARDS && /^w\d$/i.test(a || '')) return {sd: null, n: SUBS.includes(a.slice(1)) ? a.slice(1) : null, id: id || null};
     const sd = (a || '').toUpperCase().replace(/^0+/, '');
     return {sd: SUBS.includes(sd) ? sd : null, n: SUBS.some(x => num(x) === sd) ? sd : SUBS.includes(sd) ? num(sd) : null, id: id || null};
   }
