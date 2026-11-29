@@ -301,43 +301,58 @@ def api(run: Run, path: str, body=None):
 
 
 def probe(run: Run) -> None:
-    """Print the shape of the LIMS answers (no values that could identify the key). Used once to build
-    the vote reader; run with  states_update.py --state DC --probe."""
-    def shape(x, depth=0):
-        if isinstance(x, dict):
-            return {k: shape(v, depth + 1) for k, v in list(x.items())[:40]} if depth < 4 else "{…}"
-        if isinstance(x, list):
-            return [shape(x[0], depth + 1), f"({len(x)} items)"] if x else []
-        return type(x).__name__ + (f": {str(x)[:60]}" if isinstance(x, str) else f": {x}")
-    for path, body in (("/CouncilPeriods", None), ("/LegislationCategories", None), ("/Members/26", None)):
-        try:
-            print(path, json.dumps(shape(api(run, path, body)), indent=1)[:3000], flush=True)
-        except Exception as e:
-            print(path, "failed:", type(e).__name__, str(e)[:200], flush=True)
+    """Print summary statistics of the LIMS vote data (names and counts only; never the key).
+    Used to build the vote reader; run with  states_update.py --state DC --probe."""
+    import collections
     try:
-        bulk = api(run, "/BulkData/1/26", body={})
-        print("/BulkData/1/26", json.dumps(shape(bulk), indent=1)[:3000], flush=True)
-        items = bulk if isinstance(bulk, list) else next((v for v in bulk.values() if isinstance(v, list)), []) if isinstance(bulk, dict) else []
-        with_votes = 0
-        for it in items[:400]:
-            num = it.get("legislationNumber") if isinstance(it, dict) else None
-            if not num or not re.match(r"^B26-0[0-9]", num):
-                continue
-            det = api(run, f"/LegislationDetails/{num}")
-            acts = [a for a in det.get("actions") or [] if a.get("voteDetails")]
-            if acts:
-                print(f"/LegislationDetails/{num}", json.dumps(shape(det), indent=1)[:4000], flush=True)
-                print("actions with votes:", json.dumps(acts[:3], indent=1)[:4000], flush=True)
-                with_votes += 1
-            if with_votes >= 2:
-                break
+        print("categories:", [(c.get("categoryId"), c.get("name")) for c in api(run, "/LegislationCategories")], flush=True)
+        for cp in (26, 27):
+            try:
+                ms = api(run, f"/Members/{cp}")
+                print(f"members {cp}:", [(m.get("id"), m.get("name"), m.get("title"), (m.get("startDate") or "")[:10], (m.get("endDate") or "")[:10]) for m in ms], flush=True)
+            except Exception as e:
+                print(f"members {cp} failed:", type(e).__name__, flush=True)
     except Exception as e:
-        print("bulk/details failed:", type(e).__name__, str(e)[:200], flush=True)
-    for body in ({"councilPeriodId": 26}, {"councilPeriodId": 26, "councilMemberId": 0}):
+        print("lookups failed:", type(e).__name__, str(e)[:200], flush=True)
+    rows, off, size = [], 0, 5000
+    while True:
         try:
-            print("/LegislationVoteDetails", json.dumps(body), json.dumps(shape(api(run, "/LegislationVoteDetails/5/0", body=body)), indent=1)[:3000], flush=True)
+            page = api(run, f"/LegislationVoteDetails/{size}/{off}", body={"councilPeriodId": 26})
         except Exception as e:
-            print("/LegislationVoteDetails failed:", type(e).__name__, str(e)[:200], flush=True)
+            print("vote page failed at", off, type(e).__name__, str(e)[:200], flush=True)
+            break
+        rows += page
+        print("page", off, len(page), "total", (page[0].get("totalCount") if page else None), flush=True)
+        if len(page) < size:
+            break
+        off += size
+    print("rows:", len(rows), flush=True)
+    if not rows:
+        return
+    C = collections.Counter
+    print("voteType:", C(r.get("voteType") for r in rows).most_common(), flush=True)
+    print("memberVote:", C(r.get("memberVote") for r in rows).most_common(), flush=True)
+    print("voteResult:", C(r.get("voteResult") for r in rows).most_common(), flush=True)
+    print("description:", C(r.get("description") for r in rows).most_common(30), flush=True)
+    print("prefix:", C(re.sub(r"\d.*", "", r.get("legislationNumber") or "") for r in rows).most_common(), flush=True)
+    print("members:", C(r.get("councilMember") for r in rows).most_common(), flush=True)
+    print("keys:", sorted(rows[0].keys()), flush=True)
+    key = lambda r: (r.get("legislationNumber"), r.get("voteDateForSearch"), r.get("description"), r.get("voteType"), r.get("voteResult"))
+    groups = collections.defaultdict(list)
+    for r in rows:
+        groups[key(r)].append(r)
+    dup = [k for k, g in groups.items() if len({x.get("councilMember") for x in g}) != len(g)]
+    print("votes (grouped):", len(groups), "groups with a member twice:", len(dup), dup[:5], flush=True)
+    print("group sizes:", C(len(g) for g in groups.values()).most_common(8), flush=True)
+    roll = [g for g in groups.values() if g[0].get("voteType") != "Voice Vote"]
+    print("non-voice votes:", len(roll), flush=True)
+    split = [(k[0], k[2], C(x.get("memberVote") for x in g).most_common()) for k, g in groups.items()
+             if len({x.get("memberVote") for x in g} - {"Absent"}) > 1][:12]
+    print("divided examples:", split, flush=True)
+    dates = sorted(r.get("voteDateForSearch") or "" for r in rows)
+    print("dates:", dates[0], dates[-1], flush=True)
+    titles = C((re.sub(r"\d.*", "", k[0] or ""), (g[0].get("title") or "")[:50]) for k, g in groups.items())
+    print("title samples:", [t for t, _ in titles.most_common(25)], flush=True)
 
 
 def update_votes(run: Run, members: dict, meta: dict) -> None:
