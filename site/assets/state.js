@@ -490,8 +490,9 @@
   async function districtAt(lon, lat) {
     const q = f => '?geometry=' + lon + ',' + lat + '&geometryType=esriGeometryPoint&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=' + f + '&returnGeometry=false&f=json';
     const pick = (d, f) => { const x = (d.features || [])[0]; return x ? String(x.attributes[f]).replace(/^0+/, '') : null; };
-    if (SEP) {   // one layer per chamber
-      const L = CFG.districtLayer, [h, s] = await Promise.all([getJSON(L.h + q(L.field)), getJSON(L.s + q(L.field))]);
+    if (SEP) {   // one layer per chamber, from a nationwide service: only this state's districts count
+      const L = CFG.districtLayer, w = L.where ? '&where=' + encodeURIComponent(L.where) : '';
+      const [h, s] = await Promise.all([getJSON(L.h + q(L.field) + w), getJSON(L.s + q(L.field) + w)]);
       const r = {h: pick(h, L.field), s: pick(s, L.field)};
       return r.h && r.s && GEO.layers.h[r.h] && GEO.layers.s[r.s] ? r : null;
     }
@@ -627,11 +628,14 @@
     const hash = readHash();
     const firstCard = HL.editor.concat(HL.watch).find(c => c.steps.some(id => BYID[id]));
     S.vote = (hash.id && BYID[hash.id]) ? hash.id : firstCard ? newestId(firstCard.steps.filter(id => BYID[id])) : (INDEX[0] && INDEX[0].id) || null;
+    // A link to one Senate (or House) district opens that chamber's map, with its latest vote unless the link names one.
+    if (SEP && hash.n && !(hash.id && BYID[hash.id])) { const v = INDEX.find(x => x.ch === hash.n[0]); if (v) S.vote = v.id; }
     if (SEP && S.vote) S.layer = BYID[S.vote].ch;
     drawMap(); bindMap();
     setZoom(hash.sd ? zoomFor(hash.sd) : SEP && hash.you ? zoomFor(hash.you[S.layer]) : 0);
     renderHighlights(); renderTopics(); renderVotes(); renderMapShows(); renderPanel();
     if (S.vote) selectVote(S.vote);
+    if (SEP && hash.n) setLayer(hash.n[0]);
     if (hash.n || hash.you) selectDistrict(hash.n, SEP ? hash.you : hash.sd, false);
   }
   init();

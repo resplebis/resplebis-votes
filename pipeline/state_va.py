@@ -67,7 +67,7 @@ CONFIG = {
     },
     "geocoder": "https://vginmaps.vdem.virginia.gov/arcgis/rest/services/Geocoding/VGIN_Composite_Locator/GeocodeServer/findAddressCandidates",
     # Backup district lookup by map point: the Census Bureau's current state legislative districts.
-    "district_layer": {"s": TIGER + "/1/query", "h": TIGER + "/2/query", "field": "BASENAME"},
+    "district_layer": {"s": TIGER + "/1/query", "h": TIGER + "/2/query", "field": "BASENAME", "where": "STATE='51'"},
     "about": {
         "sources": "Floor votes and bills: the <a href=\"https://lis.virginia.gov/\" rel=\"noopener\">Legislative Information System</a> "
                    "of the Virginia General Assembly, from its public data files (each member’s recorded vote, and the bill history line each vote belongs to). "
@@ -534,14 +534,27 @@ def update_votes(run: Run, session: str, members: dict, meta: dict, bills: dict,
                  lis_members: dict) -> None:
     folder = run.dir / "votes" / session
     folder.mkdir(parents=True, exist_ok=True)
+    code = lis_code(session)
+    # Senate floor vote ids (SV1, SV2...) restart every session, and a session's history file also
+    # carries other sessions' lines for bills taken up in both (the 2026 budget bill's June special
+    # session votes are in the 2026 regular session's file). House ids start with the session
+    # ("261..."), so the dates of this session's House floor votes mark which lines belong here.
+    house_days = sorted(_iso(h["History_date"]) for h in history
+                        if FLOOR_ID["h"].match((h.get("History_refid") or "").strip())
+                        and h["History_refid"].strip().startswith(code[2:]))
+    first = house_days[0] if house_days else f"{session[:4]}-01-01"
+    last = (dt.date.fromisoformat(house_days[-1]) + dt.timedelta(days=7)).isoformat() if house_days else f"{session[:4]}-12-31"
     byref: dict[str, list] = {}
     for h in history:
-        if h.get("History_refid"):
-            byref.setdefault(h["History_refid"].strip(), []).append(h)
+        ref = (h.get("History_refid") or "").strip()
+        if not ref:
+            continue
+        if FLOOR_ID["s"].match(ref) and not (first <= _iso(h["History_date"]) <= last):
+            continue
+        byref.setdefault(ref, []).append(h)
     unknown = set(meta.get("unknown_members") or [])
     saved = skipped = 0
     seen = set()
-    code = lis_code(session)
     for r in csv_rows(raw_votes):
         if not r:
             continue
@@ -557,6 +570,19 @@ def update_votes(run: Run, session: str, members: dict, meta: dict, bills: dict,
         if not pos:
             continue                     # voice votes carry no names
         rows = byref[vid]
+        tot = {"Y": 0, "N": 0, "X": 0, "E": 0, "A": 0}
+        for c in pos.values():
+            tot[c] += 1
+        if len({h["History_date"] for h in rows}) > 1:
+            # Still lines from more than one day under one id: keep the day whose printed totals match the record.
+            def fits(h):
+                t = TALLY.search(h["History_description"])
+                return bool(t) and t.group(1) is not None and [int(t.group(1)), int(t.group(2))] == [tot["Y"], tot["N"]]
+            days = {h["History_date"] for h in rows if fits(h)}
+            if len(days) != 1:
+                run.problem(f"{session} vote {vid} is linked to bills on different days in the official history; left out")
+                continue
+            rows = [h for h in rows if h["History_date"] in days]
         keys = list(dict.fromkeys(h["Bill_id"].strip() for h in rows))
         if all(re.match(r"^[HS][JR]\d", k) and CEREMONIAL.match((bills.get(k) or {}).get("title", "")) for k in keys):
             skipped += 1
@@ -566,9 +592,6 @@ def update_votes(run: Run, session: str, members: dict, meta: dict, bills: dict,
         t = TALLY.search(desc)
         act = re.sub(r"\s+", " ", TALLY.sub("", desc).replace("Block Vote", "")).strip()
         block = len(keys) > 1 or "Block Vote" in desc
-        tot = {"Y": 0, "N": 0, "X": 0, "E": 0, "A": 0}
-        for c in pos.values():
-            tot[c] += 1
         date = _iso(first["History_date"])
         seq = int(vid[2:]) if ch == "s" else int(vid[3:])
         rec = {"id": f"{session}-{ch}-{seq}", "ch": ch, "session": session, "seq": seq, "ref": vid, "date": date,
@@ -609,6 +632,11 @@ def update_votes(run: Run, session: str, members: dict, meta: dict, bills: dict,
             if old is None:
                 run.changed.append(rec["id"])
             saved += 1
+    before = ((meta.get("sessions") or {}).get(session) or {}).get("votes") or 0
+    if before and len(seen) < before * 0.9:
+        # Far fewer votes than last time: more likely a cut-off or changed file than real corrections.
+        run.problem(f"{session}: the official files list {len(seen)} floor votes, down from {before}; kept the saved votes")
+        return
     for p in folder.glob("*.json"):          # a vote LIS no longer lists (corrected record) is removed
         rec = read_json(p, {}) or {}
         if rec.get("id") and rec["id"] not in seen:
