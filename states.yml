@@ -9,7 +9,8 @@
 #           next  = shown in gold as "Coming next"
 #   note    one short line shown under the state's name in the Rollout list
 #
-# A state can be "open" only once Res Plebis has built its data connection (Maryland today).
+# A state can be "open" only once Res Plebis has built its data connection (Maryland and
+# Virginia today).
 # If a state is set to open too early, the update stops with a message and the site keeps
 # showing the previous version.
 #
@@ -21,8 +22,8 @@
   note: General Assembly · 47 districts · 188 lawmakers · 2027 session from Jan. 13
 
 - state: VA
-  status: next
-  note: General Assembly · 2027 session from Jan. 13
+  status: open
+  note: General Assembly · 140 lawmakers · votes since January 2026 · 2027 session from Jan. 13
 
 - state: DC
   status: next

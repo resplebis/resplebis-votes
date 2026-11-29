@@ -77,8 +77,8 @@ and add or remove words. Instructions are at the top of that file. Current topic
 
 The state pages live at **https://votes.resplebis.com/states**: a U.S. map where open states
 are in color and clickable, each leading to its own page (Maryland:
-https://votes.resplebis.com/states/maryland). They work like the Congress page, with their
-own editor files.
+https://votes.resplebis.com/states/maryland, Virginia: https://votes.resplebis.com/states/virginia).
+They work like the Congress page, with their own editor files.
 
 **Open a state or change the rollout list.** Edit
 https://github.com/resplebis/resplebis-votes/blob/main/states.yml. Each state has a
@@ -131,6 +131,25 @@ on its bill pages. Current topic ids: `ice` (Immigration & ICE), `budget` (Budge
   shows the new legislature as the General Assembly lists it.
 - From January through April the site also updates each evening, so a day's votes appear
   that night. The watchlist email still comes once, in the morning.
+
+**Virginia** (https://votes.resplebis.com/states/virginia) works the same way, with its own
+files: https://github.com/resplebis/resplebis-votes/blob/main/states/va/highlights.yml and
+https://github.com/resplebis/resplebis-votes/blob/main/states/va/topics.yml (same topic ids as
+Maryland). Differences worth knowing:
+
+- Virginia's 100 House districts and 40 Senate districts are drawn separately, so the page has
+  a House map and a Senate map. An address gives one delegate and one senator.
+- Virginia has no cross-filed bills. A matching House and Senate bill on the same subject have
+  different numbers; list both under `track:` if you want both followed, e.g. `track: [HB 1, SB 1]`.
+- Special sessions number their bills separately: write `session: 2026s1` for 2026 Special
+  Session I (the June 2026 budget session).
+- In `topics.yml`, `subjects` are committee names (Virginia has no official subject list), for
+  example `Public Safety` or `Education`. Most Virginia topics use `words` instead.
+- Votes come from the Legislative Information System's data files, member by member. Many
+  uncontested bills pass together in one "block vote"; it is listed once, with every bill in
+  it, and appears on the highlight of any bill in it. Block votes are not on watchlist cards.
+- The page covers the current two-year term, starting with the 2026 session. Both chambers are
+  elected in November 2027; Claude needs to update the term before the 2028 session.
 
 ## 4. Run an update right now
 

@@ -91,7 +91,10 @@
       const where = [up && 'state senate district ' + up.BASENAME, lo && (LOWER[st] || 'state house') + ' district ' + lo.BASENAME].filter(Boolean).join(' and ');
       const name = NAMES[st] || st, s = status(st);
       let h = '<b>' + esc(m.matchedAddress) + '</b><br>' + (st === 'DC' ? 'You are in the District of Columbia.' : 'You are in ' + esc(name) + (where ? '’s ' + esc(where) : '') + '.');
-      if (s === 'open' && INFO[st].url) h += '<br><a class="btn btn-primary" href="' + esc(INFO[st].url) + '#' + encodeURIComponent(lo ? lo.BASENAME.replace(/^0+/, '') : up ? up.BASENAME.replace(/^0+/, '') : '') + '">See your ' + esc(name) + ' lawmakers ›</a>';
+      const n = x => x ? x.BASENAME.replace(/^0+/, '') : '';
+      // Virginia-style pages (House and Senate districts drawn separately) take both districts: #h78-s14
+      const place = INFO[st] && INFO[st].layout === 'separate' && up && lo ? 'h' + n(lo) + '-s' + n(up) : n(lo) || n(up);
+      if (s === 'open' && INFO[st].url) h += '<br><a class="btn btn-primary" href="' + esc(INFO[st].url) + '#' + encodeURIComponent(place) + '">See your ' + esc(name) + ' lawmakers ›</a>';
       else h += '<br>' + esc(name) + (s === 'next' ? ' is coming next.' : ' is not open yet.') + ' In the meantime: <a href="/">your members of Congress ›</a>';
       ans.innerHTML = h;
     }).catch(() => { ans.textContent = 'The Census address service did not answer. Please try again in a minute.'; });

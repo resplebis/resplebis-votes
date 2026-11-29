@@ -39,7 +39,8 @@ The ProPublica Congress API is not used (it has shut down).
 ## State legislatures
 
 ```
-pipeline/states_update.py   runs each state's data connection (Maryland: pipeline/state_md.py)
+pipeline/states_update.py   runs each state's data connection (pipeline/state_md.py, state_va.py;
+                            listed in pipeline/state_connectors.py)
                             -> states/<st>/ on the "data" branch
 pipeline/states_build.py    -> /states/ (national map) and /states/<name>/ (one page per open state)
 states.yml                  the rollout: which states are open or coming next
@@ -60,9 +61,21 @@ Maryland sources (official and free; no keys):
 | District boundaries | Maryland Department of Planning (2022 plan; also used for the backup address lookup). The map is drawn from the Census Bureau's shoreline-trimmed copy (TIGERweb 500K). |
 | Address lookup | U.S. Census geocoder (JSONP, since it sends no CORS headers), with Maryland iMAP's geocoder as backup |
 
-Adding a state: write `pipeline/state_<st>.py` with the same `CONFIG` and `update()` as
-Maryland's, add it to `CONNECTORS` in `states_update.py` and `states_build.py`, run
-`make_state_map.py`, add `states/<st>/topics.yml`, then set the state to `open` in states.yml.
+Virginia sources (official and free; no keys):
+
+| What | Source |
+|---|---|
+| Floor votes, bills, history, summaries | Legislative Information System data files: `lis.blob.core.windows.net/lisfiles/{code}/` (`VOTE.CSV` member by member, `HISTORY.CSV` ties each vote to its bill, date and action, `BILLS.CSV`, `Summaries.csv`, `Members.csv`). Session codes: `20261` = 2026 regular session, `20262` = 2026 Special Session I. House floor votes have numeric ids, Senate floor votes `SV…`; committee votes are skipped. |
+| Members, committees, offices, photos | house.vga.virginia.gov/members and apps.senate.virginia.gov/Senator member pages. Members who left before the pipeline first ran are in `FORMER` in `state_va.py` (from their LIS session pages). |
+| District map | Census TIGERweb 500K House and Senate layers (the 2021 Supreme Court of Virginia plan), drawn as two layers: `make_state_map.py VA --separate` |
+| Address lookup | U.S. Census geocoder, with the Virginia Geographic Information Network's geocoder and TIGERweb district layers as backup |
+
+Adding a state: write `pipeline/state_<st>.py` with a `CONFIG` and `update()` like Maryland's
+or Virginia's (plus `parse_bill`, `bill_label`, and optionally `bill_url`, `area_key`,
+`public_config`, `KEY_STEP`, `AMEND`), add it to `pipeline/state_connectors.py`, run
+`make_state_map.py` (with `--separate` when the House and Senate districts do not nest, and set
+`"layout": "separate"`), add `states/<st>/topics.yml` and `highlights.yml`, then set the state
+to `open` in states.yml.
 
 ## Repository layout
 
@@ -84,7 +97,7 @@ pip install -r pipeline/requirements.txt
 export CONGRESS_GOV_API_KEY=...            # optional; without it House votes come from the Clerk's XML
 python pipeline/update.py --data ../votes-data --since 2026-11-01
 python pipeline/build.py --data ../votes-data --out ../votes-site
-python pipeline/states_update.py --data ../votes-data          # state legislatures (Maryland)
+python pipeline/states_update.py --data ../votes-data          # state legislatures (Maryland, Virginia)
 python pipeline/states_build.py --data ../votes-data --out ../votes-site
 python -m http.server --directory ../votes-site 8000
 ```

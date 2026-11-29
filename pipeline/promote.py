@@ -20,7 +20,7 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import measure_display, parse_measure  # noqa: E402
-from state_md import parse_bill  # noqa: E402
+from state_connectors import CONNECTORS  # noqa: E402
 
 TICKED = re.compile(r"^\s*[-*]\s*\[[xX]\]\s.*?<!--\s*hl:(\{.*?\})\s*-->", re.M)
 
@@ -36,6 +36,10 @@ def promote_states(picks: list, root: Path) -> list[str]:
     today = dt.datetime.now(dt.timezone.utc).date().isoformat()
     added = []
     for st in sorted({p["state"] for p in picks}):
+        if st not in CONNECTORS:
+            print(f"Skipped ticked votes for {st}: no data connection for that state.")
+            continue
+        parse_bill = CONNECTORS[st].parse_bill
         path = root / "states" / st.lower() / "highlights.yml"
         text = path.read_text(encoding="utf-8") if path.exists() else ""
         tracked = set()

@@ -17,10 +17,8 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import state_md  # noqa: E402
+from state_connectors import CONNECTORS  # noqa: E402
 from states_common import ROOT, StatesError, load_states  # noqa: E402
-
-CONNECTORS = {"MD": state_md}
 
 
 def main() -> int:

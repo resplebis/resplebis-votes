@@ -1,0 +1,35 @@
+# VIRGINIA EDITOR'S HIGHLIGHTS (votes.resplebis.com/states/virginia)
+#
+# Works like the Congress highlights.yml. These lead the Virginia page, newest first. Each
+# highlight follows a bill through every floor vote on it, in both chambers. When a new vote
+# happens on a tracked bill, it is added automatically the next morning.
+#
+# How to edit on GitHub.com: open this file, click the pencil icon, make the change, then
+# click "Commit changes". The site updates within a few minutes. Full instructions: EDITING.md
+#
+# Fields:
+#   headline   (required) what readers see as the card title
+#   short      (optional) a short name used in vote lists
+#   topic      (optional) one topic id from states/va/topics.yml, e.g. ice, budget, energy
+#   track      (required unless "votes" is used) the bill number(s), e.g. HB 1, SB 2, HJ 3.
+#              Virginia often has a matching bill in the other chamber with a different number
+#              (an HB and an SB on the same subject); list both if you want both followed.
+#   session    (optional) the year of the session the bill numbers belong to; defaults to the
+#              year in "added". Bill numbers restart every year. A special session is written
+#              like 2026s1 (2026 Special Session I).
+#   votes      (optional) extra roll calls by number, e.g. "House 2026 #10432" or
+#              "Senate 2026 #153" (the number at the end of the vote's link on this site)
+#   summary    (optional) your plain-English summary. Shown as "Res Plebis summary".
+#   note       (optional) a short factual note shown under the summary
+#   added      (required) the date you added it, YYYY-MM-DD
+#   hide       (optional) set to true to take a highlight off the page without deleting it
+#
+# Example (delete the # signs to use it):
+#
+# - headline: Raising Virginia's minimum wage to $15 an hour by 2028
+#   short: Minimum wage
+#   topic: labor
+#   track: [HB 1]
+#   session: 2026
+#   added: 2026-12-01
+#   summary: One to three plain-English sentences in Res Plebis's voice.

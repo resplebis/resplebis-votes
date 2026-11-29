@@ -1,0 +1,15 @@
+"""The state legislatures that have a data connection, by postal code.
+
+Adding a state: write pipeline/state_<st>.py (see state_md.py and state_va.py for the parts each
+connection provides), add it here, then set its status in states.yml.
+"""
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import state_md  # noqa: E402
+import state_va  # noqa: E402
+
+CONNECTORS = {"MD": state_md, "VA": state_va}

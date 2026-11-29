@@ -22,12 +22,11 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import state_md  # noqa: E402
 from build import ConfigError, load_topics, load_yaml_list, tag_topics  # noqa: E402
 from common import read_json, write_json  # noqa: E402
+from state_connectors import CONNECTORS  # noqa: E402
 from states_common import NAMES, ROOT, StatesError, load_states  # noqa: E402
 
-CONNECTORS = {"MD": state_md}
 HISTORY = 60          # recent votes per member in the district files
 WATCH_DAYS = 45       # how long a watchlist card stays up after its latest vote
 WATCH_MAX = 6
@@ -47,7 +46,7 @@ def stamp(page: Path, out: Path) -> None:
     page.write_text(html, encoding="utf-8", newline="\n")
 
 
-def load_state_highlights(path: Path, st: str, topic_ids: list[str], bills_by_session: dict, today: dt.date) -> list[dict]:
+def load_state_highlights(path: Path, st: str, mod, topic_ids: list[str], bills_by_session: dict, today: dt.date) -> list[dict]:
     if not path.exists():
         return []
     where0 = f"states/{st.lower()}/highlights.yml"
@@ -78,9 +77,9 @@ def load_state_highlights(path: Path, st: str, topic_ids: list[str], bills_by_se
         track = [track] if isinstance(track, str) else track
         keys = []
         for t in track:
-            k = state_md.parse_bill(str(t))
+            k = mod.parse_bill(str(t))
             if not k:
-                raise ConfigError(f'{where}: "{t}" is not a Maryland bill number this site understands. Examples: HB 1, SB 2, HJ 3.')
+                raise ConfigError(f'{where}: "{t}" is not a {mod.CONFIG["name"]} bill number this site understands. Examples: HB 1, SB 2, HJ 3.')
             keys.append(f"{session}:{k}")
             cross = (bills_by_session.get(session, {}).get(k) or {}).get("cross")
             if cross:
@@ -126,7 +125,13 @@ def build_state(st: str, mod, data: Path, out: Path, site: Path, today: dt.date,
     bills_by_session = {s: (read_json(src / "bills" / f"{s}.json", {}) or {}).get("bills", {}) for s in sessions}
     for y in range(term["first_year"], term["last_year"] + 1):      # highlights may name a session not read yet
         bills_by_session.setdefault(f"{y}rs", {})
-    highlights = load_state_highlights(edit / "highlights.yml", st, [t["id"] for t in topics], bills_by_session, today)
+    highlights = load_state_highlights(edit / "highlights.yml", st, mod, [t["id"] for t in topics], bills_by_session, today)
+    label_of = mod.bill_label
+    url_of = getattr(mod, "bill_url", None) or (lambda key, s: cfg["links"]["bill"].format(bill=key.lower(), session=s.upper()))
+    # Where each member's recent votes are filed: by district number when the House districts sit inside
+    # the Senate districts (Maryland: 42A, 42B and 42C are in District 42), else by chamber and district.
+    area = getattr(mod, "area_key", None) or (lambda ch, d: re.sub(r"[A-C]$", "", d or ""))
+    key_step, amend = getattr(mod, "KEY_STEP", KEY_STEP), getattr(mod, "AMEND", AMEND)
 
     # ---- members
     mdoc = read_json(src / "members.json", {}) or {}
@@ -159,22 +164,31 @@ def build_state(st: str, mod, data: Path, out: Path, site: Path, today: dt.date,
             if not kind:
                 continue          # quorum calls, honors and recognitions are not listed
             b = bills.get(v.get("bill") or "", {})
-            amd = bool(AMEND.search(v.get("act") or v.get("q", "")))
-            sig = kind == "bill" and not amd and bool(KEY_STEP.search((v.get("act") or "") + " " + v.get("q", "")))
+            block = v.get("bills") or []          # one roll call taking up many uncontested bills (Virginia)
+            amd = bool(amend.search(v.get("act") or v.get("q", "")))
+            sig = kind == "bill" and not block and not amd and bool(key_step.search((v.get("act") or "") + " " + v.get("q", "")))
             text = " ".join(x for x in (b.get("title"), b.get("synopsis"), v.get("q"), v.get("act")) if x)
-            subjects = {x.lower() for x in (b.get("broad") or []) + (b.get("narrow") or [])}
+            subjects = {x.lower() for x in (b.get("broad") or []) + (b.get("narrow") or []) + (b.get("subjects") or [])}
             t = v["tot"]
-            votes.append({
+            rec = {
                 "id": v["id"], "ch": v["ch"], "s": s, "seq": v["seq"], "date": v["date"],
-                "bill": state_md.bill_label(v["bill"]) if v.get("bill") else "", "key": v.get("bill") or "",
+                "bill": label_of(v["bill"]) if v.get("bill") else "", "key": v.get("bill") or "",
                 "title": b.get("title") or v.get("pdf_title") or "", "q": v.get("q", ""), "act": v.get("act", ""),
-                "res": v.get("res", ""), "tot": [t["Y"], t["N"], t["X"], t["E"], t["A"]],
-                "topics": tag_topics(text, subjects, topics) if kind == "bill" else [], "sig": sig, "amd": amd,
-                "src": v["src"], "cross": state_md.bill_label(b["cross"]) if b.get("cross") else "",
-                "url": cfg["links"]["bill"].format(bill=v["bill"].lower(), session=bs.upper()) if v.get("bill") else "",
-                "_pos": v.get("pos", {}), "_skey": f"{bs}:{v.get('bill')}",
+                "res": v.get("res", ""), "tot": [t.get("Y", 0), t.get("N", 0), t.get("X", 0), t.get("E", 0), t.get("A", 0)],
+                "topics": tag_topics(text, subjects, topics) if kind == "bill" and not block else [], "sig": sig, "amd": amd,
+                "src": v["src"], "cross": label_of(b["cross"]) if b.get("cross") else "",
+                "url": url_of(v["bill"], bs) if v.get("bill") and not block else "",
+                "_pos": v.get("pos", {}), "_skeys": [f"{bs}:{k}" for k in (block or [v.get("bill")])],
                 "_d": v.get("d") or {mid: (members.get(mid) or {}).get("d") for mid in v.get("pos", {})},
-            })
+            }
+            if block:
+                rec["blk"] = [label_of(k) for k in block]
+                if len(block) > 1:
+                    rec["title"] = f"Block vote on {len(block)} bills"
+            for k in ("printed", "chair"):
+                if v.get(k):
+                    rec[k] = v[k]
+            votes.append(rec)
     for k, h in (meta.get("held") or {}).items():
         if h.get("session") in sessions:
             held.append({"ch": h["ch"], "seq": h["seq"], "url": h["url"], "why": h["why"]})
@@ -185,7 +199,8 @@ def build_state(st: str, mod, data: Path, out: Path, site: Path, today: dt.date,
     by_bill: dict[str, list] = {}
     for v in votes:
         if v["key"]:
-            by_bill.setdefault(v["_skey"], []).append(v["id"])
+            for k in v["_skeys"]:
+                by_bill.setdefault(k, []).append(v["id"])
     editor, in_editor = [], set()
     for h in highlights:
         ids = {i for k in h["keys"] for i in by_bill.get(k, [])} | {i for i in h["votes"] if i in index}
@@ -202,8 +217,8 @@ def build_state(st: str, mod, data: Path, out: Path, site: Path, today: dt.date,
         waiting = ("s" if chambers == {"h"} else "h") if len(chambers) == 1 and passed_one and not b.get("passed") else None
         editor.append({"kind": "editor", "id": h["id"], "headline": h["headline"], "short": h["short"], "topic": h["topic"],
                        "summary": h["summary"], "note": h["note"], "steps": steps, "added": h["added"], "waiting": waiting,
-                       "bill": state_md.bill_label(key) if key else "", "status": b.get("status", ""),
-                       "chapter": b.get("chapter", ""), "url": cfg["links"]["bill"].format(bill=key.lower(), session=sess.upper()) if key else ""})
+                       "bill": label_of(key) if key else "", "status": b.get("status", ""),
+                       "chapter": b.get("chapter", ""), "url": url_of(key, sess) if key else ""})
         if not steps:
             print(f"Note ({st}): no roll call votes yet for highlight \"{h['headline']}\".")
     editor.sort(key=lambda c: max([index[i]["date"] for i in c["steps"]] + [c["added"]]), reverse=True)
@@ -213,7 +228,7 @@ def build_state(st: str, mod, data: Path, out: Path, site: Path, today: dt.date,
     groups: dict[str, list] = {}
     for v in votes:
         if v["id"] not in in_editor and v["sig"] and v["topics"]:
-            groups.setdefault(v["_skey"], []).append(v["id"])
+            groups.setdefault(v["_skeys"][0], []).append(v["id"])
     watch_cards = []
     for k, ids in groups.items():
         newest = max(ids, key=lambda i: (index[i]["date"], index[i]["seq"]))
@@ -260,11 +275,11 @@ def build_state(st: str, mod, data: Path, out: Path, site: Path, today: dt.date,
         for vid in by_ch[c]:                  # newest first
             v = index[vid]
             for mid, code in v["_pos"].items():
-                n = re.sub(r"[A-C]$", "", v["_d"].get(mid) or "")
+                n = area(c, v["_d"].get(mid)) if v["_d"].get(mid) else ""
                 rows = per.setdefault(n, {}).setdefault(mid, [])
                 if len(rows) < HISTORY or vid in card_ids:
                     rows.append([vid, code])
-    districts = {re.sub(r"[A-C]$", "", m["d"]) for m in members.values() if m.get("d")} | set(per)
+    districts = {area(m["ch"], m["d"]) for m in members.values() if m.get("d")} | set(per)
     for n in sorted(x for x in districts if x):
         hist = per.get(n, {})
         refs = {i for rows in hist.values() for i, _ in rows}
@@ -274,12 +289,13 @@ def build_state(st: str, mod, data: Path, out: Path, site: Path, today: dt.date,
     latest = votes[0]["date"] if votes else None
     write_json(d / "state.json", {
         "st": st, "name": cfg["name"], "body": cfg["body"], "capital": cfg["capital"], "chambers": cfg["chambers"],
-        "districts": cfg["districts"], "majority": cfg["majority"], "zooms": cfg["zooms"], "links": cfg["links"],
-        "geocoder": cfg["geocoder"], "districtLayer": cfg["district_layer"], "term": term,
+        "layout": cfg.get("layout", "nested"), "districts": cfg["districts"], "majority": cfg["majority"],
+        "zooms": cfg["zooms"], "links": cfg["links"], "words": cfg.get("words", {}), "tally": cfg.get("tally"),
+        "about": cfg.get("about", {}), "geocoder": cfg["geocoder"], "districtLayer": cfg["district_layer"], "term": term,
         "transition": transition, "elected": elected, "sessions": sessions, "held": held,
         "lastChecked": meta.get("last_checked"), "latestVote": latest, "voteCount": len(votes),
         "built": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(),
-    })
+    } | (mod.public_config(meta) if hasattr(mod, "public_config") else {}))
 
     # ---- morning watchlist email: this run's new votes on followed topics or highlighted bills
     changes = set((read_json(src / "changes.json", {}) or {}).get("votes", []))
@@ -326,8 +342,9 @@ def main() -> int:
     shutil.copy(site / "states" / "index.html", land / "index.html")
     (land / "state.html").unlink(missing_ok=True)      # the page template, copied over by build.py
     stamp(land / "index.html", out)
-    rows = [{"st": st, "name": NAMES[st], "status": i["status"], "note": i["note"],
-             "url": built.get(st, {}).get("url", "")} for st, i in sorted(states.items(), key=lambda kv: kv[1]["order"])]
+    rows = [{"st": st, "name": NAMES[st], "status": i["status"], "note": i["note"], "url": built.get(st, {}).get("url", ""),
+             "layout": CONNECTORS[st].CONFIG.get("layout", "nested") if st in CONNECTORS else ""}
+            for st, i in sorted(states.items(), key=lambda kv: kv[1]["order"])]
     write_json(land / "data" / "states.json", {"states": rows, "built": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()})
     if args.watch_out:
         write_json(Path(args.watch_out), {"date": today.isoformat(), "matches": watch}, pretty=True)

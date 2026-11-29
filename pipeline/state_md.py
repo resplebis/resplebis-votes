@@ -58,6 +58,29 @@ CONFIG = {
     # Backup address lookup when the Census geocoder does not answer (both allow browser requests).
     "geocoder": "https://mdgeodata.md.gov/imap/rest/services/GeocodeServices/MD_MultiroleLocator/GeocodeServer/findAddressCandidates",
     "district_layer": "https://mdgeodata.md.gov/imap/rest/services/Boundaries/MD_ElectionBoundaries/FeatureServer/1/query",
+    # Delegate districts (42A, 42B, 42C) sit inside the 47 Senate districts, so one map serves both chambers.
+    "layout": "nested",
+    "words": {},
+    "tally": [["X", "not voting"], ["EA", "excused"]],
+    "about": {
+        "sources": "Floor votes, members, committees and office contacts: the <a href=\"https://mgaleg.maryland.gov/\" rel=\"noopener\">Maryland General Assembly</a>, "
+                   "from its official roll call tallies. Photos: official portraits from the same site. District boundaries: the "
+                   "<a href=\"https://planning.maryland.gov/Redistricting/Pages/2020/legiDist.aspx\" rel=\"noopener\">Maryland Department of Planning</a> "
+                   "(2022 legislative districts); the map is drawn from the U.S. Census Bureau’s shoreline-trimmed copy of the same districts. "
+                   "Address lookup: the U.S. Census Bureau geocoder, with the State of Maryland’s geocoder as a backup. Who was elected: official results "
+                   "from the <a href=\"https://elections.maryland.gov/\" rel=\"noopener\">State Board of Elections</a>.",
+        "districts_title": "Districts and subdistricts",
+        "districts": "Maryland has 47 legislative districts. Each elects one senator and 3 delegates. In some districts the delegates are elected "
+                     "from smaller subdistricts (for example 42A, 42B and 42C); yours is the one for your subdistrict. Near a district line, the State "
+                     "Board of Elections’ <a href=\"https://voterservices.elections.maryland.gov/VoterSearch\" rel=\"noopener\">voter lookup</a> shows the "
+                     "district on your voter record.",
+        "terms": "<b>Yea / Nay:</b> a recorded yes or no. <b>Not voting:</b> present but no vote recorded. <b>Excused from voting</b> and "
+                 "<b>Excused (absent):</b> as listed in the official tally; the record does not give a reason. <b>Not in office:</b> the member was "
+                 "not serving when the vote happened. Outcomes (Passed, Rejected…) are as stated on the bill’s official page.",
+        "listed": "Every floor roll call on a bill or resolution, and the votes that organize each chamber (such as electing its presiding officer). "
+                  "Quorum calls and ceremonial votes (honors and recognitions) are not listed. Committee votes are not included yet.",
+        "who": "Party is shown as listed by the General Assembly.",
+    },
 }
 
 PARTY = {"Democrat": "D", "Democratic": "D", "Republican": "R", "Independent": "I", "Unaffiliated": "U",

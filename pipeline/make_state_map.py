@@ -2,10 +2,16 @@
 """Make a state's district map for the site (run once per state, then commit the result).
 
     python pipeline/make_state_map.py MD
+    python pipeline/make_state_map.py VA --separate
 
 Reads the U.S. Census Bureau's shoreline-trimmed (500K cartographic) state legislative districts
 from TIGERweb and writes site/assets/maps/<st>.json: SVG path strings keyed by district code,
 already projected, so the page draws the map without any map library.
+
+Without --separate the map has one layer: the House districts, which for Maryland sit inside the
+Senate districts (42A, 42B and 42C make up District 42). With --separate (Virginia) the House and
+Senate districts are drawn as two layers on the same projection, since they do not line up.
+"proj" lets the page place longitude/latitude boxes (map views) on the drawing.
 
 For Maryland the districts are the 2022 plan, the same lines as the Maryland Department of
 Planning's official file; Planning's file includes the Chesapeake Bay inside the districts,
@@ -34,16 +40,19 @@ def features(n: int, fips: str) -> list:
     return json.loads(fetch(LAYER.format(n=n) + "?" + q))["features"]
 
 
+def polys(g: dict) -> list:
+    return g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]
+
+
 def main() -> int:
     st = sys.argv[1].upper()
-    feats = features(LOWER, FIPS[st])
-    if not feats:
-        feats = features(UPPER, FIPS[st])
-    rings = []
-    for f in feats:
-        g = f["geometry"]
-        for poly in (g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]):
-            rings.extend(poly)
+    separate = "--separate" in sys.argv[2:]
+    layers = {"h": features(LOWER, FIPS[st])}
+    if separate:
+        layers["s"] = features(UPPER, FIPS[st])
+    elif not layers["h"]:
+        layers["h"] = features(UPPER, FIPS[st])
+    rings = [ring for feats in layers.values() for f in feats for poly in polys(f["geometry"]) for ring in poly]
     lat0 = sum(lat for r in rings for _, lat in r) / sum(len(r) for r in rings)
     k = math.cos(math.radians(lat0))
     xs = [lon * k for r in rings for lon, _ in r]
@@ -52,22 +61,31 @@ def main() -> int:
     W = 1000
     s = W / (max(xs) - minx)
     H = round((max(ys) - miny) * s)
-    out = {}
-    for f in feats:
-        code = str(f["properties"]["BASENAME"]).lstrip("0")
-        g = f["geometry"]
-        parts = []
-        for poly in (g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]):
-            for ring in poly:
-                pts = [(round((lon * k - minx) * s, 1), round((-lat - miny) * s, 1)) for lon, lat in ring]
-                pts = [pts[0]] + [p for a, p in zip(pts, pts[1:]) if p != a]
-                if len(pts) >= 4:
-                    parts.append("M" + "L".join(f"{x:g},{y:g}" for x, y in pts) + "Z")
-        out[code] = "".join(parts)
+
+    def draw(feats: list) -> dict:
+        out = {}
+        for f in feats:
+            code = str(f["properties"]["BASENAME"]).lstrip("0")
+            parts = []
+            for poly in polys(f["geometry"]):
+                for ring in poly:
+                    pts = [(round((lon * k - minx) * s, 1), round((-lat - miny) * s, 1)) for lon, lat in ring]
+                    pts = [pts[0]] + [p for a, p in zip(pts, pts[1:]) if p != a]
+                    if len(pts) >= 4:
+                        parts.append("M" + "L".join(f"{x:g},{y:g}" for x, y in pts) + "Z")
+            out[code] = "".join(parts)
+        return dict(sorted(out.items(), key=lambda kv: (int("".join(c for c in kv[0] if c.isdigit())), kv[0])))
+
+    doc = {"w": W, "h": H, "source": "U.S. Census Bureau, 2024 state legislative districts (500K)",
+           "proj": {"k": round(k, 6), "minx": round(minx, 6), "miny": round(miny, 6), "s": round(s, 4)}}
+    if separate:
+        doc["layers"] = {ch: draw(feats) for ch, feats in layers.items()}
+    else:
+        doc["d"] = draw(layers["h"])
     path = ROOT / "site" / "assets" / "maps" / f"{st.lower()}.json"
-    write_json(path, {"w": W, "h": H, "source": "U.S. Census Bureau, 2024 state legislative districts (500K)",
-                      "d": dict(sorted(out.items(), key=lambda kv: (int("".join(c for c in kv[0] if c.isdigit())), kv[0])))})
-    print(f"Wrote {path} ({len(out)} districts, {path.stat().st_size // 1024} KB)")
+    write_json(path, doc)
+    n = {ch: len(v) for ch, v in doc["layers"].items()} if separate else len(doc["d"])
+    print(f"Wrote {path} ({n} districts, {path.stat().st_size // 1024} KB)")
     return 0
 
 
