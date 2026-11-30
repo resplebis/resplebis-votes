@@ -54,6 +54,18 @@
    "slug": "Berry"
   },
   {
+   "id": "h-153-bolden",
+   "ch": "h",
+   "name": "Stephanie T. Bolden",
+   "last": "Bolden",
+   "first": "Stephanie T.",
+   "d": "2",
+   "party": "D",
+   "current": false,
+   "ga": 153,
+   "source": "https://legis.delaware.gov/AssemblyMember/153/Bolden"
+  },
+  {
    "id": "p25079",
    "first_seen": "2026-11-30",
    "ch": "h",
@@ -161,6 +173,18 @@
    "slug": "CCarey"
   },
   {
+   "id": "h-153-carson",
+   "ch": "h",
+   "name": "William J. Carson",
+   "last": "Carson",
+   "first": "William J.",
+   "d": "28",
+   "party": "D",
+   "current": false,
+   "ga": 153,
+   "source": "https://legis.delaware.gov/AssemblyMember/153/Carson"
+  },
+  {
    "id": "p13589",
    "first_seen": "2026-11-30",
    "ch": "h",
@@ -185,6 +209,30 @@
     154
    ],
    "slug": "Chukwuocha"
+  },
+  {
+   "id": "h-153-collins",
+   "ch": "h",
+   "name": "Richard G. Collins",
+   "last": "Collins",
+   "first": "Richard G.",
+   "d": "41",
+   "party": "R",
+   "current": false,
+   "ga": 153,
+   "source": "https://legis.delaware.gov/AssemblyMember/153/Collins"
+  },
+  {
+   "id": "h-153-cooke",
+   "ch": "h",
+   "name": "Franklin D. Cooke",
+   "last": "Cooke",
+   "first": "Franklin D.",
+   "d": "16",
+   "party": "D",
+   "current": false,
+   "ga": 153,
+   "source": "https://legis.delaware.gov/AssemblyMember/153/Cooke"
   },
   {
    "id": "p352",
@@ -238,6 +286,30 @@
     153
    ],
    "slug": "FletcherDominguez"
+  },
+  {
+   "id": "h-153-gorman",
+   "ch": "h",
+   "name": "Mara Gorman",
+   "last": "Gorman",
+   "first": "Mara",
+   "d": "23",
+   "party": "D",
+   "current": false,
+   "ga": 153,
+   "source": "district from GA 153 roll calls: the only Representative district not held by another member"
+  },
+  {
+   "id": "h-153-gray",
+   "ch": "h",
+   "name": "Ronald E. Gray",
+   "last": "Gray",
+   "first": "Ronald E.",
+   "d": "38",
+   "party": "R",
+   "current": false,
+   "ga": 153,
+   "source": "https://legis.delaware.gov/AssemblyMember/153/Gray"
   },
   {
    "id": "p25086",
@@ -318,6 +390,42 @@
     154
    ],
    "slug": "Harris"
+  },
+  {
+   "id": "h-153-heffernan",
+   "ch": "h",
+   "name": "Debra Heffernan",
+   "last": "Heffernan",
+   "first": "Debra",
+   "d": "6",
+   "party": "D",
+   "current": false,
+   "ga": 153,
+   "source": "https://legis.delaware.gov/AssemblyMember/153/Heffernan"
+  },
+  {
+   "id": "h-153-hensley",
+   "ch": "h",
+   "name": "Kevin S Hensley",
+   "last": "Hensley",
+   "first": "Kevin S",
+   "d": "9",
+   "party": "R",
+   "current": false,
+   "ga": 153,
+   "source": "https://legis.delaware.gov/AssemblyMember/153/Hensley"
+  },
+  {
+   "id": "h-153-hilovsky",
+   "ch": "h",
+   "name": "Jeff Hilovsky",
+   "last": "Hilovsky",
+   "first": "Jeff",
+   "d": "4",
+   "party": "R",
+   "current": false,
+   "ga": 153,
+   "source": "https://legis.delaware.gov/AssemblyMember/153/Hilovsky"
   },
   {
    "id": "p25087",
@@ -693,6 +801,18 @@
    "slug": "Norman"
   },
   {
+   "id": "h-153-ortega",
+   "ch": "h",
+   "name": "Josue O Ortega",
+   "last": "Ortega",
+   "first": "Josue O",
+   "d": "3",
+   "party": "D",
+   "current": false,
+   "ga": 153,
+   "source": "https://legis.delaware.gov/AssemblyMember/153/Ortega"
+  },
+  {
    "id": "p112",
    "first_seen": "2026-11-30",
    "ch": "h",
@@ -719,6 +839,18 @@
    "slug": "Osienski"
   },
   {
+   "id": "h-153-parker-selby",
+   "ch": "h",
+   "name": "Stell Parker Selby",
+   "last": "Parker Selby",
+   "first": "Stell Parker",
+   "d": "20",
+   "party": "D",
+   "current": false,
+   "ga": 153,
+   "source": "https://legis.delaware.gov/AssemblyMember/153/Parker Selby"
+  },
+  {
    "id": "p24308",
    "first_seen": "2026-11-30",
    "ch": "h",
@@ -743,6 +875,18 @@
     154
    ],
    "slug": "Phillips"
+  },
+  {
+   "id": "h-153-postles",
+   "ch": "h",
+   "name": "Charles S Postles Jr.",
+   "last": "Postles",
+   "first": "Charles S Postles",
+   "d": "33",
+   "party": "R",
+   "current": false,
+   "ga": 153,
+   "source": "https://legis.delaware.gov/AssemblyMember/153/Postles"
   },
   {
    "id": "p25085",
@@ -1086,6 +1230,18 @@
    "slug": "WilsonAnton"
   },
   {
+   "id": "h-153-yearick",
+   "ch": "h",
+   "name": "Lyndon D. Yearick",
+   "last": "Yearick",
+   "first": "Lyndon D.",
+   "d": "34",
+   "party": "R",
+   "current": false,
+   "ga": 153,
+   "source": "https://legis.delaware.gov/AssemblyMember/153/Yearick"
+  },
+  {
    "id": "p13600",
    "first_seen": "2026-11-30",
    "ch": "s",
@@ -1188,6 +1344,18 @@
     154
    ],
    "slug": ""
+  },
+  {
+   "id": "s-153-gay",
+   "ch": "s",
+   "name": "Kyle Evans Gay",
+   "last": "Gay",
+   "first": "Kyle Evans",
+   "d": "5",
+   "party": "D",
+   "current": false,
+   "ga": 153,
+   "source": "https://legis.delaware.gov/AssemblyMember/153/Gay"
   },
   {
    "id": "p24632",
@@ -1316,6 +1484,18 @@
     154
    ],
    "slug": "Huxtable"
+  },
+  {
+   "id": "s-153-lawson",
+   "ch": "s",
+   "name": "Dave G. Lawson",
+   "last": "Lawson",
+   "first": "Dave G.",
+   "d": "15",
+   "party": "R",
+   "current": false,
+   "ga": 153,
+   "source": "https://legis.delaware.gov/AssemblyMember/153/Lawson"
   },
   {
    "id": "p13601",
@@ -1500,6 +1680,42 @@
    "slug": "Richardson"
   },
   {
+   "id": "s-153-s-mcbride",
+   "ch": "s",
+   "name": "Sarah McBride",
+   "last": "S. McBride",
+   "first": "Sarah",
+   "d": "1",
+   "party": "D",
+   "current": false,
+   "ga": 153,
+   "source": "https://legis.delaware.gov/AssemblyMember/153/S. McBride"
+  },
+  {
+   "id": "s-153-seigfried",
+   "ch": "s",
+   "name": "Ray Seigfried",
+   "last": "Seigfried",
+   "first": "Ray",
+   "d": "5",
+   "party": "D",
+   "current": false,
+   "ga": 153,
+   "source": "https://legis.delaware.gov/AssemblyMember/153/Seigfried"
+  },
+  {
+   "id": "s-153-sokola",
+   "ch": "s",
+   "name": "David P. Sokola",
+   "last": "Sokola",
+   "first": "David P.",
+   "d": "8",
+   "party": "D",
+   "current": false,
+   "ga": 153,
+   "source": "https://legis.delaware.gov/AssemblyMember/153/Sokola"
+  },
+  {
    "id": "p13602",
    "first_seen": "2026-11-30",
    "ch": "s",
@@ -1629,222 +1845,6 @@
     154
    ],
    "slug": "Wilson"
-  },
-  {
-   "id": "s-153-lawson",
-   "ch": "s",
-   "name": "Dave G. Lawson",
-   "last": "Lawson",
-   "first": "Dave G.",
-   "d": "15",
-   "party": "R",
-   "current": false,
-   "ga": 153,
-   "source": "https://legis.delaware.gov/AssemblyMember/153/Lawson"
-  },
-  {
-   "id": "s-153-seigfried",
-   "ch": "s",
-   "name": "Ray Seigfried",
-   "last": "Seigfried",
-   "first": "Ray",
-   "d": "5",
-   "party": "D",
-   "current": false,
-   "ga": 153,
-   "source": "https://legis.delaware.gov/AssemblyMember/153/Seigfried"
-  },
-  {
-   "id": "s-153-sokola",
-   "ch": "s",
-   "name": "David P. Sokola",
-   "last": "Sokola",
-   "first": "David P.",
-   "d": "8",
-   "party": "D",
-   "current": false,
-   "ga": 153,
-   "source": "https://legis.delaware.gov/AssemblyMember/153/Sokola"
-  },
-  {
-   "id": "h-153-bolden",
-   "ch": "h",
-   "name": "Stephanie T. Bolden",
-   "last": "Bolden",
-   "first": "Stephanie T.",
-   "d": "2",
-   "party": "D",
-   "current": false,
-   "ga": 153,
-   "source": "https://legis.delaware.gov/AssemblyMember/153/Bolden"
-  },
-  {
-   "id": "h-153-carson",
-   "ch": "h",
-   "name": "William J. Carson",
-   "last": "Carson",
-   "first": "William J.",
-   "d": "28",
-   "party": "D",
-   "current": false,
-   "ga": 153,
-   "source": "https://legis.delaware.gov/AssemblyMember/153/Carson"
-  },
-  {
-   "id": "h-153-collins",
-   "ch": "h",
-   "name": "Richard G. Collins",
-   "last": "Collins",
-   "first": "Richard G.",
-   "d": "41",
-   "party": "R",
-   "current": false,
-   "ga": 153,
-   "source": "https://legis.delaware.gov/AssemblyMember/153/Collins"
-  },
-  {
-   "id": "h-153-cooke",
-   "ch": "h",
-   "name": "Franklin D. Cooke",
-   "last": "Cooke",
-   "first": "Franklin D.",
-   "d": "16",
-   "party": "D",
-   "current": false,
-   "ga": 153,
-   "source": "https://legis.delaware.gov/AssemblyMember/153/Cooke"
-  },
-  {
-   "id": "h-153-gray",
-   "ch": "h",
-   "name": "Ronald E. Gray",
-   "last": "Gray",
-   "first": "Ronald E.",
-   "d": "38",
-   "party": "R",
-   "current": false,
-   "ga": 153,
-   "source": "https://legis.delaware.gov/AssemblyMember/153/Gray"
-  },
-  {
-   "id": "h-153-heffernan",
-   "ch": "h",
-   "name": "Debra Heffernan",
-   "last": "Heffernan",
-   "first": "Debra",
-   "d": "6",
-   "party": "D",
-   "current": false,
-   "ga": 153,
-   "source": "https://legis.delaware.gov/AssemblyMember/153/Heffernan"
-  },
-  {
-   "id": "h-153-hensley",
-   "ch": "h",
-   "name": "Kevin S Hensley",
-   "last": "Hensley",
-   "first": "Kevin S",
-   "d": "9",
-   "party": "R",
-   "current": false,
-   "ga": 153,
-   "source": "https://legis.delaware.gov/AssemblyMember/153/Hensley"
-  },
-  {
-   "id": "h-153-hilovsky",
-   "ch": "h",
-   "name": "Jeff Hilovsky",
-   "last": "Hilovsky",
-   "first": "Jeff",
-   "d": "4",
-   "party": "R",
-   "current": false,
-   "ga": 153,
-   "source": "https://legis.delaware.gov/AssemblyMember/153/Hilovsky"
-  },
-  {
-   "id": "h-153-ortega",
-   "ch": "h",
-   "name": "Josue O Ortega",
-   "last": "Ortega",
-   "first": "Josue O",
-   "d": "3",
-   "party": "D",
-   "current": false,
-   "ga": 153,
-   "source": "https://legis.delaware.gov/AssemblyMember/153/Ortega"
-  },
-  {
-   "id": "h-153-postles",
-   "ch": "h",
-   "name": "Charles S Postles Jr.",
-   "last": "Postles",
-   "first": "Charles S Postles",
-   "d": "33",
-   "party": "R",
-   "current": false,
-   "ga": 153,
-   "source": "https://legis.delaware.gov/AssemblyMember/153/Postles"
-  },
-  {
-   "id": "h-153-yearick",
-   "ch": "h",
-   "name": "Lyndon D. Yearick",
-   "last": "Yearick",
-   "first": "Lyndon D.",
-   "d": "34",
-   "party": "R",
-   "current": false,
-   "ga": 153,
-   "source": "https://legis.delaware.gov/AssemblyMember/153/Yearick"
-  },
-  {
-   "id": "h-153-gorman",
-   "ch": "h",
-   "name": "Mara Gorman",
-   "last": "Gorman",
-   "first": "Mara",
-   "d": "23",
-   "party": "D",
-   "current": false,
-   "ga": 153,
-   "source": "district from GA 153 roll calls: the only Representative district not held by another member"
-  },
-  {
-   "id": "h-153-parker-selby",
-   "ch": "h",
-   "name": "Stell Parker Selby",
-   "last": "Parker Selby",
-   "first": "Stell Parker",
-   "d": "20",
-   "party": "D",
-   "current": false,
-   "ga": 153,
-   "source": "https://legis.delaware.gov/AssemblyMember/153/Parker Selby"
-  },
-  {
-   "id": "s-153-gay",
-   "ch": "s",
-   "name": "Kyle Evans Gay",
-   "last": "Gay",
-   "first": "Kyle Evans",
-   "d": "5",
-   "party": "D",
-   "current": false,
-   "ga": 153,
-   "source": "https://legis.delaware.gov/AssemblyMember/153/Gay"
-  },
-  {
-   "id": "s-153-s-mcbride",
-   "ch": "s",
-   "name": "Sarah McBride",
-   "last": "S. McBride",
-   "first": "Sarah",
-   "d": "1",
-   "party": "D",
-   "current": false,
-   "ga": 153,
-   "source": "https://legis.delaware.gov/AssemblyMember/153/S. McBride"
   }
  ]
 }
