@@ -441,16 +441,25 @@ def update_votes(run: Run, ga: int, members: dict, meta: dict) -> None:
     except FetchError as e:
         run.problem(f"bill list for GA {ga} could not be read ({e}); kept the saved votes")
         return
-    bills = {}
-    titles = {parse_bill(b.get("LegislationDisplayCode") or ""): (b.get("ShortTitle") or b.get("LongTitle") or "").strip()
-              for b in items if parse_bill(b.get("LegislationDisplayCode") or "")}
-    for b in items:
-        key = parse_bill(b.get("LegislationDisplayCode") or "")
-        if not key:
-            continue          # an amended version of a bill: its votes are filed under the bill
-        parent = parse_bill(b.get("AmendmentParentLegislationDisplayCode") or "")
-        own = (b.get("ShortTitle") or b.get("LongTitle") or "").strip()
-        bills[key] = {"title": own or (f"Amendment to {bill_label(parent)}: {titles.get(parent, '')}".rstrip(": ") if parent else ""), "synopsis": (b.get("Synopsis") or "")[:600],
+    bills, titles = {}, {}
+    # Some bills are listed only as amended versions ('HB 75 w/ SA 3'); those give the bill its title and record.
+    plain = sorted(items, key=lambda b: not parse_bill(b.get("LegislationDisplayCode") or ""))
+    for b in plain:
+        key = item_key(b.get("LegislationDisplayCode") or "")
+        if key and not titles.get(key):
+            titles[key] = (b.get("ShortTitle") or b.get("LongTitle") or "").strip()
+    for b in plain:
+        code = b.get("LegislationDisplayCode") or ""
+        key = parse_bill(code) or item_key(code)
+        if not key or (key in bills and not parse_bill(code)):
+            continue          # an amended version of a bill that is listed itself: its votes are filed under the bill
+        # An amendment's parent comes from its own number ('HA 1 to HS 2 for HB 70' -> HS 2 for HB 70): the
+        # site's parent field is cut short for substitutes ('HS 2'). Its title is the bill's underneath.
+        m = re.fullmatch(r"[HS]A\d+TO(.+)", key)
+        parent = m.group(1) if m else parse_bill(b.get("AmendmentParentLegislationDisplayCode") or "") or ""
+        base = re.sub(r"^(?:[HS]A\d+TO)+", "", parent)
+        own = titles.get(key, "")
+        bills[key] = {"title": own or (f"Amendment to {bill_label(parent)}: {titles.get(base, '')}".rstrip(": ") if parent else ""), "synopsis": (b.get("Synopsis") or "")[:600],
                       "status": (b.get("StatusName") or "").strip(), "chapter": "", "passed": (b.get("StatusName") or "") in ("Signed", "Passed"),
                       "sponsor": (b.get("Sponsor") or "").strip(), "lid": b.get("LegislationId"),
                       "url": f"{SITE}/BillDetail?LegislationId={b.get('LegislationId')}", "long": (b.get("LongTitle") or "")[:300]}

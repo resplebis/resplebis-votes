@@ -158,6 +158,7 @@
   function drawMap() {
     const svg = $('#map'), P = LD(), units = UNITS();
     svg.setAttribute('viewBox', '0 0 ' + GEO.w + ' ' + GEO.h);
+    svg.classList.toggle('tall', GEO.h > GEO.w * 1.1);          // a tall state (Delaware): the map's height is capped
     let h = '<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#F1EDE5"/><line x1="0" y1="0" x2="0" y2="6" stroke="#CFC8BC" stroke-width="2"/></pattern></defs>';
     // Thick white lines underneath, fills on top, then thin lines: district borders read heavier than subdistrict borders.
     h += '<g>' + units.map(sd => '<path class="under" data-sd="' + sd + '" d="' + P[sd] + '" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/>').join('') + '</g>';
@@ -195,7 +196,7 @@
     const svg = $('#map'); if (!GEO) return;
     const bins = {}; UNITS().forEach(sd => { bins[sd] = BIN[binOf(sd)]; });
     svg.querySelectorAll('path.under, path.ld').forEach(p => p.setAttribute('fill', bins[p.dataset.sd].fill));
-    const vb = svg.viewBox.baseVal, upp = vb.width / (svg.getBoundingClientRect().width || 600);
+    const vb = svg.viewBox.baseVal, r = svg.getBoundingClientRect(), upp = Math.max(vb.width / (r.width || 600), r.height ? vb.height / r.height : 0);
     svg.style.setProperty('--lf', (10 * upp).toFixed(2) + 'px');
     svg.querySelectorAll('.lbl').forEach(t => { t.setAttribute('fill', bins[t.dataset.sd].ink); t.style.display = (+t.dataset.a / (upp * upp) > 700) ? '' : 'none'; });
     const P = LD(), sw = w => ' stroke-width="' + (w * upp).toFixed(2) + '"';
@@ -243,7 +244,9 @@
     if (!list) svg.setAttribute('viewBox', '0 0 ' + GEO.w + ' ' + GEO.h);
     else {
       let [x0, y0, x1, y1] = viewBoxOf(list);
-      let w = x1 - x0, h = y1 - y0; const ar = GEO.w / GEO.h;
+      // A zoomed view takes the shape of the map box (for a tall state, the capped box), so it fills it.
+      const r = svg.getBoundingClientRect(), ar = svg.classList.contains('tall') && r.width && r.height ? r.width / r.height : GEO.w / GEO.h;
+      let w = x1 - x0, h = y1 - y0;
       if (w / h < ar) { const nw = h * ar; x0 -= (nw - w) / 2; w = nw; } else { const nh = w / ar; y0 -= (nh - h) / 2; h = nh; }
       svg.setAttribute('viewBox', [x0 - w * .04, y0 - h * .04, w * 1.08, h * 1.08].map(n => n.toFixed(1)).join(' '));
     }

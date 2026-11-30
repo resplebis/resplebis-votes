@@ -150,6 +150,7 @@ table.parties th{font-size:11px;letter-spacing:.08em;text-transform:uppercase;co
 .map-shows p{margin:0;font-size:14px;color:var(--ink-2)}
 .map-box{position:relative;margin-top:10px;min-height:120px}
 svg.map{display:block;width:100%;height:auto}
+svg.map.tall{max-height:min(72vh,640px)}
 svg.map .st{stroke:#fff;stroke-width:.9;cursor:pointer}
 svg.map .hover-outline{fill:none;stroke:var(--ink);stroke-width:1.6;pointer-events:none}
 svg.map .sel-outline{fill:none;stroke:var(--maroon);stroke-width:3;pointer-events:none;stroke-linejoin:round}
