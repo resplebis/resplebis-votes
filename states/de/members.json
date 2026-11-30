@@ -1,0 +1,1850 @@
+{
+ "checked": "2026-11-30",
+ "members": [
+  {
+   "id": "p815",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "John Atkins",
+   "last": "Atkins",
+   "first": "John",
+   "d": "41",
+   "party": "R",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=815",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    154
+   ],
+   "not_served": [
+    153
+   ],
+   "slug": "Atkins"
+  },
+  {
+   "id": "p24821",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Alonna Berry",
+   "last": "Berry",
+   "first": "Alonna",
+   "d": "20",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=24821",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "Berry"
+  },
+  {
+   "id": "p25079",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Michelle H. Booker",
+   "last": "Booker",
+   "first": "Michelle",
+   "d": "2",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=25079",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "michelle.booker@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    154
+   ],
+   "not_served": [
+    153
+   ],
+   "slug": "Booker"
+  },
+  {
+   "id": "p24631",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Frank Burns",
+   "last": "Burns",
+   "first": "Frank",
+   "d": "21",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=24631",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "Frank.Burns@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "Burns"
+  },
+  {
+   "id": "p369",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "William Bush",
+   "last": "Bush",
+   "first": "William",
+   "d": "29",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=369",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "William.Bush@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "Bush"
+  },
+  {
+   "id": "p25088",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Carlie Carey",
+   "last": "Carey",
+   "first": "Carlie",
+   "d": "38",
+   "party": "R",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=25088",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    154
+   ],
+   "not_served": [
+    153
+   ],
+   "slug": "CCarey"
+  },
+  {
+   "id": "p13589",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Nnamdi O. Chukwuocha",
+   "last": "Chukwuocha",
+   "first": "Nnamdi",
+   "d": "1",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=13589",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "Nnamdi.Chukwuocha@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "Chukwuocha"
+  },
+  {
+   "id": "p352",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Timothy D. Dukes",
+   "last": "Dukes",
+   "first": "Timothy",
+   "d": "40",
+   "party": "R",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=352",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "Timothy.Dukes@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "Dukes"
+  },
+  {
+   "id": "p25080",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Branden Fletcher-Dominguez",
+   "last": "Fletcher-Dominguez",
+   "first": "Branden",
+   "d": "3",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=25080",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    154
+   ],
+   "not_served": [
+    153
+   ],
+   "slug": "FletcherDominguez"
+  },
+  {
+   "id": "p25086",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Tyeisha Grier",
+   "last": "Grier",
+   "first": "Tyeisha",
+   "d": "28",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=25086",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "tyeisha.grier@delawae.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    154
+   ],
+   "not_served": [
+    153
+   ],
+   "slug": "Grier"
+  },
+  {
+   "id": "p13593",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Krista Griffith",
+   "last": "Griffith",
+   "first": "Krista",
+   "d": "12",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=13593",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "Krista.Griffith@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "Griffith"
+  },
+  {
+   "id": "p24311",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Kerri Evelyn Harris",
+   "last": "Harris",
+   "first": "Kerri",
+   "d": "32",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=24311",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "kerrievelyn.harris@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "Harris"
+  },
+  {
+   "id": "p25087",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Morgan Hudson",
+   "last": "Hudson",
+   "first": "Morgan",
+   "d": "33",
+   "party": "R",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=25087",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    154
+   ],
+   "not_served": [
+    153
+   ],
+   "slug": "MHudson"
+  },
+  {
+   "id": "p13591",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Kendra Johnson",
+   "last": "Johnson",
+   "first": "Kendra",
+   "d": "5",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=13591",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "Kendra.Johnson@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "KJohnson"
+  },
+  {
+   "id": "p24515",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Valerie Jones Giltner",
+   "last": "Jones Giltner",
+   "first": "Valerie",
+   "d": "37",
+   "party": "R",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=24515",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "valerie.jonesgiltner@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "JonesGiltner"
+  },
+  {
+   "id": "p25083",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Ayanna Khan-Flowers",
+   "last": "Khan-Flowers",
+   "first": "Ayanna",
+   "d": "9",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=25083",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "ayanna.khanflowers@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    154
+   ],
+   "not_served": [
+    153
+   ],
+   "slug": "KhanFlowers"
+  },
+  {
+   "id": "p25082",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Rachel Krantz",
+   "last": "Krantz",
+   "first": "Rachel",
+   "d": "6",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=25082",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "rachel.krantz@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    154
+   ],
+   "not_served": [
+    153
+   ],
+   "slug": "Krantz"
+  },
+  {
+   "id": "p24002",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Larry Lambert",
+   "last": "Lambert",
+   "first": "Larry",
+   "d": "7",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=24002",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "Larry.Lambert@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "Lambert"
+  },
+  {
+   "id": "p25081",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Gregg Lindner",
+   "last": "Lindner",
+   "first": "Gregg",
+   "d": "4",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=25081",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "gregg.lindner@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    154
+   ],
+   "not_served": [
+    153
+   ],
+   "slug": "Lindner"
+  },
+  {
+   "id": "p317",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Sean M. Lynn",
+   "last": "Lynn",
+   "first": "Sean",
+   "d": "31",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=317",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "Sean.Lynn@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "Lynn"
+  },
+  {
+   "id": "p13595",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Melissa Minor-Brown",
+   "last": "Minor-Brown",
+   "first": "Melissa",
+   "d": "17",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=13595",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "Melissa.MinorBrown@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "MinorBrown"
+  },
+  {
+   "id": "p3143",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Sherae'a Moore",
+   "last": "Moore",
+   "first": "Sherae'a",
+   "d": "8",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=3143",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "Rae.Moore@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "SMoore"
+  },
+  {
+   "id": "p13597",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Shannon Morris",
+   "last": "Morris",
+   "first": "Shannon",
+   "d": "30",
+   "party": "R",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=13597",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "Shannon.Morris@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "Morris"
+  },
+  {
+   "id": "p24001",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Eric Morrison",
+   "last": "Morrison",
+   "first": "Eric",
+   "d": "27",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=24001",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "Eric.Morrison@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "Morrison"
+  },
+  {
+   "id": "p24307",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "DeShanna U Neal",
+   "last": "Neal",
+   "first": "DeShanna",
+   "d": "13",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=24307",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "deshanna.neal@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "Neal"
+  },
+  {
+   "id": "p25089",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Annie Norman",
+   "last": "Norman",
+   "first": "Annie",
+   "d": "34",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=25089",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "annie.norman@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    154
+   ],
+   "not_served": [
+    153
+   ],
+   "slug": "Norman"
+  },
+  {
+   "id": "p112",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Edward S. Osienski",
+   "last": "Osienski",
+   "first": "Edward",
+   "d": "24",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=112",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "Edward.Osienski@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "Osienski"
+  },
+  {
+   "id": "p24308",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Sophie Phillips",
+   "last": "Phillips",
+   "first": "Sophie",
+   "d": "18",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=24308",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "sophie.phillips@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "Phillips"
+  },
+  {
+   "id": "p25085",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Dave Redlawsk",
+   "last": "Redlawsk",
+   "first": "Dave",
+   "d": "23",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=25085",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "dave.redlawsk@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    154
+   ],
+   "not_served": [
+    153
+   ],
+   "slug": "Redlawsk"
+  },
+  {
+   "id": "p24310",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Cyndie Romer",
+   "last": "Romer",
+   "first": "Cyndie",
+   "d": "25",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=24310",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "cyndie.romer@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "Romer"
+  },
+  {
+   "id": "p24628",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Melanie Ross Levin",
+   "last": "Ross Levin",
+   "first": "Melanie",
+   "d": "10",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=24628",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "melanie.rosslevin@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "RossLevin"
+  },
+  {
+   "id": "p25084",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Pamela Salaam",
+   "last": "Salaam",
+   "first": "Pamela",
+   "d": "16",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=25084",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "pamela.salaam@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    154
+   ],
+   "not_served": [
+    153
+   ],
+   "slug": "Salaam"
+  },
+  {
+   "id": "p89",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Daniel B. Short",
+   "last": "Short",
+   "first": "Daniel",
+   "d": "39",
+   "party": "R",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=89",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "Daniel.Short@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "DShort"
+  },
+  {
+   "id": "p13599",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Bryan W. Shupe",
+   "last": "Shupe",
+   "first": "Bryan",
+   "d": "36",
+   "party": "R",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=13599",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "Bryan.Shupe@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "Shupe"
+  },
+  {
+   "id": "p24630",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Kamela T Smith",
+   "last": "Smith",
+   "first": "Kamela",
+   "d": "15",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=24630",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "kamela.smith@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "KamelaSmith"
+  },
+  {
+   "id": "p13596",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Michael F. Smith",
+   "last": "Smith",
+   "first": "Michael",
+   "d": "22",
+   "party": "R",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=13596",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "Michael.F.Smith@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "MichaelSmith"
+  },
+  {
+   "id": "p24629",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Claire Snyder-Hall",
+   "last": "Snyder-Hall",
+   "first": "Claire",
+   "d": "14",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=24629",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "claire.snyder-hall@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "SnyderHall"
+  },
+  {
+   "id": "p169",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Jeffrey N. Spiegelman",
+   "last": "Spiegelman",
+   "first": "Jeffrey",
+   "d": "11",
+   "party": "R",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=169",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "Spiegelman"
+  },
+  {
+   "id": "p13598",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Jesse R. Vanderwende",
+   "last": "Vanderwende",
+   "first": "Jesse",
+   "d": "35",
+   "party": "R",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=13598",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "Jesse.Vanderwende@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "Vanderwende"
+  },
+  {
+   "id": "p198",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Kimberly Williams",
+   "last": "Williams",
+   "first": "Kimberly",
+   "d": "19",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=198",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "Kimberly.Williams@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "KWilliams"
+  },
+  {
+   "id": "p232",
+   "first_seen": "2026-11-30",
+   "ch": "h",
+   "name": "Madinah Wilson-Anton",
+   "last": "Wilson-Anton",
+   "first": "Madinah",
+   "d": "26",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=232",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "Madinah.Wilson-Anton@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "WilsonAnton"
+  },
+  {
+   "id": "p13600",
+   "first_seen": "2026-11-30",
+   "ch": "s",
+   "name": "Darius J. Brown",
+   "last": "Brown",
+   "first": "Darius",
+   "d": "2",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=13600",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "Darius.Brown@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "Brown"
+  },
+  {
+   "id": "p24305",
+   "first_seen": "2026-11-30",
+   "ch": "s",
+   "name": "Eric Buckson",
+   "last": "Buckson",
+   "first": "Eric",
+   "d": "16",
+   "party": "R",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=24305",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "eric.buckson@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "Buckson"
+  },
+  {
+   "id": "p24715",
+   "first_seen": "2026-11-30",
+   "ch": "s",
+   "name": "Daniel Cruce",
+   "last": "Cruce",
+   "first": "Daniel",
+   "d": "1",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=24715",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "daniel.cruce@delaware.gov",
+   "since": "2025-02-15",
+   "since_exact": true,
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "Cruce"
+  },
+  {
+   "id": "p25077",
+   "first_seen": "2026-11-30",
+   "ch": "s",
+   "name": "Shay Frisby",
+   "last": "Frisby",
+   "first": "Shay",
+   "d": "5",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=25077",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    154
+   ],
+   "slug": ""
+  },
+  {
+   "id": "p24632",
+   "first_seen": "2026-11-30",
+   "ch": "s",
+   "name": "Mara Gorman",
+   "last": "Gorman",
+   "first": "Mara",
+   "d": "8",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=24632",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    154
+   ],
+   "slug": ""
+  },
+  {
+   "id": "p3212",
+   "first_seen": "2026-11-30",
+   "ch": "s",
+   "name": "Stephanie L. Hansen",
+   "last": "Hansen",
+   "first": "Stephanie",
+   "d": "10",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=3212",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "Stephanie.Hansen@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "Hansen"
+  },
+  {
+   "id": "p126",
+   "first_seen": "2026-11-30",
+   "ch": "s",
+   "name": "Gerald W. Hocker",
+   "last": "Hocker",
+   "first": "Gerald",
+   "d": "20",
+   "party": "R",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=126",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "Gerald.Hocker@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "Hocker"
+  },
+  {
+   "id": "p24304",
+   "first_seen": "2026-11-30",
+   "ch": "s",
+   "name": "Kyra L. Hoffner",
+   "last": "Hoffner",
+   "first": "Kyra",
+   "d": "14",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=24304",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "kyra.hoffner@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "Hoffner"
+  },
+  {
+   "id": "p24303",
+   "first_seen": "2026-11-30",
+   "ch": "s",
+   "name": "Russell Huxtable",
+   "last": "Huxtable",
+   "first": "Russell",
+   "d": "6",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=24303",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "russell.huxtable@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "Huxtable"
+  },
+  {
+   "id": "p13601",
+   "first_seen": "2026-11-30",
+   "ch": "s",
+   "name": "S. Elizabeth Lockman",
+   "last": "Lockman",
+   "first": "S.",
+   "d": "3",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=13601",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "Elizabeth.Lockman@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "Lockman"
+  },
+  {
+   "id": "p1272",
+   "first_seen": "2026-11-30",
+   "ch": "s",
+   "name": "Spiros Mantzavinos",
+   "last": "Mantzavinos",
+   "first": "Spiros",
+   "d": "7",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=1272",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "Spiros.Mantzavinos@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "Mantzavinos"
+  },
+  {
+   "id": "p355",
+   "first_seen": "2026-11-30",
+   "ch": "s",
+   "name": "Trey Paradee",
+   "last": "Paradee",
+   "first": "Trey",
+   "d": "17",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=355",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "Trey.Paradee@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "Paradee"
+  },
+  {
+   "id": "p9",
+   "first_seen": "2026-11-30",
+   "ch": "s",
+   "name": "Brian Pettyjohn",
+   "last": "Pettyjohn",
+   "first": "Brian",
+   "d": "19",
+   "party": "R",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=9",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "Brian.Pettyjohn@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "Pettyjohn"
+  },
+  {
+   "id": "p24000",
+   "first_seen": "2026-11-30",
+   "ch": "s",
+   "name": "Marie Pinkney",
+   "last": "Pinkney",
+   "first": "Marie",
+   "d": "13",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=24000",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "Marie.Pinkney@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "Pinkney"
+  },
+  {
+   "id": "p249",
+   "first_seen": "2026-11-30",
+   "ch": "s",
+   "name": "Nicole Poore",
+   "last": "Poore",
+   "first": "Nicole",
+   "d": "12",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=249",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "Nicole.Poore@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "Poore"
+  },
+  {
+   "id": "p10",
+   "first_seen": "2026-11-30",
+   "ch": "s",
+   "name": "Bryant L. Richardson",
+   "last": "Richardson",
+   "first": "Bryant",
+   "d": "21",
+   "party": "R",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=10",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "Bryant.Richardson@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "Richardson"
+  },
+  {
+   "id": "p13602",
+   "first_seen": "2026-11-30",
+   "ch": "s",
+   "name": "Laura V. Sturgeon",
+   "last": "Sturgeon",
+   "first": "Laura",
+   "d": "4",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=13602",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "Laura.Sturgeon@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "Sturgeon"
+  },
+  {
+   "id": "p25078",
+   "first_seen": "2026-11-30",
+   "ch": "s",
+   "name": "Emily A.  Thompson",
+   "last": "Thompson",
+   "first": "Emily",
+   "d": "15",
+   "party": "R",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=25078",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    154
+   ],
+   "not_served": [
+    153
+   ],
+   "slug": "Thompson"
+  },
+  {
+   "id": "p13",
+   "first_seen": "2026-11-30",
+   "ch": "s",
+   "name": "Bryan Townsend",
+   "last": "Townsend",
+   "first": "Bryan",
+   "d": "11",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=13",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "Bryan.Townsend@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "Townsend"
+  },
+  {
+   "id": "p3131",
+   "first_seen": "2026-11-30",
+   "ch": "s",
+   "name": "John \"Jack\" Walsh",
+   "last": "Walsh",
+   "first": "John \"Jack\"",
+   "d": "9",
+   "party": "D",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=3131",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "John.Walsh@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "Walsh"
+  },
+  {
+   "id": "p92",
+   "first_seen": "2026-11-30",
+   "ch": "s",
+   "name": "David L. Wilson",
+   "last": "Wilson",
+   "first": "David",
+   "d": "18",
+   "party": "R",
+   "leader": null,
+   "url": "https://legis.delaware.gov/LegislatorDetail?personId=92",
+   "current": true,
+   "last_seen": "2026-11-30",
+   "email": "David.L.Wilson@delaware.gov",
+   "committees": [],
+   "office": [
+    "Legislative Hall, 411 Legislative Avenue",
+    "Dover, DE 19901"
+   ],
+   "details_checked": "2026-11-30",
+   "served": [
+    153,
+    154
+   ],
+   "slug": "Wilson"
+  },
+  {
+   "id": "s-153-lawson",
+   "ch": "s",
+   "name": "Dave G. Lawson",
+   "last": "Lawson",
+   "first": "Dave G.",
+   "d": "15",
+   "party": "R",
+   "current": false,
+   "ga": 153,
+   "source": "https://legis.delaware.gov/AssemblyMember/153/Lawson"
+  },
+  {
+   "id": "s-153-seigfried",
+   "ch": "s",
+   "name": "Ray Seigfried",
+   "last": "Seigfried",
+   "first": "Ray",
+   "d": "5",
+   "party": "D",
+   "current": false,
+   "ga": 153,
+   "source": "https://legis.delaware.gov/AssemblyMember/153/Seigfried"
+  },
+  {
+   "id": "s-153-sokola",
+   "ch": "s",
+   "name": "David P. Sokola",
+   "last": "Sokola",
+   "first": "David P.",
+   "d": "8",
+   "party": "D",
+   "current": false,
+   "ga": 153,
+   "source": "https://legis.delaware.gov/AssemblyMember/153/Sokola"
+  },
+  {
+   "id": "h-153-bolden",
+   "ch": "h",
+   "name": "Stephanie T. Bolden",
+   "last": "Bolden",
+   "first": "Stephanie T.",
+   "d": "2",
+   "party": "D",
+   "current": false,
+   "ga": 153,
+   "source": "https://legis.delaware.gov/AssemblyMember/153/Bolden"
+  },
+  {
+   "id": "h-153-carson",
+   "ch": "h",
+   "name": "William J. Carson",
+   "last": "Carson",
+   "first": "William J.",
+   "d": "28",
+   "party": "D",
+   "current": false,
+   "ga": 153,
+   "source": "https://legis.delaware.gov/AssemblyMember/153/Carson"
+  },
+  {
+   "id": "h-153-collins",
+   "ch": "h",
+   "name": "Richard G. Collins",
+   "last": "Collins",
+   "first": "Richard G.",
+   "d": "41",
+   "party": "R",
+   "current": false,
+   "ga": 153,
+   "source": "https://legis.delaware.gov/AssemblyMember/153/Collins"
+  },
+  {
+   "id": "h-153-cooke",
+   "ch": "h",
+   "name": "Franklin D. Cooke",
+   "last": "Cooke",
+   "first": "Franklin D.",
+   "d": "16",
+   "party": "D",
+   "current": false,
+   "ga": 153,
+   "source": "https://legis.delaware.gov/AssemblyMember/153/Cooke"
+  },
+  {
+   "id": "h-153-gray",
+   "ch": "h",
+   "name": "Ronald E. Gray",
+   "last": "Gray",
+   "first": "Ronald E.",
+   "d": "38",
+   "party": "R",
+   "current": false,
+   "ga": 153,
+   "source": "https://legis.delaware.gov/AssemblyMember/153/Gray"
+  },
+  {
+   "id": "h-153-heffernan",
+   "ch": "h",
+   "name": "Debra Heffernan",
+   "last": "Heffernan",
+   "first": "Debra",
+   "d": "6",
+   "party": "D",
+   "current": false,
+   "ga": 153,
+   "source": "https://legis.delaware.gov/AssemblyMember/153/Heffernan"
+  },
+  {
+   "id": "h-153-hensley",
+   "ch": "h",
+   "name": "Kevin S Hensley",
+   "last": "Hensley",
+   "first": "Kevin S",
+   "d": "9",
+   "party": "R",
+   "current": false,
+   "ga": 153,
+   "source": "https://legis.delaware.gov/AssemblyMember/153/Hensley"
+  },
+  {
+   "id": "h-153-hilovsky",
+   "ch": "h",
+   "name": "Jeff Hilovsky",
+   "last": "Hilovsky",
+   "first": "Jeff",
+   "d": "4",
+   "party": "R",
+   "current": false,
+   "ga": 153,
+   "source": "https://legis.delaware.gov/AssemblyMember/153/Hilovsky"
+  },
+  {
+   "id": "h-153-ortega",
+   "ch": "h",
+   "name": "Josue O Ortega",
+   "last": "Ortega",
+   "first": "Josue O",
+   "d": "3",
+   "party": "D",
+   "current": false,
+   "ga": 153,
+   "source": "https://legis.delaware.gov/AssemblyMember/153/Ortega"
+  },
+  {
+   "id": "h-153-postles",
+   "ch": "h",
+   "name": "Charles S Postles Jr.",
+   "last": "Postles",
+   "first": "Charles S Postles",
+   "d": "33",
+   "party": "R",
+   "current": false,
+   "ga": 153,
+   "source": "https://legis.delaware.gov/AssemblyMember/153/Postles"
+  },
+  {
+   "id": "h-153-yearick",
+   "ch": "h",
+   "name": "Lyndon D. Yearick",
+   "last": "Yearick",
+   "first": "Lyndon D.",
+   "d": "34",
+   "party": "R",
+   "current": false,
+   "ga": 153,
+   "source": "https://legis.delaware.gov/AssemblyMember/153/Yearick"
+  },
+  {
+   "id": "h-153-gorman",
+   "ch": "h",
+   "name": "Mara Gorman",
+   "last": "Gorman",
+   "first": "Mara",
+   "d": "23",
+   "party": "D",
+   "current": false,
+   "ga": 153,
+   "source": "district from GA 153 roll calls: the only Representative district not held by another member"
+  },
+  {
+   "id": "h-153-parker-selby",
+   "ch": "h",
+   "name": "Stell Parker Selby",
+   "last": "Parker Selby",
+   "first": "Stell Parker",
+   "d": "20",
+   "party": "D",
+   "current": false,
+   "ga": 153,
+   "source": "https://legis.delaware.gov/AssemblyMember/153/Parker Selby"
+  },
+  {
+   "id": "s-153-gay",
+   "ch": "s",
+   "name": "Kyle Evans Gay",
+   "last": "Gay",
+   "first": "Kyle Evans",
+   "d": "5",
+   "party": "D",
+   "current": false,
+   "ga": 153,
+   "source": "https://legis.delaware.gov/AssemblyMember/153/Gay"
+  },
+  {
+   "id": "s-153-s-mcbride",
+   "ch": "s",
+   "name": "Sarah McBride",
+   "last": "S. McBride",
+   "first": "Sarah",
+   "d": "1",
+   "party": "D",
+   "current": false,
+   "ga": 153,
+   "source": "https://legis.delaware.gov/AssemblyMember/153/S. McBride"
+  }
+ ]
+}
