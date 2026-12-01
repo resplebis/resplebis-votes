@@ -1,0 +1,10619 @@
+{
+ "official": {
+  "2026lg222:A1072": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 190,
+     "t": [
+      59,
+      20,
+      1,
+      0
+     ],
+     "sig": "a2173bf9114e9dac"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A1079": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 60,
+     "t": [
+      70,
+      2,
+      8,
+      0
+     ],
+     "sig": "61c8a2640a7f1db1"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A1205": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 73,
+     "t": [
+      72,
+      0,
+      8,
+      0
+     ],
+     "sig": "b8d6119b39cbe37f"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A1207": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-09-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 323,
+     "t": [
+      66,
+      3,
+      8,
+      3
+     ],
+     "sig": "cd9aed3314353403"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A1295": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 74,
+     "t": [
+      71,
+      0,
+      9,
+      0
+     ],
+     "sig": "07ccd52e51543163"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A1315": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 385,
+     "t": [
+      74,
+      1,
+      2,
+      3
+     ],
+     "sig": "2eea3e8f1e7dc734"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A1323": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-02-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 11,
+     "t": [
+      78,
+      1,
+      1,
+      0
+     ],
+     "sig": "45b3e81fdcb6f469"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A1340": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-05-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 95,
+     "t": [
+      77,
+      0,
+      3,
+      0
+     ],
+     "sig": "2d2c9ba1192b9813"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A1406": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 349,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "a71bedf84750b1fc"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A1407": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 351,
+     "t": [
+      76,
+      0,
+      3,
+      1
+     ],
+     "sig": "6c8f06389f26411e"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A1408": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 353,
+     "t": [
+      78,
+      0,
+      2,
+      0
+     ],
+     "sig": "b50fc8bb7937bdba"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A1502": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-05-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 97,
+     "t": [
+      59,
+      18,
+      3,
+      0
+     ],
+     "sig": "02da40e2540cadc1"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A1516": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-11",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 129,
+     "t": [
+      76,
+      3,
+      1,
+      0
+     ],
+     "sig": "4f8af6245c32a46a"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "SUB FOR S-1116",
+     "seq": 296,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 297,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A1517": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 209,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "404f1791595bd8a9"
+    },
+    {
+     "ch": "s",
+     "date": "2026-10-22",
+     "action": "SUB FOR S-4636",
+     "seq": 371,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-10-22",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 372,
+     "t": [
+      39,
+      0,
+      1,
+      0
+     ],
+     "sig": "e2905c37dfd7c5e3"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A1552": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-05-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 91,
+     "t": [
+      73,
+      3,
+      4,
+      0
+     ],
+     "sig": "6791e8768bac7b2d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "SUB FOR S-205",
+     "seq": 298,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 299,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A1646": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 383,
+     "t": [
+      77,
+      0,
+      3,
+      0
+     ],
+     "sig": "c141cce390fa39a7"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A1715": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "MOTION TAB MOTION",
+     "seq": 29,
+     "t": [
+      41,
+      20,
+      17,
+      2
+     ],
+     "sig": "e141e7e0a90c1a8d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 30,
+     "t": [
+      54,
+      20,
+      6,
+      0
+     ],
+     "sig": "22e9f18b7840d089"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "SUB FOR S-282",
+     "seq": 212,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "TABLE MOTION",
+     "seq": 213,
+     "t": [
+      25,
+      15,
+      0,
+      0
+     ],
+     "sig": "d4ede86d94ec0a71"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 214,
+     "t": [
+      25,
+      14,
+      1,
+      0
+     ],
+     "sig": "edca7511e4ff91d6"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "CONCUR IN SA",
+     "seq": 292,
+     "t": [
+      57,
+      21,
+      2,
+      0
+     ],
+     "sig": "7fcd45fd70799183"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A1738": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 75,
+     "t": [
+      70,
+      1,
+      9,
+      0
+     ],
+     "sig": "9b0e00388652428a"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "SUB FOR S-3233",
+     "seq": 175,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 176,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A1821": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 387,
+     "t": [
+      75,
+      0,
+      4,
+      1
+     ],
+     "sig": "384cc0985053b7fd"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A1830": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-11",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 147,
+     "t": [
+      76,
+      0,
+      4,
+      0
+     ],
+     "sig": "575f1ddae436f5e1"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A1872": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 62,
+     "t": [
+      71,
+      0,
+      9,
+      0
+     ],
+     "sig": "3b6cb78ae167193d"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A1873": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 68,
+     "t": [
+      71,
+      0,
+      9,
+      0
+     ],
+     "sig": "4c1cda07e4425a28"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A1959": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 63,
+     "t": [
+      72,
+      0,
+      8,
+      0
+     ],
+     "sig": "4c54fcfaae54e4d5"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A2001": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-09-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 324,
+     "t": [
+      74,
+      0,
+      6,
+      0
+     ],
+     "sig": "9790893ce01c0330"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A2007": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 362,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "a71bedf84750b1fc"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A2018": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-09-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 326,
+     "t": [
+      73,
+      0,
+      7,
+      0
+     ],
+     "sig": "f90c37bfcb76b949"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A2054": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 356,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "a71bedf84750b1fc"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A2078": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-02-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 8,
+     "t": [
+      73,
+      6,
+      1,
+      0
+     ],
+     "sig": "824c4a0203f11aa7"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A2100": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 210,
+     "t": [
+      78,
+      0,
+      2,
+      0
+     ],
+     "sig": "a7c4d2b797a1212e"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A2127": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "MOTION TAB MOTION",
+     "seq": 39,
+     "t": [
+      41,
+      21,
+      17,
+      1
+     ],
+     "sig": "d22f857f127a887c"
+    },
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 40,
+     "t": [
+      72,
+      0,
+      8,
+      0
+     ],
+     "sig": "ecff2c707ec2ac3e"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A2132": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-05-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 106,
+     "t": [
+      77,
+      0,
+      3,
+      0
+     ],
+     "sig": "2d2c9ba1192b9813"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "SUB FOR S-3786",
+     "seq": 300,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 301,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A2159": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 208,
+     "t": [
+      70,
+      4,
+      4,
+      2
+     ],
+     "sig": "dbb1f4e69c050d2a"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A2163": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 350,
+     "t": [
+      77,
+      0,
+      3,
+      0
+     ],
+     "sig": "d4941693c0993fac"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A2195": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 64,
+     "t": [
+      72,
+      0,
+      8,
+      0
+     ],
+     "sig": "c2862c8916f908ab"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A2199": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 76,
+     "t": [
+      71,
+      0,
+      9,
+      0
+     ],
+     "sig": "3cfcb71e8a780920"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A2205": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 61,
+     "t": [
+      71,
+      0,
+      9,
+      0
+     ],
+     "sig": "17eb360e43bdf05c"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A2210": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 376,
+     "t": [
+      62,
+      16,
+      2,
+      0
+     ],
+     "sig": "fe909868c9d4943f"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A2232": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 366,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "a71bedf84750b1fc"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A2240": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-11",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 145,
+     "t": [
+      78,
+      0,
+      2,
+      0
+     ],
+     "sig": "7db50a462da132f4"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A2259": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 65,
+     "t": [
+      73,
+      0,
+      7,
+      0
+     ],
+     "sig": "836cc56257c81561"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A2268": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-11",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 148,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "a7a7e13fced7c70b"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A2288": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 388,
+     "t": [
+      75,
+      1,
+      3,
+      1
+     ],
+     "sig": "070688d5628fd245"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A2312": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 38,
+     "t": [
+      72,
+      0,
+      8,
+      0
+     ],
+     "sig": "c3ea1878b0921018"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A2342": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-09-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 303,
+     "t": [
+      74,
+      0,
+      6,
+      0
+     ],
+     "sig": "18d0f8ee6622e311"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A2355": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 377,
+     "t": [
+      77,
+      1,
+      2,
+      0
+     ],
+     "sig": "d7efe567aecdea64"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A2375": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-09-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 304,
+     "t": [
+      74,
+      0,
+      6,
+      0
+     ],
+     "sig": "6c814427b1f63c1b"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A2380": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 211,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "404f1791595bd8a9"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A2388": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 66,
+     "t": [
+      70,
+      1,
+      9,
+      0
+     ],
+     "sig": "edd0811bea4a79f3"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "SUB FOR S-552",
+     "seq": 236,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 237,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "CONCUR IN SA",
+     "seq": 285,
+     "t": [
+      77,
+      1,
+      2,
+      0
+     ],
+     "sig": "90b2943b7c59b3af"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A2391": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 69,
+     "t": [
+      71,
+      1,
+      8,
+      0
+     ],
+     "sig": "87c8575904943244"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "SUB FOR S-149",
+     "seq": 177,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 178,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "CONCUR IN SA",
+     "seq": 212,
+     "t": [
+      78,
+      1,
+      1,
+      0
+     ],
+     "sig": "bcddc617037bae75"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A2401": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 34,
+     "t": [
+      55,
+      17,
+      8,
+      0
+     ],
+     "sig": "7d3e180b5a979612"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "SUB FOR S-312",
+     "seq": 179,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 180,
+     "t": [
+      27,
+      12,
+      1,
+      0
+     ],
+     "sig": "c35821dbb00fec08"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "CONCUR IN SA",
+     "seq": 191,
+     "t": [
+      59,
+      20,
+      1,
+      0
+     ],
+     "sig": "a2173bf9114e9dac"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A2403": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 213,
+     "t": [
+      76,
+      3,
+      1,
+      0
+     ],
+     "sig": "9c05c41b003aeff6"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A2457": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-09-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 327,
+     "t": [
+      74,
+      0,
+      6,
+      0
+     ],
+     "sig": "9790893ce01c0330"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A2519": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-05-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 107,
+     "t": [
+      73,
+      1,
+      6,
+      0
+     ],
+     "sig": "74e1ab9a9f7d7a15"
+    },
+    {
+     "ch": "s",
+     "date": "2026-05-28",
+     "action": "SUB FOR S-2064",
+     "seq": 125,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-05-28",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 126,
+     "t": [
+      36,
+      0,
+      4,
+      0
+     ],
+     "sig": "cbf805fa675e73d5"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A2550": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 235,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "404f1791595bd8a9"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A2733": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-05-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 109,
+     "t": [
+      75,
+      2,
+      3,
+      0
+     ],
+     "sig": "3cfe9db4015e75a0"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A2739": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-05-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 103,
+     "t": [
+      57,
+      19,
+      4,
+      0
+     ],
+     "sig": "dc107f8ca29a460c"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A2753": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 390,
+     "t": [
+      77,
+      0,
+      3,
+      0
+     ],
+     "sig": "c141cce390fa39a7"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A2757": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 168,
+     "t": [
+      57,
+      21,
+      1,
+      1
+     ],
+     "sig": "efc838f7da8c88d1"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "SUB FOR S-1673",
+     "seq": 308,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 309,
+     "t": [
+      25,
+      15,
+      0,
+      0
+     ],
+     "sig": "d4ede86d94ec0a71"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A2772": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 381,
+     "t": [
+      78,
+      0,
+      2,
+      0
+     ],
+     "sig": "8a573b14f0627662"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A2777": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 70,
+     "t": [
+      71,
+      0,
+      9,
+      0
+     ],
+     "sig": "5833e0410c5abdf7"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A3064": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-05-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 110,
+     "t": [
+      77,
+      0,
+      3,
+      0
+     ],
+     "sig": "2d2c9ba1192b9813"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A3094": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 215,
+     "t": [
+      75,
+      3,
+      1,
+      1
+     ],
+     "sig": "5a98ea0f7ba56eea"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A3108": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-05-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 111,
+     "t": [
+      76,
+      0,
+      4,
+      0
+     ],
+     "sig": "890a13be0850c86d"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A317": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "MOTION TAB MOTION",
+     "seq": 403,
+     "t": [
+      42,
+      23,
+      15,
+      0
+     ],
+     "sig": "09b15c35798abc27"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A3237": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-09-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 328,
+     "t": [
+      71,
+      1,
+      8,
+      0
+     ],
+     "sig": "cca53db901196224"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A3238": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 77,
+     "t": [
+      68,
+      2,
+      10,
+      0
+     ],
+     "sig": "9baf2614d9eae758"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A3240": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 226,
+     "t": [
+      77,
+      2,
+      1,
+      0
+     ],
+     "sig": "97d62067945f560d"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A3242": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 375,
+     "t": [
+      72,
+      0,
+      3,
+      5
+     ],
+     "sig": "6bcb53fd510de738"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A3255": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 229,
+     "t": [
+      77,
+      0,
+      3,
+      0
+     ],
+     "sig": "42d4ecb75ee229a7"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A3256": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-05-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 112,
+     "t": [
+      74,
+      0,
+      5,
+      1
+     ],
+     "sig": "c8a8dd7ef07d7f85"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A3318": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 25,
+     "t": [
+      72,
+      0,
+      6,
+      2
+     ],
+     "sig": "c120e39d90de0c8f"
+    },
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "CONCUR IN SA",
+     "seq": 81,
+     "t": [
+      68,
+      0,
+      11,
+      1
+     ],
+     "sig": "203b3fef75ab2798"
+    },
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "2ND READING",
+     "seq": 82,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "AMEND",
+     "seq": 83,
+     "t": [
+      38,
+      0,
+      2,
+      0
+     ],
+     "sig": "039b03ee0a112e17"
+    },
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "SUB FOR S-1193",
+     "seq": 84,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 85,
+     "t": [
+      38,
+      0,
+      2,
+      0
+     ],
+     "sig": "039b03ee0a112e17"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A3389": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 398,
+     "t": [
+      71,
+      5,
+      4,
+      0
+     ],
+     "sig": "64414d10eb74ffe9"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A3390": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 348,
+     "t": [
+      77,
+      0,
+      3,
+      0
+     ],
+     "sig": "99a39670ed95c4e0"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A3392": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-11",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 130,
+     "t": [
+      59,
+      16,
+      5,
+      0
+     ],
+     "sig": "8c8fa7b9075f6361"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A3434": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 230,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "404f1791595bd8a9"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A3481": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 192,
+     "t": [
+      55,
+      19,
+      2,
+      4
+     ],
+     "sig": "d640a553a8aacbcc"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A3496": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-09-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 307,
+     "t": [
+      58,
+      16,
+      6,
+      0
+     ],
+     "sig": "835fe9efdbbb23d6"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A3497": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 172,
+     "t": [
+      57,
+      22,
+      1,
+      0
+     ],
+     "sig": "dc0628fdef0c3385"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "SUB FOR S-451",
+     "seq": 306,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 307,
+     "t": [
+      33,
+      4,
+      3,
+      0
+     ],
+     "sig": "797dc1dd7c3414d3"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A3507": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 71,
+     "t": [
+      59,
+      11,
+      8,
+      2
+     ],
+     "sig": "37298fc209aacf39"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A3523": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 72,
+     "t": [
+      66,
+      3,
+      11,
+      0
+     ],
+     "sig": "12fffd8e169d44aa"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A3558": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-09-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 331,
+     "t": [
+      72,
+      1,
+      6,
+      1
+     ],
+     "sig": "ec6172748c7c2518"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A3571": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 59,
+     "t": [
+      73,
+      0,
+      7,
+      0
+     ],
+     "sig": "836cc56257c81561"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A3577": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-05-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 113,
+     "t": [
+      76,
+      0,
+      4,
+      0
+     ],
+     "sig": "19961dd46428c58f"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A3877": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 32,
+     "t": [
+      55,
+      19,
+      6,
+      0
+     ],
+     "sig": "70d740c42d736539"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "SUB FOR S-2960",
+     "seq": 238,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 239,
+     "t": [
+      24,
+      15,
+      1,
+      0
+     ],
+     "sig": "ff57dd89eda94529"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "CONCUR IN SA",
+     "seq": 291,
+     "t": [
+      58,
+      20,
+      2,
+      0
+     ],
+     "sig": "b170715a08d6e221"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A3882": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 54,
+     "t": [
+      73,
+      0,
+      7,
+      0
+     ],
+     "sig": "836cc56257c81561"
+    },
+    {
+     "ch": "s",
+     "date": "2026-05-28",
+     "action": "SUB FOR S-3426",
+     "seq": 127,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-05-28",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 128,
+     "t": [
+      36,
+      0,
+      4,
+      0
+     ],
+     "sig": "cbf805fa675e73d5"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A3883": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 173,
+     "t": [
+      77,
+      1,
+      2,
+      0
+     ],
+     "sig": "90b2943b7c59b3af"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "SUB FOR S-3811",
+     "seq": 310,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 311,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A3899": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 205,
+     "t": [
+      63,
+      14,
+      3,
+      0
+     ],
+     "sig": "ab3315cc01f6b843"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A3929": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 36,
+     "t": [
+      56,
+      16,
+      7,
+      1
+     ],
+     "sig": "e872513855970451"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A3955": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-02-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 9,
+     "t": [
+      74,
+      5,
+      1,
+      0
+     ],
+     "sig": "15e64afbef909220"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A3966": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 392,
+     "t": [
+      76,
+      0,
+      3,
+      1
+     ],
+     "sig": "7079d124ad417d67"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A3986": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 78,
+     "t": [
+      67,
+      1,
+      12,
+      0
+     ],
+     "sig": "03f2fc898b7dcf37"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4002": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 236,
+     "t": [
+      76,
+      3,
+      1,
+      0
+     ],
+     "sig": "9eaf6ca27793575e"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4007": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-11",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 149,
+     "t": [
+      78,
+      1,
+      1,
+      0
+     ],
+     "sig": "50dda72538e1b62d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "SUB FOR S-3403",
+     "seq": 302,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 303,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4014": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 189,
+     "t": [
+      56,
+      19,
+      2,
+      3
+     ],
+     "sig": "f4b0503ba9b41215"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "SUB FOR S-3411",
+     "seq": 312,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 313,
+     "t": [
+      26,
+      14,
+      0,
+      0
+     ],
+     "sig": "d3b981509e9bbd0c"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4015": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 170,
+     "t": [
+      72,
+      5,
+      3,
+      0
+     ],
+     "sig": "1f7f13843d67912a"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "2ND READING",
+     "seq": 254,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "AMEND",
+     "seq": 255,
+     "t": [
+      36,
+      0,
+      4,
+      0
+     ],
+     "sig": "05a47ac33ed0756d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "SUB FOR S-3413",
+     "seq": 256,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 257,
+     "t": [
+      36,
+      4,
+      0,
+      0
+     ],
+     "sig": "cb3c1cb74292e3d1"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "CONCUR IN SA",
+     "seq": 283,
+     "t": [
+      73,
+      5,
+      2,
+      0
+     ],
+     "sig": "e275e48535211ad8"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4050": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-11",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 150,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "a7a7e13fced7c70b"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "SUB FOR S-1423",
+     "seq": 240,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 241,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "CONCUR IN SA",
+     "seq": 289,
+     "t": [
+      78,
+      0,
+      2,
+      0
+     ],
+     "sig": "b58b91608d8b4bdd"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4070": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 21,
+     "t": [
+      52,
+      21,
+      7,
+      0
+     ],
+     "sig": "1e43ff98489b47f1"
+    },
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "SUB FOR S-3522",
+     "seq": 69,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 70,
+     "t": [
+      23,
+      14,
+      3,
+      0
+     ],
+     "sig": "b170db1f71deebbf"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4071": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "MOTION TAB MOTION",
+     "seq": 22,
+     "t": [
+      45,
+      18,
+      17,
+      0
+     ],
+     "sig": "4b8cdf388f0c9487"
+    },
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "MOTION TAB MOTION",
+     "seq": 23,
+     "t": [
+      44,
+      20,
+      15,
+      1
+     ],
+     "sig": "9f51fa17daef70dc"
+    },
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 24,
+     "t": [
+      50,
+      21,
+      9,
+      0
+     ],
+     "sig": "58963ae32f86505f"
+    },
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "SUB FOR S-3521",
+     "seq": 71,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 73,
+     "t": [
+      22,
+      13,
+      5,
+      0
+     ],
+     "sig": "e979d76fa4c0f3ab"
+    },
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "RECONSIDER",
+     "seq": 78,
+     "t": [
+      22,
+      13,
+      5,
+      0
+     ],
+     "sig": "e979d76fa4c0f3ab"
+    },
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "SUB FOR S-3521",
+     "seq": 79,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 80,
+     "t": [
+      22,
+      13,
+      5,
+      0
+     ],
+     "sig": "e979d76fa4c0f3ab"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4072": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 33,
+     "t": [
+      60,
+      9,
+      7,
+      4
+     ],
+     "sig": "0665932b463d8c31"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "SUB FOR S-3405",
+     "seq": 242,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 243,
+     "t": [
+      37,
+      3,
+      0,
+      0
+     ],
+     "sig": "b178d086be2c9108"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "CONCUR IN SA",
+     "seq": 290,
+     "t": [
+      67,
+      8,
+      4,
+      1
+     ],
+     "sig": "d3433af6a6627ddb"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4075": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 37,
+     "t": [
+      55,
+      18,
+      7,
+      0
+     ],
+     "sig": "aa8f6d997ba19270"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-11",
+     "action": "CONCUR IN SA",
+     "seq": 128,
+     "t": [
+      57,
+      22,
+      1,
+      0
+     ],
+     "sig": "3d9a0eda01907a54"
+    },
+    {
+     "ch": "s",
+     "date": "2026-05-28",
+     "action": "SUB FOR S-3985",
+     "seq": 129,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-05-28",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 130,
+     "t": [
+      23,
+      10,
+      7,
+      0
+     ],
+     "sig": "a4ca0bec001f4ea2"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4077": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "MOTION TAB MOTION",
+     "seq": 193,
+     "t": [
+      47,
+      22,
+      11,
+      0
+     ],
+     "sig": "e9b09d3ae45fc198"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "MOTION TAB MOTION",
+     "seq": 194,
+     "t": [
+      47,
+      22,
+      11,
+      0
+     ],
+     "sig": "83dced50ed75be90"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 195,
+     "t": [
+      57,
+      22,
+      1,
+      0
+     ],
+     "sig": "dc0628fdef0c3385"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4085": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 169,
+     "t": [
+      51,
+      20,
+      8,
+      1
+     ],
+     "sig": "cf11256e39c0256e"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "SUB FOR S-3612",
+     "seq": 314,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 315,
+     "t": [
+      22,
+      14,
+      4,
+      0
+     ],
+     "sig": "95b9f73a859f52b3"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4103": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-09-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 332,
+     "t": [
+      72,
+      0,
+      8,
+      0
+     ],
+     "sig": "30d854de8ea278b4"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4106": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-11",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 151,
+     "t": [
+      77,
+      2,
+      1,
+      0
+     ],
+     "sig": "106c78f6643b3174"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4124": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 382,
+     "t": [
+      76,
+      0,
+      4,
+      0
+     ],
+     "sig": "da3506a11fb78172"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4186": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-09-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 325,
+     "t": [
+      74,
+      0,
+      6,
+      0
+     ],
+     "sig": "9790893ce01c0330"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4215": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 352,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "a71bedf84750b1fc"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4235": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-11",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 152,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "a7a7e13fced7c70b"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4236": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-09-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 309,
+     "t": [
+      63,
+      10,
+      6,
+      1
+     ],
+     "sig": "be2b319f0ad0c816"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A425": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 374,
+     "t": [
+      67,
+      6,
+      2,
+      5
+     ],
+     "sig": "e7b21b02fbf32cef"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4275": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-09-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 308,
+     "t": [
+      73,
+      0,
+      5,
+      2
+     ],
+     "sig": "4cd92bfa16afbe85"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A434": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 386,
+     "t": [
+      76,
+      0,
+      4,
+      0
+     ],
+     "sig": "23fc7a518980da49"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4375": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-05-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 96,
+     "t": [
+      67,
+      7,
+      3,
+      3
+     ],
+     "sig": "343d2ba3c1e74dc4"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "SUB FOR S-3740",
+     "seq": 181,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 182,
+     "t": [
+      28,
+      12,
+      0,
+      0
+     ],
+     "sig": "6651c9ecf1930d81"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4525": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-11",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 133,
+     "t": [
+      57,
+      22,
+      1,
+      0
+     ],
+     "sig": "3d9a0eda01907a54"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "SUB FOR S-3116",
+     "seq": 304,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 305,
+     "t": [
+      25,
+      15,
+      0,
+      0
+     ],
+     "sig": "d4ede86d94ec0a71"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4529": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 26,
+     "t": [
+      58,
+      14,
+      6,
+      2
+     ],
+     "sig": "61b7d973009c9ab0"
+    },
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "SUB FOR S-3819",
+     "seq": 87,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 88,
+     "t": [
+      36,
+      2,
+      2,
+      0
+     ],
+     "sig": "334be3537bdb1305"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4531": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-05-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 99,
+     "t": [
+      59,
+      18,
+      3,
+      0
+     ],
+     "sig": "02da40e2540cadc1"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "SUB FOR S-3738",
+     "seq": 183,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 184,
+     "t": [
+      26,
+      14,
+      0,
+      0
+     ],
+     "sig": "686c4472adab785b"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "CONCUR IN SA",
+     "seq": 196,
+     "t": [
+      58,
+      19,
+      3,
+      0
+     ],
+     "sig": "182b40c6b4a14d44"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4542": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-11",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 144,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "a7a7e13fced7c70b"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4543": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 55,
+     "t": [
+      72,
+      0,
+      8,
+      0
+     ],
+     "sig": "bfe25bde53574105"
+    },
+    {
+     "ch": "s",
+     "date": "2026-05-28",
+     "action": "SUB FOR S-4007",
+     "seq": 131,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-05-28",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 132,
+     "t": [
+      36,
+      0,
+      4,
+      0
+     ],
+     "sig": "cbf805fa675e73d5"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A462": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 402,
+     "t": [
+      74,
+      1,
+      4,
+      1
+     ],
+     "sig": "12826440fe324985"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4641": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 231,
+     "t": [
+      72,
+      6,
+      2,
+      0
+     ],
+     "sig": "6482f726f69547b4"
+    },
+    {
+     "ch": "s",
+     "date": "2026-10-22",
+     "action": "SUB FOR S-3703",
+     "seq": 369,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-10-22",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 370,
+     "t": [
+      27,
+      11,
+      2,
+      0
+     ],
+     "sig": "e30a719d0601271b"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4666": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 202,
+     "t": [
+      56,
+      22,
+      2,
+      0
+     ],
+     "sig": "2e725f53d227ad09"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4678": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 56,
+     "t": [
+      72,
+      0,
+      8,
+      0
+     ],
+     "sig": "daa40e9c708c3613"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "SUB FOR S-3614",
+     "seq": 185,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 186,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4679": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 373,
+     "t": [
+      64,
+      12,
+      3,
+      1
+     ],
+     "sig": "8baeb560e59722ae"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4687": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-11",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 153,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "a7a7e13fced7c70b"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "2ND READING",
+     "seq": 244,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "AMEND",
+     "seq": 245,
+     "t": [
+      39,
+      0,
+      1,
+      0
+     ],
+     "sig": "a30b68deb29a4f78"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "SUB FOR S-757",
+     "seq": 246,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 247,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "CONCUR IN SA",
+     "seq": 293,
+     "t": [
+      78,
+      0,
+      2,
+      0
+     ],
+     "sig": "b58b91608d8b4bdd"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4688": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 394,
+     "t": [
+      75,
+      1,
+      4,
+      0
+     ],
+     "sig": "0b6b41a4fe00c84b"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4740": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 354,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "a71bedf84750b1fc"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4745": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 31,
+     "t": [
+      66,
+      8,
+      6,
+      0
+     ],
+     "sig": "8a41d2fcc11435c5"
+    },
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "2ND READING",
+     "seq": 76,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "AMEND",
+     "seq": 77,
+     "t": [
+      30,
+      8,
+      2,
+      0
+     ],
+     "sig": "44c90aaea28c365d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "CONCUR IN SA",
+     "seq": 82,
+     "t": [
+      64,
+      5,
+      11,
+      0
+     ],
+     "sig": "e64930de27517a8d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "SUB FOR S-420",
+     "seq": 89,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 90,
+     "t": [
+      29,
+      9,
+      2,
+      0
+     ],
+     "sig": "eb608826ff8df120"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4761": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-11",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 132,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "a7a7e13fced7c70b"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "SUB FOR S-4010",
+     "seq": 252,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 253,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4762": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 237,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "404f1791595bd8a9"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4794": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 232,
+     "t": [
+      77,
+      1,
+      2,
+      0
+     ],
+     "sig": "47ea8a86a7e831a3"
+    },
+    {
+     "ch": "s",
+     "date": "2026-10-22",
+     "action": "SUB FOR S-4059",
+     "seq": 373,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-10-22",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 374,
+     "t": [
+      39,
+      0,
+      1,
+      0
+     ],
+     "sig": "e2905c37dfd7c5e3"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4801": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 234,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "404f1791595bd8a9"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4835": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-11",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 146,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "a7a7e13fced7c70b"
+    },
+    {
+     "ch": "s",
+     "date": "2026-10-22",
+     "action": "SUB FOR S-197",
+     "seq": 375,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-10-22",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 376,
+     "t": [
+      39,
+      0,
+      1,
+      0
+     ],
+     "sig": "e2905c37dfd7c5e3"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4852": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 174,
+     "t": [
+      76,
+      2,
+      1,
+      1
+     ],
+     "sig": "a9cdf12fcd7600e4"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "SUB FOR S-4194",
+     "seq": 316,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 317,
+     "t": [
+      38,
+      2,
+      0,
+      0
+     ],
+     "sig": "d5f740b96045f40a"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4881": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 166,
+     "t": [
+      74,
+      0,
+      3,
+      3
+     ],
+     "sig": "7bc97dcf01b58eca"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "SUB FOR S-4296",
+     "seq": 318,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 319,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4883": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-05-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 115,
+     "t": [
+      76,
+      0,
+      4,
+      0
+     ],
+     "sig": "094a3a0d2ecb1e29"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "SUB FOR S-4268",
+     "seq": 248,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 249,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "CONCUR IN SA",
+     "seq": 286,
+     "t": [
+      75,
+      1,
+      4,
+      0
+     ],
+     "sig": "1396e8293824f183"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4947": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-11",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 154,
+     "t": [
+      76,
+      0,
+      1,
+      3
+     ],
+     "sig": "8e334a81f3252e8c"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "SUB FOR S-4219",
+     "seq": 187,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 188,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4961": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-11",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 140,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "a7a7e13fced7c70b"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "SUB FOR S-4308",
+     "seq": 189,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 190,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A4994": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-09-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 315,
+     "t": [
+      73,
+      0,
+      7,
+      0
+     ],
+     "sig": "f90c37bfcb76b949"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5016": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-11",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 127,
+     "t": [
+      64,
+      14,
+      1,
+      1
+     ],
+     "sig": "d17ded51657cc3be"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "SUB FOR S-4218",
+     "seq": 250,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 251,
+     "t": [
+      36,
+      4,
+      0,
+      0
+     ],
+     "sig": "b5e45f7bba5734cb"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "CONCUR IN SA",
+     "seq": 287,
+     "t": [
+      62,
+      15,
+      3,
+      0
+     ],
+     "sig": "ecbf51fa7c732a97"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5034": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-05-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 104,
+     "t": [
+      61,
+      14,
+      5,
+      0
+     ],
+     "sig": "c670e183fc5ea047"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5040": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 361,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "a71bedf84750b1fc"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5051": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-05-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 98,
+     "t": [
+      47,
+      20,
+      12,
+      1
+     ],
+     "sig": "ce230695ce3275a3"
+    },
+    {
+     "ch": "s",
+     "date": "2026-05-28",
+     "action": "SUB FOR S-4297",
+     "seq": 133,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-05-28",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 134,
+     "t": [
+      27,
+      3,
+      10,
+      0
+     ],
+     "sig": "024f74525d59ce41"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5059": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-11",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 155,
+     "t": [
+      78,
+      0,
+      2,
+      0
+     ],
+     "sig": "522522f7a55dae43"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5062": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 214,
+     "t": [
+      78,
+      0,
+      1,
+      1
+     ],
+     "sig": "ebbef89473f84330"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5064": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-09-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 335,
+     "t": [
+      74,
+      0,
+      6,
+      0
+     ],
+     "sig": "9790893ce01c0330"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5071": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-09-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 306,
+     "t": [
+      75,
+      0,
+      5,
+      0
+     ],
+     "sig": "4b9072cf00159583"
+    },
+    {
+     "ch": "s",
+     "date": "2026-10-22",
+     "action": "SUB FOR S-4466",
+     "seq": 377,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-10-22",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 378,
+     "t": [
+      39,
+      0,
+      1,
+      0
+     ],
+     "sig": "e2905c37dfd7c5e3"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5107": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-09-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 305,
+     "t": [
+      74,
+      0,
+      6,
+      0
+     ],
+     "sig": "84d7fcea120d0ece"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5136": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 391,
+     "t": [
+      73,
+      4,
+      3,
+      0
+     ],
+     "sig": "e39f774aab6f0cff"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5151": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-09-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 314,
+     "t": [
+      73,
+      0,
+      7,
+      0
+     ],
+     "sig": "f06a7e98a44d610f"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5153": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 227,
+     "t": [
+      78,
+      1,
+      1,
+      0
+     ],
+     "sig": "80853b021216462f"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5154": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-11",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 143,
+     "t": [
+      78,
+      0,
+      1,
+      1
+     ],
+     "sig": "08a5f1503a72dd61"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "2ND READING",
+     "seq": 191,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "AMEND",
+     "seq": 192,
+     "t": [
+      36,
+      0,
+      4,
+      0
+     ],
+     "sig": "67dffa0952012206"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "SUB FOR S-4417",
+     "seq": 193,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 194,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "CONCUR IN SA",
+     "seq": 228,
+     "t": [
+      78,
+      0,
+      2,
+      0
+     ],
+     "sig": "81ecd67c9cee2dc5"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5155": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-11",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 131,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "a7a7e13fced7c70b"
+    },
+    {
+     "ch": "s",
+     "date": "2026-10-22",
+     "action": "SUB FOR S-4409",
+     "seq": 379,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-10-22",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 380,
+     "t": [
+      39,
+      0,
+      1,
+      0
+     ],
+     "sig": "e2905c37dfd7c5e3"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5169": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 175,
+     "t": [
+      78,
+      0,
+      2,
+      0
+     ],
+     "sig": "81ecd67c9cee2dc5"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "SUB FOR S-4331",
+     "seq": 320,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 321,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5188": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 188,
+     "t": [
+      56,
+      22,
+      2,
+      0
+     ],
+     "sig": "da3f2a653b0aa4e5"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "SUB FOR S-4411",
+     "seq": 322,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 323,
+     "t": [
+      25,
+      15,
+      0,
+      0
+     ],
+     "sig": "d4ede86d94ec0a71"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5205": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "MOTION TAB MOTION",
+     "seq": 371,
+     "t": [
+      43,
+      23,
+      14,
+      0
+     ],
+     "sig": "e8561d98e3257ee5"
+    },
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 372,
+     "t": [
+      66,
+      11,
+      2,
+      1
+     ],
+     "sig": "8f9ed85c36223ea7"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5206": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 384,
+     "t": [
+      76,
+      1,
+      3,
+      0
+     ],
+     "sig": "82dc368c21e4090c"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5207": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 369,
+     "t": [
+      58,
+      13,
+      2,
+      7
+     ],
+     "sig": "349a63960e8e7a72"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5223": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 176,
+     "t": [
+      78,
+      0,
+      2,
+      0
+     ],
+     "sig": "ef5cf48f2473ed68"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "SUB FOR S-4408",
+     "seq": 262,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 263,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5233": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-09-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 310,
+     "t": [
+      62,
+      4,
+      5,
+      9
+     ],
+     "sig": "2c5188ed368526fb"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5236": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 233,
+     "t": [
+      77,
+      0,
+      3,
+      0
+     ],
+     "sig": "bb3b55836ccc4fc4"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5254": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 370,
+     "t": [
+      73,
+      4,
+      2,
+      1
+     ],
+     "sig": "98167c9d88a54d0f"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5297": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 378,
+     "t": [
+      58,
+      15,
+      5,
+      2
+     ],
+     "sig": "f7471c931357caeb"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5322": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 197,
+     "t": [
+      47,
+      22,
+      11,
+      0
+     ],
+     "sig": "d507d7c91d6538d0"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "SUB FOR S-4536",
+     "seq": 259,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 260,
+     "t": [
+      25,
+      15,
+      0,
+      0
+     ],
+     "sig": "d4ede86d94ec0a71"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5323": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 198,
+     "t": [
+      47,
+      23,
+      10,
+      0
+     ],
+     "sig": "d2720e4d0678604b"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "SUB FOR S-4537",
+     "seq": 261,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 264,
+     "t": [
+      25,
+      15,
+      0,
+      0
+     ],
+     "sig": "d4ede86d94ec0a71"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5324": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 199,
+     "t": [
+      46,
+      22,
+      12,
+      0
+     ],
+     "sig": "09e6cd24edd0c888"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "SUB FOR S-4533",
+     "seq": 265,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 266,
+     "t": [
+      22,
+      15,
+      3,
+      0
+     ],
+     "sig": "ad3852b97f4e8e9b"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5325": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 167,
+     "t": [
+      78,
+      0,
+      1,
+      1
+     ],
+     "sig": "3bf5e2c4228a275e"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "SUB FOR S-4534",
+     "seq": 324,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 325,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5327": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "MOTION TAB MOTION",
+     "seq": 200,
+     "t": [
+      45,
+      21,
+      14,
+      0
+     ],
+     "sig": "387086866c28e861"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 201,
+     "t": [
+      58,
+      21,
+      1,
+      0
+     ],
+     "sig": "027b418b3fec10e5"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "SUB FOR S-2027",
+     "seq": 207,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "TABLE MOTION",
+     "seq": 208,
+     "t": [
+      25,
+      15,
+      0,
+      0
+     ],
+     "sig": "d4ede86d94ec0a71"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 209,
+     "t": [
+      26,
+      14,
+      0,
+      0
+     ],
+     "sig": "8e48642cdd01ae22"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5328": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 171,
+     "t": [
+      52,
+      21,
+      7,
+      0
+     ],
+     "sig": "168dcfa219217141"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "2ND READING",
+     "seq": 267,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "AMEND",
+     "seq": 268,
+     "t": [
+      32,
+      0,
+      8,
+      0
+     ],
+     "sig": "8b7e76568e067b17"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "SUB FOR S-2316",
+     "seq": 269,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 270,
+     "t": [
+      25,
+      15,
+      0,
+      0
+     ],
+     "sig": "d4ede86d94ec0a71"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "CONCUR IN SA",
+     "seq": 288,
+     "t": [
+      53,
+      20,
+      6,
+      1
+     ],
+     "sig": "5778f59c1d832f82"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5330": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 187,
+     "t": [
+      57,
+      22,
+      1,
+      0
+     ],
+     "sig": "dc0628fdef0c3385"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "SUB FOR S-4507",
+     "seq": 326,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 327,
+     "t": [
+      25,
+      15,
+      0,
+      0
+     ],
+     "sig": "d4ede86d94ec0a71"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5381": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 399,
+     "t": [
+      75,
+      0,
+      5,
+      0
+     ],
+     "sig": "1c92b8ddc2f37cb7"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5433": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 389,
+     "t": [
+      76,
+      1,
+      3,
+      0
+     ],
+     "sig": "4ab1081cfc6a3265"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5439": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-09-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 311,
+     "t": [
+      58,
+      16,
+      5,
+      1
+     ],
+     "sig": "0bff9ba313874f5f"
+    },
+    {
+     "ch": "s",
+     "date": "2026-10-22",
+     "action": "SUB FOR S-4664",
+     "seq": 381,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-10-22",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 382,
+     "t": [
+      36,
+      2,
+      2,
+      0
+     ],
+     "sig": "f0c8686b95fba80e"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5441": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 393,
+     "t": [
+      78,
+      0,
+      2,
+      0
+     ],
+     "sig": "8a573b14f0627662"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5451": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-09-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 337,
+     "t": [
+      53,
+      20,
+      7,
+      0
+     ],
+     "sig": "c85ff6f6d19e12b1"
+    },
+    {
+     "ch": "s",
+     "date": "2026-10-22",
+     "action": "SUB FOR S-4674",
+     "seq": 383,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-10-22",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 384,
+     "t": [
+      28,
+      11,
+      1,
+      0
+     ],
+     "sig": "e0d938a6e7d2e429"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5503": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-09-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 316,
+     "t": [
+      73,
+      0,
+      7,
+      0
+     ],
+     "sig": "f90c37bfcb76b949"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5504": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-09-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 317,
+     "t": [
+      73,
+      0,
+      7,
+      0
+     ],
+     "sig": "f90c37bfcb76b949"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A5606": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 355,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "a71bedf84750b1fc"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A794": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-05-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 102,
+     "t": [
+      58,
+      16,
+      3,
+      3
+     ],
+     "sig": "d7af1279562c4b72"
+    },
+    {
+     "ch": "s",
+     "date": "2026-10-22",
+     "action": "SUB FOR S-725",
+     "seq": 367,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-10-22",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 368,
+     "t": [
+      27,
+      10,
+      3,
+      0
+     ],
+     "sig": "3e191a60b9af8a9a"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A795": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 57,
+     "t": [
+      73,
+      0,
+      7,
+      0
+     ],
+     "sig": "836cc56257c81561"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A796": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 35,
+     "t": [
+      55,
+      18,
+      7,
+      0
+     ],
+     "sig": "eada706679abfc98"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "SUB FOR S-731",
+     "seq": 234,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 235,
+     "t": [
+      27,
+      11,
+      2,
+      0
+     ],
+     "sig": "84f561aca0f87720"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "CONCUR IN SA",
+     "seq": 284,
+     "t": [
+      59,
+      18,
+      3,
+      0
+     ],
+     "sig": "9d1ce0744c4c1279"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A798": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-02-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 10,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "aac99512c9aeff5e"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A804": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-05-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 105,
+     "t": [
+      77,
+      0,
+      3,
+      0
+     ],
+     "sig": "2d2c9ba1192b9813"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A936": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-05-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 114,
+     "t": [
+      77,
+      0,
+      3,
+      0
+     ],
+     "sig": "2d2c9ba1192b9813"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A938": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-05-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 108,
+     "t": [
+      68,
+      9,
+      3,
+      0
+     ],
+     "sig": "f8820b8b6110089d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-05-28",
+     "action": "SUB FOR S-3748",
+     "seq": 123,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-05-28",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 124,
+     "t": [
+      35,
+      0,
+      5,
+      0
+     ],
+     "sig": "0c037a57de1a61b6"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A947": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 58,
+     "t": [
+      69,
+      2,
+      9,
+      0
+     ],
+     "sig": "42e8dfdee78f84d0"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A948": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 67,
+     "t": [
+      72,
+      0,
+      8,
+      0
+     ],
+     "sig": "b8d6119b39cbe37f"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:A976": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-05-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 92,
+     "t": [
+      77,
+      0,
+      3,
+      0
+     ],
+     "sig": "2d2c9ba1192b9813"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:AR130": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-05-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 88,
+     "t": [
+      76,
+      1,
+      3,
+      0
+     ],
+     "sig": "df664e63cea953b7"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:AR150": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-09-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 338,
+     "t": [
+      72,
+      0,
+      8,
+      0
+     ],
+     "sig": "ab6040af09b4d82c"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:AR250": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-02-05",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 3,
+     "t": [
+      67,
+      0,
+      13,
+      0
+     ],
+     "sig": "9c1c2b54f80ec82b"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S1090": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 148,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S1107": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 41,
+     "t": [
+      36,
+      2,
+      2,
+      0
+     ],
+     "sig": "8fb0a05f69736f41"
+    },
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "SUB FOR A-2408",
+     "seq": 48,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 49,
+     "t": [
+      54,
+      19,
+      7,
+      0
+     ],
+     "sig": "c1d166abf8f1dd87"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S1193": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 65,
+     "t": [
+      38,
+      0,
+      2,
+      0
+     ],
+     "sig": "039b03ee0a112e17"
+    },
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "RECONSIDER",
+     "seq": 81,
+     "t": [
+      38,
+      0,
+      2,
+      0
+     ],
+     "sig": "039b03ee0a112e17"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S1253": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-02-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 13,
+     "t": [
+      38,
+      0,
+      2,
+      0
+     ],
+     "sig": "7ebb8fbdf7f59241"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S1270": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 274,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    },
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "SUB FOR A-3384",
+     "seq": 359,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 360,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "a71bedf84750b1fc"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S1279": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-05-28",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 103,
+     "t": [
+      36,
+      0,
+      4,
+      0
+     ],
+     "sig": "cbf805fa675e73d5"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S1281": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 50,
+     "t": [
+      38,
+      0,
+      2,
+      0
+     ],
+     "sig": "039b03ee0a112e17"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "SUB FOR A-5048",
+     "seq": 183,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 184,
+     "t": [
+      59,
+      16,
+      3,
+      2
+     ],
+     "sig": "9e2dfb940805d533"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "CONCUR ASMB AMEND",
+     "seq": 328,
+     "t": [
+      39,
+      0,
+      1,
+      0
+     ],
+     "sig": "683bda8e20a5cb08"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S1312": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 275,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S1322": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 276,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S1340": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-05-28",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 104,
+     "t": [
+      36,
+      0,
+      4,
+      0
+     ],
+     "sig": "cbf805fa675e73d5"
+    },
+    {
+     "ch": "h",
+     "date": "2026-09-24",
+     "action": "SUB FOR A-2042",
+     "seq": 319,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-09-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 320,
+     "t": [
+      71,
+      0,
+      8,
+      1
+     ],
+     "sig": "caab563867b9af18"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S1343": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 149,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S1370": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-02-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 14,
+     "t": [
+      38,
+      0,
+      2,
+      0
+     ],
+     "sig": "7ebb8fbdf7f59241"
+    },
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "SUB FOR A-1514",
+     "seq": 44,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 45,
+     "t": [
+      73,
+      0,
+      7,
+      0
+     ],
+     "sig": "836cc56257c81561"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S1388": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-02-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 15,
+     "t": [
+      37,
+      0,
+      3,
+      0
+     ],
+     "sig": "836caa1077925886"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S1395": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 51,
+     "t": [
+      38,
+      0,
+      2,
+      0
+     ],
+     "sig": "039b03ee0a112e17"
+    },
+    {
+     "ch": "h",
+     "date": "2026-09-24",
+     "action": "SUB FOR A-4955",
+     "seq": 329,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-09-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 330,
+     "t": [
+      72,
+      0,
+      7,
+      1
+     ],
+     "sig": "432c0002cdf4a369"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S1403": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 150,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S1420": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-05-28",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 105,
+     "t": [
+      35,
+      0,
+      5,
+      0
+     ],
+     "sig": "fdd40e55f0e3246b"
+    },
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "SUB FOR A-5389",
+     "seq": 400,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 401,
+     "t": [
+      76,
+      0,
+      4,
+      0
+     ],
+     "sig": "6b791aaef117162c"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S1493": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 151,
+     "t": [
+      35,
+      5,
+      0,
+      0
+     ],
+     "sig": "851c3c81d4a6d5fc"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "SUB FOR A-3381",
+     "seq": 181,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 182,
+     "t": [
+      71,
+      5,
+      2,
+      2
+     ],
+     "sig": "9d5a5aa835d30fb8"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "CONCUR ASMB AMEND",
+     "seq": 329,
+     "t": [
+      33,
+      5,
+      2,
+      0
+     ],
+     "sig": "8d63a5b6e591c4a7"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S1526": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 152,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S1533": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-02-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 16,
+     "t": [
+      38,
+      0,
+      2,
+      0
+     ],
+     "sig": "7ebb8fbdf7f59241"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S1631": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-02-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 17,
+     "t": [
+      24,
+      14,
+      2,
+      0
+     ],
+     "sig": "efba6189ef733f13"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S1645": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-10-22",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 348,
+     "t": [
+      39,
+      0,
+      1,
+      0
+     ],
+     "sig": "e2905c37dfd7c5e3"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S170": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 215,
+     "t": [
+      27,
+      13,
+      0,
+      0
+     ],
+     "sig": "9ae1301ef764cec8"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "SUB FOR A-5167",
+     "seq": 254,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 255,
+     "t": [
+      66,
+      13,
+      1,
+      0
+     ],
+     "sig": "f6dd6d6dd12a5313"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S1759": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 153,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S1773": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 52,
+     "t": [
+      38,
+      0,
+      2,
+      0
+     ],
+     "sig": "039b03ee0a112e17"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S1819": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 154,
+     "t": [
+      39,
+      0,
+      1,
+      0
+     ],
+     "sig": "c27d02782d03d5dc"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S1838": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 277,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S188": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 273,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S2141": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 278,
+     "t": [
+      37,
+      3,
+      0,
+      0
+     ],
+     "sig": "3c8550a3eda8a0c8"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S2163": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-10-22",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 349,
+     "t": [
+      39,
+      0,
+      1,
+      0
+     ],
+     "sig": "e2905c37dfd7c5e3"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S219": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-05-28",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 101,
+     "t": [
+      23,
+      13,
+      4,
+      0
+     ],
+     "sig": "f46d57a2e4d9c51f"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S2216": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-10-22",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 350,
+     "t": [
+      26,
+      13,
+      1,
+      0
+     ],
+     "sig": "9ed962c32f0fe13a"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S2243": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-02-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 18,
+     "t": [
+      38,
+      0,
+      2,
+      0
+     ],
+     "sig": "7ebb8fbdf7f59241"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S2250": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-10-22",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 351,
+     "t": [
+      38,
+      0,
+      2,
+      0
+     ],
+     "sig": "01c0ba968bcf90f0"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S2260": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-05-28",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 106,
+     "t": [
+      23,
+      12,
+      5,
+      0
+     ],
+     "sig": "edd4e4f63cfa6543"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "SUB FOR A-2218",
+     "seq": 238,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "MOTION TAB MOTION",
+     "seq": 239,
+     "t": [
+      45,
+      22,
+      13,
+      0
+     ],
+     "sig": "e6ee43a3f06282fc"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 240,
+     "t": [
+      55,
+      23,
+      2,
+      0
+     ],
+     "sig": "2c8ecbb2885fd1c1"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "CONCUR ASMB AMEND",
+     "seq": 332,
+     "t": [
+      25,
+      15,
+      0,
+      0
+     ],
+     "sig": "d4ede86d94ec0a71"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S2275": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 279,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S229": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 45,
+     "t": [
+      38,
+      0,
+      2,
+      0
+     ],
+     "sig": "039b03ee0a112e17"
+    },
+    {
+     "ch": "h",
+     "date": "2026-05-18",
+     "action": "SUB FOR A-2135",
+     "seq": 93,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-05-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 94,
+     "t": [
+      75,
+      2,
+      3,
+      0
+     ],
+     "sig": "3cfe9db4015e75a0"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S2368": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 53,
+     "t": [
+      38,
+      0,
+      2,
+      0
+     ],
+     "sig": "039b03ee0a112e17"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "SUB FOR A-4836",
+     "seq": 164,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 165,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "404f1791595bd8a9"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "CONCUR ASMB AMEND",
+     "seq": 331,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S2456": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 280,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S2457": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 54,
+     "t": [
+      38,
+      0,
+      2,
+      0
+     ],
+     "sig": "039b03ee0a112e17"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S2551": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 55,
+     "t": [
+      38,
+      0,
+      2,
+      0
+     ],
+     "sig": "039b03ee0a112e17"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S2565": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 281,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S2782": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "TABLE MOTION",
+     "seq": 155,
+     "t": [
+      24,
+      13,
+      3,
+      0
+     ],
+     "sig": "8d1d907a6f32547e"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 156,
+     "t": [
+      33,
+      2,
+      5,
+      0
+     ],
+     "sig": "b92eba0212564df1"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S2786": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-05-28",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 107,
+     "t": [
+      23,
+      13,
+      4,
+      0
+     ],
+     "sig": "f46d57a2e4d9c51f"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S2912": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 157,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S2953": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-05-28",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 108,
+     "t": [
+      29,
+      7,
+      4,
+      0
+     ],
+     "sig": "abf7d0819d578615"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S2959": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 158,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S2962": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-05-28",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 109,
+     "t": [
+      36,
+      0,
+      4,
+      0
+     ],
+     "sig": "cbf805fa675e73d5"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "SUB FOR A-2746",
+     "seq": 222,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 223,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "404f1791595bd8a9"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S2996": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "SUB FOR A-4052",
+     "seq": 41,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "MOTION TAB MOTION",
+     "seq": 42,
+     "t": [
+      43,
+      18,
+      19,
+      0
+     ],
+     "sig": "447938568ac965ec"
+    },
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 42,
+     "t": [
+      32,
+      5,
+      3,
+      0
+     ],
+     "sig": "3320bfa8438d4905"
+    },
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 43,
+     "t": [
+      58,
+      9,
+      12,
+      1
+     ],
+     "sig": "75448a6d8bf20093"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3023": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 56,
+     "t": [
+      28,
+      9,
+      3,
+      0
+     ],
+     "sig": "e56b386f09c821f6"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3114": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "SUB FOR A-1743",
+     "seq": 27,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 28,
+     "t": [
+      53,
+      19,
+      8,
+      0
+     ],
+     "sig": "9ace735907d196a9"
+    },
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "TABLE MOTION",
+     "seq": 67,
+     "t": [
+      23,
+      15,
+      2,
+      0
+     ],
+     "sig": "9e091a861a00c5e5"
+    },
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 68,
+     "t": [
+      24,
+      14,
+      2,
+      0
+     ],
+     "sig": "e9e91af036989357"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3142": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 57,
+     "t": [
+      22,
+      14,
+      4,
+      0
+     ],
+     "sig": "4e49a2a7707ec2bd"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3158": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 159,
+     "t": [
+      39,
+      1,
+      0,
+      0
+     ],
+     "sig": "19d2cdcca55ef8e4"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3173": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 58,
+     "t": [
+      25,
+      12,
+      3,
+      0
+     ],
+     "sig": "c1d0fb3200025d61"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3183": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 160,
+     "t": [
+      33,
+      7,
+      0,
+      0
+     ],
+     "sig": "35a15a23ab17a8b2"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "SUB FOR A-3974",
+     "seq": 185,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 186,
+     "t": [
+      60,
+      17,
+      1,
+      2
+     ],
+     "sig": "bf1788af2c11261f"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "CONCUR ASMB AMEND",
+     "seq": 330,
+     "t": [
+      32,
+      7,
+      1,
+      0
+     ],
+     "sig": "fa149495b967730c"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3219": {
+   "rows": [
+    {
+     "ch": "h",
+     "date": "2026-02-24",
+     "action": "SUB FOR A-4073",
+     "seq": 14,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-02-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 15,
+     "t": [
+      67,
+      11,
+      2,
+      0
+     ],
+     "sig": "87417ecc6c10d38c"
+    },
+    {
+     "ch": "s",
+     "date": "2026-02-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 25,
+     "t": [
+      38,
+      0,
+      2,
+      0
+     ],
+     "sig": "7ebb8fbdf7f59241"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3225": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-10-22",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 352,
+     "t": [
+      39,
+      0,
+      1,
+      0
+     ],
+     "sig": "e2905c37dfd7c5e3"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3237": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-05-28",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 110,
+     "t": [
+      36,
+      0,
+      4,
+      0
+     ],
+     "sig": "cbf805fa675e73d5"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "SUB FOR A-4887",
+     "seq": 224,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 225,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "404f1791595bd8a9"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3245": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 282,
+     "t": [
+      34,
+      6,
+      0,
+      0
+     ],
+     "sig": "8f15ebcbec736783"
+    },
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "SUB FOR A-2470",
+     "seq": 379,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 380,
+     "t": [
+      55,
+      23,
+      2,
+      0
+     ],
+     "sig": "c018ac172f6781ac"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3251": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-02-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 19,
+     "t": [
+      38,
+      0,
+      2,
+      0
+     ],
+     "sig": "7ebb8fbdf7f59241"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3306": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-02-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 20,
+     "t": [
+      38,
+      0,
+      2,
+      0
+     ],
+     "sig": "7ebb8fbdf7f59241"
+    },
+    {
+     "ch": "h",
+     "date": "2026-05-18",
+     "action": "SUB FOR A-4048",
+     "seq": 100,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-05-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 101,
+     "t": [
+      65,
+      10,
+      5,
+      0
+     ],
+     "sig": "f2c25c105f8f8661"
+    },
+    {
+     "ch": "s",
+     "date": "2026-05-28",
+     "action": "CONCUR ASMB AMEND",
+     "seq": 135,
+     "t": [
+      36,
+      0,
+      4,
+      0
+     ],
+     "sig": "cbf805fa675e73d5"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3379": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 59,
+     "t": [
+      33,
+      2,
+      5,
+      0
+     ],
+     "sig": "ca742a4948b7a9dd"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "SUB FOR A-4096",
+     "seq": 177,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 178,
+     "t": [
+      76,
+      3,
+      1,
+      0
+     ],
+     "sig": "7e53c7a7059e2381"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "CONCUR ASMB AMEND",
+     "seq": 333,
+     "t": [
+      39,
+      0,
+      1,
+      0
+     ],
+     "sig": "fadb3d4f1ba78e21"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3386": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 283,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    },
+    {
+     "ch": "h",
+     "date": "2026-09-24",
+     "action": "SUB FOR A-5258",
+     "seq": 312,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-09-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 313,
+     "t": [
+      51,
+      12,
+      8,
+      9
+     ],
+     "sig": "6375df8aa74669e0"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3387": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 161,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3412": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 210,
+     "t": [
+      30,
+      10,
+      0,
+      0
+     ],
+     "sig": "bce64e4e6ff2eff8"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "SUB FOR A-4013",
+     "seq": 248,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 249,
+     "t": [
+      68,
+      9,
+      1,
+      2
+     ],
+     "sig": "8ad43c7a069c4ef8"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "CONCUR ASMB AMEND",
+     "seq": 336,
+     "t": [
+      31,
+      9,
+      0,
+      0
+     ],
+     "sig": "952ecc9b9f973ac3"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3445": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 284,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3451": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 162,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3453": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-05-28",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 111,
+     "t": [
+      36,
+      0,
+      4,
+      0
+     ],
+     "sig": "cbf805fa675e73d5"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3463": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-05-28",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 112,
+     "t": [
+      36,
+      0,
+      4,
+      0
+     ],
+     "sig": "cbf805fa675e73d5"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "SUB FOR A-4790",
+     "seq": 179,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 180,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "404f1791595bd8a9"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "CONCUR ASMB AMEND",
+     "seq": 334,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3475": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 285,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3482": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-05-28",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 113,
+     "t": [
+      36,
+      0,
+      4,
+      0
+     ],
+     "sig": "cbf805fa675e73d5"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3521": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "TABLE MOTION",
+     "seq": 72,
+     "t": [
+      21,
+      15,
+      4,
+      0
+     ],
+     "sig": "8e4c945fb7504006"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3522": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-02-24",
+     "action": "2ND READING",
+     "seq": 23,
+     "t": [
+      0,
+      0,
+      40,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-02-24",
+     "action": "AMEND",
+     "seq": 24,
+     "t": [
+      23,
+      15,
+      2,
+      0
+     ],
+     "sig": "b92f79bf12ab74ee"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3526": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-10-22",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 353,
+     "t": [
+      39,
+      0,
+      1,
+      0
+     ],
+     "sig": "e2905c37dfd7c5e3"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3546": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-10-22",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 354,
+     "t": [
+      39,
+      0,
+      1,
+      0
+     ],
+     "sig": "e2905c37dfd7c5e3"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3621": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 286,
+     "t": [
+      38,
+      1,
+      1,
+      0
+     ],
+     "sig": "b5c318b7dab5286d"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3622": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-05-28",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 114,
+     "t": [
+      35,
+      0,
+      5,
+      0
+     ],
+     "sig": "1bc12d9b4e68f5a2"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3739": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-05-28",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 115,
+     "t": [
+      32,
+      4,
+      4,
+      0
+     ],
+     "sig": "bd06e667e8ddfc58"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "SUB FOR A-4530",
+     "seq": 203,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 204,
+     "t": [
+      58,
+      19,
+      3,
+      0
+     ],
+     "sig": "182b40c6b4a14d44"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "CONCUR ASMB AMEND",
+     "seq": 335,
+     "t": [
+      27,
+      11,
+      2,
+      0
+     ],
+     "sig": "c34f4419cd541e4f"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3815": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 163,
+     "t": [
+      30,
+      9,
+      1,
+      0
+     ],
+     "sig": "4d0c2e02f5902f3c"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3818": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 216,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "SUB FOR A-5114",
+     "seq": 252,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 253,
+     "t": [
+      78,
+      1,
+      1,
+      0
+     ],
+     "sig": "bcddc617037bae75"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3819": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 66,
+     "t": [
+      36,
+      2,
+      2,
+      0
+     ],
+     "sig": "334be3537bdb1305"
+    },
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "RECONSIDER",
+     "seq": 86,
+     "t": [
+      36,
+      2,
+      2,
+      0
+     ],
+     "sig": "334be3537bdb1305"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3870": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 43,
+     "t": [
+      38,
+      0,
+      2,
+      0
+     ],
+     "sig": "039b03ee0a112e17"
+    },
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "SUB FOR A-4528",
+     "seq": 79,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 80,
+     "t": [
+      68,
+      0,
+      9,
+      3
+     ],
+     "sig": "0b73483114459d4f"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S388": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 147,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3939": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 217,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "SUB FOR A-2524",
+     "seq": 258,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 259,
+     "t": [
+      78,
+      1,
+      1,
+      0
+     ],
+     "sig": "c518f5d3c5b4071b"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3944": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-05-28",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 116,
+     "t": [
+      36,
+      0,
+      4,
+      0
+     ],
+     "sig": "cbf805fa675e73d5"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3945": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 44,
+     "t": [
+      36,
+      1,
+      3,
+      0
+     ],
+     "sig": "5ea8ed5055468a87"
+    },
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "SUB FOR A-4791",
+     "seq": 46,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 47,
+     "t": [
+      56,
+      10,
+      8,
+      6
+     ],
+     "sig": "ced0c41dbd401629"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3946": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 287,
+     "t": [
+      39,
+      0,
+      1,
+      0
+     ],
+     "sig": "7a4b0e880f33ddc7"
+    },
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "SUB FOR A-4796",
+     "seq": 357,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 358,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "a71bedf84750b1fc"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S3947": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 218,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "SUB FOR A-4357",
+     "seq": 260,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 261,
+     "t": [
+      73,
+      6,
+      1,
+      0
+     ],
+     "sig": "f8112b8707ec8492"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4057": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 288,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4066": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 289,
+     "t": [
+      28,
+      12,
+      0,
+      0
+     ],
+     "sig": "b594e419b85965d3"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4102": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-10-22",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 355,
+     "t": [
+      38,
+      0,
+      2,
+      0
+     ],
+     "sig": "1a55da19561553c9"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4107": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 164,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4113": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 219,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "SUB FOR A-4821",
+     "seq": 244,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 245,
+     "t": [
+      78,
+      0,
+      2,
+      0
+     ],
+     "sig": "e20535bdd8cac772"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4116": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 290,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4128": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-10-22",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 356,
+     "t": [
+      39,
+      0,
+      1,
+      0
+     ],
+     "sig": "e2905c37dfd7c5e3"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S413": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 46,
+     "t": [
+      38,
+      0,
+      2,
+      0
+     ],
+     "sig": "039b03ee0a112e17"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4162": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 211,
+     "t": [
+      35,
+      5,
+      0,
+      0
+     ],
+     "sig": "3a311fbccbd5b0f8"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "SUB FOR A-4959",
+     "seq": 246,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 247,
+     "t": [
+      58,
+      21,
+      1,
+      0
+     ],
+     "sig": "334d568b4a19d2db"
+    },
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "CONCUR ASMB AMEND",
+     "seq": 337,
+     "t": [
+      36,
+      4,
+      0,
+      0
+     ],
+     "sig": "24107909aae7f00d"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4166": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 291,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4193": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 220,
+     "t": [
+      29,
+      11,
+      0,
+      0
+     ],
+     "sig": "544f959ff8d4c423"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "SUB FOR A-5119",
+     "seq": 281,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 282,
+     "t": [
+      75,
+      2,
+      3,
+      0
+     ],
+     "sig": "c55e503aa6c5fe73"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S420": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 40,
+     "t": [
+      30,
+      8,
+      2,
+      0
+     ],
+     "sig": "44c90aaea28c365d"
+    },
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "RECONSIDER",
+     "seq": 74,
+     "t": [
+      30,
+      7,
+      3,
+      0
+     ],
+     "sig": "5e4bb55393d97a2b"
+    },
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "RECONSIDER",
+     "seq": 75,
+     "t": [
+      29,
+      8,
+      3,
+      0
+     ],
+     "sig": "e2ddae08306e3407"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4217": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-05-28",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 117,
+     "t": [
+      36,
+      0,
+      4,
+      0
+     ],
+     "sig": "cbf805fa675e73d5"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-11",
+     "action": "SUB FOR A-5194",
+     "seq": 134,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-11",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 135,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "a7a7e13fced7c70b"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4220": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-05-28",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 118,
+     "t": [
+      36,
+      0,
+      4,
+      0
+     ],
+     "sig": "cbf805fa675e73d5"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-11",
+     "action": "SUB FOR A-5192",
+     "seq": 136,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-11",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 137,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "a7a7e13fced7c70b"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4221": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-05-28",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 119,
+     "t": [
+      35,
+      0,
+      5,
+      0
+     ],
+     "sig": "1de47806c250822c"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-11",
+     "action": "SUB FOR A-5193",
+     "seq": 138,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-11",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 139,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "a7a7e13fced7c70b"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4265": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 292,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4304": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-10-22",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 357,
+     "t": [
+      38,
+      0,
+      2,
+      0
+     ],
+     "sig": "e137fa794d45446f"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4307": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 293,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    },
+    {
+     "ch": "h",
+     "date": "2026-09-24",
+     "action": "SUB FOR A-5251",
+     "seq": 321,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-09-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 322,
+     "t": [
+      74,
+      0,
+      6,
+      0
+     ],
+     "sig": "9790893ce01c0330"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4309": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 165,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4349": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-10-22",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 358,
+     "t": [
+      39,
+      0,
+      1,
+      0
+     ],
+     "sig": "e2905c37dfd7c5e3"
+    },
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "SUB FOR A-5218",
+     "seq": 404,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 405,
+     "t": [
+      77,
+      0,
+      3,
+      0
+     ],
+     "sig": "c141cce390fa39a7"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4373": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 166,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4374": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-10-22",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 359,
+     "t": [
+      28,
+      9,
+      3,
+      0
+     ],
+     "sig": "46f6eb9eb67b70b9"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4384": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 221,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "SUB FOR A-5225",
+     "seq": 262,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 263,
+     "t": [
+      78,
+      1,
+      1,
+      0
+     ],
+     "sig": "762aa6fa0b7e9d8f"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4390": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 258,
+     "t": [
+      35,
+      4,
+      1,
+      0
+     ],
+     "sig": "d44658031f8a3e7f"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "SUB FOR A-5165",
+     "seq": 270,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 271,
+     "t": [
+      74,
+      4,
+      2,
+      0
+     ],
+     "sig": "9aee2d283f346b4a"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4404": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 222,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "SUB FOR A-5295",
+     "seq": 268,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 269,
+     "t": [
+      75,
+      4,
+      1,
+      0
+     ],
+     "sig": "2ef77084733e71d8"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4406": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 167,
+     "t": [
+      34,
+      5,
+      1,
+      0
+     ],
+     "sig": "cbd6d03591efb5a1"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "SUB FOR A-5310",
+     "seq": 206,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 207,
+     "t": [
+      71,
+      6,
+      3,
+      0
+     ],
+     "sig": "ba9f306ea2d0ae5c"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4407": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 223,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "SUB FOR A-5222",
+     "seq": 256,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 257,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "404f1791595bd8a9"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4413": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 224,
+     "t": [
+      31,
+      6,
+      3,
+      0
+     ],
+     "sig": "7dcaa3b59c748f9b"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "SUB FOR A-5235",
+     "seq": 266,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 267,
+     "t": [
+      71,
+      0,
+      1,
+      8
+     ],
+     "sig": "ab5c909dc715124d"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4420": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 225,
+     "t": [
+      36,
+      2,
+      2,
+      0
+     ],
+     "sig": "22efe8c21939ee55"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "SUB FOR A-5232",
+     "seq": 264,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 265,
+     "t": [
+      71,
+      7,
+      1,
+      1
+     ],
+     "sig": "2e77bc0fc9bdcd99"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4423": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 168,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "SUB FOR A-5334",
+     "seq": 216,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 217,
+     "t": [
+      78,
+      0,
+      2,
+      0
+     ],
+     "sig": "99bb078a9ca05ea0"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4424": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 169,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "SUB FOR A-5333",
+     "seq": 218,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 219,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "404f1791595bd8a9"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4425": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 170,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4426": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 171,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4427": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-18",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 172,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4436": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 226,
+     "t": [
+      25,
+      15,
+      0,
+      0
+     ],
+     "sig": "d4ede86d94ec0a71"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4477": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 227,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "SUB FOR A-4535",
+     "seq": 250,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 251,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "404f1791595bd8a9"
+    },
+    {
+     "ch": "s",
+     "date": "2026-10-22",
+     "action": "ADOPT GR",
+     "seq": 385,
+     "t": [
+      38,
+      0,
+      2,
+      0
+     ],
+     "sig": "caaefebb46d3cb9c"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4489": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-10-22",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 360,
+     "t": [
+      38,
+      1,
+      1,
+      0
+     ],
+     "sig": "0202ee1b74572ef4"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4495": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 294,
+     "t": [
+      40,
+      0,
+      0,
+      0
+     ],
+     "sig": "f21ddd35c3b58e40"
+    },
+    {
+     "ch": "h",
+     "date": "2026-09-24",
+     "action": "SUB FOR A-5321",
+     "seq": 333,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-09-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 334,
+     "t": [
+      74,
+      0,
+      6,
+      0
+     ],
+     "sig": "9790893ce01c0330"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4513": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 228,
+     "t": [
+      25,
+      14,
+      1,
+      0
+     ],
+     "sig": "42b3e94800ee03c1"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "SUB FOR A-5348",
+     "seq": 276,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "MOTION TAB MOTION",
+     "seq": 277,
+     "t": [
+      49,
+      21,
+      10,
+      0
+     ],
+     "sig": "74a7f8cc2a41ac0f"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 278,
+     "t": [
+      49,
+      21,
+      10,
+      0
+     ],
+     "sig": "3edeca7eb2083c6e"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4514": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 229,
+     "t": [
+      25,
+      15,
+      0,
+      0
+     ],
+     "sig": "d4ede86d94ec0a71"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "SUB FOR A-5347",
+     "seq": 274,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 275,
+     "t": [
+      54,
+      21,
+      5,
+      0
+     ],
+     "sig": "149ede4cfb4748e0"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4515": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 230,
+     "t": [
+      35,
+      3,
+      2,
+      0
+     ],
+     "sig": "ad5fd8b8d51b93f7"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "SUB FOR A-5350",
+     "seq": 279,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 280,
+     "t": [
+      50,
+      15,
+      11,
+      4
+     ],
+     "sig": "ecfdb05fe19738a0"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4531": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 231,
+     "t": [
+      39,
+      1,
+      0,
+      0
+     ],
+     "sig": "7a173d3143d3e809"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "SUB FOR A-5329",
+     "seq": 272,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 273,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "404f1791595bd8a9"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4538": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 232,
+     "t": [
+      26,
+      14,
+      0,
+      0
+     ],
+     "sig": "8e48642cdd01ae22"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "SUB FOR A-5326",
+     "seq": 242,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 243,
+     "t": [
+      57,
+      22,
+      1,
+      0
+     ],
+     "sig": "90d962dd1799301b"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4601": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-10-22",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 361,
+     "t": [
+      39,
+      0,
+      1,
+      0
+     ],
+     "sig": "e2905c37dfd7c5e3"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4631": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-10-22",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 362,
+     "t": [
+      26,
+      11,
+      3,
+      0
+     ],
+     "sig": "d83b7e8f874ec501"
+    },
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "SUB FOR A-5442",
+     "seq": 367,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 368,
+     "t": [
+      57,
+      17,
+      3,
+      3
+     ],
+     "sig": "a3e8e0c50e27e461"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4635": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-10-22",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 363,
+     "t": [
+      37,
+      0,
+      3,
+      0
+     ],
+     "sig": "58d21b1c0ec52dc8"
+    },
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "SUB FOR A-5604",
+     "seq": 396,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 397,
+     "t": [
+      75,
+      2,
+      3,
+      0
+     ],
+     "sig": "918d851f2b79e49a"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4677": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-10-22",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 364,
+     "t": [
+      39,
+      0,
+      1,
+      0
+     ],
+     "sig": "e2905c37dfd7c5e3"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S4729": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-10-22",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 365,
+     "t": [
+      39,
+      0,
+      1,
+      0
+     ],
+     "sig": "e2905c37dfd7c5e3"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S497": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 47,
+     "t": [
+      37,
+      0,
+      3,
+      0
+     ],
+     "sig": "7062e9944fbf64d0"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-11",
+     "action": "SUB FOR A-4620",
+     "seq": 156,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-11",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 157,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "a7a7e13fced7c70b"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S601": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 48,
+     "t": [
+      38,
+      0,
+      2,
+      0
+     ],
+     "sig": "039b03ee0a112e17"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S685": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-02-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 10,
+     "t": [
+      27,
+      11,
+      2,
+      0
+     ],
+     "sig": "68ca226efc6f2d32"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S687": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-02-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 11,
+     "t": [
+      36,
+      2,
+      2,
+      0
+     ],
+     "sig": "f0a712110155a3bb"
+    },
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "SUB FOR A-4560",
+     "seq": 363,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "MOTION TAB MOTION",
+     "seq": 364,
+     "t": [
+      43,
+      24,
+      13,
+      0
+     ],
+     "sig": "281966bc6da01162"
+    },
+    {
+     "ch": "h",
+     "date": "2026-10-29",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 365,
+     "t": [
+      55,
+      22,
+      1,
+      2
+     ],
+     "sig": "5b58be92bd637644"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S693": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-05-28",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 102,
+     "t": [
+      36,
+      0,
+      4,
+      0
+     ],
+     "sig": "cbf805fa675e73d5"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S712": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 49,
+     "t": [
+      23,
+      14,
+      3,
+      0
+     ],
+     "sig": "b170db1f71deebbf"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:S743": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-02-24",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 12,
+     "t": [
+      38,
+      0,
+      2,
+      0
+     ],
+     "sig": "7ebb8fbdf7f59241"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "SUB FOR A-4554",
+     "seq": 220,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-30",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 221,
+     "t": [
+      78,
+      0,
+      2,
+      0
+     ],
+     "sig": "d752e1db9709c91c"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:SCR135": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-05-28",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 120,
+     "t": [
+      36,
+      0,
+      4,
+      0
+     ],
+     "sig": "cbf805fa675e73d5"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-11",
+     "action": "SUB FOR ACR-151",
+     "seq": 141,
+     "t": [
+      0,
+      0,
+      80,
+      0
+     ],
+     "sig": "da39a3ee5e6b4b0d"
+    },
+    {
+     "ch": "h",
+     "date": "2026-06-11",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 142,
+     "t": [
+      79,
+      0,
+      1,
+      0
+     ],
+     "sig": "a7a7e13fced7c70b"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:SR18": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 61,
+     "t": [
+      22,
+      15,
+      3,
+      0
+     ],
+     "sig": "0a5f15186e5d8a8c"
+    }
+   ],
+   "read": "2026-12-01"
+  },
+  "2026lg222:SR85": {
+   "rows": [
+    {
+     "ch": "s",
+     "date": "2026-03-23",
+     "action": "3RDG FINAL PASSAGE",
+     "seq": 62,
+     "t": [
+      23,
+      14,
+      3,
+      0
+     ],
+     "sig": "b170db1f71deebbf"
+    }
+   ],
+   "read": "2026-12-01"
+  }
+ },
+ "announced": {
+  "2026lg222": [
+   "2026lg222-h-2026000003",
+   "2026lg222-h-2026000008",
+   "2026lg222-h-2026000009",
+   "2026lg222-h-2026000010",
+   "2026lg222-h-2026000011",
+   "2026lg222-h-2026000015",
+   "2026lg222-h-2026000021",
+   "2026lg222-h-2026000022",
+   "2026lg222-h-2026000023",
+   "2026lg222-h-2026000024",
+   "2026lg222-h-2026000025",
+   "2026lg222-h-2026000026",
+   "2026lg222-h-2026000028",
+   "2026lg222-h-2026000029",
+   "2026lg222-h-2026000030",
+   "2026lg222-h-2026000031",
+   "2026lg222-h-2026000032",
+   "2026lg222-h-2026000033",
+   "2026lg222-h-2026000034",
+   "2026lg222-h-2026000035",
+   "2026lg222-h-2026000036",
+   "2026lg222-h-2026000037",
+   "2026lg222-h-2026000038",
+   "2026lg222-h-2026000039",
+   "2026lg222-h-2026000040",
+   "2026lg222-h-2026000042",
+   "2026lg222-h-2026000043",
+   "2026lg222-h-2026000045",
+   "2026lg222-h-2026000047",
+   "2026lg222-h-2026000049",
+   "2026lg222-h-2026000054",
+   "2026lg222-h-2026000055",
+   "2026lg222-h-2026000056",
+   "2026lg222-h-2026000057",
+   "2026lg222-h-2026000058",
+   "2026lg222-h-2026000059",
+   "2026lg222-h-2026000060",
+   "2026lg222-h-2026000061",
+   "2026lg222-h-2026000062",
+   "2026lg222-h-2026000063",
+   "2026lg222-h-2026000064",
+   "2026lg222-h-2026000065",
+   "2026lg222-h-2026000066",
+   "2026lg222-h-2026000067",
+   "2026lg222-h-2026000068",
+   "2026lg222-h-2026000069",
+   "2026lg222-h-2026000070",
+   "2026lg222-h-2026000071",
+   "2026lg222-h-2026000072",
+   "2026lg222-h-2026000073",
+   "2026lg222-h-2026000074",
+   "2026lg222-h-2026000075",
+   "2026lg222-h-2026000076",
+   "2026lg222-h-2026000077",
+   "2026lg222-h-2026000078",
+   "2026lg222-h-2026000080",
+   "2026lg222-h-2026000081",
+   "2026lg222-h-2026000082",
+   "2026lg222-h-2026000088",
+   "2026lg222-h-2026000091",
+   "2026lg222-h-2026000092",
+   "2026lg222-h-2026000094",
+   "2026lg222-h-2026000095",
+   "2026lg222-h-2026000096",
+   "2026lg222-h-2026000097",
+   "2026lg222-h-2026000098",
+   "2026lg222-h-2026000099",
+   "2026lg222-h-2026000101",
+   "2026lg222-h-2026000102",
+   "2026lg222-h-2026000103",
+   "2026lg222-h-2026000104",
+   "2026lg222-h-2026000105",
+   "2026lg222-h-2026000106",
+   "2026lg222-h-2026000107",
+   "2026lg222-h-2026000108",
+   "2026lg222-h-2026000109",
+   "2026lg222-h-2026000110",
+   "2026lg222-h-2026000111",
+   "2026lg222-h-2026000112",
+   "2026lg222-h-2026000113",
+   "2026lg222-h-2026000114",
+   "2026lg222-h-2026000115",
+   "2026lg222-h-2026000127",
+   "2026lg222-h-2026000128",
+   "2026lg222-h-2026000129",
+   "2026lg222-h-2026000130",
+   "2026lg222-h-2026000131",
+   "2026lg222-h-2026000132",
+   "2026lg222-h-2026000133",
+   "2026lg222-h-2026000135",
+   "2026lg222-h-2026000137",
+   "2026lg222-h-2026000139",
+   "2026lg222-h-2026000140",
+   "2026lg222-h-2026000142",
+   "2026lg222-h-2026000143",
+   "2026lg222-h-2026000144",
+   "2026lg222-h-2026000145",
+   "2026lg222-h-2026000146",
+   "2026lg222-h-2026000147",
+   "2026lg222-h-2026000148",
+   "2026lg222-h-2026000149",
+   "2026lg222-h-2026000150",
+   "2026lg222-h-2026000151",
+   "2026lg222-h-2026000152",
+   "2026lg222-h-2026000153",
+   "2026lg222-h-2026000154",
+   "2026lg222-h-2026000155",
+   "2026lg222-h-2026000157",
+   "2026lg222-h-2026000165",
+   "2026lg222-h-2026000166",
+   "2026lg222-h-2026000167",
+   "2026lg222-h-2026000168",
+   "2026lg222-h-2026000169",
+   "2026lg222-h-2026000170",
+   "2026lg222-h-2026000171",
+   "2026lg222-h-2026000172",
+   "2026lg222-h-2026000173",
+   "2026lg222-h-2026000174",
+   "2026lg222-h-2026000175",
+   "2026lg222-h-2026000176",
+   "2026lg222-h-2026000178",
+   "2026lg222-h-2026000180",
+   "2026lg222-h-2026000182",
+   "2026lg222-h-2026000184",
+   "2026lg222-h-2026000186",
+   "2026lg222-h-2026000187",
+   "2026lg222-h-2026000188",
+   "2026lg222-h-2026000189",
+   "2026lg222-h-2026000190",
+   "2026lg222-h-2026000191",
+   "2026lg222-h-2026000192",
+   "2026lg222-h-2026000193",
+   "2026lg222-h-2026000194",
+   "2026lg222-h-2026000195",
+   "2026lg222-h-2026000196",
+   "2026lg222-h-2026000197",
+   "2026lg222-h-2026000198",
+   "2026lg222-h-2026000199",
+   "2026lg222-h-2026000200",
+   "2026lg222-h-2026000201",
+   "2026lg222-h-2026000202",
+   "2026lg222-h-2026000204",
+   "2026lg222-h-2026000205",
+   "2026lg222-h-2026000207",
+   "2026lg222-h-2026000208",
+   "2026lg222-h-2026000209",
+   "2026lg222-h-2026000210",
+   "2026lg222-h-2026000211",
+   "2026lg222-h-2026000212",
+   "2026lg222-h-2026000213",
+   "2026lg222-h-2026000214",
+   "2026lg222-h-2026000215",
+   "2026lg222-h-2026000217",
+   "2026lg222-h-2026000219",
+   "2026lg222-h-2026000221",
+   "2026lg222-h-2026000223",
+   "2026lg222-h-2026000225",
+   "2026lg222-h-2026000226",
+   "2026lg222-h-2026000227",
+   "2026lg222-h-2026000228",
+   "2026lg222-h-2026000229",
+   "2026lg222-h-2026000230",
+   "2026lg222-h-2026000231",
+   "2026lg222-h-2026000232",
+   "2026lg222-h-2026000233",
+   "2026lg222-h-2026000234",
+   "2026lg222-h-2026000235",
+   "2026lg222-h-2026000236",
+   "2026lg222-h-2026000237",
+   "2026lg222-h-2026000239",
+   "2026lg222-h-2026000240",
+   "2026lg222-h-2026000243",
+   "2026lg222-h-2026000245",
+   "2026lg222-h-2026000247",
+   "2026lg222-h-2026000249",
+   "2026lg222-h-2026000251",
+   "2026lg222-h-2026000253",
+   "2026lg222-h-2026000255",
+   "2026lg222-h-2026000257",
+   "2026lg222-h-2026000259",
+   "2026lg222-h-2026000261",
+   "2026lg222-h-2026000263",
+   "2026lg222-h-2026000265",
+   "2026lg222-h-2026000267",
+   "2026lg222-h-2026000269",
+   "2026lg222-h-2026000271",
+   "2026lg222-h-2026000273",
+   "2026lg222-h-2026000275",
+   "2026lg222-h-2026000277",
+   "2026lg222-h-2026000278",
+   "2026lg222-h-2026000280",
+   "2026lg222-h-2026000282",
+   "2026lg222-h-2026000283",
+   "2026lg222-h-2026000284",
+   "2026lg222-h-2026000285",
+   "2026lg222-h-2026000286",
+   "2026lg222-h-2026000287",
+   "2026lg222-h-2026000288",
+   "2026lg222-h-2026000289",
+   "2026lg222-h-2026000290",
+   "2026lg222-h-2026000291",
+   "2026lg222-h-2026000292",
+   "2026lg222-h-2026000293",
+   "2026lg222-h-2026000303",
+   "2026lg222-h-2026000304",
+   "2026lg222-h-2026000305",
+   "2026lg222-h-2026000306",
+   "2026lg222-h-2026000307",
+   "2026lg222-h-2026000308",
+   "2026lg222-h-2026000309",
+   "2026lg222-h-2026000310",
+   "2026lg222-h-2026000311",
+   "2026lg222-h-2026000313",
+   "2026lg222-h-2026000314",
+   "2026lg222-h-2026000315",
+   "2026lg222-h-2026000316",
+   "2026lg222-h-2026000317",
+   "2026lg222-h-2026000320",
+   "2026lg222-h-2026000322",
+   "2026lg222-h-2026000323",
+   "2026lg222-h-2026000324",
+   "2026lg222-h-2026000325",
+   "2026lg222-h-2026000326",
+   "2026lg222-h-2026000327",
+   "2026lg222-h-2026000328",
+   "2026lg222-h-2026000330",
+   "2026lg222-h-2026000331",
+   "2026lg222-h-2026000332",
+   "2026lg222-h-2026000334",
+   "2026lg222-h-2026000335",
+   "2026lg222-h-2026000337",
+   "2026lg222-h-2026000338",
+   "2026lg222-h-2026000348",
+   "2026lg222-h-2026000349",
+   "2026lg222-h-2026000350",
+   "2026lg222-h-2026000351",
+   "2026lg222-h-2026000352",
+   "2026lg222-h-2026000353",
+   "2026lg222-h-2026000354",
+   "2026lg222-h-2026000355",
+   "2026lg222-h-2026000356",
+   "2026lg222-h-2026000358",
+   "2026lg222-h-2026000360",
+   "2026lg222-h-2026000361",
+   "2026lg222-h-2026000362",
+   "2026lg222-h-2026000364",
+   "2026lg222-h-2026000365",
+   "2026lg222-h-2026000366",
+   "2026lg222-h-2026000368",
+   "2026lg222-h-2026000369",
+   "2026lg222-h-2026000370",
+   "2026lg222-h-2026000371",
+   "2026lg222-h-2026000372",
+   "2026lg222-h-2026000373",
+   "2026lg222-h-2026000374",
+   "2026lg222-h-2026000375",
+   "2026lg222-h-2026000376",
+   "2026lg222-h-2026000377",
+   "2026lg222-h-2026000378",
+   "2026lg222-h-2026000380",
+   "2026lg222-h-2026000381",
+   "2026lg222-h-2026000382",
+   "2026lg222-h-2026000383",
+   "2026lg222-h-2026000384",
+   "2026lg222-h-2026000385",
+   "2026lg222-h-2026000386",
+   "2026lg222-h-2026000387",
+   "2026lg222-h-2026000388",
+   "2026lg222-h-2026000389",
+   "2026lg222-h-2026000390",
+   "2026lg222-h-2026000391",
+   "2026lg222-h-2026000392",
+   "2026lg222-h-2026000393",
+   "2026lg222-h-2026000394",
+   "2026lg222-h-2026000397",
+   "2026lg222-h-2026000398",
+   "2026lg222-h-2026000399",
+   "2026lg222-h-2026000401",
+   "2026lg222-h-2026000402",
+   "2026lg222-h-2026000403",
+   "2026lg222-h-2026000405",
+   "2026lg222-s-2026000010",
+   "2026lg222-s-2026000011",
+   "2026lg222-s-2026000012",
+   "2026lg222-s-2026000013",
+   "2026lg222-s-2026000014",
+   "2026lg222-s-2026000015",
+   "2026lg222-s-2026000016",
+   "2026lg222-s-2026000017",
+   "2026lg222-s-2026000018",
+   "2026lg222-s-2026000019",
+   "2026lg222-s-2026000020",
+   "2026lg222-s-2026000024",
+   "2026lg222-s-2026000025",
+   "2026lg222-s-2026000040",
+   "2026lg222-s-2026000041",
+   "2026lg222-s-2026000042",
+   "2026lg222-s-2026000043",
+   "2026lg222-s-2026000044",
+   "2026lg222-s-2026000045",
+   "2026lg222-s-2026000046",
+   "2026lg222-s-2026000047",
+   "2026lg222-s-2026000048",
+   "2026lg222-s-2026000049",
+   "2026lg222-s-2026000050",
+   "2026lg222-s-2026000051",
+   "2026lg222-s-2026000052",
+   "2026lg222-s-2026000053",
+   "2026lg222-s-2026000054",
+   "2026lg222-s-2026000055",
+   "2026lg222-s-2026000056",
+   "2026lg222-s-2026000057",
+   "2026lg222-s-2026000058",
+   "2026lg222-s-2026000059",
+   "2026lg222-s-2026000061",
+   "2026lg222-s-2026000062",
+   "2026lg222-s-2026000065",
+   "2026lg222-s-2026000066",
+   "2026lg222-s-2026000067",
+   "2026lg222-s-2026000068",
+   "2026lg222-s-2026000070",
+   "2026lg222-s-2026000072",
+   "2026lg222-s-2026000073",
+   "2026lg222-s-2026000074",
+   "2026lg222-s-2026000075",
+   "2026lg222-s-2026000077",
+   "2026lg222-s-2026000078",
+   "2026lg222-s-2026000080",
+   "2026lg222-s-2026000081",
+   "2026lg222-s-2026000083",
+   "2026lg222-s-2026000085",
+   "2026lg222-s-2026000086",
+   "2026lg222-s-2026000088",
+   "2026lg222-s-2026000090",
+   "2026lg222-s-2026000101",
+   "2026lg222-s-2026000102",
+   "2026lg222-s-2026000103",
+   "2026lg222-s-2026000104",
+   "2026lg222-s-2026000105",
+   "2026lg222-s-2026000106",
+   "2026lg222-s-2026000107",
+   "2026lg222-s-2026000108",
+   "2026lg222-s-2026000109",
+   "2026lg222-s-2026000110",
+   "2026lg222-s-2026000111",
+   "2026lg222-s-2026000112",
+   "2026lg222-s-2026000113",
+   "2026lg222-s-2026000114",
+   "2026lg222-s-2026000115",
+   "2026lg222-s-2026000116",
+   "2026lg222-s-2026000117",
+   "2026lg222-s-2026000118",
+   "2026lg222-s-2026000119",
+   "2026lg222-s-2026000120",
+   "2026lg222-s-2026000124",
+   "2026lg222-s-2026000126",
+   "2026lg222-s-2026000128",
+   "2026lg222-s-2026000130",
+   "2026lg222-s-2026000132",
+   "2026lg222-s-2026000134",
+   "2026lg222-s-2026000135",
+   "2026lg222-s-2026000147",
+   "2026lg222-s-2026000148",
+   "2026lg222-s-2026000149",
+   "2026lg222-s-2026000150",
+   "2026lg222-s-2026000151",
+   "2026lg222-s-2026000152",
+   "2026lg222-s-2026000153",
+   "2026lg222-s-2026000154",
+   "2026lg222-s-2026000155",
+   "2026lg222-s-2026000156",
+   "2026lg222-s-2026000157",
+   "2026lg222-s-2026000158",
+   "2026lg222-s-2026000159",
+   "2026lg222-s-2026000160",
+   "2026lg222-s-2026000161",
+   "2026lg222-s-2026000162",
+   "2026lg222-s-2026000163",
+   "2026lg222-s-2026000164",
+   "2026lg222-s-2026000165",
+   "2026lg222-s-2026000166",
+   "2026lg222-s-2026000167",
+   "2026lg222-s-2026000168",
+   "2026lg222-s-2026000169",
+   "2026lg222-s-2026000170",
+   "2026lg222-s-2026000171",
+   "2026lg222-s-2026000172",
+   "2026lg222-s-2026000176",
+   "2026lg222-s-2026000178",
+   "2026lg222-s-2026000180",
+   "2026lg222-s-2026000182",
+   "2026lg222-s-2026000184",
+   "2026lg222-s-2026000186",
+   "2026lg222-s-2026000188",
+   "2026lg222-s-2026000190",
+   "2026lg222-s-2026000192",
+   "2026lg222-s-2026000194",
+   "2026lg222-s-2026000208",
+   "2026lg222-s-2026000209",
+   "2026lg222-s-2026000210",
+   "2026lg222-s-2026000211",
+   "2026lg222-s-2026000213",
+   "2026lg222-s-2026000214",
+   "2026lg222-s-2026000215",
+   "2026lg222-s-2026000216",
+   "2026lg222-s-2026000217",
+   "2026lg222-s-2026000218",
+   "2026lg222-s-2026000219",
+   "2026lg222-s-2026000220",
+   "2026lg222-s-2026000221",
+   "2026lg222-s-2026000222",
+   "2026lg222-s-2026000223",
+   "2026lg222-s-2026000224",
+   "2026lg222-s-2026000225",
+   "2026lg222-s-2026000226",
+   "2026lg222-s-2026000227",
+   "2026lg222-s-2026000228",
+   "2026lg222-s-2026000229",
+   "2026lg222-s-2026000230",
+   "2026lg222-s-2026000231",
+   "2026lg222-s-2026000232",
+   "2026lg222-s-2026000235",
+   "2026lg222-s-2026000237",
+   "2026lg222-s-2026000239",
+   "2026lg222-s-2026000241",
+   "2026lg222-s-2026000243",
+   "2026lg222-s-2026000245",
+   "2026lg222-s-2026000247",
+   "2026lg222-s-2026000249",
+   "2026lg222-s-2026000251",
+   "2026lg222-s-2026000253",
+   "2026lg222-s-2026000255",
+   "2026lg222-s-2026000257",
+   "2026lg222-s-2026000258",
+   "2026lg222-s-2026000260",
+   "2026lg222-s-2026000263",
+   "2026lg222-s-2026000264",
+   "2026lg222-s-2026000266",
+   "2026lg222-s-2026000268",
+   "2026lg222-s-2026000270",
+   "2026lg222-s-2026000273",
+   "2026lg222-s-2026000274",
+   "2026lg222-s-2026000275",
+   "2026lg222-s-2026000276",
+   "2026lg222-s-2026000277",
+   "2026lg222-s-2026000278",
+   "2026lg222-s-2026000279",
+   "2026lg222-s-2026000280",
+   "2026lg222-s-2026000281",
+   "2026lg222-s-2026000282",
+   "2026lg222-s-2026000283",
+   "2026lg222-s-2026000284",
+   "2026lg222-s-2026000285",
+   "2026lg222-s-2026000286",
+   "2026lg222-s-2026000287",
+   "2026lg222-s-2026000288",
+   "2026lg222-s-2026000289",
+   "2026lg222-s-2026000290",
+   "2026lg222-s-2026000291",
+   "2026lg222-s-2026000292",
+   "2026lg222-s-2026000293",
+   "2026lg222-s-2026000294",
+   "2026lg222-s-2026000297",
+   "2026lg222-s-2026000299",
+   "2026lg222-s-2026000301",
+   "2026lg222-s-2026000303",
+   "2026lg222-s-2026000305",
+   "2026lg222-s-2026000307",
+   "2026lg222-s-2026000309",
+   "2026lg222-s-2026000311",
+   "2026lg222-s-2026000313",
+   "2026lg222-s-2026000315",
+   "2026lg222-s-2026000317",
+   "2026lg222-s-2026000319",
+   "2026lg222-s-2026000321",
+   "2026lg222-s-2026000323",
+   "2026lg222-s-2026000325",
+   "2026lg222-s-2026000327",
+   "2026lg222-s-2026000328",
+   "2026lg222-s-2026000329",
+   "2026lg222-s-2026000330",
+   "2026lg222-s-2026000331",
+   "2026lg222-s-2026000332",
+   "2026lg222-s-2026000333",
+   "2026lg222-s-2026000334",
+   "2026lg222-s-2026000335",
+   "2026lg222-s-2026000336",
+   "2026lg222-s-2026000337",
+   "2026lg222-s-2026000348",
+   "2026lg222-s-2026000349",
+   "2026lg222-s-2026000350",
+   "2026lg222-s-2026000351",
+   "2026lg222-s-2026000352",
+   "2026lg222-s-2026000353",
+   "2026lg222-s-2026000354",
+   "2026lg222-s-2026000355",
+   "2026lg222-s-2026000356",
+   "2026lg222-s-2026000357",
+   "2026lg222-s-2026000358",
+   "2026lg222-s-2026000359",
+   "2026lg222-s-2026000360",
+   "2026lg222-s-2026000361",
+   "2026lg222-s-2026000362",
+   "2026lg222-s-2026000363",
+   "2026lg222-s-2026000364",
+   "2026lg222-s-2026000365",
+   "2026lg222-s-2026000368",
+   "2026lg222-s-2026000370",
+   "2026lg222-s-2026000372",
+   "2026lg222-s-2026000374",
+   "2026lg222-s-2026000376",
+   "2026lg222-s-2026000378",
+   "2026lg222-s-2026000380",
+   "2026lg222-s-2026000382",
+   "2026lg222-s-2026000384",
+   "2026lg222-s-2026000385"
+  ]
+ },
+ "held": {},
+ "sessions": {
+  "2026lg222": {
+   "checked": "2026-12-01",
+   "votes": 516
+  }
+ },
+ "last_checked": "2026-12-01T02:39:35+00:00",
+ "problems": []
+}
