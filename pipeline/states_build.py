@@ -149,7 +149,7 @@ def build_state(st: str, mod, data: Path, out: Path, site: Path, today: dt.date,
     pub = []
     for m in sorted(current, key=lambda m: (m["ch"] != "s", int(re.sub(r"\D", "", m["d"]) or 0), m["d"], m["last"])):
         pub.append({k: m.get(k) for k in ("id", "name", "last", "ch", "d", "party", "county", "committees", "office",
-                                          "phone", "email", "since", "since_exact", "leader", "title", "url")} | {"photo": m["id"] in photos})
+                                          "phone", "email", "since", "since_exact", "leader", "role", "title", "url")} | {"photo": m["id"] in photos})
     former = [{k: m.get(k) for k in ("id", "name", "last", "ch", "d", "party", "left")}
               for m in members.values() if not m.get("current")]
 
@@ -267,7 +267,9 @@ def build_state(st: str, mod, data: Path, out: Path, site: Path, today: dt.date,
     html = (site / "states" / "state.html").read_text(encoding="utf-8")
     # Page wording; a state's CONFIG["page"] can change any of it (D.C.: Councilmembers, wards).
     words = {"LAWMAKERS": "state lawmakers", "WHERE": f"in {cfg['capital']}", "UNIT": "district", "UNITS": "legislative districts",
-             "VOTE": "floor vote", "BACKUP": f" (or, if that does not answer, the State of {cfg['name']}’s)"} | cfg.get("page", {})
+             "VOTE": "floor vote",
+             # The backup address lookup is mentioned only for states that have one (Maryland, Virginia).
+             "BACKUP": f" (or, if that does not answer, the State of {cfg['name']}’s)" if cfg.get("geocoder") else ""} | cfg.get("page", {})
     for k, val in {"ST": st, "SLUG": cfg["slug"], "NAME": cfg["name"], "BODY": cfg["body"], "CAPITAL": cfg["capital"]}.items() | words.items():
         html = html.replace("{{" + k + "}}", val)
     page.write_text(html, encoding="utf-8", newline="\n")

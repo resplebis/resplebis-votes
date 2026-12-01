@@ -10,7 +10,7 @@
 #   note    one short line shown under the state's name in the Rollout list
 #
 # A state can be "open" only once Res Plebis has built its data connection (Maryland,
-# Virginia, D.C. and Delaware today).
+# Virginia, D.C., Delaware and New Jersey today).
 # If a state is set to open too early, the update stops with a message and the site keeps
 # showing the previous version.
 #
@@ -32,3 +32,7 @@
 - state: DE
   status: open
   note: General Assembly · 62 lawmakers · 2025-26 votes · 2027 session from Jan. 12
+
+- state: NJ
+  status: open
+  note: Legislature · 40 districts · 120 lawmakers · votes since January 2026

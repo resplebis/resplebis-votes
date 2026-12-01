@@ -101,6 +101,16 @@ Delaware sources (legis.delaware.gov, the data feeds its own pages use; no key):
 | Roll calls | `POST /json/BillDetail/GetVotingReportsByLegislationId?legislationId=…` (empty body = none), then `POST /json/RollCall/GetRollCallVoteByRollCallId` (`rollCallId`). The site's all-roll-calls grid was failing in November 2026, so votes are read bill by bill; only bills whose status time changed are re-read. |
 | Members | `POST /json/House/GetRepresentatives`, `/json/Senate/GetSenators` (current Assembly); member pages `/LegislatorDetail?personId=…` (email, service dates, portrait as base64). Members of an earlier Assembly who left: `/AssemblyMember/{GA}/{LastName}`. A member who moved to the other chamber is placed by elimination on that Assembly's roll calls (the only district no other member holds). |
 
+New Jersey sources (pub.njleg.state.nj.us and www.njleg.state.nj.us; no key):
+
+| What | Source |
+|---|---|
+| Bills, members, committees, bill histories | `pub.njleg.state.nj.us/leg-databases/{YEAR}data/DB{YEAR}_TEXT.zip` (the Legislature's database for the session starting in YEAR, as CSV text tables in cp1252: `MAINBILL`, `BILLHIST`, `BILLSUBJ`, `ROSTER`, `LEGBIO`, `COMMITTEE`, `COMEMBER`), refreshed daily |
+| Votes | `pub.njleg.state.nj.us/votes/A{YEAR}.zip` and `S{YEAR}.zip`: one row per member per floor roll call (bill, name, date, action, Y/N/A/blank), with no roll call number. Rows of one roll call come together; a name seen twice starts the next roll call on the same bill, action and day. |
+| Checks and roll call numbers | the bill page's vote list, `www.njleg.state.nj.us/api/billDetail/sessionVotes/{BILL}/{YEAR}`: list 1 has each floor roll call's totals and sequence number (numbered separately in each house), list 3 every member's vote (`House`, `VoteKey`). A roll call is published when its member-by-member votes equal one on the page; the id is `{ch}-{year}{seq:06d}`. A reading is cached in `meta.json` (`official`) only when it confirmed every roll call on the bill, and re-read when the vote files change or after 30 days. Each vote file stores its fingerprint (`sig`), so a vote stays up on a day the page is behind. Outcomes come from the bill history line of the same kind with the same totals. |
+| Photos | the portrait URLs in `LEGBIO` |
+| District map, lookup | Census TIGERweb (the 40 districts are both the upper and lower layers), Census geocoder |
+
 Adding a state: write `pipeline/state_<st>.py` with a `CONFIG` and `update()` like Maryland's
 or Virginia's (plus `parse_bill`, `bill_label`, and optionally `bill_url`, `area_key`,
 `public_config`, `KEY_STEP`, `AMEND`), add it to `pipeline/state_connectors.py`, run
