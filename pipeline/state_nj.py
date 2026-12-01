@@ -11,13 +11,13 @@ Official sources (the New Jersey Legislature's own public downloads; no key need
   photos      the official portraits the database links to (LEGBIO.TXT).
 
   checks      each bill page's official vote list, www.njleg.state.nj.us/api/billDetail/sessionVotes/
-              {BILL}/{YEAR}: every floor roll call's totals (yes, no, not voting, abstain) and the
-              Legislature's sequence number for it, which becomes the vote's id.
+              {BILL}/{YEAR}: every floor roll call's totals (yes, no, not voting, abstain), each
+              member's vote, and the house's sequence number for it, which becomes the vote's id.
   outcomes    the bill history line with the same totals ("PA (50-21-0)" = Passed by the Assembly).
 
 The vote files have no roll call numbers or totals. A roll call is published only when every name
-on it is matched to a member and the counts equal the totals of a roll call on the bill page's
-official vote list (same chamber, day and action). Anything else is held back and listed on the
+on it is matched to a member and every member's vote equals a roll call on the bill page's official
+vote list (same chamber, day and action; the totals must agree too). Anything else is held back and listed on the
 page. When the bill's history line gives different totals (members can change their vote after the
 roll call), the roll call is published with both sets of numbers, as the Virginia page does.
 """
@@ -75,7 +75,7 @@ CONFIG = {
     "district_layer": {"url": TIGER + "/2/query", "field": "BASENAME", "where": "STATE='34'"},
     "about": {
         "sources": "Roll call votes, bills, bill histories, members and committees: the <a href=\"https://www.njleg.state.nj.us/\" rel=\"noopener\">New Jersey Legislature</a>’s "
-                   "public data downloads, updated daily, checked against each bill page’s official vote list. Photos: official portraits from the same site. District map: the U.S. Census Bureau’s copy of "
+                   "public data downloads, updated daily, each roll call checked member by member against the vote list on the bill’s official page. Photos: official portraits from the same site. District map: the U.S. Census Bureau’s copy of "
                    "New Jersey’s current legislative districts (first used in the 2023 elections). Address lookup: the U.S. Census Bureau geocoder.",
         "districts_title": "Legislative districts",
         "districts": "New Jersey has 40 legislative districts. Each elects one senator and two members of the General Assembly, so your address has "
@@ -84,9 +84,10 @@ CONFIG = {
         "terms": "<b>Yea / Nay:</b> a recorded yes or no. <b>Abstained:</b> the member was recorded as abstaining. <b>Not voting:</b> no vote is recorded "
                  "for the member. <b>Not in office:</b> the member was not serving when the vote happened. A bill passes with a majority of all members: "
                  "41 votes in the General Assembly, 21 in the Senate. Outcomes are as recorded in the bill’s official history; for motions to table, "
-                 "the history gives only the totals. Each roll call here is checked against the totals on the bill page’s official vote list.",
+                 "the history gives only the totals. Each roll call here matches, member by member, the vote list on the bill’s official page.",
         "listed": "Every floor roll call on a bill or resolution in the 222nd Legislature (2026-2027): final passage, concurring in the other "
-                  "house’s amendments, the Governor’s recommendations, amendments and procedural motions. Ceremonial resolutions are not listed. "
+                  "house’s amendments, the Governor’s recommendations, amendments and procedural motions. Ceremonial resolutions (honors, recognitions "
+                  "and commemorative days) are not listed. "
                   "Committee votes are not included yet.",
         "who": "Party is shown as listed by the Legislature.",
     },
@@ -106,10 +107,15 @@ ACTIONS = {
 }
 # The bill-history codes a roll call's totals can sit on, by the kind of vote.
 PASSAGE_CODES = re.compile(r"^(PA|PS|2RSG|2RAG|PA PBH|PS PBH|PA FILE|PS FILE|R/S|R/A|OVR)\b|PBH|GR", re.I)
-HIST_TALLY = re.compile(r"\((\d+)-(\d+)(?:-(\d+))?\)")
+# "(50-21-0)" or "(34-2)" in a history line's comment; a few comments are the bare totals ("76-1-0").
+HIST_TALLY = re.compile(r"(?:^|\()(\d+)-(\d+)(?:-(\d+))?(?:\)|$)")
 KEY_STEP = re.compile(r"final passage|concur|governor|overrid", re.I)
-CEREMONIAL = re.compile(r"\b(recogniz\w*|honor(s|ing)?|commemorat\w*|congratulat\w*|mourn\w*|memory of|"
-                        r"designat\w* .* as .* (day|week|month)|celebrat\w*|anniversary)\b", re.I)
+# Ceremonial resolutions are left out: titles that start by honoring, recognizing or commemorating, or that
+# designate a day, week or month. A title that also urges, declares, supports or proposes something is kept.
+CEREMONIAL = re.compile(r"^(recogniz|honor|commemorat|congratulat|celebrat|memorializ|mourn|salut|commend|"
+                        r"expresses (condolence|sympath|gratitude|appreciation)|(permanently )?designates .*\b(day|week|month)\b)", re.I)
+NOT_CEREMONIAL = re.compile(r"constitutional amendment|\b(urges?|declares?|condemns?|reiterates?|supports?|opposes?|calls (on|upon)|"
+                            r"requests?|directs?|establishes|requires?|amends|appropriates?|proposes?|petitions?)\b", re.I)
 GOVERNOR = {"APP": "Signed into law", "AV": "Vetoed by the Governor", "CV": "Conditionally vetoed by the Governor",
             "LIV": "Line-item vetoed by the Governor", "PV": "Pocket vetoed"}
 PARTY = {"D": "D", "R": "R", "I": "I"}
@@ -126,6 +132,18 @@ def parse_bill(text: str):
     """'A4071', 'A 4071', 'A-4071', 'S. 3521', 'ACR 12' -> 'A4071', 'S3521', 'ACR12' (None otherwise)."""
     m = re.fullmatch(r"\s*(ACR|AJR|AR|SCR|SJR|SR|A|S)[\s.-]*0*(\d{1,5})\s*", str(text or ""), re.I)
     return f"{m.group(1).upper()}{int(m.group(2))}" if m else None
+
+
+def is_ceremonial(key: str, title: str) -> bool:
+    return bool(re.match(r"^(AR|SR|ACR|SCR|AJR|SJR)\d", key or "") and CEREMONIAL.search(title or "")
+                and not NOT_CEREMONIAL.search(title or ""))
+
+
+def name_key(name: str) -> str:
+    """'Azzariti Jr., John V.' and 'Azzariti, John V.' -> 'azzariti, john v' (for matching names across files)."""
+    last, _, first = fold(name).partition(",")
+    last = re.sub(r"\b(jr|sr|ii|iii|iv|md|m\.d|esq)\b\.?", "", last)
+    return re.sub(r"[^a-z, ]", "", re.sub(r"\s+", " ", f"{last.strip()}, {first.strip()}")).strip()
 
 
 def bill_label(key: str) -> str:
@@ -226,14 +244,16 @@ def update_members(run: Run, db: dict) -> dict:
         c = comm.get(r["Code"])
         if c and c.get("Description"):
             role = {"C": "Chair", "V": "Vice-Chair"}.get(r.get("Position_on_Committee", ""), "")
-            seats_by_name[fold(r["Member"])].append(c["Description"] + (f" ({role})" if role else ""))
+            seats_by_name[name_key(r["Member"])].append(c["Description"] + (f" ({role})" if role else ""))
     today = run.today.isoformat()
     found = {}
     for r in roster:
         key = r["Roster Key"]
         bio = bios.get(key, {})
         ch = "s" if r["House"] == "S" else "h"
-        name = " ".join(x for x in (r["Firstname"], r["MidName"], r["LastName"]) if x) + (f" {r['Suffix']}" if r.get("Suffix") else "")
+        sfx = r.get("Suffix") or ""
+        name = " ".join(x for x in (r["Firstname"], r["MidName"], r["LastName"]) if x) + (
+            (f", {sfx}" if re.fullmatch(r"(M\.D\.|Esq\.|Ph\.D\.|D\.O\.)", sfx) else f" {sfx}") if sfx else "")
         title = re.match(r"^(Senator|Assemblyman|Assemblywoman|Assemblymember|Assembly Member)\b", bio.get("PictureText", ""))
         vname = bio.get("Legislator") or f"{r['LastName']}, {r['Firstname']}" + (f" {r['MidName']}" if r.get("MidName") else "")
         pos = r.get("LegPos", "")
@@ -245,7 +265,7 @@ def update_members(run: Run, db: dict) -> dict:
             "position": pos, "url": f"{SITE}/legislative-roster/{key}",
             "office": [x for x in (r.get("Address"), " ".join(y for y in (f"{r.get('City', '')}," if r.get("City") else "", r.get("State"), r.get("Zipcode")) if y)) if x],
             "phone": r.get("Phone", ""), "email": r.get("Email", ""),
-            "committees": sorted(seats_by_name.get(fold(vname), [])),
+            "committees": sorted(seats_by_name.get(name_key(vname), [])),
             "photo_url": (bio.get("URLPicture") or "").replace("http://", "https://"),
         }
     for mid, r in found.items():
@@ -339,6 +359,20 @@ def update_bills(run: Run, db: dict, session: str) -> tuple[dict, dict]:
 
 # ---------------------------------------------------------------- roll calls
 
+def roll_calls_in(tables: dict, ch: str) -> list[dict]:
+    """The roll calls in every text file of one vote zip (A2025.zip holds A2025.txt and A2025End.txt, the
+    session's last votes, added weeks later). A roll call repeated in a later file is counted once."""
+    out, seen = [], set()
+    for n in sorted(tables, key=lambda n: (n.endswith("END.TXT"), n)):
+        if not n.endswith(".TXT"):
+            continue
+        mine = roll_calls(tables[n], ch)
+        sig = lambda rc: (rc["bill"], rc["date"], rc["action"], tuple(sorted(rc["names"].items())))  # noqa: E731
+        out += [rc for rc in mine if sig(rc) not in seen]
+        seen |= {sig(rc) for rc in mine}
+    return out
+
+
 def roll_calls(text: str, ch: str) -> list[dict]:
     """The roll calls in one vote file. Rows of one roll call come together; the same bill, action and
     day can hold more than one roll call (two motions to table), so a name seen twice starts the next."""
@@ -373,23 +407,36 @@ def is_motion(action: str) -> bool:
     return bool(re.search(r"MOTION|RECONSIDER|^AMEND$", action))
 
 
-def kind_of(action: str, hist_action: str) -> bool:
-    """Is this history line the same kind of vote as the roll call?"""
-    h = hist_action.upper()
-    if action == "AMEND":
-        return h.startswith(("SA", "AA"))          # floor amendments adopted ("SA 2RS (23-15)")
-    if is_motion(action):
-        return h.startswith(("MOTION", "RCON"))
+def kind(action: str) -> str:
+    a = action.upper()
+    return ("amend" if a == "AMEND" else "reconsider" if "RECONSIDER" in a else "table" if "TAB" in a
+            else "motion" if "MOTION" in a else "passage")
+
+
+def kind_of(action: str, hist: dict) -> bool:
+    """Is this bill history line the same kind of vote as the roll call?"""
+    h, k = hist["action"].upper(), kind(action)
+    if k == "amend":
+        return h.startswith(("SA", "AA"))          # floor amendments adopted ("SA 2RS (23-15) (Ruiz)")
+    if k == "reconsider":
+        return h.startswith("RCON")
+    if k == "table":
+        return h.startswith("MOTION") and "table" in (hist.get("comment") or "").lower()
+    if k == "motion":
+        return h.startswith("MOTION")
     return bool(PASSAGE_CODES.search(h))
 
 
 def result_of(action: str, hist_action: str) -> str:
     """The outcome, as the bill history line records it. A motion's history line gives only its totals."""
     h = hist_action.upper()
-    if action == "AMEND" and h.startswith(("SA", "AA")):
+    k = kind(action)
+    if k == "amend" and h.startswith(("SA", "AA")):
         return "Adopted"
-    if is_motion(action):
-        return "Reconsidered" if h.startswith("RCON") else ""
+    if k == "reconsider" and h.startswith("RCON"):
+        return "Reconsidered"
+    if k != "passage":
+        return ""
     if re.match(r"^(2RSG|2RAG)\b", h):
         return "Concurred"
     if re.match(r"^(PA|PS)\b", h) or "PBH" in h:
@@ -397,14 +444,14 @@ def result_of(action: str, hist_action: str) -> str:
     return ""
 
 
-def check_roll_call(rc: dict, ch: str, by_vname: dict) -> tuple[dict, dict, dict, str]:
+def check_roll_call(rc: dict, ch: str, by_name: dict) -> tuple[dict, dict, dict, str]:
     """Match each name to one member. Returns (votes by member id, their districts, totals, problem)."""
     pos, d = {}, {}
     for name, v in rc["names"].items():
         c = VOTE_CODE.get(v)
         if c is None:
             return {}, {}, {}, f"vote value {v!r} is new to this page"
-        cands = [m for m in by_vname.get((ch, fold(name)), []) if m.get("current") or (m.get("left") or "") > rc["date"]]
+        cands = [m for m in by_name.get((ch, name_key(name)), []) if m.get("current") or (m.get("left") or "") > rc["date"]]
         if len(cands) != 1:
             return {}, {}, {}, f"the name {name!r} could not be matched to one member"
         pos[cands[0]["id"]] = c
@@ -412,22 +459,27 @@ def check_roll_call(rc: dict, ch: str, by_vname: dict) -> tuple[dict, dict, dict
     tot = {c: 0 for c in "YNXEA"}
     for c in pos.values():
         tot[c] += 1
-    if len(pos) != CONFIG["chambers"][ch]["seats"] and len(pos) + 2 < CONFIG["chambers"][ch]["seats"]:
-        return {}, {}, {}, f"only {len(pos)} members are listed on it"
     return pos, d, tot, ""
 
 
+OFFICIAL_CODE = {"YES": "Y", "NO": "N", "NOT VOTING": "X", "ABSTAIN": "A"}
 MAX_FAILURES = 8           # consecutive failed bill-page reads before New Jersey stops reading them for the day
 
 
-def official_votes(run: Run, session: str, bill: str, need: int, cache: dict):
-    """The floor roll calls on the bill's official page (its vote list: totals and the Legislature's
-    roll call sequence number), saved between runs and read again when the vote files list more roll
-    calls for the bill than the saved copy covers. None if it could not be read."""
+def signature(pairs) -> str:
+    """A short fingerprint of a roll call's member-by-member votes, to compare the two official sources."""
+    import hashlib
+    return hashlib.sha1("|".join(sorted(f"{name_key(n)}={c}" for n, c in pairs)).encode()).hexdigest()[:16]
+
+
+def official_votes(run: Run, session: str, bill: str, cache: dict, fresh: bool):
+    """The floor roll calls on the bill's official page: for each, the Legislature's sequence number, the
+    totals, and a fingerprint of every member's vote (each house numbers its roll calls separately). Kept between runs (fresh=False) only after a reading
+    that confirmed every roll call the vote files list for the bill. None if it could not be read."""
     ck = f"{session}:{bill}"
-    c = cache.get(ck)
-    if c and c.get("n") == need:
-        return c["rows"]
+    month_ago = (run.today - dt.timedelta(days=30)).isoformat()
+    if not fresh and ck in cache and (cache[ck].get("read") or "") >= month_ago:
+        return cache[ck]["rows"]
     if run.failures >= MAX_FAILURES:
         return None
     time.sleep(0.15)
@@ -439,30 +491,58 @@ def official_votes(run: Run, session: str, bill: str, need: int, cache: dict):
         if run.failures == MAX_FAILURES:
             run.problem(f"the Legislature's bill pages stopped answering ({e}); the rest are read on the next run")
         return None
+    if not isinstance(d, list) or len(d) < 4 or not all(isinstance(x, list) for x in d[:4]):
+        return []
+    who = collections.defaultdict(list)
+    for v in d[3]:
+        if isinstance(v, dict) and v.get("VoteKey") is not None:          # numbered separately in each house
+            who[(v.get("House"), int(v["VoteKey"]))].append((v.get("FullName") or "", OFFICIAL_CODE.get((v.get("Vote") or "").strip().upper(), "?")))
     rows = []
-    for grp in d if isinstance(d, list) else []:
-        for v in grp if isinstance(grp, list) else []:
-            if isinstance(v, dict) and v.get("Sequence_Number") is not None and v.get("HouseForVotes") in ("A", "S"):
-                rows.append({"ch": "h" if v["HouseForVotes"] == "A" else "s", "date": _date(v.get("Agenda_Date") or ""),
-                             "action": (v.get("Action") or "").strip().upper(), "seq": int(v["Sequence_Number"]),
-                             "t": [int(v.get(k) or 0) for k in ("Votes_Yes", "Votes_No", "Not_Voting", "Abstains")]})
-    cache[ck] = {"n": need, "rows": rows, "read": run.today.isoformat()}
+    for v in d[1]:
+        if isinstance(v, dict) and v.get("Sequence_Number") is not None and v.get("HouseForVotes") in ("A", "S"):
+            seq = int(v["Sequence_Number"])
+            rows.append({"ch": "h" if v["HouseForVotes"] == "A" else "s", "date": _date(v.get("Agenda_Date") or ""),
+                         "action": (v.get("Action") or "").strip().upper(), "seq": seq,
+                         "t": [int(v.get(k) or 0) for k in ("Votes_Yes", "Votes_No", "Not_Voting", "Abstains")],
+                         "sig": signature(who.get((v["HouseForVotes"], seq), []))})
     return rows
 
 
 def history_line(rc: dict, tot: dict, lines: list, used: set):
-    """The bill history line for this roll call, for its outcome: same totals and kind first, then the one
-    line of that kind left (its totals are then shown next to the roll call's, as the Virginia page does)."""
-    free = [(k, h) for k, h in lines if (k, h["seq"]) not in used]
+    """The bill history line for this roll call, for its outcome: the same kind of vote with the same totals,
+    else the one line of that kind left (its totals are then shown next to the roll call's)."""
+    free = [(k, h) for k, h in lines if (k, h["seq"]) not in used and kind_of(rc["action"], h)]
     got = (tot["Y"], tot["N"], tot["A"])
-    for c in ([x for x in free if x[1]["t"] == got and kind_of(rc["action"], x[1]["action"])],
-              [x for x in free if x[1]["t"] == got]):
-        if c:
-            return c[0], None
-    c = [x for x in free if kind_of(rc["action"], x[1]["action"])]
-    if len(c) == 1:
-        return c[0], list(c[0][1]["t"])
+    same = [x for x in free if x[1]["t"] == got]
+    if same:
+        return same[0], None
+    if len(free) == 1:
+        return free[0], list(free[0][1]["t"])
     return None, None
+
+
+def vote_files(run: Run, ch: str, start: int) -> tuple[list, bool]:
+    """Every roll call in the session's vote files for one chamber. Returns (roll calls, all files read).
+    Only the current year's file may be missing (no votes yet that year)."""
+    code = "A" if ch == "h" else "S"
+    first_day = CONFIG["term"]["start"] if start == 2026 else f"{start}-01-01"
+    out, ok = [], True
+    for year in (start, start + 1):
+        if year > run.today.year:
+            break
+        try:
+            tables = run.zip_tables(f"{PUB}/votes/{code}{year}.zip")
+        except FetchError as e:
+            run.problem(f"the {CONFIG['chambers'][ch]['name']} vote file for {year} could not be read ({e}); kept the saved votes")
+            ok = False
+            continue
+        if tables is None:
+            if year < run.today.year:
+                run.problem(f"the {CONFIG['chambers'][ch]['name']} vote file for {year} is missing from the Legislature's site; kept the saved votes")
+                ok = False
+            continue
+        out += [rc for rc in roll_calls_in(tables, ch) if rc["bill"] and rc["date"] and rc["date"] >= first_day]
+    return out, ok
 
 
 def update_votes(run: Run, session: str, members: dict, bills: dict, hist: dict, meta: dict) -> None:
@@ -472,106 +552,132 @@ def update_votes(run: Run, session: str, members: dict, bills: dict, hist: dict,
     # Held roll calls are worked out again from the full vote files on every run.
     held = {k: v for k, v in old_held.items() if v.get("session") != session}
     cache = meta.setdefault("official", {})
+    announced = set(meta.setdefault("announced", {}).get(session, []))
     start = session_start(int(session[:4]))
-    first_day = CONFIG["term"]["start"] if start == 2026 else f"{start}-01-01"
-    by_vname = collections.defaultdict(list)
+    by_name = collections.defaultdict(list)
     for m in members.values():
-        by_vname[(m["ch"], fold(m.get("vname", "")))].append(m)
-    saved = {}
-    for p in folder.glob("*.json"):
-        saved[p.stem] = (read_json(p, {}) or {}).get("bill", "")
+        by_name[(m["ch"], name_key(m.get("vname", "")))].append(m)
+    saved = {p.stem: read_json(p, {}) or {} for p in folder.glob("*.json")}
     keep: set = set()
     rcs = []
-    for ch, code in (("h", "A"), ("s", "S")):
-        got, failed = [], False
-        for year in (start, start + 1):
-            if year > run.today.year:
-                break
-            try:
-                tables = run.zip_tables(f"{PUB}/votes/{code}{year}.zip")
-            except FetchError as e:
-                run.problem(f"the {CONFIG['chambers'][ch]['name']} vote file for {year} could not be read ({e}); kept the saved votes")
-                failed = True
-                continue
-            if tables is None:
-                continue          # no votes published for that year yet
-            text = next((t for n, t in tables.items() if n.endswith(".TXT")), "")
-            got += [rc for rc in roll_calls(text, ch) if rc["bill"] and rc["date"] and rc["date"] >= first_day]
-        had = {s for s in saved if s.startswith(f"{ch}-")}
-        if failed or (had and len(got) < 0.8 * len(had)):
-            if not failed:
+    for ch in ("h", "s"):
+        got, ok = vote_files(run, ch, start)
+        had = {n for n in saved if n.startswith(f"{ch}-")}
+        if not ok or (had and len(got) < 0.8 * len(had)):
+            if ok:
                 run.problem(f"the {CONFIG['chambers'][ch]['name']} vote files list {len(got)} roll calls, fewer than the {len(had)} saved; kept the saved votes")
             keep |= had
             held.update({k: v for k, v in old_held.items() if v.get("session") == session and v.get("ch") == ch})
             continue
         rcs += got
-    per_bill = collections.Counter(rc["bill"] for rc in rcs)
-    used_official: set = set()
-    used_hist: set = set()
-    seen = collections.Counter()
-    new = 0
-    for rc in sorted(rcs, key=lambda r: (r["date"], r["bill"])):
-        ch, key = rc["ch"], rc["bill"]
-        b = bills.get(key, {})
+
+    def hold(rc, why, url):
+        base = f"{session}:{rc['ch']}-{rc['date']}-{rc['bill']}-{re.sub(r'[^A-Z0-9]+', '', rc['action'])}"
+        n = 1
+        while f"{base}-{n}" in held:
+            n += 1
+        hk = f"{base}-{n}"
         act = ACTIONS.get(rc["action"], rc["action"].capitalize())
-        if CEREMONIAL.search(b.get("title", "")) and re.match(r"^(AR|SR|ACR|SCR|AJR|SJR)\d", key):
-            continue          # honors, recognitions and commemorative days are not listed
+        if hk not in old_held:
+            run.problem(f"{CONFIG['chambers'][rc['ch']]['name']} roll call on {rc['bill']} ({rc['date']}, {act.lower()}) held back: {why}")
+        held[hk] = {"since": (old_held.get(hk) or {}).get("since", run.today.isoformat()), "ch": rc["ch"], "seq": 0, "session": session,
+                    "url": url, "why": why, "label": f"{rc['bill']}, {act.lower()} ({rc['date']})"}
+
+    by_bill = collections.defaultdict(list)
+    for rc in rcs:
+        b = bills.get(rc["bill"], {})
+        if not is_ceremonial(rc["bill"], b.get("title", "")):
+            by_bill[rc["bill"]].append(rc)
+    new = 0
+    used_hist: set = set()
+    for key in sorted(by_bill):
+        mine = sorted(by_bill[key], key=lambda r: (r["date"], r["ch"]))
+        b = bills.get(key, {})
         url = b.get("url") or f"{SITE}/bill-search/{start}/{key}"
-        pos, d, tot, why = check_roll_call(rc, ch, by_vname)
-        official = official_votes(run, session, key, per_bill[key], cache)
+        ck = f"{session}:{key}"
+        sigs = {id(rc): signature((n, VOTE_CODE.get(v, "?")) for n, v in rc["names"].items()) for rc in mine}
+        saved_here = {n: v for n, v in saved.items() if v.get("bill") == key}
+        # A roll call published before is found again by its member-by-member fingerprint.
+        before = collections.defaultdict(list)
+        for n, v in sorted(saved_here.items()):
+            before[(v.get("ch"), v.get("date"), v.get("code"), v.get("sig"))].append(n)
+        # The saved reading of the bill page is used only while it still covers every roll call the files list.
+        official = official_votes(run, session, key, cache, fresh=False)
+        if official is not None and not all(any(o["sig"] == sigs[id(rc)] for o in official) for rc in mine):
+            official = official_votes(run, session, key, cache, fresh=True)
         if official is None:
-            keep |= {s for s, bk in saved.items() if bk == key and s.startswith(f"{ch}-")}
-            continue          # the bill page could not be read: kept what was saved, read again on the next run
-        pick = None
-        if not why:
-            mine = [o for o in official if o["ch"] == ch and o["date"] == rc["date"] and o["action"] == rc["action"]
-                    and (ch, o["seq"]) not in used_official]
-            same = [o for o in mine if o["t"] == [tot["Y"], tot["N"], tot["X"], tot["A"]]]
-            if same:
-                pick = min(same, key=lambda o: o["seq"])
-            else:
-                why = ("it is not on the bill page’s official vote list" if not mine else
-                       "the member-by-member votes do not add up to the totals on the bill page’s official vote list")
-        if why:
-            base = f"{session}:{ch}-{rc['date']}-{key}-{re.sub(r'[^A-Z0-9]+', '', rc['action'])}"
-            seen[base] += 1
-            hk = f"{base}-{seen[base]}"
-            if hk not in old_held:
-                run.problem(f"{CONFIG['chambers'][ch]['name']} roll call on {key} ({rc['date']}, {act.lower()}) held back: {why}")
-            held[hk] = {"since": (old_held.get(hk) or {}).get("since", run.today.isoformat()), "ch": ch, "seq": 0, "session": session,
-                        "url": url, "why": why, "label": f"{key}, {act.lower()} ({rc['date']})"}
+            # The bill page could not be read: what was published stays; a new roll call waits for the next run.
+            keep |= set(saved_here)
+            for rc in mine:
+                if not before.get((rc["ch"], rc["date"], rc["action"], sigs[id(rc)])):
+                    hold(rc, "its bill page could not be read to check it; it is checked again on the next run", url)
             continue
-        used_official.add((ch, pick["seq"]))
-        seq = pick["seq"]
-        name = f"{ch}-{seq}"
-        keep.add(name)
-        # The outcome comes from the bill history (a substitute's history can sit on the bill it replaced).
-        lines = [(key, h) for h in history_tallies(hist.get(key, []), ch, rc["date"])]
-        if b.get("cross"):
-            lines += [(b["cross"], h) for h in history_tallies(hist.get(b["cross"], []), ch, rc["date"])]
-        line, printed = history_line(rc, tot, lines, used_hist)
-        res = ""
-        if line:
-            used_hist.add((line[0], line[1]["seq"]))
-            res = result_of(rc["action"], line[1]["action"])
-            movers = re.findall(r"\(([A-Z][A-Za-z'. -]+)\)", line[1]["comment"] or "")
-            if is_motion(rc["action"]) and movers:
-                act += f" (moved by {movers[-1]})"
-        rec = {"id": f"{session}-{name}", "ch": ch, "session": session, "seq": seq, "date": rc["date"], "bill": key, "q": "",
-               "act": act, "res": res, "tot": tot, "src": url, "bill_url": b.get("url", ""), "pos": pos, "d": d}
-        if printed:
-            rec["printed"] = printed
-        p = folder / f"{name}.json"
-        old = read_json(p, None) if p.exists() else None
-        if old != rec:
-            write_json(p, rec)
-            if not old:
+        # Does the page list as many floor roll calls as the files? (A substitution line lists no votes.)
+        complete = sum(1 for o in official if o["t"][0] + o["t"][1] + o["t"][3] > 0) >= len(mine)
+        used: set = set()
+        confirmed = True
+        for rc in mine:
+            ch = rc["ch"]
+            pos, d, tot, why = check_roll_call(rc, ch, by_name)
+            pick = None
+            if not why:
+                same = [o for o in official if o["ch"] == ch and o["date"] == rc["date"] and o["action"] == rc["action"]
+                        and o["sig"] == sigs[id(rc)] and (ch, o["seq"]) not in used]
+                if same:
+                    pick = min(same, key=lambda o: o["seq"])
+                    if pick["t"] != [tot["Y"], tot["N"], tot["X"], tot["A"]]:
+                        why = "the member-by-member votes do not add up to the totals on the bill page’s official vote list"
+                elif not complete:
+                    why = "it is not on the bill page’s official vote list yet"
+                else:
+                    why = "the bill page’s official vote list does not show this roll call with the same member-by-member votes"
+            if why:
+                confirmed = False
+                prev = next((n for n in before.get((ch, rc["date"], rc["action"], sigs[id(rc)]), []) if n not in keep), None)
+                if prev and not complete:
+                    keep.add(prev)          # checked before; the page is behind or answered in part today
+                    continue
+                hold(rc, why, url)
+                continue
+            used.add((ch, pick["seq"]))
+            seq = int(f"{rc['date'][:4]}{pick['seq']:06d}")          # the year, in case the numbering restarts
+            name = f"{ch}-{seq}"
+            keep.add(name)
+            act = ACTIONS.get(rc["action"], rc["action"].capitalize())
+            # The outcome comes from the bill history (a substitute's history can sit on the bill it replaced).
+            lines = [(key, h) for h in history_tallies(hist.get(key, []), ch, rc["date"])]
+            if b.get("cross"):
+                lines += [(b["cross"], h) for h in history_tallies(hist.get(b["cross"], []), ch, rc["date"])]
+            line, printed = history_line(rc, tot, lines, used_hist)
+            res = ""
+            if line:
+                used_hist.add((line[0], line[1]["seq"]))
+                res = result_of(rc["action"], line[1]["action"])
+                movers = re.findall(r"\(([A-Z][A-Za-z'. -]+)\)", line[1]["comment"] or "")
+                if is_motion(rc["action"]) and movers:
+                    act += f" (moved by {movers[-1]})"
+            rec = {"id": f"{session}-{name}", "ch": ch, "session": session, "seq": seq, "date": rc["date"], "bill": key, "q": "",
+                   "act": act, "res": res, "tot": tot, "src": url, "bill_url": b.get("url", ""), "pos": pos, "d": d,
+                   "code": rc["action"], "sig": sigs[id(rc)]}
+            if printed:
+                rec["printed"] = printed
+            p = folder / f"{name}.json"
+            old = read_json(p, None) if p.exists() else None
+            if old != rec:
+                write_json(p, rec)
+            if rec["id"] not in announced:          # a vote is announced (morning email) only once
+                announced.add(rec["id"])
                 run.changed.append(rec["id"])
                 new += 1
-    # A roll call saved earlier that the files no longer list in the same way is removed (it is held back instead).
-    for s in set(saved) - keep:
-        (folder / f"{s}.json").unlink(missing_ok=True)
+        if confirmed:
+            cache[ck] = {"rows": official, "read": run.today.isoformat()}
+        else:
+            cache.pop(ck, None)          # read the page again on the next run
+    # A saved roll call that the vote files no longer list (or that is now held back) is removed.
+    for n in set(saved) - keep:
+        (folder / f"{n}.json").unlink(missing_ok=True)
     meta["held"] = held
+    meta["announced"][session] = sorted(announced)
     meta.setdefault("sessions", {})[session] = {"checked": run.today.isoformat(), "votes": len(list(folder.glob("*.json")))}
     print(f"New Jersey {session}: {len(keep)} roll calls published ({new} new), "
           f"{sum(1 for h in held.values() if h.get('session') == session)} held back", flush=True)
@@ -579,30 +685,41 @@ def update_votes(run: Run, session: str, members: dict, bills: dict, hist: dict,
 
 # ---------------------------------------------------------------- entry point
 
+def sessions_to_read(today: dt.date) -> list[int]:
+    """The session sitting now; in January and February of a new session also the one before, whose last
+    votes (the January lame-duck days) are added to the vote files weeks later."""
+    start = session_start(today.year)
+    return [start - 2, start] if today.year == start and today.month <= 2 else [start]
+
+
 def update(data, today: dt.date, args) -> Run:
     run = Run(data, today, args)
     run.dir.mkdir(parents=True, exist_ok=True)
     meta = read_json(run.dir / "meta.json", {}) or {}
-    starts = sorted({session_start(int(s[:4])) for s in args.sessions}) if args.sessions else [session_start(today.year)]
-    members: dict = {}
+    starts = sorted({session_start(int(s[:4])) for s in args.sessions}) if args.sessions else sessions_to_read(today)
     try:
+        dbs = {}
         for start in starts:
-            session = nj_session(start)
             try:
                 db = run.zip_tables(f"{PUB}/leg-databases/{start}data/DB{start}_TEXT.zip")
             except FetchError as e:
                 run.problem(f"the Legislature's {start} database could not be read ({e}); kept the saved data")
                 continue
-            if not db:
-                run.problem(f"the Legislature's {start} database is not published; kept the saved data")
+            if db is None and start == session_start(today.year) and today.month <= 2:
+                continue          # a new session's database appears in January
+            missing = [t for t in ("MAINBILL.TXT", "BILLHIST.TXT", "ROSTER.TXT", "LEGBIO.TXT") if len(rows_of((db or {}).get(t, ""))) < 10]
+            if missing:
+                run.problem(f"the Legislature's {start} database is missing or incomplete ({', '.join(missing) or 'not published'}); kept the saved data")
                 continue
-            if start == max(starts):
-                members = update_members(run, db)
-            elif not members:
-                members = {m["id"]: m for m in (read_json(run.dir / "members.json", {}) or {}).get("members", [])}
-            if not any(m.get("current") for m in members.values()):
-                run.problem("no member list yet; roll calls not read")
-                continue
+            dbs[start] = db
+        members = {m["id"]: m for m in (read_json(run.dir / "members.json", {}) or {}).get("members", [])}
+        if dbs:
+            members = update_members(run, dbs[max(dbs)])
+        if not any(m.get("current") for m in members.values()):
+            run.problem("no member list yet; roll calls not read")
+            return run
+        for start, db in sorted(dbs.items()):
+            session = nj_session(start)
             bills, hist = update_bills(run, db, session)
             update_votes(run, session, members, bills, hist, meta)
     finally:

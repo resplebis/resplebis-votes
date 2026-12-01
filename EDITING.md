@@ -204,12 +204,14 @@ Differences worth knowing:
   automatically. Numbers restart with each two-year Legislature, so `session:` is the
   Legislature's number or a year in it: `session: 222` (2026-2027) or `session: 223` (2028-2029).
 - Votes come from the Legislature's public data downloads (every member's vote, updated daily).
-  Each roll call is shown only when every name matches a member and the votes add up to the totals
-  on the bill page's official vote list; otherwise it is listed under "Votes not shown yet".
+  Each roll call is shown only when every name matches a member and every member's vote matches
+  the vote list on the bill's official page; otherwise it is listed under "Votes not shown yet"
+  (usually for a day, when the bill page has not caught up).
   For about 10 roll calls, the bill's history line gives different totals (members can change
   their vote after the roll call); those show both sets of numbers.
-- Ceremonial resolutions (honors, recognitions, commemorative days) and committee votes are not
-  listed. Motions to table show the totals but no outcome, because the official history line for
+- Ceremonial resolutions (titles that start by honoring, recognizing or commemorating, or that
+  designate a day, week or month, unless they also urge, declare, support or propose something)
+  and committee votes are not listed. Motions to table show the totals but no outcome, because the official history line for
   them gives only the totals.
 - The page shows the 222nd Legislature (2026-2027). Both houses are elected in November 2027;
   before the 223rd takes office in January 2028, Claude needs to update the term in
