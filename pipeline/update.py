@@ -37,6 +37,8 @@ from common import (BILL_TYPES, CongressAPI, FetchError, bill_key, congress_for,
                     write_json)
 
 LEGISLATORS_URL = "https://unitedstates.github.io/congress-legislators/legislators-current.json"
+LEGISLATORS_PAST = "https://unitedstates.github.io/congress-legislators/legislators-historical.json"
+HOUSE_TERMS_SINCE = "2023-01-03"   # House terms kept per member, for placing each vote on the district map
 SENATE_MENU = "https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_{c}_{s}.xml"
 SENATE_XML = "https://www.senate.gov/legislative/LIS/roll_call_votes/vote{c}{s}/vote_{c}_{s}_{n:05d}.xml"
 SENATE_PAGE = "https://www.senate.gov/legislative/LIS/roll_call_votes/vote{c}{s}/vote_{c}_{s}_{n:05d}.htm"
@@ -60,6 +62,7 @@ class Run:
         self.problems: list[str] = []
         self.changed: list[str] = []
         self.lis: dict[str, str] = {}
+        self.former: dict[str, dict] = {}
         self._lock = threading.Lock()
         self.today = dt.datetime.now(dt.timezone.utc).date()
 
@@ -79,12 +82,19 @@ class Run:
 
 # ---------------------------------------------------------------- members
 
+def house_terms(person: dict) -> list:
+    """[start, end, state, district] for each House term since HOUSE_TERMS_SINCE (district 0 = at large)."""
+    return [[t.get("start"), t.get("end"), t["state"], int(t.get("district") or 0)]
+            for t in person.get("terms", []) if t.get("type") == "rep" and (t.get("end") or "9") > HOUSE_TERMS_SINCE]
+
+
 def update_members(run: Run) -> dict:
+    old = read_json(run.data / "members.json", {}) or {}
+    run.former = old.get("former", {})
     try:
         raw = json.loads(fetch(LEGISLATORS_URL))
     except Exception as e:  # keep yesterday's list if the source is down
         run.problem(f"Member list (congress-legislators): {e}")
-        old = read_json(run.data / "members.json", {}) or {}
         run.lis = old.get("lis", {})
         return {m["id"]: m for m in old.get("members", [])}
     members, lis = [], {}
@@ -109,12 +119,58 @@ def update_members(run: Run) -> dict:
             m["url"] = t["url"]
         if ids.get("lis"):
             lis[ids["lis"]] = ids["bioguide"]
+        if house_terms(p):
+            m["hd"] = house_terms(p)
         members.append(m)
     members.sort(key=lambda m: (m["st"], m["ch"], m.get("d", 0), m["last"]))
-    write_json(run.data / "members.json", {"source": LEGISLATORS_URL, "members": members, "lis": lis})
+    write_json(run.data / "members.json", {"source": LEGISLATORS_URL, "members": members, "lis": lis,
+                                           "former": run.former})
     run.lis = lis
     print(f"Members: {len(members)} current", flush=True)
     return {m["id"]: m for m in members}
+
+
+def update_former_house(run: Run, members: dict) -> None:
+    """House members who voted but are no longer in office need their district for the district map.
+    They are looked up once in congress-legislators' historical file (Congress.gov as a backup) and
+    kept in members.json under "former"."""
+    known = set(members) | set(run.former)
+    missing = {}
+    for p in (run.data / "votes").glob("h-*.json"):
+        v = read_json(p) or {}
+        for x in v.get("voters", []):
+            if x[0] not in known:
+                missing[x[0]] = x
+    if not missing:
+        return
+    try:
+        past = {p["id"]["bioguide"]: p for p in json.loads(fetch(LEGISLATORS_PAST, timeout=120)) if p["id"].get("bioguide") in missing}
+    except Exception as e:
+        print(f"Historical member list unavailable ({e}); trying Congress.gov.", flush=True)
+        past = {}
+    for mid, x in missing.items():
+        p = past.get(mid)
+        if p and house_terms(p):
+            n = p["name"]
+            run.former[mid] = {"name": n.get("official_full") or f"{n.get('nickname') or n.get('first', '')} {n.get('last', '')}".strip(),
+                               "last": n.get("last", ""), "party": party_letter(p["terms"][-1].get("party", "")),
+                               "hd": house_terms(p)}
+            continue
+        try:
+            d = run.api.get(f"member/{mid}")["member"] if run.api.key else None
+        except Exception:
+            d = None
+        terms = [[f"{1789 + 2 * (t['congress'] - 1)}-01-03", f"{1791 + 2 * (t['congress'] - 1)}-01-03",
+                  t.get("stateCode") or x[3], int(t.get("district") or 0)]
+                 for t in (d or {}).get("terms", []) if t.get("chamber", "").startswith("House") and t.get("congress")]
+        if terms:
+            run.former[mid] = {"name": x[4], "last": (d or {}).get("lastName", ""), "party": x[2], "hd": terms}
+        else:
+            run.problem(f"District map: no district found for former House member {x[4]} ({mid}, {x[3]})")
+    doc = read_json(run.data / "members.json", {}) or {}
+    doc["former"] = run.former
+    write_json(run.data / "members.json", doc)
+    print(f"Former House members with districts: {len(run.former)}", flush=True)
 
 
 # ---------------------------------------------------------------- House
@@ -518,6 +574,10 @@ def main() -> int:
                 fn(run, c, s)
             except Exception as e:
                 run.problem(f"{label} votes {c}-{s}: {e}")
+    try:
+        update_former_house(run, members)
+    except Exception as e:
+        run.problem(f"Former House members' districts: {e}")
     if not args.skip_bills:
         try:
             update_bills(run)

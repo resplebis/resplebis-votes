@@ -40,7 +40,17 @@
     <p class="eyebrow">Congressional Vote Map</p>
     <h1>How Congress Voted</h1>
     <hr class="goldrule">
-    <p>Pick a state to see its two senators and its House members, and how each one voted on recent roll call votes.</p>
+    <p>Enter your address to find your House district, or pick a state or district on the map, to see how your representative and senators voted on recent roll call votes.</p>
+    <form class="lookup" id="lookup">
+      <label for="addr">Your address</label>
+      <div class="row">
+        <input id="addr" type="text" placeholder="Street address, city, state and ZIP" autocomplete="street-address">
+        <button type="submit">Find my representative</button>
+      </div>
+      <div class="alt"><button type="button" id="geo-btn">Use my location</button><button type="button" id="pick-btn">Pick a district on the map</button></div>
+      <p class="status" id="lk-status" aria-live="polite"></p>
+      <p class="privacy">Your address goes straight from your browser to the U.S. Census Bureau’s address lookup. “Use my location” is checked against the Census Bureau’s district map the same way. Res Plebis never sees or stores either; only your district number is remembered, on this device.</p>
+    </form>
     <p class="meta" id="updated">Official records from Congress.gov and Senate.gov · Updated daily</p>
   </div>
 </section>
@@ -61,15 +71,24 @@
       <section class="card map-card" id="map-card" aria-label="Vote map">
         <ol class="how" aria-label="How to use the map">
           <li><span class="n" aria-hidden="true">1</span><span><b>Pick a vote</b> in All votes or the Watchlist below. The map switches to show it.</span></li>
-          <li><span class="n" aria-hidden="true">2</span><span><b>Click a state</b> to see how each of its senators and House members voted.</span></li>
+          <li><span class="n" aria-hidden="true">2</span><span><b>Click a district or state</b>, or enter your address above, to see how your representative and senators voted.</span></li>
         </ol>
         <div class="map-shows" id="map-shows" aria-live="polite"><p>Loading votes…</p></div>
+        <div class="view-row" id="view-row" hidden>
+          <span class="lbl" id="view-lbl">Show the House vote</span>
+          <span class="seg" role="group" aria-labelledby="view-lbl">
+            <button type="button" data-view="d" aria-pressed="true">By district</button>
+            <button type="button" data-view="s" aria-pressed="false">By state</button>
+          </span>
+          <span class="view-note" id="view-note"></span>
+        </div>
         <div class="map-box" id="map-box">
-          <svg class="map loading" id="map" viewBox="0 0 975 610" role="img" aria-label="Map of the United States shaded by how each state's members voted"></svg>
+          <div class="zoom-btns"><button type="button" class="zoom-btn" id="zoom-all" hidden>‹ Whole country</button><button type="button" class="zoom-btn" id="zoom-st" hidden></button></div>
+          <svg class="map loading" id="map" viewBox="0 0 975 610" role="img" aria-label="Map of the United States shaded by how each state's or district's members voted"></svg>
           <div class="tip" id="tip" role="presentation"></div>
         </div>
         <div class="legend" id="legend"></div>
-        <p class="legend-note">Shading shows how each state’s members voted, counting only Yea and Nay votes.</p>
+        <p class="legend-note" id="legend-note">Shading shows how each state’s members voted, counting only Yea and Nay votes.</p>
         <p class="chips-label">Small states, D.C. and territories</p>
         <div class="chips" id="chips"></div>
         <div class="find">
@@ -77,7 +96,7 @@
           <select id="state-select"><option value="">Choose a state…</option></select>
         </div>
         <details class="table-view">
-          <summary>View this map as a table</summary>
+          <summary id="table-sum">View this map as a table</summary>
           <div id="map-table"></div>
         </details>
       </section>
@@ -116,9 +135,11 @@
       <div class="about-grid">
         <dl>
           <dt>Sources</dt>
-          <dd>House roll calls: the <a href="https://api.congress.gov/" rel="noopener">Congress.gov API</a> (Library of Congress), from the official record of the <a href="https://clerk.house.gov/Votes" rel="noopener">Clerk of the House</a>. Senate roll calls: <a href="https://www.senate.gov/legislative/votes_new.htm" rel="noopener">Senate.gov</a>. Members: the public-domain <a href="https://github.com/unitedstates/congress-legislators" rel="noopener">congress-legislators</a> dataset. Photos: official portraits (public domain). Map: U.S. Census Bureau boundaries.</dd>
+          <dd>House roll calls: the <a href="https://api.congress.gov/" rel="noopener">Congress.gov API</a> (Library of Congress), from the official record of the <a href="https://clerk.house.gov/Votes" rel="noopener">Clerk of the House</a>. Senate roll calls: <a href="https://www.senate.gov/legislative/votes_new.htm" rel="noopener">Senate.gov</a>. Members: the public-domain <a href="https://github.com/unitedstates/congress-legislators" rel="noopener">congress-legislators</a> dataset. Photos: official portraits (public domain). Maps: U.S. Census Bureau boundaries of states and congressional districts. Address lookup: the U.S. Census Bureau’s geocoder.</dd>
           <dt>How often it updates</dt>
           <dd>New votes are checked every morning. Each vote links to its official record.</dd>
+          <dt>District map</dt>
+          <dd>Each House district is shaded by how the member who held the seat on the day of the vote voted. Votes are shown on the district lines in force for that Congress: the 119th Congress’s lines for votes through Jan. 3, 2027, and the new lines several states drew for the 120th Congress after that.</dd>
           <dt>How highlights work</dt>
           <dd>Editor’s highlights are chosen by Res Plebis editors and may include a summary by our staff. Watchlist items are added automatically when a vote’s official text matches a topic we follow, and carry no commentary.</dd>
         </dl>

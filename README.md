@@ -1,7 +1,8 @@
 # Res Plebis: Congressional Vote Map and state legislatures
 
-**https://votes.resplebis.com**: pick a state to see its senators and House members and
-how each one voted on recent roll call votes. Editors highlight major votes; a topic
+**https://votes.resplebis.com**: enter an address or pick a state or House district to see
+your senators and representative and how each one voted on recent roll call votes. House votes
+can be shown district by district. Editors highlight major votes; a topic
 watchlist flags new votes automatically. Strictly the official record: no scores or ratings.
 
 **https://votes.resplebis.com/states** ("Home State"): the same for state legislatures,
@@ -32,9 +33,23 @@ which appends the measure to highlights.yml and republishes.
 | Members | [unitedstates/congress-legislators](https://github.com/unitedstates/congress-legislators) `legislators-current.json` (also maps Senate LIS ids to Bioguide ids) |
 | Photos | Congress.gov member images, falling back to the unitedstates/images project (GPO portraits) |
 | Bill titles and subjects | Congress.gov API `/bill`, `/bill/…/subjects`, `/bill/…/titles`, `/amendment` |
-| Map shapes | [us-atlas](https://github.com/topojson/us-atlas) (U.S. Census Bureau boundaries, ISC license) |
+| Map shapes | States: [us-atlas](https://github.com/topojson/us-atlas) (U.S. Census Bureau boundaries, ISC license). House districts: U.S. Census Bureau TIGERweb, 119th Congress (500K) and 120th Congress (full detail, trimmed to the 500K shoreline), made with `pipeline/make_cd_map.py` |
+| Address lookup | U.S. Census geocoder (JSONP), one vintage per Congress's lines: `ACS2025_Current` = 119th, `Current_Current` = 120th; "Use my location" queries TIGERweb (`tigerWMS_ACS2025` / `tigerWMS_Current`, layer 54) |
+| Former members' districts | congress-legislators `legislators-historical.json` (Congress.gov `/member` as a backup), looked up once and kept in `members.json` under `former` |
 
 The ProPublica Congress API is not used (it has shut down).
+
+## House district map
+
+Each House vote file carries `seats`: `{"TX-37": [bioguide id, vote code]}` for every member who
+voted, placed by the House term they held on the vote's date (`hd` in members.json: start, end,
+state, district). A district with no entry was vacant that day. The page draws the lines of the
+vote's own Congress (`site/assets/maps/cd<N>.json`, with sharper per-state files in
+`cd<N>/<ST>.json` loaded on zoom), so votes keep their original districts after redistricting.
+
+New Congress: run `pip install shapely` and `python pipeline/make_cd_map.py <N>` once the Census
+Bureau publishes that Congress's districts (add the layer to `LAYERS` in the script and the address
+lookup vintage to `LINES` in `site/assets/app.js`), then commit the map files.
 
 ## State legislatures
 
@@ -126,7 +141,8 @@ Keep the data and build folders outside any synced (OneDrive) folder.
   office at the time of the vote. Speaker-election votes keep the name cast.
 - State tallies come from each vote record itself, so members who have since left office
   still count toward their state.
-- Delegates and the resident commissioner do not appear in House roll calls.
+- Delegates and the resident commissioner appear only on some amendment votes (in the Committee of
+  the Whole). The district map shades D.C. only when its delegate voted.
 - A new Congress begins Jan. 3 of odd years; the pipeline switches automatically and keeps
   checking the previous Congress for late corrections until Feb. 15.
 

@@ -181,6 +181,38 @@ details.table-view th:first-child,details.table-view td:first-child{text-align:l
   .map-card{padding:12px}
 }
 
+/* House district map */
+.view-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-top:12px}
+.view-row[hidden]{display:none}
+.view-row [hidden]{display:none}
+.view-row .lbl{font-size:13px;font-weight:600;color:var(--ink-2)}
+.view-note{font-size:13px;color:var(--muted)}
+.zoom-btns{position:absolute;left:8px;top:8px;z-index:4;display:flex;flex-wrap:wrap;gap:6px}
+.zoom-btn{background:#fff;border:1px solid #CFC5B4;border-radius:4px;padding:6px 10px;font-size:13px;font-weight:600;color:var(--maroon);cursor:pointer;box-shadow:0 2px 8px rgba(34,28,24,.12)}
+.zoom-btn[hidden]{display:none}
+@media (max-width:599px){.zoom-btns{position:static;margin-bottom:6px}}
+svg.map .cd{stroke:#fff;stroke-width:.6;vector-effect:non-scaling-stroke;cursor:pointer}
+svg.map:not(.dview) #dist,svg.map:not(.dview) #dlab{display:none}
+svg.map.dview .st{stroke-width:1.8;vector-effect:non-scaling-stroke;pointer-events:none}
+svg.map.dview .st:not([data-st="DC"]){fill:none}
+svg.map.dview .st[data-st="DC"]{pointer-events:auto;stroke-width:.8;stroke:#CFC8BC}
+svg.map.dview #stlab{display:none}
+svg.map .hover-outline,svg.map .sel-outline,svg.map .mine-outline{vector-effect:non-scaling-stroke}
+svg.map .mine-outline{fill:none;stroke:var(--gold);stroke-width:4;pointer-events:none;stroke-linejoin:round}
+svg.map #dist g.dim{opacity:.3;filter:grayscale(1)}
+svg.map text.dlab{font-weight:700;pointer-events:none}
+@media (max-width:599px){svg.map text.dlab{display:inline}}
+.mine-box{background:var(--cream);border-left:4px solid var(--gold);border-radius:4px;padding:10px 12px;margin:10px 0 4px;font-size:14px}
+.mine-box b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-700);margin-bottom:2px}
+.mine-box p{margin:4px 0 0}
+ul.dlist{list-style:none;margin:0;padding:0}
+ul.dlist li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;border-bottom:1px solid var(--rule)}
+ul.dlist li.on{background:#FBF7EF;box-shadow:inset 3px 0 0 var(--maroon)}
+ul.dlist button{background:none;border:0;text-align:left;padding:8px 6px;cursor:pointer;font-size:14px;line-height:1.3;color:var(--ink)}
+ul.dlist button:hover .nm{text-decoration:underline}
+ul.dlist .dn{display:inline-block;min-width:78px;color:var(--muted);font-size:13px}
+.badge.V{background:#fff;color:var(--muted);border:1.5px dashed #CFC5B4;font-weight:600}
+
 /* vote list */
 .votes-card{padding:16px}
 @media (min-width:720px){.votes-card{padding:20px}}

@@ -181,6 +181,25 @@ def significant(v: dict) -> bool:
     return True
 
 
+def seat_finder(members: list, former: dict):
+    """Returns seat(member_id, state, date) -> "TX-37" (at large: "AK-0"), the House seat the member
+    held on that date, from the House terms the update keeps for current and former members."""
+    terms = {m["id"]: m.get("hd") or [] for m in members}
+    for mid, f in (former or {}).items():
+        terms.setdefault(mid, f.get("hd") or [])
+
+    def seat(mid: str, st: str, date: str) -> str | None:
+        same = [t for t in terms.get(mid, []) if t[2] == st]
+        # A term ends on the day the next one starts (Jan. 3), so look for a term that has begun
+        # and not yet ended first, then allow the end date itself (a vote on a member's last day).
+        for inclusive in (False, True):
+            for start, end, _, d in same:
+                if (not start or start <= date) and (not end or date < end or (inclusive and date == end)):
+                    return f"{st}-{d}"
+        return f"{st}-{same[-1][3]}" if same else None
+    return seat
+
+
 def counts(codes) -> list[int]:
     out = [0, 0, 0, 0]
     for c in codes:
@@ -333,6 +352,8 @@ def main() -> int:
     write_json(d / "votes-recent.json", recent)
     write_json(d / "votes-all.json", all_index)
 
+    seat_of = seat_finder(members, members_doc.get("former"))
+    unplaced = set()
     for v in votes:
         pos = positions[v["id"]]
         bystate: dict[str, list] = {}
@@ -346,8 +367,19 @@ def main() -> int:
             "pos": {k: c for k, c in pos.items() if k in current},
             "former": [x for x in v.get("voters", []) if x[0] not in current],
         })
+        if v["ch"] == "h":   # the district map: who held each seat that day, and how they voted
+            seats = {}
+            for x in v.get("voters", []):
+                k = seat_of(x[0], x[3], v["date"])
+                if not k or k in seats:
+                    unplaced.add(f"{x[4]} ({x[0]}, {x[3]})" + (f": seat {k} already taken on {v['id']}" if k else ""))
+                    continue
+                seats[k] = [x[0], x[1]]
+            rec["seats"] = seats
         write_json(d / "votes" / f"{v['id']}.json", rec)
 
+    if unplaced:
+        print("Note: not placed on the district map (no House term found): " + "; ".join(sorted(unplaced)[:40]))
     by_ch = {"h": [v["id"] for v in votes if v["ch"] == "h"], "s": [v["id"] for v in votes if v["ch"] == "s"]}
     for st in STATES:
         ms = [m for m in members if m["st"] == st]
