@@ -1,0 +1,33 @@
+# NEW JERSEY EDITOR'S HIGHLIGHTS (votes.resplebis.com/states/new-jersey)
+#
+# Works like the Congress highlights.yml. These lead the New Jersey page, newest first. Each
+# highlight follows a bill through every floor vote on it, in both chambers. When a new vote
+# happens on a tracked bill, it is added automatically the next morning.
+#
+# How to edit on GitHub.com: open this file, click the pencil icon, make the change, then
+# click "Commit changes". The site updates within a few minutes. Full instructions: EDITING.md
+#
+# Fields:
+#   headline   (required) what readers see as the card title
+#   short      (optional) a short name used in vote lists
+#   topic      (optional) one topic id from states/nj/topics.yml, e.g. ice, budget, energy
+#   track      (required) the bill number(s) as the Legislature writes them, e.g. A4071, S3521,
+#              ACR12. A bill and its identical bill in the other house (listed as "Identical
+#              Bill Number" on the bill page) are followed together automatically.
+#   session    (optional) the two-year Legislature the numbers belong to, e.g. 222 (2026-2027)
+#              or 223 (2028-2029); a year works too. Defaults to the Legislature sitting on the
+#              date in "added". Bill numbers restart with each Legislature.
+#   summary    (optional) your plain-English summary. Shown as "Res Plebis summary".
+#   note       (optional) a short factual note shown under the summary
+#   added      (required) the date you added it, YYYY-MM-DD
+#   hide       (optional) set to true to take a highlight off the page without deleting it
+#
+# Example (delete the # signs to use it):
+#
+# - headline: The state budget for fiscal 2027
+#   short: State budget
+#   topic: budget
+#   track: [A4071]
+#   session: 222
+#   added: 2026-12-01
+#   summary: One to three plain-English sentences in Res Plebis's voice.

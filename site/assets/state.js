@@ -211,7 +211,7 @@
     $('#g-sel').innerHTML = sel;
     $('#legend').innerHTML = shading() ? ['ya','ym','sp','nm','na','none'].map(k => '<span><span class="sw" style="background:' + (k === 'none' ? 'repeating-linear-gradient(45deg,#F1EDE5 0 3px,#CFC8BC 3px 5px)' : BIN[k].fill) + '"></span>' + BIN[k].label + '</span>').join('') : '';
     $('#legend-note').textContent = !shading() ? (SEP && CUR ? 'This map shows ' + chWord(S.layer) + ' districts; the vote above was in the ' + chName(CUR.ch) + '. Switch to the ' + chWord(CUR.ch) + ' map to see it.' : '') :
-      (SEP ? 'Each district is shaded by its ' + CFG.chambers[CUR.ch].member.toLowerCase() + '’s vote.' : WARDS ? 'Each ward is shaded by its ward Councilmember’s vote.' : CUR.ch === 'h' ? 'Each district or subdistrict is shaded by how its ' + CFG.chambers.h.member.toLowerCase() + 's voted.' : 'Each district is shaded by its senator’s vote.') + ' Only Yea and Nay votes count toward the shading.';
+      (SEP ? 'Each district is shaded by its ' + CFG.chambers[CUR.ch].member.toLowerCase() + '’s vote.' : WARDS ? 'Each ward is shaded by its ward Councilmember’s vote.' : CUR.ch === 'h' ? 'Each district' + (SUBS.length > CFG.districts ? ' or subdistrict' : '') + ' is shaded by how its ' + CFG.chambers.h.member.toLowerCase() + 's voted.' : 'Each district is shaded by its senator’s vote.') + ' Only Yea and Nay votes count toward the shading.';
     if (WARDS) renderCitywide();
     renderMapTable();
   }
@@ -292,7 +292,7 @@
     $('#map-shows').innerHTML = '<div class="shows-top"><div class="kicker">Map shows · ' + esc(chName(v.ch)) + ' · ' + apDate(v.date) + '</div>' +
       '<button type="button" class="linkish" data-jump>Pick another vote ↓</button></div><h2>' + esc(label(v)) + '</h2>' +
       '<p>' + esc(stepLabel(v)) + ' · <b>' + resultLine(v) + '</b>' + others(v) +
-      ' · <a href="' + esc(safeUrl(v.src)) + '" target="_blank" rel="noopener">Official tally ↗</a>' + (v.url ? ' · <a href="' + esc(safeUrl(v.url)) + '" target="_blank" rel="noopener">Bill page ↗</a>' : '') + '</p>' +
+      ' · <a href="' + esc(safeUrl(v.src)) + '" target="_blank" rel="noopener">Official tally ↗</a>' + (v.url && v.url !== v.src ? ' · <a href="' + esc(safeUrl(v.url)) + '" target="_blank" rel="noopener">Bill page ↗</a>' : '') + '</p>' +
       notes.map(n => '<p class="note">' + n + '</p>').join('');
   }
 
@@ -315,7 +315,7 @@
     const link = CFG.links.member.replace('{id}', encodeURIComponent(m.id)).replace('{url}', m.url || '');
     return '<dl class="profile">' +
       ((m.committees || []).length ? '<div><dt>Committees</dt><dd>' + m.committees.map(esc).join('<br>') + '</dd></div>' : '') +
-      ((m.office || []).length || m.phone ? '<div><dt>' + esc(CFG.capital) + ' office</dt><dd>' + (m.office || []).map(esc).join('<br>') + (m.phone ? '<br><a href="tel:' + esc(m.phone.replace(/\D/g, '')) + '">' + esc(m.phone) + '</a>' : '') + '</dd></div>' : '') +
+      ((m.office || []).length || m.phone ? '<div><dt>' + esc(CFG.officeLabel || CFG.capital + ' office') + '</dt><dd>' + (m.office || []).map(esc).join('<br>') + (m.phone ? '<br><a href="tel:' + esc(m.phone.replace(/\D/g, '')) + '">' + esc(m.phone) + '</a>' : '') + '</dd></div>' : '') +
       '<div class="links">' + (m.email ? '<a href="mailto:' + esc(m.email) + '">' + esc(m.email) + '</a>' : '') + '<a href="' + esc(safeUrl(link)) + '" target="_blank" rel="noopener">Official page ↗</a></div></dl>';
   }
   function historyHtml(m) {
@@ -327,7 +327,7 @@
       return '<li><button type="button" data-vote="' + id + '"><span class="d">' + apDate(v.date, false) + ' · </span>' + esc(v.blk && v.blk.length > 1 ? stepLabel(v) + ' · ' + label(v) : v.bill ? v.bill + ': ' + stepLabel(v) + ' · ' + v.title : sentence(v.q)) + '</button>' + badge(c, true) + '</li>'; }).join('') + '</ul>';
   }
   function card(m, expanded) {
-    const role = m.leader === 'h' ? 'Speaker of the House' : m.leader === 's' ? 'President of the Senate' : '';
+    const role = m.role || (m.leader === 'h' ? 'Speaker of the House' : m.leader === 's' ? 'President of the Senate' : '');
     const future = m.since && m.since > TODAY;
     const meta = [PARTY[m.party] || m.party, WARDS ? seatName(m.d) : 'District ' + m.d, role, future ? 'Takes office ' + apDate(m.since) : (m.since_exact && m.since >= CFG.term.start.slice(0, 4) - 4 + '' ? 'In office since ' + apDate(m.since) : '')].filter(Boolean).join(' · ');
     const code = memberCode(m), open = expanded || S.open.has(m.id);
@@ -422,7 +422,7 @@
       const mine = dels.filter(m => m.d === mySub).length;
       h += '<p class="you-box">Your address is in <b>subdistrict ' + esc(mySub) + '</b>. District ' + esc(n) + '’s ' + esc(CFG.chambers.h.member.toLowerCase()) + 's are elected from ' + subsHere.length + ' subdistricts (' + subsHere.join(', ') + '). ' +
         (mine > 1 ? 'Your ' + mine + ' ' + esc(CFG.chambers.h.member.toLowerCase()) + 's are the ones elected from ' : 'Your ' + esc(CFG.chambers.h.member.toLowerCase()) + ' is the one elected from ') + esc(mySub) + '.</p>';
-    } else if (mySub) h += '<p class="you-box">Your address is in District ' + esc(n) + '. The whole district elects all ' + perDistrict + ' ' + esc(CFG.chambers.h.member.toLowerCase()) + 's.</p>';
+    } else if (mySub) h += '<p class="you-box">Your address is in District ' + esc(n) + '. The whole district elects ' + (perDistrict === 2 ? 'both ' : 'all ' + perDistrict + ' ') + esc(CFG.chambers.h.member.toLowerCase()) + 's.</p>';
     else if (split) h += '<p class="you-box">' + esc(CFG.chambers.h.member) + 's here are elected from subdistricts ' + subsHere.join(', ') + '. Enter an address to see which one is yours.</p>';
     if (CUR) {
       const t = {}; Object.keys(CUR.pos).filter(id => num(dOf(id)) === n).forEach(id => { const c = CUR.pos[id]; t[c] = (t[c] || 0) + 1; });
@@ -536,8 +536,9 @@
       const r = {h: pick(h, L.field), s: pick(s, L.field)};
       return r.h && r.s && GEO.layers.h[r.h] && GEO.layers.s[r.s] ? r : null;
     }
+    // A nationwide layer (New Jersey) names its state in "where", so a point outside the state finds nothing.
     const L = CFG.districtLayer, url = typeof L === 'string' ? L : L.url, field = typeof L === 'string' ? 'DISTRICT' : L.field;
-    const r = pick(await getJSON(url + q(field)), field);
+    const r = pick(await getJSON(url + q(field) + (L.where ? '&where=' + encodeURIComponent(L.where) : '')), field);
     return r && SUBS.includes(r) ? r : WARDS ? null : r;
   }
   async function stateGeocoder(addr) {

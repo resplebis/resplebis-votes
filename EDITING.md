@@ -192,6 +192,29 @@ Differences worth knowing:
   shows the share of votes it needed. Senate confirmation votes are not included yet.
 - The page shows the 153rd General Assembly (2025-2026) and the 154th (from 2027).
 
+**New Jersey** (https://votes.resplebis.com/states/new-jersey) has its own
+https://github.com/resplebis/resplebis-votes/blob/main/states/nj/highlights.yml and
+https://github.com/resplebis/resplebis-votes/blob/main/states/nj/topics.yml (same topic ids).
+Differences worth knowing:
+
+- Like Maryland, one map serves both chambers: each of the 40 districts elects one senator and
+  two members of the General Assembly.
+- Bill numbers are written as the Legislature writes them, with no space: `track: [A4071]`,
+  `track: [S3521]`, `track: [ACR12]`. A bill's identical bill in the other house is followed
+  automatically. Numbers restart with each two-year Legislature, so `session:` is the
+  Legislature's number or a year in it: `session: 222` (2026-2027) or `session: 223` (2028-2029).
+- Votes come from the Legislature's public data downloads (every member's vote, updated daily).
+  Each roll call is shown only when every name matches a member and the votes add up to the totals
+  on the bill page's official vote list; otherwise it is listed under "Votes not shown yet".
+  For about 10 roll calls, the bill's history line gives different totals (members can change
+  their vote after the roll call); those show both sets of numbers.
+- Ceremonial resolutions (honors, recognitions, commemorative days) and committee votes are not
+  listed. Motions to table show the totals but no outcome, because the official history line for
+  them gives only the totals.
+- The page shows the 222nd Legislature (2026-2027). Both houses are elected in November 2027;
+  before the 223rd takes office in January 2028, Claude needs to update the term in
+  `pipeline/state_nj.py`.
+
 ## 4. Run an update right now
 
 Go to https://github.com/resplebis/resplebis-votes/actions/workflows/update.yml, click
