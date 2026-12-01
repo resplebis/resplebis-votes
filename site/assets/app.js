@@ -37,7 +37,7 @@
   const VB0 = [0, 0, 975, 610];
 
   // ---------------------------------------------------------------- state
-  const S = {state: null, dist: null, mine: null, view: 'd', vote: null, chamber: 'all', topic: 'all', q: '', shown: PAGE, all: false, open: new Set()};
+  const S = {state: null, dist: null, distC: null, mine: null, view: 'd', vote: null, chamber: 'all', topic: 'all', q: '', shown: PAGE, all: false, open: new Set()};
   let META = {}, MEMBERS = [], TOPICS = [], TOPIC_NAME = {}, HL = {editor: [], watch: []}, HL_BY_ID = {};
   let INDEX = [], BYID = {}, CUR = null, paths = {}, OPEN_STATES = {};
   const voteCache = new Map(), stateCache = new Map(), stateData = new Map(), cdCache = new Map(), cdState = new Map();
@@ -301,6 +301,8 @@
   // set per Congress (assets/maps/cd<N>.json, sharper per-state files in assets/maps/cd<N>/<ST>.json).
   const dParts = k => { const i = k.lastIndexOf('-'); return [k.slice(0, i), +k.slice(i + 1)]; };
   const dName = (k, withState) => { const [st, d] = dParts(k); return (withState ? NAMES[st] + ' · ' : '') + (NONVOTING.has(st) ? (st === 'PR' ? 'Resident commissioner' : 'Delegate') : d === 0 ? 'At-large district' : 'District ' + d); };
+  const validDist = k => { const m = /^([A-Z]{2})-(\d{1,2})$/.exec(k || ''), n = m && SEATS[m[1]], d = m && +m[2];
+    return !!n && (n === 1 ? d === 0 : d >= 1 && d <= n); };
   const distKeys = st => (SEATS[st] === 1 ? [st + '-0'] : Array.from({length: SEATS[st] || 0}, (_, i) => st + '-' + (i + 1)));
   const ordinal = n => n + (n % 100 > 10 && n % 100 < 14 ? 'th' : ({1: 'st', 2: 'nd', 3: 'rd'}[n % 10] || 'th'));
   const congressStart = c => 1789 + 2 * (c - 1);
@@ -308,7 +310,9 @@
   const dview = () => S.view === 'd' && !!(CUR && CUR.ch === 'h' && CUR.seats && Z.map && Z.c === CUR.c);
   function holder(k) {   // who held seat k on the vote on the map, and how they voted
     const s = CUR && CUR.seats && CUR.seats[k]; if (!s) return null;
-    if (MEMBY[s[0]]) return {m: MEMBY[s[0]], code: s[1]};
+    const cur = MEMBY[s[0]];
+    if (cur && cur.ch === 'h') return {m: cur, code: s[1]};
+    if (cur) return {m: {id: s[0], name: cur.name, party: cur.party, st: dParts(k)[0], ch: 'h', former: true, now: 'Now a U.S. senator'}, code: s[1]};
     const f = (CUR.former || []).find(x => x[0] === s[0]);
     return {m: {id: s[0], name: f ? f[4] : s[0], party: f ? f[2] : '', st: dParts(k)[0], ch: 'h', former: true}, code: s[1]};
   }
@@ -328,6 +332,7 @@
     if (Z.c === c && Z.map) return true;
     let map;
     try { map = await once(cdCache, c, 'assets/maps/cd' + c + '.json'); } catch (e) { Z.missing = c; return false; }
+    if (!CUR || CUR.c !== c) return false;   // the reader has moved on to a vote from another Congress
     if (Z.c !== c) {
       const keep = Z.zoom;
       Z.c = c; Z.map = map; Z.zoom = null; Z.close = false; Z.vb = VB0.slice();
@@ -446,7 +451,9 @@
   }
   function geoKey(geoid) {
     const st = geoid.slice(0, 2) === '72' ? 'PR' : FIPS[geoid.slice(0, 2)], d = geoid.slice(2);
-    return st && /^\d\d$/.test(d) ? st + '-' + (d === '98' ? 0 : +d) : null;
+    if (!st || !/^\d\d$/.test(d)) return null;
+    if (NONVOTING.has(st)) return st + '-0';
+    return validDist(st + '-' + +d) ? st + '-' + +d : null;
   }
   async function lookupAddress(addr) {
     const cs = Object.keys(LINES), out = {d: {}, where: ''};
@@ -486,7 +493,7 @@
     status.textContent = pre + 'Your district: ' + dName(k, true) + '.';
     if (S.view !== 'd') { S.view = 'd'; storeSet('rp-view', 'd'); }
     const key = (CUR && r.d[CUR.c]) || k;     // the map shows the lines of the vote's Congress
-    (CUR && CUR.ch === 'h' && CUR.seats ? loadDistrictMap(CUR.c) : Promise.resolve()).then(() => { paintMap(); selectDistrict(key, 'lookup'); });
+    (CUR && CUR.ch === 'h' && CUR.seats ? loadDistrictMap(CUR.c) : Promise.resolve()).then(() => { paintMap(); selectDistrict(key, 'lookup', CUR ? CUR.c : c); });
   }
   function mineBox(k) {
     const cur = congressOn(new Date()), next = cur + 1, dd = S.mine.d, you = S.mine.where ? 'this address' : 'your address';
@@ -502,12 +509,12 @@
   }
   function formerCard(m, code) {
     return '<article class="member"><div class="initials" aria-hidden="true">' + initials(m.name) + '</div><div><div class="m-name">Rep. ' + esc(m.name) +
-      '</div><div class="m-meta">' + (PARTY[m.party] || esc(m.party)) + ' · No longer in office</div></div><div>' + badge(code) + '</div></article>';
+      '</div><div class="m-meta">' + (PARTY[m.party] || esc(m.party)) + ' · ' + esc(m.now || 'No longer in office') + '</div></div><div>' + badge(code) + '</div></article>';
   }
   function renderDistrict() {
     const panel = $('#state-panel'), k = S.dist, [st, d] = dParts(k), hist = stateData.get(st) || null;
     const m = BYID[S.vote], house = !!(m && CUR && CUR.id === m.id && m.ch === 'h' && CUR.seats);
-    const mine = !!(S.mine && Object.values(S.mine.d).includes(k));
+    const mine = !!(S.mine && S.mine.d[CUR ? CUR.c : (S.distC || congressOn(new Date()))] === k);
     let h = '<div class="kicker">' + (mine ? 'Your district' : 'House district') + '</div><h2>' + NAMES[st] + '</h2>' +
       '<p class="state-sub">' + dName(k) + ' · 2 senators · ' + SEATS[st] + ' House seat' + (SEATS[st] > 1 ? 's' : '') + '</p>';
     if (mine) h += mineBox(k);
@@ -520,7 +527,7 @@
     h += '<div class="chamber-head"><h3>Representative</h3><span>' + dName(k) + '</span></div>';
     if (m && m.ch !== 'h') h += '<p class="note">The vote on the map is a Senate vote. Open “Recent votes” to see House votes.</p>';
     if (house) {
-      h += sh ? (sh.m.former ? formerCard(sh.m, sh.code) : memberCard(sh.m, hist)) : '<div class="vacant"><b>' + dName(k) + ':</b> vacant on ' + apDate(m.date) + '</div>';
+      h += sh ? (sh.m.former ? formerCard(sh.m, sh.code) : memberCard(sh.m, hist, {code: sh.code, seat: k})) : '<div class="vacant"><b>' + dName(k) + ':</b> vacant on ' + apDate(m.date) + '</div>';
       if (now && (!sh || sh.m.id !== now.id) && CUR.c === congressOn(new Date())) h += '<p class="note" style="margin-top:8px">Now held by:</p>' + memberCard(now, hist);
     } else {
       h += now ? memberCard(now, hist) : '<div class="vacant"><b>' + dName(k) + ':</b> vacant</div>';
@@ -538,11 +545,15 @@
     }
     panel.innerHTML = h;
   }
-  async function selectDistrict(k, how) {
-    const [st] = dParts(k); if (!NAMES[st] || NONVOTING.has(st)) return;
+  // c: the Congress whose district numbering k uses (null = take the next vote's)
+  async function selectDistrict(k, how, c) {
+    if (!validDist(k)) return;
+    const [st] = dParts(k);
     const already = Z.zoom === st;
-    S.dist = k; S.state = st; S.open.clear(); storeSet('rp-state', st);
+    S.dist = k; S.distC = c === undefined ? (CUR ? CUR.c : congressOn(new Date())) : c;
+    S.state = st; S.open.clear(); storeSet('rp-state', st);
     $('#state-select').value = st;
+    if (!dview()) { const so = $('#sel-outline'); if (so) so.setAttribute('d', paths[st] || ''); }   // state map: outline the state
     if (dview()) {
       const p = document.querySelector('#dist .cd[data-k="' + k + '"]'), r = p && p.getBBox();
       const inView = Z.close && already && r && r.x >= Z.vb[0] && r.y >= Z.vb[1] && r.x + r.width <= Z.vb[0] + Z.vb[2] && r.y + r.height <= Z.vb[1] + Z.vb[3];
@@ -564,13 +575,13 @@
   }
   function initials(name) { const p = name.replace(/,.*$/, '').split(/\s+/); return (p[0][0] + p[p.length - 1][0]).toUpperCase(); }
   function termEnd(m) { if (!m.end) return ''; const [y, mo] = m.end.split('-').map(Number); return ' · Term ends ' + MON[mo - 1] + ' ' + y; }
-  function memberCard(m, hist) {
-    const code = CUR && CUR.ch === m.ch ? (CUR.pos[m.id] || 'O') : null;
+  function memberCard(m, hist, at) {   // at: {code, seat} when shown as the holder of a seat on the vote on the map
+    const code = at ? at.code : CUR && CUR.ch === m.ch ? (CUR.pos[m.id] || 'O') : null;
     const open = S.open.has(m.id);
     const img = m.photo ? '<img class="ph" loading="lazy" src="data/photos/' + m.id + '.jpg" alt="" width="52" height="64">' : '<div class="initials" aria-hidden="true">' + initials(m.name) + '</div>';
     let h = '<article class="member">' + img +
       '<div><div class="m-name">' + title(m) + ' ' + esc(m.name) + '</div>' +
-      '<div class="m-meta">' + (PARTY[m.party] || esc(m.party)) + ' · ' + seatLabel(m) + termEnd(m) + '</div></div>' +
+      '<div class="m-meta">' + (PARTY[m.party] || esc(m.party)) + ' · ' + (at ? dName(at.seat) : seatLabel(m)) + termEnd(m) + '</div></div>' +
       '<div>' + (code ? badge(code) : '') + '</div>';
     if (NONVOTING.has(m.st)) {
       return h + '<p class="note" style="grid-column:2 / 4;margin:0">Delegates may not vote on final passage of bills in the full House, so they do not appear in these roll call records.</p></article>';
@@ -713,7 +724,10 @@
       return;
     }
     // "Your district" follows the lines of the vote's Congress (district numbers changed in some states).
-    if (S.mine && S.dist && Object.values(S.mine.d).includes(S.dist) && S.mine.d[CUR.c] && S.mine.d[CUR.c] !== S.dist) { S.dist = S.mine.d[CUR.c]; syncHash(); }
+    if (S.dist && S.distC !== CUR.c) {
+      if (S.distC && S.mine && S.mine.d[S.distC] === S.dist && S.mine.d[CUR.c]) { S.dist = S.mine.d[CUR.c]; syncHash(); }
+      S.distC = CUR.c;
+    }
     paintMap(); renderMapShows(); renderState();
     if (!was && dview() && S.dist) zoomTo(dParts(S.dist)[0], S.dist);
   }
@@ -727,7 +741,8 @@
   function readHash() {
     const [a, id] = decodeURIComponent(location.hash.slice(1)).split('/');
     const m = (a || '').match(/^([A-Z]{2})(?:-(\d{1,2}))?$/), st = m && NAMES[m[1]] ? m[1] : null;
-    return {st, dist: st && m[2] != null && !NONVOTING.has(st) ? st + '-' + Number(m[2]) : null, id: id || null};
+    const dist = st && m[2] != null ? st + '-' + Number(m[2]) : null;
+    return {st, dist: validDist(dist) ? dist : null, id: id || null};
   }
 
   // ---------------------------------------------------------------- events
@@ -812,10 +827,11 @@
     S.view = storeGet('rp-view') === 's' ? 's' : 'd';
     try {   // "your district", remembered on this device by an earlier address lookup (district numbers only)
       const d = JSON.parse(storeGet('rp-mine') || 'null');
-      if (d && typeof d === 'object' && Object.values(d).every(k => /^[A-Z]{2}-\d{1,2}$/.test(k) && NAMES[k.slice(0, 2)])) S.mine = {d, where: ''};
+      if (d && typeof d === 'object' && Object.keys(d).length && Object.values(d).every(validDist)) S.mine = {d, where: ''};
     } catch (e) { /* ignore */ }
     S.state = hash.st || (NAMES[storeGet('rp-state')] ? storeGet('rp-state') : null);
     S.dist = hash.dist || (!hash.st && S.mine ? S.mine.d[congressOn(new Date())] || null : null);
+    S.distC = hash.dist ? null : congressOn(new Date());
     if (S.dist) S.state = dParts(S.dist)[0];
     if (hash.id && !BYID[hash.id]) await loadAll();
     const firstCard = HL.editor.concat(HL.watch).find(c => c.steps.some(id => BYID[id]));
@@ -829,7 +845,7 @@
       renderState();
     }).catch(() => {});
     if (S.vote) selectVote(S.vote);
-    if (S.dist) selectDistrict(S.dist, 'init');
+    if (S.dist) selectDistrict(S.dist, 'init', S.distC);
     else if (S.state) selectState(S.state, false);
   }
   init();

@@ -134,7 +134,8 @@ def update_former_house(run: Run, members: dict) -> None:
     """House members who voted but are no longer in office need their district for the district map.
     They are looked up once in congress-legislators' historical file (Congress.gov as a backup) and
     kept in members.json under "former"."""
-    known = set(members) | set(run.former)
+    today = run.today.isoformat()
+    known = set(members) | {k for k, f in run.former.items() if f.get("hd") or f.get("retry", "") > today}
     missing = {}
     for p in (run.data / "votes").glob("h-*.json"):
         v = read_json(p) or {}
@@ -165,8 +166,11 @@ def update_former_house(run: Run, members: dict) -> None:
                  for t in (d or {}).get("terms", []) if t.get("chamber", "").startswith("House") and t.get("congress")]
         if terms:
             run.former[mid] = {"name": x[4], "last": (d or {}).get("lastName", ""), "party": x[2], "hd": terms}
-        else:
-            run.problem(f"District map: no district found for former House member {x[4]} ({mid}, {x[3]})")
+        else:   # reported once, then retried weekly without failing the run again
+            msg = f"District map: no district found for former House member {x[4]} ({mid}, {x[3]})"
+            run.problem(msg) if mid not in run.former else print(f"Note: {msg}", flush=True)
+            run.former[mid] = {"name": x[4], "party": x[2], "hd": [],
+                               "retry": (run.today + dt.timedelta(days=7)).isoformat()}
     doc = read_json(run.data / "members.json", {}) or {}
     doc["former"] = run.former
     write_json(run.data / "members.json", doc)
