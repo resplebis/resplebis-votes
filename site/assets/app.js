@@ -299,7 +299,7 @@
       h += '<p class="state-sub">' + (st === 'PR' ? 'Represented in the House by a resident commissioner' : 'Represented in the House by a delegate') + '. No senators.</p>';
     } else {
       h += '<p class="state-sub">2 senators · ' + SEATS[st] + ' House seat' + (SEATS[st] > 1 ? 's' : '') + '</p>';
-      if (OPEN_STATES[st]) h += '<a class="st-link" href="' + esc(OPEN_STATES[st]) + '">Closer to home: ' + NAMES[st] + '’s state legislature ›</a>';
+      if (OPEN_STATES[st]) h += '<a class="st-link" href="' + esc(OPEN_STATES[st]) + '">Home State: ' + NAMES[st] + '’s state legislature ›</a>';
       if (m && CUR && CUR.id === m.id) {
         const t = counts(st);
         const notIn = membersOf(st, m.ch).filter(x => !CUR.pos[x.id]).length;

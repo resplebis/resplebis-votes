@@ -1,4 +1,4 @@
-/* Res Plebis · Closer to Home: one state legislature's page (the same script serves every state).
+/* Res Plebis · Home State: one state legislature's page (the same script serves every state).
    Loads the JSON files built each morning (data/…) and draws the highlights, district map,
    lawmaker panel and vote list. No tracking. Address lookups go from the reader's browser
    straight to the Census Bureau (or the state's own map service); Res Plebis never sees them. */

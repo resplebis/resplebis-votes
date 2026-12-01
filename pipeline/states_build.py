@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the state legislatures pages ("Closer to Home") into the site folder.
+"""Build the state legislatures pages ("Home State") into the site folder.
 
     python pipeline/states_build.py --data data --out _site [--watch-out watch-states.json]
 

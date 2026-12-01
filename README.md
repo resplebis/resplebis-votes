@@ -4,7 +4,7 @@
 how each one voted on recent roll call votes. Editors highlight major votes; a topic
 watchlist flags new votes automatically. Strictly the official record: no scores or ratings.
 
-**https://votes.resplebis.com/states** ("Closer to Home"): the same for state legislatures,
+**https://votes.resplebis.com/states** ("Home State"): the same for state legislatures,
 opened one state at a time (Maryland first). Enter an address to find your state lawmakers,
 see a district map shaded by how they voted, and every floor vote.
 

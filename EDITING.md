@@ -73,7 +73,7 @@ and add or remove words. Instructions are at the top of that file. Current topic
 | `climate` | Climate & environment |
 | `trade` | Tariffs & trade |
 
-## 3. State legislatures ("Closer to Home")
+## 3. State legislatures ("Home State")
 
 The state pages live at **https://votes.resplebis.com/states**: a U.S. map where open states
 are in color and clickable, each leading to its own page (Maryland:

@@ -1,4 +1,4 @@
-/* Res Plebis · Closer to Home: the national state legislatures map.
+/* Res Plebis · Home State: the national state legislatures map.
    Reads states/data/states.json (built from states.yml) and the shared U.S. map. No tracking. */
 (function () {
   'use strict';
