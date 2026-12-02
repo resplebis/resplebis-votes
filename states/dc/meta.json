@@ -1792,7 +1792,18 @@
    "B26-0878|2026-11-17|Final Reading|Voice Vote": 1789,
    "CER26-0263|2026-11-17|Final Reading, CC|Voice Vote": 1790,
    "CER26-0264|2026-11-17|Final Reading, CC|Voice Vote": 1791,
-   "PR26-0832|2026-11-17|Final Reading|Voice Vote": 1792
+   "PR26-0832|2026-11-17|Final Reading|Voice Vote": 1792,
+   "CER26-0265|2026-12-01|Final Reading, CC|Voice Vote": 1793,
+   "CER26-0266|2026-12-01|Final Reading, CC|Voice Vote": 1794,
+   "CER26-0267|2026-12-01|Final Reading, CC|Voice Vote": 1795,
+   "CER26-0268|2026-12-01|Final Reading, CC|Voice Vote": 1796,
+   "CER26-0269|2026-12-01|Final Reading, CC|Voice Vote": 1797,
+   "CER26-0270|2026-12-01|Final Reading, CC|Voice Vote": 1798,
+   "CER26-0271|2026-12-01|Final Reading, CC|Voice Vote": 1799,
+   "CER26-0272|2026-12-01|Final Reading, CC|Voice Vote": 1800,
+   "CER26-0273|2026-12-01|Final Reading, CC|Voice Vote": 1801,
+   "CER26-0274|2026-12-01|Final Reading, CC|Voice Vote": 1802,
+   "CER26-0275|2026-12-01|Final Reading, CC|Voice Vote": 1803
   }
  },
  "held": {},
@@ -1803,6 +1814,6 @@
   }
  },
  "unknown_members": [],
- "last_checked": "2026-12-02T12:27:35+00:00",
+ "last_checked": "2026-12-02T20:53:28+00:00",
  "problems": []
 }

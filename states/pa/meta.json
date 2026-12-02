@@ -1,0 +1,1898 @@
+{
+ "held": {},
+ "skipped": {
+  "2025rs:h": {
+   "1": {
+    "why": "attendance"
+   },
+   "2": {
+    "why": "no bill",
+    "q": "ELECT SPEAKER"
+   },
+   "4": {
+    "why": "attendance"
+   },
+   "5": {
+    "why": "attendance"
+   },
+   "6": {
+    "why": "attendance"
+   },
+   "7": {
+    "why": "ceremonial",
+    "bill": "HR9"
+   },
+   "8": {
+    "why": "ceremonial",
+    "bill": "HR26"
+   },
+   "9": {
+    "why": "attendance"
+   },
+   "14": {
+    "why": "attendance"
+   },
+   "15": {
+    "why": "ceremonial",
+    "bill": "HR16"
+   },
+   "19": {
+    "why": "attendance"
+   },
+   "20": {
+    "why": "ceremonial",
+    "bill": "HR12"
+   },
+   "21": {
+    "why": "ceremonial",
+    "bill": "HR22"
+   },
+   "22": {
+    "why": "ceremonial",
+    "bill": "HR35"
+   },
+   "28": {
+    "why": "no bill",
+    "q": "UNCONTESTED CALENDAR"
+   },
+   "29": {
+    "why": "attendance"
+   },
+   "30": {
+    "why": "ceremonial",
+    "bill": "HR45"
+   },
+   "36": {
+    "why": "attendance"
+   },
+   "37": {
+    "why": "ceremonial",
+    "bill": "HR31"
+   },
+   "43": {
+    "why": "attendance"
+   },
+   "45": {
+    "why": "ceremonial",
+    "bill": "HR85"
+   },
+   "46": {
+    "why": "ceremonial",
+    "bill": "HR107"
+   },
+   "47": {
+    "why": "ceremonial",
+    "bill": "HR121"
+   },
+   "48": {
+    "why": "ceremonial",
+    "bill": "HR127"
+   },
+   "56": {
+    "why": "attendance"
+   },
+   "60": {
+    "why": "attendance"
+   },
+   "66": {
+    "why": "ceremonial",
+    "bill": "HR69"
+   },
+   "68": {
+    "why": "attendance"
+   },
+   "69": {
+    "why": "ceremonial",
+    "bill": "HR2"
+   },
+   "71": {
+    "why": "ceremonial",
+    "bill": "HR52"
+   },
+   "73": {
+    "why": "attendance"
+   },
+   "74": {
+    "why": "ceremonial",
+    "bill": "HR28"
+   },
+   "75": {
+    "why": "ceremonial",
+    "bill": "HR113"
+   },
+   "88": {
+    "why": "attendance"
+   },
+   "89": {
+    "why": "ceremonial",
+    "bill": "HR50"
+   },
+   "104": {
+    "why": "attendance"
+   },
+   "105": {
+    "why": "ceremonial",
+    "bill": "HR61"
+   },
+   "106": {
+    "why": "ceremonial",
+    "bill": "HR62"
+   },
+   "107": {
+    "why": "ceremonial",
+    "bill": "HR118"
+   },
+   "108": {
+    "why": "ceremonial",
+    "bill": "HR144"
+   },
+   "110": {
+    "why": "ceremonial",
+    "bill": "HR180"
+   },
+   "121": {
+    "why": "attendance"
+   },
+   "123": {
+    "why": "ceremonial",
+    "bill": "HR33"
+   },
+   "131": {
+    "why": "attendance"
+   },
+   "132": {
+    "why": "ceremonial",
+    "bill": "HR34"
+   },
+   "133": {
+    "why": "ceremonial",
+    "bill": "HR120"
+   },
+   "135": {
+    "why": "ceremonial",
+    "bill": "HR159"
+   },
+   "144": {
+    "why": "attendance"
+   },
+   "145": {
+    "why": "ceremonial",
+    "bill": "HR204"
+   },
+   "146": {
+    "why": "ceremonial",
+    "bill": "HR171"
+   },
+   "147": {
+    "why": "ceremonial",
+    "bill": "HR64"
+   },
+   "148": {
+    "why": "ceremonial",
+    "bill": "HR95"
+   },
+   "149": {
+    "why": "ceremonial",
+    "bill": "HR110"
+   },
+   "150": {
+    "why": "ceremonial",
+    "bill": "HR155"
+   },
+   "151": {
+    "why": "ceremonial",
+    "bill": "HR196"
+   },
+   "156": {
+    "why": "attendance"
+   },
+   "157": {
+    "why": "ceremonial",
+    "bill": "HR172"
+   },
+   "158": {
+    "why": "ceremonial",
+    "bill": "HR46"
+   },
+   "159": {
+    "why": "ceremonial",
+    "bill": "HR197"
+   },
+   "171": {
+    "why": "attendance"
+   },
+   "172": {
+    "why": "ceremonial",
+    "bill": "HR198"
+   },
+   "173": {
+    "why": "ceremonial",
+    "bill": "HR123"
+   },
+   "202": {
+    "why": "attendance"
+   },
+   "203": {
+    "why": "ceremonial",
+    "bill": "HR217"
+   },
+   "206": {
+    "why": "ceremonial",
+    "bill": "HR97"
+   },
+   "207": {
+    "why": "ceremonial",
+    "bill": "HR167"
+   },
+   "208": {
+    "why": "ceremonial",
+    "bill": "HR187"
+   },
+   "222": {
+    "why": "attendance"
+   },
+   "223": {
+    "why": "ceremonial",
+    "bill": "HR48"
+   },
+   "225": {
+    "why": "ceremonial",
+    "bill": "HR178"
+   },
+   "244": {
+    "why": "attendance"
+   },
+   "245": {
+    "why": "ceremonial",
+    "bill": "HR212"
+   },
+   "247": {
+    "why": "ceremonial",
+    "bill": "HR137"
+   },
+   "270": {
+    "why": "attendance"
+   },
+   "271": {
+    "why": "ceremonial",
+    "bill": "HR101"
+   },
+   "272": {
+    "why": "ceremonial",
+    "bill": "HR161"
+   },
+   "273": {
+    "why": "ceremonial",
+    "bill": "HR175"
+   },
+   "274": {
+    "why": "ceremonial",
+    "bill": "HR209"
+   },
+   "293": {
+    "why": "attendance"
+   },
+   "307": {
+    "why": "attendance"
+   },
+   "309": {
+    "why": "ceremonial",
+    "bill": "HR164"
+   },
+   "318": {
+    "why": "attendance"
+   },
+   "320": {
+    "why": "ceremonial",
+    "bill": "HR192"
+   },
+   "338": {
+    "why": "attendance"
+   },
+   "339": {
+    "why": "ceremonial",
+    "bill": "HR227"
+   },
+   "340": {
+    "why": "ceremonial",
+    "bill": "HR227"
+   },
+   "342": {
+    "why": "ceremonial",
+    "bill": "HR243"
+   },
+   "363": {
+    "why": "attendance"
+   },
+   "384": {
+    "why": "attendance"
+   },
+   "398": {
+    "why": "attendance"
+   },
+   "405": {
+    "why": "attendance"
+   },
+   "406": {
+    "why": "ceremonial",
+    "bill": "HR221"
+   },
+   "418": {
+    "why": "attendance"
+   },
+   "443": {
+    "why": "attendance"
+   },
+   "444": {
+    "why": "ceremonial",
+    "bill": "HR235"
+   },
+   "458": {
+    "why": "attendance"
+   },
+   "459": {
+    "why": "ceremonial",
+    "bill": "HR182"
+   },
+   "460": {
+    "why": "ceremonial",
+    "bill": "HR238"
+   },
+   "461": {
+    "why": "ceremonial",
+    "bill": "HR267"
+   },
+   "483": {
+    "why": "attendance"
+   },
+   "504": {
+    "why": "attendance"
+   },
+   "505": {
+    "why": "ceremonial",
+    "bill": "HR5"
+   },
+   "506": {
+    "why": "ceremonial",
+    "bill": "HR264"
+   },
+   "532": {
+    "why": "attendance"
+   },
+   "549": {
+    "why": "attendance"
+   },
+   "550": {
+    "why": "ceremonial",
+    "bill": "HR275"
+   },
+   "563": {
+    "why": "attendance"
+   },
+   "564": {
+    "why": "ceremonial",
+    "bill": "HR219"
+   },
+   "581": {
+    "why": "attendance"
+   },
+   "591": {
+    "why": "attendance"
+   },
+   "598": {
+    "why": "attendance"
+   },
+   "599": {
+    "why": "attendance"
+   },
+   "602": {
+    "why": "attendance"
+   },
+   "603": {
+    "why": "ceremonial",
+    "bill": "HR265"
+   },
+   "610": {
+    "why": "attendance"
+   },
+   "612": {
+    "why": "ceremonial",
+    "bill": "HR272"
+   },
+   "613": {
+    "why": "ceremonial",
+    "bill": "HR291"
+   },
+   "614": {
+    "why": "ceremonial",
+    "bill": "HR313"
+   },
+   "628": {
+    "why": "attendance"
+   },
+   "629": {
+    "why": "ceremonial",
+    "bill": "HR290"
+   },
+   "630": {
+    "why": "ceremonial",
+    "bill": "HR299"
+   },
+   "631": {
+    "why": "ceremonial",
+    "bill": "HR321"
+   },
+   "642": {
+    "why": "attendance"
+   },
+   "643": {
+    "why": "ceremonial",
+    "bill": "HR293"
+   },
+   "644": {
+    "why": "ceremonial",
+    "bill": "HR298"
+   },
+   "645": {
+    "why": "ceremonial",
+    "bill": "HR319"
+   },
+   "649": {
+    "why": "attendance"
+   },
+   "651": {
+    "why": "ceremonial",
+    "bill": "HR201"
+   },
+   "652": {
+    "why": "ceremonial",
+    "bill": "HR300"
+   },
+   "653": {
+    "why": "ceremonial",
+    "bill": "HR303"
+   },
+   "663": {
+    "why": "attendance"
+   },
+   "664": {
+    "why": "ceremonial",
+    "bill": "HR284"
+   },
+   "668": {
+    "why": "ceremonial",
+    "bill": "HR306"
+   },
+   "669": {
+    "why": "ceremonial",
+    "bill": "HR312"
+   },
+   "670": {
+    "why": "ceremonial",
+    "bill": "HR330"
+   },
+   "684": {
+    "why": "attendance"
+   },
+   "685": {
+    "why": "ceremonial",
+    "bill": "HR262"
+   },
+   "689": {
+    "why": "attendance"
+   },
+   "691": {
+    "why": "ceremonial",
+    "bill": "HR309"
+   },
+   "696": {
+    "why": "attendance"
+   },
+   "698": {
+    "why": "ceremonial",
+    "bill": "HR15"
+   },
+   "699": {
+    "why": "ceremonial",
+    "bill": "HR15"
+   },
+   "700": {
+    "why": "ceremonial",
+    "bill": "HR140"
+   },
+   "701": {
+    "why": "ceremonial",
+    "bill": "HR279"
+   },
+   "702": {
+    "why": "ceremonial",
+    "bill": "HR353"
+   },
+   "713": {
+    "why": "attendance"
+   },
+   "721": {
+    "why": "attendance"
+   },
+   "723": {
+    "why": "ceremonial",
+    "bill": "HR153"
+   },
+   "724": {
+    "why": "ceremonial",
+    "bill": "HR305"
+   },
+   "726": {
+    "why": "ceremonial",
+    "bill": "HR347"
+   },
+   "732": {
+    "why": "attendance"
+   },
+   "733": {
+    "why": "ceremonial",
+    "bill": "HR257"
+   },
+   "740": {
+    "why": "attendance"
+   },
+   "743": {
+    "why": "ceremonial",
+    "bill": "HR326"
+   },
+   "744": {
+    "why": "ceremonial",
+    "bill": "HR342"
+   },
+   "745": {
+    "why": "ceremonial",
+    "bill": "HR354"
+   },
+   "747": {
+    "why": "ceremonial",
+    "bill": "HR366"
+   },
+   "748": {
+    "why": "ceremonial",
+    "bill": "HR369"
+   },
+   "760": {
+    "why": "attendance"
+   },
+   "761": {
+    "why": "ceremonial",
+    "bill": "HR337"
+   },
+   "777": {
+    "why": "attendance"
+   },
+   "778": {
+    "why": "ceremonial",
+    "bill": "HR380"
+   },
+   "779": {
+    "why": "ceremonial",
+    "bill": "HR277"
+   },
+   "780": {
+    "why": "ceremonial",
+    "bill": "HR370"
+   },
+   "781": {
+    "why": "ceremonial",
+    "bill": "HR372"
+   },
+   "796": {
+    "why": "attendance"
+   },
+   "806": {
+    "why": "attendance"
+   },
+   "812": {
+    "why": "attendance"
+   },
+   "814": {
+    "why": "ceremonial",
+    "bill": "HR387"
+   },
+   "815": {
+    "why": "ceremonial",
+    "bill": "HR391"
+   },
+   "827": {
+    "why": "attendance"
+   },
+   "829": {
+    "why": "ceremonial",
+    "bill": "HR381"
+   },
+   "830": {
+    "why": "ceremonial",
+    "bill": "HR381"
+   },
+   "831": {
+    "why": "ceremonial",
+    "bill": "HR399"
+   },
+   "832": {
+    "why": "ceremonial",
+    "bill": "HR389"
+   },
+   "833": {
+    "why": "ceremonial",
+    "bill": "HR392"
+   },
+   "834": {
+    "why": "ceremonial",
+    "bill": "HR398"
+   },
+   "835": {
+    "why": "ceremonial",
+    "bill": "HR401"
+   },
+   "836": {
+    "why": "ceremonial",
+    "bill": "HR413"
+   },
+   "837": {
+    "why": "ceremonial",
+    "bill": "HR409"
+   },
+   "853": {
+    "why": "attendance"
+   },
+   "854": {
+    "why": "ceremonial",
+    "bill": "HR395"
+   },
+   "855": {
+    "why": "ceremonial",
+    "bill": "HR395"
+   },
+   "870": {
+    "why": "attendance"
+   },
+   "871": {
+    "why": "ceremonial",
+    "bill": "HR385"
+   },
+   "872": {
+    "why": "ceremonial",
+    "bill": "HR406"
+   },
+   "883": {
+    "why": "attendance"
+   },
+   "884": {
+    "why": "ceremonial",
+    "bill": "HR394"
+   },
+   "885": {
+    "why": "ceremonial",
+    "bill": "HR440"
+   },
+   "886": {
+    "why": "ceremonial",
+    "bill": "HR445"
+   },
+   "887": {
+    "why": "ceremonial",
+    "bill": "HR446"
+   },
+   "888": {
+    "why": "ceremonial",
+    "bill": "HR424"
+   },
+   "889": {
+    "why": "ceremonial",
+    "bill": "HR454"
+   },
+   "890": {
+    "why": "ceremonial",
+    "bill": "HR456"
+   },
+   "900": {
+    "why": "attendance"
+   },
+   "901": {
+    "why": "ceremonial",
+    "bill": "HR451"
+   },
+   "907": {
+    "why": "attendance"
+   },
+   "908": {
+    "why": "ceremonial",
+    "bill": "HR428"
+   },
+   "922": {
+    "why": "attendance"
+   },
+   "923": {
+    "why": "ceremonial",
+    "bill": "HR403"
+   },
+   "924": {
+    "why": "ceremonial",
+    "bill": "HR404"
+   },
+   "925": {
+    "why": "ceremonial",
+    "bill": "HR405"
+   },
+   "927": {
+    "why": "ceremonial",
+    "bill": "HR390"
+   },
+   "928": {
+    "why": "ceremonial",
+    "bill": "HR465"
+   },
+   "929": {
+    "why": "ceremonial",
+    "bill": "HR477"
+   },
+   "930": {
+    "why": "ceremonial",
+    "bill": "HR408"
+   },
+   "931": {
+    "why": "ceremonial",
+    "bill": "HR408"
+   },
+   "945": {
+    "why": "attendance"
+   },
+   "967": {
+    "why": "attendance"
+   },
+   "977": {
+    "why": "attendance"
+   },
+   "978": {
+    "why": "ceremonial",
+    "bill": "HR483"
+   },
+   "980": {
+    "why": "ceremonial",
+    "bill": "HR423"
+   },
+   "981": {
+    "why": "ceremonial",
+    "bill": "HR431"
+   },
+   "982": {
+    "why": "ceremonial",
+    "bill": "HR452"
+   },
+   "983": {
+    "why": "ceremonial",
+    "bill": "HR469"
+   },
+   "996": {
+    "why": "attendance"
+   },
+   "997": {
+    "why": "ceremonial",
+    "bill": "HR474"
+   },
+   "998": {
+    "why": "ceremonial",
+    "bill": "HR476"
+   },
+   "999": {
+    "why": "ceremonial",
+    "bill": "HR481"
+   },
+   "1001": {
+    "why": "ceremonial",
+    "bill": "HR470"
+   },
+   "1010": {
+    "why": "attendance"
+   },
+   "1011": {
+    "why": "ceremonial",
+    "bill": "HR152"
+   },
+   "1014": {
+    "why": "ceremonial",
+    "bill": "HR259"
+   },
+   "1015": {
+    "why": "ceremonial",
+    "bill": "HR259"
+   },
+   "1021": {
+    "why": "ceremonial",
+    "bill": "HR169"
+   },
+   "1022": {
+    "why": "ceremonial",
+    "bill": "HR195"
+   },
+   "1023": {
+    "why": "ceremonial",
+    "bill": "HR228"
+   },
+   "1025": {
+    "why": "ceremonial",
+    "bill": "HR407"
+   },
+   "1026": {
+    "why": "ceremonial",
+    "bill": "HR410"
+   },
+   "1027": {
+    "why": "ceremonial",
+    "bill": "HR420"
+   },
+   "1028": {
+    "why": "ceremonial",
+    "bill": "HR437"
+   },
+   "1029": {
+    "why": "ceremonial",
+    "bill": "HR458"
+   },
+   "1030": {
+    "why": "ceremonial",
+    "bill": "HR472"
+   },
+   "1031": {
+    "why": "ceremonial",
+    "bill": "HR473"
+   },
+   "1032": {
+    "why": "attendance"
+   },
+   "1034": {
+    "why": "ceremonial",
+    "bill": "HR417"
+   },
+   "1035": {
+    "why": "ceremonial",
+    "bill": "HR430"
+   },
+   "1036": {
+    "why": "ceremonial",
+    "bill": "HR439"
+   },
+   "1037": {
+    "why": "ceremonial",
+    "bill": "HR493"
+   },
+   "1038": {
+    "why": "ceremonial",
+    "bill": "HR495"
+   },
+   "1039": {
+    "why": "ceremonial",
+    "bill": "HR501"
+   },
+   "1040": {
+    "why": "ceremonial",
+    "bill": "HR505"
+   },
+   "1041": {
+    "why": "ceremonial",
+    "bill": "HR503"
+   },
+   "1062": {
+    "why": "attendance"
+   },
+   "1063": {
+    "why": "ceremonial",
+    "bill": "HR419"
+   },
+   "1064": {
+    "why": "ceremonial",
+    "bill": "HR517"
+   },
+   "1065": {
+    "why": "ceremonial",
+    "bill": "HR516"
+   },
+   "1080": {
+    "why": "attendance"
+   },
+   "1081": {
+    "why": "ceremonial",
+    "bill": "HR414"
+   },
+   "1091": {
+    "why": "attendance"
+   },
+   "1094": {
+    "why": "ceremonial",
+    "bill": "HR242"
+   },
+   "1096": {
+    "why": "ceremonial",
+    "bill": "HR441"
+   },
+   "1097": {
+    "why": "ceremonial",
+    "bill": "HR448"
+   },
+   "1098": {
+    "why": "ceremonial",
+    "bill": "HR461"
+   },
+   "1099": {
+    "why": "ceremonial",
+    "bill": "HR490"
+   },
+   "1100": {
+    "why": "ceremonial",
+    "bill": "HR524"
+   },
+   "1108": {
+    "why": "attendance"
+   },
+   "1109": {
+    "why": "ceremonial",
+    "bill": "HR443"
+   },
+   "1110": {
+    "why": "ceremonial",
+    "bill": "HR480"
+   },
+   "1111": {
+    "why": "ceremonial",
+    "bill": "HR488"
+   },
+   "1127": {
+    "why": "attendance"
+   },
+   "1146": {
+    "why": "attendance"
+   },
+   "1147": {
+    "why": "ceremonial",
+    "bill": "HR559"
+   },
+   "1148": {
+    "why": "ceremonial",
+    "bill": "HR345"
+   },
+   "1149": {
+    "why": "ceremonial",
+    "bill": "HR444"
+   },
+   "1150": {
+    "why": "ceremonial",
+    "bill": "HR508"
+   },
+   "1170": {
+    "why": "attendance"
+   },
+   "1172": {
+    "why": "ceremonial",
+    "bill": "HR540"
+   },
+   "1173": {
+    "why": "ceremonial",
+    "bill": "HR557"
+   },
+   "1174": {
+    "why": "ceremonial",
+    "bill": "HR557"
+   },
+   "1175": {
+    "why": "ceremonial",
+    "bill": "HR494"
+   },
+   "1176": {
+    "why": "ceremonial",
+    "bill": "HR494"
+   },
+   "1185": {
+    "why": "attendance"
+   },
+   "1197": {
+    "why": "attendance"
+   },
+   "1205": {
+    "why": "ceremonial",
+    "bill": "HR463"
+   },
+   "1206": {
+    "why": "ceremonial",
+    "bill": "HR499"
+   },
+   "1218": {
+    "why": "attendance"
+   },
+   "1230": {
+    "why": "attendance"
+   },
+   "1253": {
+    "why": "attendance"
+   },
+   "1254": {
+    "why": "ceremonial",
+    "bill": "HR537"
+   },
+   "1255": {
+    "why": "ceremonial",
+    "bill": "HR449"
+   },
+   "1256": {
+    "why": "ceremonial",
+    "bill": "HR568"
+   },
+   "1270": {
+    "why": "attendance"
+   },
+   "1272": {
+    "why": "attendance"
+   },
+   "1273": {
+    "why": "ceremonial",
+    "bill": "HR462"
+   },
+   "1274": {
+    "why": "ceremonial",
+    "bill": "HR553"
+   },
+   "1284": {
+    "why": "attendance"
+   },
+   "1285": {
+    "why": "ceremonial",
+    "bill": "HR531"
+   },
+   "1286": {
+    "why": "ceremonial",
+    "bill": "HR525"
+   },
+   "1288": {
+    "why": "ceremonial",
+    "bill": "HR552"
+   },
+   "1289": {
+    "why": "ceremonial",
+    "bill": "HR554"
+   },
+   "1290": {
+    "why": "ceremonial",
+    "bill": "HR576"
+   },
+   "1303": {
+    "why": "attendance"
+   },
+   "1322": {
+    "why": "attendance"
+   },
+   "1335": {
+    "why": "ceremonial",
+    "bill": "HR580"
+   },
+   "1347": {
+    "why": "attendance"
+   },
+   "1351": {
+    "why": "attendance"
+   },
+   "1352": {
+    "why": "ceremonial",
+    "bill": "HR589"
+   },
+   "1353": {
+    "why": "ceremonial",
+    "bill": "HR590"
+   },
+   "1354": {
+    "why": "attendance"
+   },
+   "1357": {
+    "why": "ceremonial",
+    "bill": "HR502"
+   },
+   "1370": {
+    "why": "attendance"
+   },
+   "1374": {
+    "why": "ceremonial",
+    "bill": "HR317"
+   },
+   "1375": {
+    "why": "ceremonial",
+    "bill": "HR544"
+   },
+   "1393": {
+    "why": "attendance"
+   },
+   "1394": {
+    "why": "ceremonial",
+    "bill": "HR569"
+   },
+   "1395": {
+    "why": "ceremonial",
+    "bill": "HR498"
+   },
+   "1396": {
+    "why": "ceremonial",
+    "bill": "HR522"
+   },
+   "1397": {
+    "why": "ceremonial",
+    "bill": "HR546"
+   },
+   "1399": {
+    "why": "ceremonial",
+    "bill": "HR566"
+   },
+   "1400": {
+    "why": "ceremonial",
+    "bill": "HR575"
+   },
+   "1402": {
+    "why": "ceremonial",
+    "bill": "HR604"
+   },
+   "1403": {
+    "why": "ceremonial",
+    "bill": "HR611"
+   },
+   "1404": {
+    "why": "ceremonial",
+    "bill": "HR612"
+   },
+   "1405": {
+    "why": "ceremonial",
+    "bill": "HR628"
+   },
+   "1426": {
+    "why": "attendance"
+   },
+   "1427": {
+    "why": "ceremonial",
+    "bill": "HR582"
+   },
+   "1428": {
+    "why": "ceremonial",
+    "bill": "HR635"
+   },
+   "1443": {
+    "why": "attendance"
+   },
+   "1444": {
+    "why": "ceremonial",
+    "bill": "HR570"
+   },
+   "1445": {
+    "why": "ceremonial",
+    "bill": "HR571"
+   },
+   "1446": {
+    "why": "ceremonial",
+    "bill": "HR573"
+   },
+   "1447": {
+    "why": "ceremonial",
+    "bill": "HR574"
+   },
+   "1448": {
+    "why": "ceremonial",
+    "bill": "HR577"
+   },
+   "1449": {
+    "why": "ceremonial",
+    "bill": "HR578"
+   },
+   "1450": {
+    "why": "ceremonial",
+    "bill": "HR613"
+   },
+   "1451": {
+    "why": "ceremonial",
+    "bill": "HR622"
+   },
+   "1452": {
+    "why": "ceremonial",
+    "bill": "HR623"
+   },
+   "1453": {
+    "why": "ceremonial",
+    "bill": "HR625"
+   },
+   "1468": {
+    "why": "attendance"
+   },
+   "1470": {
+    "why": "ceremonial",
+    "bill": "HR375"
+   },
+   "1471": {
+    "why": "ceremonial",
+    "bill": "HR497"
+   },
+   "1474": {
+    "why": "ceremonial",
+    "bill": "HR595"
+   },
+   "1476": {
+    "why": "ceremonial",
+    "bill": "HR629"
+   },
+   "1477": {
+    "why": "ceremonial",
+    "bill": "HR638"
+   },
+   "1512": {
+    "why": "attendance"
+   },
+   "1514": {
+    "why": "ceremonial",
+    "bill": "HR492"
+   },
+   "1515": {
+    "why": "ceremonial",
+    "bill": "HR646"
+   },
+   "1539": {
+    "why": "attendance"
+   },
+   "1540": {
+    "why": "ceremonial",
+    "bill": "HR626"
+   },
+   "1542": {
+    "why": "ceremonial",
+    "bill": "HR591"
+   },
+   "1543": {
+    "why": "ceremonial",
+    "bill": "HR599"
+   },
+   "1544": {
+    "why": "ceremonial",
+    "bill": "HR631"
+   },
+   "1545": {
+    "why": "ceremonial",
+    "bill": "HR639"
+   },
+   "1546": {
+    "why": "ceremonial",
+    "bill": "HR645"
+   },
+   "1571": {
+    "why": "attendance"
+   },
+   "1572": {
+    "why": "ceremonial",
+    "bill": "HR657"
+   },
+   "1596": {
+    "why": "ceremonial",
+    "bill": "HR532"
+   },
+   "1597": {
+    "why": "ceremonial",
+    "bill": "HR615"
+   },
+   "1598": {
+    "why": "ceremonial",
+    "bill": "HR617"
+   },
+   "1599": {
+    "why": "ceremonial",
+    "bill": "HR641"
+   },
+   "1600": {
+    "why": "ceremonial",
+    "bill": "HR648"
+   },
+   "1601": {
+    "why": "ceremonial",
+    "bill": "HR650"
+   },
+   "1602": {
+    "why": "ceremonial",
+    "bill": "HR662"
+   },
+   "1603": {
+    "why": "ceremonial",
+    "bill": "HR536"
+   },
+   "1604": {
+    "why": "ceremonial",
+    "bill": "HR538"
+   },
+   "1605": {
+    "why": "ceremonial",
+    "bill": "HR539"
+   },
+   "1619": {
+    "why": "attendance"
+   },
+   "1622": {
+    "why": "ceremonial",
+    "bill": "HR607"
+   },
+   "1623": {
+    "why": "ceremonial",
+    "bill": "HR655"
+   },
+   "1624": {
+    "why": "attendance"
+   },
+   "1625": {
+    "why": "ceremonial",
+    "bill": "HR654"
+   },
+   "682": {
+    "why": "missing",
+    "since": "2026-12-02",
+    "n": 1
+   },
+   "683": {
+    "why": "missing",
+    "since": "2026-12-02",
+    "n": 1
+   },
+   "919": {
+    "why": "missing",
+    "since": "2026-12-02",
+    "n": 1
+   },
+   "57": {
+    "why": "ceremonial",
+    "bill": "HR129"
+   },
+   "134": {
+    "why": "ceremonial",
+    "bill": "HR176"
+   },
+   "204": {
+    "why": "ceremonial",
+    "bill": "HR226"
+   },
+   "419": {
+    "why": "ceremonial",
+    "bill": "HR268"
+   },
+   "665": {
+    "why": "ceremonial",
+    "bill": "HR338"
+   },
+   "690": {
+    "why": "ceremonial",
+    "bill": "HR359"
+   },
+   "899": {
+    "why": "ceremonial",
+    "bill": "HR418"
+   },
+   "979": {
+    "why": "ceremonial",
+    "bill": "HR479"
+   },
+   "1171": {
+    "why": "ceremonial",
+    "bill": "HR561"
+   },
+   "1355": {
+    "why": "ceremonial",
+    "bill": "HR593"
+   },
+   "1371": {
+    "why": "ceremonial",
+    "bill": "HR603"
+   },
+   "1513": {
+    "why": "ceremonial",
+    "bill": "HR644"
+   },
+   "1570": {
+    "why": "ceremonial",
+    "bill": "HR664"
+   },
+   "1626": {
+    "why": "ceremonial",
+    "bill": "HR675"
+   }
+  },
+  "2025rs:s": {
+   "1": {
+    "why": "no bill",
+    "q": "QUORUM YEAS = PRESENT"
+   },
+   "8": {
+    "why": "no bill",
+    "q": "Weekly Recess"
+   },
+   "16": {
+    "why": "no bill",
+    "q": "Joint Session Resolution"
+   },
+   "21": {
+    "why": "no bill",
+    "q": "Weekly Recess"
+   },
+   "22": {
+    "why": "no bill",
+    "q": "Executive Nominations (Attached)"
+   },
+   "23": {
+    "why": "no bill",
+    "q": "Executive Nominations (Attached)"
+   },
+   "25": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, January 7, 2025"
+   },
+   "31": {
+    "why": "no bill",
+    "q": "Weekly Recess"
+   },
+   "33": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, January 23, 2025"
+   },
+   "37": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, January 27, 2025"
+   },
+   "42": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, January 28, 2025"
+   },
+   "45": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, January 29, 2025"
+   },
+   "50": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, February 3, 2025"
+   },
+   "54": {
+    "why": "no bill",
+    "q": "Executive Nominations (Attached)"
+   },
+   "55": {
+    "why": "no bill",
+    "q": "Weekly Recess"
+   },
+   "59": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, February 4, 2025"
+   },
+   "63": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, February 5, 2025"
+   },
+   "75": {
+    "why": "no bill",
+    "q": "Weekly Recess"
+   },
+   "80": {
+    "why": "no bill",
+    "q": "Weekly Recess"
+   },
+   "95": {
+    "why": "no bill",
+    "q": "Executive Nominations (Attached)"
+   },
+   "96": {
+    "why": "no bill",
+    "q": "Weekly Recess"
+   },
+   "113": {
+    "why": "no bill",
+    "q": "Executive Nominations (Attached)"
+   },
+   "114": {
+    "why": "no bill",
+    "q": "Executive Nomination"
+   },
+   "128": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, March 24, 2025"
+   },
+   "152": {
+    "why": "no bill",
+    "q": "Executive Nominations (Attached)"
+   },
+   "153": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, March 25, 2025"
+   },
+   "179": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, March 26, 2025"
+   },
+   "184": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, March 31, 2025"
+   },
+   "188": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, April 1, 2025"
+   },
+   "194": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, April 2, 2025; May 5, 6, 7, 12, 13, 2025"
+   },
+   "201": {
+    "why": "no bill",
+    "q": "Motion to Suspend Rule 12"
+   },
+   "203": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, June 2, 3, 2025"
+   },
+   "207": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, June 4, 9, 2025"
+   },
+   "214": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, June 10, 11, 2025"
+   },
+   "223": {
+    "why": "no bill",
+    "q": "Weekly Recess"
+   },
+   "227": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, June 23, 24, 25, 2025"
+   },
+   "234": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, June 26, 30, 2025"
+   },
+   "237": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, July 16, 2025"
+   },
+   "240": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, July 17, 2025"
+   },
+   "241": {
+    "why": "no bill",
+    "q": "Motion to Suspend Rule 12"
+   },
+   "242": {
+    "why": "no bill",
+    "q": "Appeal the Ruling of the Chair"
+   },
+   "249": {
+    "why": "no bill",
+    "q": "Executive Nominations (Attached)"
+   },
+   "250": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, August 12, 2025"
+   },
+   "254": {
+    "why": "no bill",
+    "q": "Weekly Recess"
+   },
+   "257": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, September 8, 2025"
+   },
+   "261": {
+    "why": "no bill",
+    "q": "Executive Nominations (Attached)"
+   },
+   "262": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, September 9, 2025"
+   },
+   "266": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, September 10, 2025"
+   },
+   "271": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, October 3, 2025"
+   },
+   "273": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, October 6, 2025"
+   },
+   "280": {
+    "why": "no bill",
+    "q": "Executive Nominations (Attached)"
+   },
+   "281": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, October 7, 2025"
+   },
+   "288": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, October 8, 20, 21, 22, 2025"
+   },
+   "296": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, October 27, 28, 29, 2025"
+   },
+   "302": {
+    "why": "no bill",
+    "q": "Executive Nomination"
+   },
+   "307": {
+    "why": "no bill",
+    "q": "Weekly Recess"
+   },
+   "310": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, November 11, 12, 17, 18, 19, 2025"
+   },
+   "318": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, December 8, 9, 2025"
+   },
+   "324": {
+    "why": "no bill",
+    "q": "Executive Nominations (Attached)"
+   },
+   "325": {
+    "why": "no bill",
+    "q": "Executive Nomination"
+   },
+   "326": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, December 17, 2025"
+   },
+   "329": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal"
+   },
+   "333": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, February 2, 2026"
+   },
+   "337": {
+    "why": "no bill",
+    "q": "Weekly Recess"
+   },
+   "341": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, February 3, 2026"
+   },
+   "346": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, February 4, 2026"
+   },
+   "349": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, March 16, 2026"
+   },
+   "353": {
+    "why": "no bill",
+    "q": "Executive Nominations (Attached)"
+   },
+   "354": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, March 17, 2026"
+   },
+   "358": {
+    "why": "no bill",
+    "q": "Weekly Recess"
+   },
+   "364": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, March 18, 2026"
+   },
+   "365": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, March 23, 2026"
+   },
+   "373": {
+    "why": "no bill",
+    "q": "Executive Nominations (Attached)"
+   },
+   "375": {
+    "why": "no bill",
+    "q": "Weekly Recess"
+   },
+   "378": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, March 24, 2026"
+   },
+   "385": {
+    "why": "no bill",
+    "q": "Executive Nominations (Attached)"
+   },
+   "386": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, March 27, 2026"
+   },
+   "390": {
+    "why": "no bill",
+    "q": "Weekly Recess"
+   },
+   "393": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, April 20, 2026"
+   },
+   "408": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, April 21, 2026"
+   },
+   "422": {
+    "why": "no bill",
+    "q": "Executive Nominations (Attached)"
+   },
+   "423": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, April 22, 2026"
+   },
+   "427": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, May 4, 2026"
+   },
+   "437": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, May 5, 2026"
+   },
+   "442": {
+    "why": "no bill",
+    "q": "Executive Nominations (Attached)"
+   },
+   "443": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, May 6, 2026"
+   },
+   "470": {
+    "why": "no bill",
+    "q": "Motion to consider Discharge Resolution No. 3 as a Special Order of Business"
+   },
+   "471": {
+    "why": "no bill",
+    "q": "Motion to Recess to the call of the President Pro Tempore"
+   },
+   "472": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, June 1, 2026"
+   },
+   "481": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, June 2, 2026"
+   },
+   "482": {
+    "why": "no bill",
+    "q": "Motion to Allow Sen Coleman to Speak a 3rd time"
+   },
+   "505": {
+    "why": "no bill",
+    "q": "R.P.D.P. Resolution A"
+   },
+   "506": {
+    "why": "no bill",
+    "q": "Executive Nominations (Attached)"
+   },
+   "513": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journals, June 3, 8, 9, 10, 2026"
+   },
+   "518": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journals, June 22, 23, 24, 25, 2026"
+   },
+   "525": {
+    "why": "no bill",
+    "q": "Motion to Suspend Rule 12"
+   },
+   "527": {
+    "why": "no bill",
+    "q": "Weely Recess Resolution"
+   },
+   "534": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journals, June 29, 30, 2026"
+   },
+   "539": {
+    "why": "no bill",
+    "q": "Motion to Suspend Rule 12"
+   },
+   "542": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journals, July 10, 11, 2026"
+   },
+   "548": {
+    "why": "no bill",
+    "q": "Executive Nominations (Attached)"
+   },
+   "549": {
+    "why": "no bill",
+    "q": "Executive Nominations (Attached)"
+   },
+   "550": {
+    "why": "no bill",
+    "q": "Executive Nominations (Attached)"
+   },
+   "551": {
+    "why": "no bill",
+    "q": "Weekly Recess"
+   },
+   "562": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, July 12, 2026"
+   },
+   "579": {
+    "why": "no bill",
+    "q": "Motion to Suspend Rule 12"
+   },
+   "581": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days Journal, September 28, 2026"
+   },
+   "613": {
+    "why": "no bill",
+    "q": "Motion to Suspend Rule 12"
+   },
+   "615": {
+    "why": "no bill",
+    "q": "Executive Nominations (Attached)"
+   },
+   "616": {
+    "why": "no bill",
+    "q": "Executive Nomination"
+   },
+   "617": {
+    "why": "no bill",
+    "q": "Approval of the Previous Days JournalS, September 29, 30, 2026"
+   },
+   "621": {
+    "why": "no bill",
+    "q": "Executive Nominations (Attached)"
+   },
+   "507": {
+    "why": "missing",
+    "since": "2026-12-02",
+    "n": 1
+   },
+   "508": {
+    "why": "missing",
+    "since": "2026-12-02",
+    "n": 1
+   },
+   "509": {
+    "why": "missing",
+    "since": "2026-12-02",
+    "n": 1
+   },
+   "560": {
+    "why": "missing",
+    "since": "2026-12-02",
+    "n": 1
+   }
+  }
+ },
+ "sessions": {
+  "2025rs": {
+   "checked": "2026-12-02",
+   "votes": 1752
+  }
+ },
+ "last_checked": "2026-12-02T21:56:50+00:00",
+ "problems": []
+}
