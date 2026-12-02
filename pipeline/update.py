@@ -218,12 +218,16 @@ def house_from_api(run: Run, c: int, s: int, item: dict) -> dict:
                r.get("voteState") or "", f"{r.get('firstName', '')} {r.get('lastName', '')}".strip()]
               for r in results]
     # The bill title is not in the API response; read it from the Clerk's official record header.
-    title = ""
+    # For a vote only hours old Congress.gov may not name the bill yet, so the header's bill
+    # number is used when the API leaves it blank.
+    title, clerk_measure = "", None
     src = d.get("sourceDataURL") or item.get("sourceDataURL") or CLERK_XML.format(y=year, n=roll)
     try:
         head = fetch(src, first_bytes=12000)
         m = re.search(r"<vote-desc>(.*?)</vote-desc>", head or "", re.S)
         title = html.unescape(m.group(1)).strip() if m else ""
+        m = re.search(r"<legis-num>(.*?)</legis-num>", head or "", re.S)
+        clerk_measure = parse_measure(html.unescape(m.group(1)).strip()) if m else None
     except FetchError:
         pass
     party = {}
@@ -233,6 +237,8 @@ def house_from_api(run: Run, c: int, s: int, item: dict) -> dict:
                          "P": p.get("presentTotal", 0), "X": p.get("notVotingTotal", 0)}
     totals = {k: sum(p[k] for p in party.values()) for k in "YNPX"} if party else _totals(voters)
     legis, bill = _bill_fields(c, (d.get("legislationType") or "").upper(), d.get("legislationNumber"))
+    if not bill and clerk_measure:
+        legis, bill = _bill_fields(c, *clerk_measure)
     start = d.get("startDate") or item.get("startDate") or ""
     amdt = None
     if d.get("amendmentType"):
@@ -297,7 +303,9 @@ def update_house(run: Run, c: int, s: int) -> None:
             if run.too_old((it.get("startDate") or "")[:10]):
                 continue
             old = read_json(run.data / "votes" / f"{vid}.json")
-            if old and old.get("from") == "congress.gov" and old.get("updated") == it.get("updateDate"):
+            # A recent vote saved without a bill is read again: Congress.gov fills in new votes over a day or two.
+            recheck = old and not old.get("bill") and old.get("date", "") >= (run.today - dt.timedelta(days=3)).isoformat()
+            if old and old.get("from") == "congress.gov" and old.get("updated") == it.get("updateDate") and not recheck:
                 continue
             todo.append(it)
         todo.sort(key=lambda it: int(it["rollCallNumber"]))
@@ -478,6 +486,11 @@ def update_bills(run: Run) -> None:
             except FetchError as e:
                 if "budget" in str(e):
                     continue  # picked up on the next run
+                # A bill voted on in the last week may not be on Congress.gov yet (a new House rule,
+                # for example); nothing is saved, so the next run tries again.
+                if folder == "bills" and "HTTP 404" in str(e) and bills[key]["last"] >= (run.today - dt.timedelta(days=7)).isoformat():
+                    print(f"Note: bill {key} is not on Congress.gov yet; trying again next run.", flush=True)
+                    continue
                 run.problem(f"{folder[:-1].capitalize()} {key}: {e}")
             except Exception as e:
                 run.problem(f"{folder[:-1].capitalize()} {key}: {e}")
