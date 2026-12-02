@@ -394,16 +394,27 @@ def update_members(run: Run, yr: int) -> dict:
             m["url"] = f"{SENATE_SITE}/district/{d}"
             m["email"] = person.get("email") or ""
             img = it.get("imgName") or person.get("imgName") or ""
-            m["photo_url"] = OPENLEG_IMG + img if img and not img.startswith("no_image") else ""
+            m["photo_url"] = OPENLEG_IMG + urllib.parse.quote(img) if img and not img.startswith("no_image") else ""
         else:
             dr = directory.get(d) or {}
             if dr and fold(m["last"]).lower() in fold(dr["name"]).lower():
                 m.update({"url": dr["url"], "email": dr["email"], "office": dr["office"], "phone": dr["phone"], "photo_url": dr["img"]})
             else:
                 m.setdefault("url", f"{ASM}/mem/")
-            if speaker and fold(speaker).lower().replace(".", "") == fold(m["name"]).lower().replace(".", ""):
+            sp, nm = fold(speaker).lower().replace(".", "").split(), fold(m["name"]).lower().replace(".", "").split()
+            if sp and nm and m["current"] and (sp[0], sp[-1]) == (nm[0], nm[-1]):          # "Carl E. Heastie" = "Carl Heastie"
                 m["leader"], m["role"] = "h", "Speaker of the Assembly"
         found[mid] = m
+    # An Assembly seat the Senate's list has no current member for yet (a special election winner it has not
+    # added): the member the Assembly's own directory lists for it.
+    held_seats = {m["d"] for m in found.values() if m["ch"] == "h" and m["current"]}
+    for d, dr in directory.items():
+        if d not in held_seats:
+            last = dr["name"].split()[-1]
+            mid = f"hdir{d}-{re.sub(r'[^a-z]', '', fold(last).lower())}"
+            found[mid] = {"id": mid, "ch": "h", "name": dr["name"], "last": last, "d": d, "party": "", "shorts": [last.upper()],
+                          "current": True, "leader": None, "role": "", "url": dr["url"], "email": dr["email"], "office": dr["office"],
+                          "phone": dr["phone"], "photo_url": dr["img"], "source": "Assembly directory"}
     for ch, seats in (("s", 63), ("h", 150)):
         n = sum(1 for m in found.values() if m["ch"] == ch and m["current"])
         if n < seats * 0.85:
@@ -562,6 +573,15 @@ def asm_matcher(members: dict):
             return speaker
         if k in by_short:
             return by_short[k]
+        # 'Carroll RC' on the Assembly's page is 'CARROLL R' in the member list: the same name, more initials.
+        parts = k.split(" ")
+        if len(parts) >= 2 and re.fullmatch(r"[A-Z]{1,3}", parts[-1]):
+            base, ini = " ".join(parts[:-1]), parts[-1]
+            found = [m for s, ms in by_short.items() for m in ms
+                     if " ".join(s.split(" ")[:-1]) == base and re.fullmatch(r"[A-Z]{1,3}", s.split(" ")[-1])
+                     and (ini.startswith(s.split(" ")[-1]) or s.split(" ")[-1].startswith(ini))]
+            if found:
+                return found
         if len(name.strip()) >= 15:          # the Assembly's pages cut long names at 15 characters
             return [m for s, ms in by_short.items() if s.startswith(k) for m in ms]
         return []
