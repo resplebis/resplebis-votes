@@ -217,6 +217,27 @@ Differences worth knowing:
   before the 223rd takes office in January 2028, Claude needs to update the term in
   `pipeline/state_nj.py`.
 
+**Pennsylvania** (https://votes.resplebis.com/states/pennsylvania) has its own
+https://github.com/resplebis/resplebis-votes/blob/main/states/pa/highlights.yml and
+https://github.com/resplebis/resplebis-votes/blob/main/states/pa/topics.yml (same topic ids).
+Differences worth knowing:
+
+- Like Virginia and Delaware, the 203 House and 50 Senate districts are drawn separately: House
+  and Senate maps, and an address gives one representative and one senator.
+- Bill numbers are written like `track: [HB 407]` or `track: [SB 64]`; a bill keeps its number in
+  both chambers. Numbers restart each two-year session, so `session:` is a year of the session:
+  `session: 2025` (2025-2026) or `session: 2027` (2027-2028).
+- Votes come from each roll call's official page, which links every member to their official
+  page. A roll call is shown only when the member-by-member votes add up to the totals printed on
+  it; otherwise it is listed under "Votes not shown yet". Outcomes (Passed, Concurred, Adopted…)
+  come from the bill's official history line with the same date and totals.
+- "Uncontested calendar" roll calls adopt several resolutions or bills in one vote; they are shown
+  as one vote on all of them. Attendance roll calls ("master roll call") and ceremonial
+  resolutions (honors, recognitions, commemorative days) are not listed.
+- The General Assembly does not publish members' email addresses; the page shows their Capitol
+  office and phone. New members take office on Dec. 1 after an election; the page switches when
+  the official member list does.
+
 ## 4. Run an update right now
 
 Go to https://github.com/resplebis/resplebis-votes/actions/workflows/update.yml, click

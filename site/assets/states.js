@@ -58,7 +58,7 @@
     const items = rows.map(r => '<li><span><b>' + esc(r.name) + '</b></span>' +
       (r.status === 'open' && r.url ? '<a class="go" href="' + esc(r.url) + '">Open ›</a>' : '<span class="pill ' + (r.status === 'next' ? 'next' : 'planned') + '">' + WORD[r.status] + '</span>') +
       (r.note ? '<span class="what">' + esc(r.note) + '</span>' : '') + '</li>');
-    items.push('<li><span><b>The East Coast</b></span><span class="pill planned">Planned</span><span class="what">Pennsylvania and New York north to Maine, and south to Florida</span></li>');
+    items.push('<li><span><b>The East Coast</b></span><span class="pill planned">Planned</span><span class="what">New York north to Maine, and south to Florida</span></li>');
     items.push('<li><span><b>Then westward</b></span><span class="pill planned">Planned</span><span class="what">Until all 50 states are open</span></li>');
     $('#rollout').innerHTML = items.join('');
     const open = rows.filter(r => r.status === 'open' && r.url);

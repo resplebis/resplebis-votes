@@ -111,6 +111,15 @@ New Jersey sources (pub.njleg.state.nj.us and www.njleg.state.nj.us; no key):
 | Photos | the portrait URLs in `LEGBIO` |
 | District map, lookup | Census TIGERweb (the 40 districts are both the upper and lower layers), Census geocoder |
 
+Pennsylvania sources (www.palegis.us; no key; robots.txt answers 403, which the robots standard treats as no restrictions):
+
+| What | Source |
+|---|---|
+| Roll calls | `/{house|senate}/roll-calls/summary?sessYr=2025&sessInd=0&rcNum=N` (numbered in order in each chamber): date, bill, action, short title, vote summary (Yea, Nay, No Vote, Leave), "Included Bills" for uncontested calendars, and one `rc-member` block per member with a link to `/…/members/bio/{id}/…`, the party, the district and the vote. The newest numbers come from `/{house|senate}/roll-calls?sessYr=…`. Attendance ("MASTER ROLL CALL"), ceremonial and missing numbers are remembered in `meta.json` (`skipped`) so they are not read again (missing ones are retried after a week). |
+| Bills | `/legislation/bills/{2025}/{hb407}`: short title, "Last Action", "Act No.", and history lines with totals ("Third consideration and final passage, April 8, 2025 (201-2)") matched to roll calls by date and Yea-Nay for outcomes |
+| Members | `/{house|senate}/members` (`data-district`, `data-party`, `data-county`, `data-leadership`, bio link, portrait); member pages for the Capitol office, phone and committees, read weekly. Members who left are created from the roll calls that list them. |
+| District map, lookup | Census TIGERweb 500K House and Senate layers (2022 plan), `make_state_map.py PA --separate`; Census geocoder |
+
 Adding a state: write `pipeline/state_<st>.py` with a `CONFIG` and `update()` like Maryland's
 or Virginia's (plus `parse_bill`, `bill_label`, and optionally `bill_url`, `area_key`,
 `public_config`, `KEY_STEP`, `AMEND`), add it to `pipeline/state_connectors.py`, run
