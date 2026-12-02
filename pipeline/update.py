@@ -486,6 +486,11 @@ def update_bills(run: Run) -> None:
             except FetchError as e:
                 if "budget" in str(e):
                     continue  # picked up on the next run
+                # A bill voted on in the last week may not be on Congress.gov yet (a new House rule,
+                # for example); nothing is saved, so the next run tries again.
+                if folder == "bills" and "HTTP 404" in str(e) and bills[key]["last"] >= (run.today - dt.timedelta(days=7)).isoformat():
+                    print(f"Note: bill {key} is not on Congress.gov yet; trying again next run.", flush=True)
+                    continue
                 run.problem(f"{folder[:-1].capitalize()} {key}: {e}")
             except Exception as e:
                 run.problem(f"{folder[:-1].capitalize()} {key}: {e}")
