@@ -8,6 +8,11 @@ on:
   push:
     branches: [new-york]
   workflow_dispatch:
+    inputs:
+      quick:
+        description: "Quick test: a sample of bills and the last two Assembly days"
+        type: boolean
+        default: true
 
 permissions:
   contents: read
@@ -27,10 +32,12 @@ jobs:
       - name: Read New York data
         env:
           NY_OPENLEG_API_KEY: ${{ secrets.NY_OPENLEG_API_KEY }}
-          NY_MODE: ${{ github.event_name == 'workflow_dispatch' && 'full' || 'probe' }}
+          NY_MODE: ${{ github.event_name == 'workflow_dispatch' && (inputs.quick && 'quick' || 'full') || 'probe' }}
         run: |
           if [ "$NY_MODE" = probe ]; then
             python pipeline/states_update.py --data /tmp/ny-data --state NY --skip-photos --probe || true
+          elif [ "$NY_MODE" = quick ]; then
+            python pipeline/states_update.py --data /tmp/ny-data --state NY --max-new 40 || true
           else
             python pipeline/states_update.py --data /tmp/ny-data --state NY || true
           fi

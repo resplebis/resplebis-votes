@@ -348,6 +348,400 @@ def asm_speaker(run: Run) -> str:
     return L[L.index("Speaker") + 1] if "Speaker" in L else ""
 
 
+# ---------------------------------------------------------------- members
+
+KEY_STEP = re.compile(r"passage|floor vote", re.I)          # a floor vote in either house is a vote on passing the bill
+CEREMONIAL = re.compile(r"^(honoring|commemorating|congratulating|celebrating|mourning|memorializing the life|recognizing|"
+                        r"proclaiming|designating .*\b(day|week|month|year)\b)", re.I)
+NOT_CEREMONIAL = re.compile(r"constitutional amendment|\b(urg(es|ing)|calling (on|upon|for)|condemn(s|ing)|support(s|ing)|oppos(es|ing)|"
+                            r"memorializing (congress|the governor|the president)|request(s|ing)|direct(s|ing)|amend(s|ing)|propos(es|ing))\b", re.I)
+OPENLEG_IMG = "https://legislation.nysenate.gov/static/img/business_assets/members/mini/"
+
+
+def skip_ceremonial(key: str, title: str, tot: dict) -> bool:
+    """Left out: a ceremonial resolution adopted with fewer than 10% Nays (a divided vote is always listed)."""
+    return (bool(re.match(r"^[JKBRLCE]\d", key or "")) and bool(CEREMONIAL.search(title or "")) and not NOT_CEREMONIAL.search(title or "")
+            and tot.get("N", 0) < 0.1 * max(1, tot.get("Y", 0) + tot.get("N", 0)))
+
+
+def update_members(run: Run, yr: int) -> dict:
+    path = run.dir / "members.json"
+    doc = read_json(path, {}) or {}
+    members = {m["id"]: m for m in doc.get("members", [])}
+    try:
+        items = run.api_all(f"/members/{yr}", full=True)
+    except FetchError as e:
+        run.problem(f"the Senate's member list could not be read ({e}); kept the saved list")
+        return members
+    try:
+        directory, speaker = asm_directory(run), asm_speaker(run)
+    except FetchError as e:
+        run.problem(f"the Assembly member directory could not be read ({e}); Assembly contact details kept as saved")
+        directory, speaker = {}, ""
+    found = {}
+    for it in items:
+        ch = {"SENATE": "s", "ASSEMBLY": "h"}.get(it.get("chamber") or "")
+        if not ch or it.get("alternate"):
+            continue
+        mid = f"{ch}{it['memberId']}"
+        sess = [x for x in ((it.get("sessionShortNameMap") or {}).get(str(yr)) or []) if not x.get("alternate")]
+        person = it.get("person") or {}
+        d = str((sess[-1] if sess else it).get("districtCode") or it.get("districtCode") or "")
+        m = {"id": mid, "ch": ch, "name": person.get("fullName") or it.get("fullName") or "", "last": person.get("lastName") or "",
+             "d": d, "party": "", "shorts": sorted({x["shortName"] for x in sess if x.get("shortName")} | {it.get("shortName") or ""} - {""}),
+             "current": bool(it.get("incumbent")), "leader": None, "role": ""}
+        if ch == "s":
+            m["url"] = f"{SENATE_SITE}/district/{d}"
+            m["email"] = person.get("email") or ""
+            img = it.get("imgName") or person.get("imgName") or ""
+            m["photo_url"] = OPENLEG_IMG + img if img and not img.startswith("no_image") else ""
+        else:
+            dr = directory.get(d) or {}
+            if dr and fold(m["last"]).lower() in fold(dr["name"]).lower():
+                m.update({"url": dr["url"], "email": dr["email"], "office": dr["office"], "phone": dr["phone"], "photo_url": dr["img"]})
+            else:
+                m.setdefault("url", f"{ASM}/mem/")
+            if speaker and fold(speaker).lower().replace(".", "") == fold(m["name"]).lower().replace(".", ""):
+                m["leader"], m["role"] = "h", "Speaker of the Assembly"
+        found[mid] = m
+    for ch, seats in (("s", 63), ("h", 150)):
+        n = sum(1 for m in found.values() if m["ch"] == ch and m["current"])
+        if n < seats * 0.85:
+            run.problem(f"only {n} of {seats} current {CONFIG['chambers'][ch]['name']} members in the Senate's member list; kept the saved list")
+            return members
+    today = run.today.isoformat()
+    for mid, r in found.items():
+        m = members.get(mid) or {"id": mid, "first_seen": today}
+        was = m.get("current")
+        m.update(r)
+        if r["current"]:
+            m.pop("left", None)
+        elif was:
+            m["left"] = today
+        members[mid] = m
+    photos = run.dir / "photos"
+    photos.mkdir(parents=True, exist_ok=True)
+    from PIL import Image, ImageOps
+    todo = [m for m in members.values() if m.get("current") and m.get("photo_url") and not run.args.skip_photos
+            and (not (photos / f"{m['id']}.jpg").exists() or m.get("photo_from") != m["photo_url"])]
+    for m in todo:
+        if run.out_of_time():
+            break
+        try:
+            time.sleep(0.2)
+            raw = fetch(m["photo_url"], binary=True, timeout=60, tries=2)
+            img = ImageOps.fit(Image.open(io.BytesIO(raw)).convert("RGB"), PHOTO_SIZE, Image.LANCZOS, centering=(0.5, 0.3))
+            out = io.BytesIO()
+            img.save(out, "JPEG", quality=82, optimize=True, progressive=True)
+            (photos / f"{m['id']}.jpg").write_bytes(out.getvalue())
+            m["photo_from"] = m["photo_url"]
+        except Exception as e:          # a missing portrait never stops the update
+            print(f"  photo for {m['name']} could not be read ({type(e).__name__})", flush=True)
+    save_members(run, members)
+    cur = [m for m in members.values() if m.get("current")]
+    print(f"New York members: {sum(m['ch'] == 'h' for m in cur)} Assembly members, {sum(m['ch'] == 's' for m in cur)} senators, "
+          f"{len(members) - len(cur)} former ({len(todo)} photos read)", flush=True)
+    return members
+
+
+def save_members(run: Run, members: dict) -> None:
+    write_json(run.dir / "members.json", {"checked": run.today.isoformat(),
+                                          "members": sorted(members.values(), key=lambda m: (m["ch"], int(m.get("d") or 0), m.get("last", "")))}, pretty=True)
+
+
+# ---------------------------------------------------------------- bills (Open Legislation)
+
+def bill_info(run: Run, yr: int, key: str) -> dict | None:
+    """Title, status, actions and Senate floor votes of one bill."""
+    try:
+        d = run.api(f"/bills/{yr}/{key}", view="no_fulltext")
+        run.failures = 0
+    except FetchError as e:
+        run.failures += 1
+        print(f"  bill {key} could not be read ({e})", flush=True)
+        return None
+    b = d.get("result") or {}
+    if not b.get("basePrintNo"):
+        return None
+    acts = [{"date": a.get("date", ""), "ch": {"SENATE": "s", "ASSEMBLY": "h"}.get(a.get("chamber") or "", ""), "seq": a.get("sequenceNo") or 0,
+             "text": (a.get("text") or "").strip()} for a in (b.get("actions") or {}).get("items", [])]
+    chap = next((re.search(r"CHAP\.?\s*(\d+)", a["text"]) for a in acts if re.search(r"SIGNED CHAP", a["text"])), None)
+    year = next((a["date"][:4] for a in acts if re.search(r"SIGNED CHAP", a["text"])), "")
+    st = (b.get("status") or {}).get("statusDesc") or ""
+    status = (f"Signed into law: Chapter {chap.group(1)} of {year}" if chap else "Vetoed by the Governor" if b.get("vetoed") else
+              "Signed into law" if b.get("signed") else "Adopted" if b.get("adopted") else st)
+    floor = []
+    for v in (b.get("votes") or {}).get("items", []):
+        if v.get("voteType") != "FLOOR":
+            continue
+        rows = []
+        for code, grp in ((v.get("memberVotes") or {}).get("items") or {}).items():
+            for x in grp.get("items") or []:
+                rows.append({"code": code, "memberId": x.get("memberId"), "chamber": x.get("chamber"), "d": str(x.get("districtCode") or ""),
+                             "name": x.get("fullName") or x.get("shortName") or ""})
+        floor.append({"date": v.get("voteDate") or "", "seq": int(v.get("sequenceNo") or 0), "version": v.get("version") or "", "rows": rows})
+    return {"title": (b.get("title") or "").strip(), "status": status, "chapter": f"Chapter {chap.group(1)} of {year}" if chap else "",
+            "passed": bool(chap or b.get("signed")), "summary": (b.get("summary") or "")[:600], "url": bill_url(key, f"{yr}rs"),
+            "sub": ((b.get("substitutedBy") or {}).get("basePrintNo") or ""), "actions": acts, "floor": floor, "checked": run.today.isoformat()}
+
+
+def outcome(actions: list, ch: str, date: str, used: set) -> str:
+    """The outcome the bill's actions record for that house on that day (each action used once)."""
+    house = {"s": "SENATE", "h": "ASSEMBLY"}[ch]
+    for a in actions:
+        if a["ch"] != ch or a["date"] != date or (a["seq"], a["text"]) in used:
+            continue
+        t = a["text"].upper()
+        if t.startswith(f"PASSED {house}") or t == "ADOPTED":
+            used.add((a["seq"], a["text"]))
+            return "Passed" if t.startswith("PASSED") else "Adopted"
+        if re.match(r"^(LOST|DEFEATED|FAILED)", t):
+            used.add((a["seq"], a["text"]))
+            return "Failed"
+    return ""
+
+
+# ---------------------------------------------------------------- roll calls
+
+def senate_bills(run: Run, yr: int, meta: dict) -> tuple[set, str | None]:
+    """Bills with Senate floor votes to read: all of them the first time, then those whose votes changed since the
+    last run (the change list). Returns (bills, the new watermark) or (set(), None) if they could not be listed."""
+    since = (meta.get("senate_since") or {}).get(str(yr))
+    started = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()[:19]
+    try:
+        if not since:
+            items = run.api_all(f"/bills/{yr}/search", term="votes.items.voteType:FLOOR")
+            keys = {parse_bill((it.get("result") or it).get("basePrintNo") or "") for it in items}
+        else:
+            frm = (dt.datetime.fromisoformat(since) - dt.timedelta(days=1)).isoformat()[:19]
+            items = run.api_all(f"/bills/updates/{frm}", filter="vote", detail=True)
+            keys = {parse_bill((it.get("id") or {}).get("basePrintNo") or "") for it in items
+                    if str((it.get("fields") or {}).get("Vote Type") or "").lower() == "floor"
+                    and int((it.get("id") or {}).get("session") or yr) == yr}
+    except FetchError as e:
+        run.problem(f"the Senate's list of bills with floor votes could not be read ({e}); kept the saved votes")
+        return set(), None
+    return {k for k in keys if k}, started
+
+
+def asm_new_dates(run: Run, yr: int, meta: dict) -> tuple[dict, list]:
+    """Assembly floor session days not read yet, with the bills voted on each."""
+    done = meta.setdefault("asm_dates", {}).setdefault(str(yr), [])
+    try:
+        dates = asm_floor_dates(run, yr)
+    except FetchError as e:
+        run.problem(f"the Assembly's list of floor vote days could not be read ({e}); kept the saved votes")
+        return {}, []
+    out = {}
+    for date in sorted(set(dates) - set(done), key=lambda x: (x[6:], x[:5])):
+        if run.out_of_time():
+            break
+        try:
+            bills = asm_bills_on(run, yr, date)
+        except FetchError as e:
+            print(f"  Assembly bills for {date} could not be read ({e}); will retry", flush=True)
+            continue
+        if bills is None:
+            print(f"  Assembly bills for {date}: the list did not add up; will retry", flush=True)
+            continue
+        out[date] = bills
+    return out, dates
+
+
+def asm_matcher(members: dict):
+    by_short: dict = {}
+    for m in members.values():
+        if m["ch"] == "h":
+            for s in m.get("shorts") or []:
+                by_short.setdefault(short_key(s), []).append(m)
+    speaker = [m for m in members.values() if m["ch"] == "h" and m.get("leader") == "h"]
+
+    def match(name: str) -> list:
+        k = short_key(name)
+        if k in ("MR SPEAKER", "MADAM SPEAKER"):
+            return speaker
+        if k in by_short:
+            return by_short[k]
+        if len(name.strip()) >= 15:          # the Assembly's pages cut long names at 15 characters
+            return [m for s, ms in by_short.items() if s.startswith(k) for m in ms]
+        return []
+    return match
+
+
+def check_asm(v: dict, match) -> tuple[dict, dict, dict, str]:
+    pos, d = {}, {}
+    for code, name in v["names"]:
+        c = ASM_CODE.get(code)
+        if not c:
+            return {}, {}, {}, f"vote value {code!r} is new to this page"
+        ms = {m["id"]: m for m in match(name)}
+        if len(ms) != 1:
+            return {}, {}, {}, f"the name {name!r} could not be matched to one Assembly member"
+        m = next(iter(ms.values()))
+        if m["id"] in pos:
+            return {}, {}, {}, f"{name} is listed twice"
+        pos[m["id"]], d[m["id"]] = c, m["d"]
+    tot = {c: 0 for c in "YNXEA"}
+    for c in pos.values():
+        tot[c] += 1
+    if (tot["Y"], tot["N"]) != (v["Y"], v["N"]):
+        return {}, {}, {}, "the member-by-member votes do not add up to the Yea/Nay totals printed on it"
+    if len(pos) > 150:
+        return {}, {}, {}, f"{len(pos)} members are listed, more than the 150 seats"
+    return pos, d, tot, ""
+
+
+def check_senate(v: dict, members: dict) -> tuple[dict, dict, dict, str]:
+    pos, d = {}, {}
+    for r in v["rows"]:
+        c = SENATE_CODE.get(r["code"])
+        if not c:
+            return {}, {}, {}, f"vote value {r['code']!r} is new to this page"
+        mid = f"s{r['memberId']}"
+        if r.get("chamber") not in (None, "SENATE") or mid not in members:
+            return {}, {}, {}, f"{r['name'] or r['memberId']} is not a member of the Senate this session"
+        if mid in pos:
+            return {}, {}, {}, f"{r['name']} is listed twice"
+        pos[mid], d[mid] = c, r["d"] or members[mid]["d"]
+    tot = {c: 0 for c in "YNXEA"}
+    for c in pos.values():
+        tot[c] += 1
+    if not pos or len(pos) > 63:
+        return {}, {}, {}, f"{len(pos)} senators are listed"
+    return pos, d, tot, ""
+
+
+def update_votes(run: Run, yr: int, members: dict, meta: dict) -> None:
+    session = ny_session(yr)
+    folder = run.dir / "votes" / session
+    folder.mkdir(parents=True, exist_ok=True)
+    bills_path = run.dir / "bills" / f"{session}.json"
+    bills = (read_json(bills_path, {}) or {}).get("bills", {})
+    held = meta.setdefault("held", {})
+    announced = set(meta.setdefault("announced", {}).get(session, []))
+    new = 0
+
+    def save(rec: dict, why: str, hk: str, url: str, label: str) -> None:
+        nonlocal new
+        if why:
+            if hk not in held:
+                run.problem(f"{label} held back: {why}")
+            held[hk] = {"since": (held.get(hk) or {}).get("since", run.today.isoformat()), "ch": rec["ch"], "seq": 0, "session": session,
+                        "url": url, "why": why, "label": label}
+            return
+        held.pop(hk, None)
+        p = folder / f"{rec['ch']}-{rec['seq']}.json"
+        if read_json(p, None) != rec:
+            write_json(p, rec)
+        if rec["id"] not in announced:
+            announced.add(rec["id"])
+            run.changed.append(rec["id"])
+            new += 1
+
+    # Senate floor votes, from Open Legislation.
+    keys, mark = senate_bills(run, yr, meta)
+    quick = run.args.max_new < 2500          # a quick test (--max-new): a sample of bills and the last two Assembly days
+    if quick:
+        keys, mark = set(sorted(keys)[:run.args.max_new]), None
+    read = 0
+    for key in sorted(keys):
+        if run.out_of_time():
+            run.problem(f"stopped for today after reading {read} Senate bills; the rest are read on the next run")
+            mark = None
+            break
+        info = bill_info(run, yr, key)
+        if not info:
+            mark = None          # read the change list from the same point again next time
+            continue
+        read += 1
+        bills[key] = info
+        used: set = set()
+        by_day: dict = {}
+        for v in sorted(info["floor"], key=lambda v: (v["date"], v["seq"])):
+            by_day.setdefault(v["date"], []).append(v)
+        for date, vs in by_day.items():
+            for n, v in enumerate(vs, 1):
+                seq = seq_of(date, key, n)
+                pos, d, tot, why = check_senate(v, members)
+                if not why and skip_ceremonial(key, info["title"], tot):
+                    continue
+                res = outcome(info["actions"], "s", date, used) if not why else ""
+                rec = {"id": f"{session}-s-{seq}", "ch": "s", "session": session, "seq": seq, "date": date, "bill": key, "q": "",
+                       "act": "Final passage" if res in ("Passed", "Failed") else "Floor vote", "res": res, "tot": tot,
+                       "src": bill_url(key, session), "bill_url": bill_url(key, session), "pos": pos, "d": d}
+                save(rec, why, f"{session}:s-{seq}", bill_url(key, session), f"Senate floor vote on {key} ({date})")
+    if mark:
+        meta.setdefault("senate_since", {})[str(yr)] = mark
+
+    # Assembly floor votes, from the Assembly's website (each new session day's bills).
+    match = asm_matcher(members)
+    days, _ = asm_new_dates(run, yr, meta)
+    if quick:
+        days = dict(sorted(days.items(), key=lambda kv: (kv[0][6:], kv[0][:5]))[-2:])
+    # A bill listed for a day whose page does not show that day's vote yet is tried again for two weeks.
+    pending = meta.setdefault("asm_pending", {}).setdefault(str(yr), {})
+    for item in list(pending):
+        date, key = item.split("|")
+        if pending[item] < (run.today - dt.timedelta(days=14)).isoformat():
+            iso = f"{date[6:]}-{date[:2]}-{date[3:5]}"
+            save({"ch": "h"}, "the bill’s Assembly page does not show this vote", f"{session}:h-{iso}-{key}",
+                 f"{ASM}/leg/?bn={asm_bill_code(key)}&term={yr}", f"Assembly vote on {key} ({iso})")
+            pending.pop(item)
+        else:
+            days.setdefault(date, []).append(key)
+    pages: dict = {}
+    for date, day_bills in days.items():
+        complete = True
+        for key in day_bills:
+            if run.out_of_time():
+                complete = False
+                break
+            if key not in pages:
+                url = f"{ASM}/leg/?default_fld=&leg_video=&bn={asm_bill_code(key)}&term={yr}&Floor%26nbspVotes=Y"
+                try:
+                    pages[key] = (parse_asm_votes(run.asm(url)), url)
+                    run.failures = 0
+                except FetchError as e:
+                    run.failures += 1
+                    print(f"  Assembly page for {key} could not be read ({e}); will retry", flush=True)
+                    complete = False
+                    continue
+            votes, url = pages[key]
+            if key not in bills or bills[key].get("checked", "") < run.today.isoformat():
+                info = bill_info(run, yr, key)
+                if info:
+                    bills[key] = (bills.get(key) or {}) | info
+            info = bills.get(key, {})
+            iso = f"{date[6:]}-{date[:2]}-{date[3:5]}"
+            todays = [v for v in votes if v["date"] == iso]
+            if not todays:
+                pending.setdefault(f"{date}|{key}", run.today.isoformat())
+                continue
+            pending.pop(f"{date}|{key}", None)
+            used: set = set()
+            for n, v in enumerate(todays, 1):
+                seq = seq_of(iso, key, n)
+                pos, d, tot, why = check_asm(v, match)
+                if not why and skip_ceremonial(key, info.get("title", ""), tot):
+                    continue
+                res = outcome(info.get("actions", []), "h", iso, used) if not why else ""
+                rec = {"id": f"{session}-h-{seq}", "ch": "h", "session": session, "seq": seq, "date": iso, "bill": key, "q": "",
+                       "act": "Final passage" if res in ("Passed", "Failed") else "Floor vote", "res": res, "tot": tot,
+                       "src": url, "bill_url": bill_url(key, session), "pos": pos, "d": d}
+                save(rec, why, f"{session}:h-{seq}", url, f"Assembly vote on {key} ({iso})")
+        if complete:
+            if date not in meta["asm_dates"][str(yr)] and not quick:
+                meta["asm_dates"][str(yr)].append(date)
+        else:
+            break          # read this day again (and the later ones) on the next run
+    meta["announced"][session] = sorted(announced)
+    write_json(bills_path, {"session": session, "checked": run.today.isoformat(),
+                            "bills": {k: {x: y for x, y in b.items() if x not in ("floor",)} for k, b in bills.items()}})
+    meta.setdefault("sessions", {})[session] = {"checked": run.today.isoformat(), "votes": len(list(folder.glob("*.json")))}
+    print(f"New York {session}: {read} Senate bills read, {len(days)} Assembly days, {new} new roll calls, "
+          f"{sum(1 for h in held.values() if h.get('session') == session)} held back", flush=True)
+
+
 # ---------------------------------------------------------------- entry point
 
 def update(data, today: dt.date, args) -> Run:
@@ -357,5 +751,26 @@ def update(data, today: dt.date, args) -> Run:
     if getattr(args, "probe", False):
         probe(run, yr)
         return run
-    run.problem("the New York connection is still being built")
+    meta = read_json(run.dir / "meta.json", {}) or {}
+    try:
+        if not run.key:
+            run.problem(f"no Open Legislation key (GitHub secret {KEY_NAME}); New York not updated")
+            return run
+        members = update_members(run, yr)
+        if not any(m.get("current") for m in members.values()):
+            run.problem("no member list yet; roll calls not read")
+            return run
+        update_votes(run, yr, members, meta)
+    finally:
+        finish(run, meta)
     return run
+
+
+def finish(run: Run, meta: dict) -> None:
+    """Save what this run learned, even if it stopped part way."""
+    meta.update({"last_checked": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(), "problems": run.problems})
+    write_json(run.dir / "meta.json", meta, pretty=True)
+    prev = read_json(run.dir / "changes.json", {}) or {}
+    carry = [] if prev.get("emailed", True) else prev.get("votes", [])
+    write_json(run.dir / "changes.json", {"run": meta["last_checked"], "votes": sorted(set(carry) | set(run.changed)),
+                                          "emailed": bool(getattr(run.args, "email_run", False))}, pretty=True)
