@@ -24,11 +24,18 @@
 #   added      (required) the date you added it, YYYY-MM-DD
 #   hide       (optional) set to true to take a highlight off the page without deleting it
 
+- headline: Epstein Files Transparency Act II
+  short: Epstein Files II
+  track: [H.R. 185]
+  congress: 119
+  added: 2026-12-01
+
 - headline: Bipartisan American Affordability and Jobs Act (BAAJA)
   short: BAAJA
   topic: energy
   track: [H.R. 2347, S. 5653]
   congress: 119
+  votes: ["House 2026 #330", "House 2026 #331"]   # the House rule (H.Res. 1678) that set up the Dec. 1 vote
   note: >-
     Senators added BAAJA's text to H.R. 2347, a House-passed tax bill, as a full
     substitute (S.Amdt. 6883). Official records list these votes under H.R. 2347.

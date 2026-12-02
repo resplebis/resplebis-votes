@@ -23,7 +23,7 @@
     nm:  {label:'Mostly Nay',  fill:'#CC9A45', ink:'#2B2210'},
     na:  {label:'All Nay',     fill:'#8C510A', ink:'#FFFFFF'},
     none:{label:'No Yea or Nay votes', fill:'url(#hatch)', chip:'#F1EDE5', ink:'#5D554E'},
-    nv:  {label:'No floor vote (D.C. and territories)', fill:'#F7F5F0', ink:'#8A8178'}
+    nv:  {label:'D.C. and territories: no vote', fill:'#F7F5F0', ink:'#8A8178'}
   };
   const VOTE_WORD = {Y:'Yea', N:'Nay', P:'Present', X:'Not voting', O:'Not in office', V:'Vacant'};
   const VOTE_ICON = {Y:'✓ ', N:'✕ '};
@@ -203,8 +203,11 @@
     svg.addEventListener('pointerleave', () => { tip.classList.remove('on'); hov.setAttribute('d', ''); });
   }
   function counts(st) { return (CUR && CUR.bystate && CUR.bystate[st]) || [0, 0, 0, 0]; }
+  // Delegates (and Puerto Rico's resident commissioner) vote only on some amendments, in the Committee of the Whole.
+  function delegateVoted(st) { return !!CUR && CUR.ch === 'h' && counts(st).some(n => n > 0); }
+  const DELEGATE_RULE = 'Delegates can vote on amendments in the Committee of the Whole House, but not on passing bills or on other votes of the full House, so they appear only in some amendment roll calls.';
   function binOf(st) {
-    if (NONVOTING.has(st)) return 'nv';
+    if (NONVOTING.has(st) && !delegateVoted(st)) return 'nv';
     const t = counts(st), k = t[0] + t[1];
     if (!k) return 'none';
     const s = t[0] / k;
@@ -212,10 +215,10 @@
   }
   function tipHtml(st) {
     if (!CUR) return '<b>' + NAMES[st] + '</b>';
-    if (NONVOTING.has(st)) return '<b>' + NAMES[st] + '</b><span class="muted">No floor vote in Congress</span>';
+    if (NONVOTING.has(st) && !delegateVoted(st)) return '<b>' + NAMES[st] + '</b><span class="muted">' + (CUR.ch === 's' ? 'No senators' : 'No vote on this roll call') + '</span>';
     const t = counts(st);
     const parts = [['Yea', t[0]], ['Nay', t[1]], ['Present', t[2]], ['Not voting', t[3]]].filter(p => p[1]).map(p => p[1] + ' ' + p[0]);
-    return '<b>' + NAMES[st] + '</b><span class="muted">' + (CUR.ch === 'h' ? 'House members' : 'Senators') + ':</span> ' + (parts.join(' · ') || 'no record');
+    return '<b>' + NAMES[st] + '</b><span class="muted">' + (CUR.ch !== 'h' ? 'Senators' : !NONVOTING.has(st) ? 'House members' : st === 'PR' ? 'Resident commissioner' : 'Delegate') + ':</span> ' + (parts.join(' · ') || 'no record');
   }
   function paintMap() {
     const svg = $('#map'), dv = dview();
@@ -247,7 +250,7 @@
       $('#legend').innerHTML = ['Y', 'N', 'P', 'X', 'V'].filter(c => n[c] || c === 'Y' || c === 'N').map(c => '<span><span class="sw" style="background:' +
         (c === 'V' ? 'repeating-linear-gradient(45deg,#F1EDE5 0 3px,#CFC8BC 3px 5px)' : SEAT[c].fill) + '"></span>' + (c === 'V' ? 'Vacant seat' : SEAT_WORD[c]) + ' <b>' + n[c] + '</b></span>').join('') +
         (other ? '<span><span class="sw" style="background:#ECEAE6"></span>Other <b>' + other + '</b></span>' : '') +
-        (CUR.seats['DC-0'] ? '' : '<span><span class="sw" style="background:' + BIN.nv.fill + '"></span>D.C.: no floor vote</span>');
+        (CUR.seats['DC-0'] ? '' : '<span><span class="sw" style="background:' + BIN.nv.fill + '"></span>D.C.: no vote</span>');
       $('#legend-note').textContent = 'Each district is shaded by how the member who held the seat that day voted. Click a district to zoom in.';
       return;
     }
@@ -270,7 +273,7 @@
     $('#table-sum').textContent = 'View this map as a table';
     const sts = Object.keys(NAMES).filter(st => !(CUR.ch === 's' && NONVOTING.has(st))).sort((a, b) => NAMES[a].localeCompare(NAMES[b]));
     $('#map-table').innerHTML = '<table><thead><tr><th scope="col">State</th><th scope="col">Yea</th><th scope="col">Nay</th><th scope="col">Present</th><th scope="col">Not voting</th></tr></thead><tbody>' +
-      sts.map(st => NONVOTING.has(st) ? '<tr><td>' + NAMES[st] + '</td><td colspan="4">No floor vote</td></tr>'
+      sts.map(st => NONVOTING.has(st) && !delegateVoted(st) ? '<tr><td>' + NAMES[st] + '</td><td colspan="4">No vote</td></tr>'
         : '<tr><td>' + NAMES[st] + '</td>' + counts(st).map(n => '<td>' + n + '</td>').join('') + '</tr>').join('') + '</tbody></table>';
   }
   function tallyBar(m) {
@@ -576,7 +579,7 @@
   function initials(name) { const p = name.replace(/,.*$/, '').split(/\s+/); return (p[0][0] + p[p.length - 1][0]).toUpperCase(); }
   function termEnd(m) { if (!m.end) return ''; const [y, mo] = m.end.split('-').map(Number); return ' · Term ends ' + MON[mo - 1] + ' ' + y; }
   function memberCard(m, hist, at) {   // at: {code, seat} when shown as the holder of a seat on the vote on the map
-    const code = at ? at.code : CUR && CUR.ch === m.ch ? (CUR.pos[m.id] || 'O') : null;
+    const code = at ? at.code : CUR && CUR.ch === m.ch ? (CUR.pos[m.id] || (NONVOTING.has(m.st) ? null : 'O')) : null;
     const open = S.open.has(m.id);
     const img = m.photo ? '<img class="ph" loading="lazy" src="data/photos/' + m.id + '.jpg" alt="" width="52" height="64">' : '<div class="initials" aria-hidden="true">' + initials(m.name) + '</div>';
     let h = '<article class="member">' + img +
@@ -584,7 +587,7 @@
       '<div class="m-meta">' + (PARTY[m.party] || esc(m.party)) + ' · ' + (at ? dName(at.seat) : seatLabel(m)) + termEnd(m) + '</div></div>' +
       '<div>' + (code ? badge(code) : '') + '</div>';
     if (NONVOTING.has(m.st)) {
-      return h + '<p class="note" style="grid-column:2 / 4;margin:0">Delegates may not vote on final passage of bills in the full House, so they do not appear in these roll call records.</p></article>';
+      return h + '<p class="note" style="grid-column:2 / 4;margin:0">' + DELEGATE_RULE + '</p></article>';
     }
     h += '<div class="m-actions"><button type="button" class="linkish" data-toggle="' + m.id + '" aria-expanded="' + open + '">' + (open ? 'Hide recent votes' : 'Recent votes') + '</button>' +
       (m.url ? '<a class="linkish" href="' + esc(safeUrl(m.url)) + '" target="_blank" rel="noopener">Official website ↗</a>' : '') + '</div>';
