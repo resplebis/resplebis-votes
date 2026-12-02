@@ -190,6 +190,9 @@ Differences worth knowing:
   to its totals; otherwise it is listed under "Votes not shown yet" with a link to the official PDF.
 - Delaware roll calls do not say which step they were (they are nearly all passage votes); each
   shows the share of votes it needed. Senate confirmation votes are not included yet.
+- Ceremonial resolutions (titles that honor, recognize, commemorate, congratulate or mourn, or
+  that designate a day, week or month, unless they also urge, declare, support or propose
+  something) are not listed when fewer than 10% voted no; a divided vote is always listed.
 - The page shows the 153rd General Assembly (2025-2026) and the 154th (from 2027).
 
 **New Jersey** (https://votes.resplebis.com/states/new-jersey) has its own

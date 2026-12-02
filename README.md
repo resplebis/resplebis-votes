@@ -98,7 +98,7 @@ Delaware sources (legis.delaware.gov, the data feeds its own pages use; no key):
 | What | Source |
 |---|---|
 | Bills | `POST /json/AllLegislation/GetAllLegislation` (form post with `selectedGA[0]=153`), paged |
-| Roll calls | `POST /json/BillDetail/GetVotingReportsByLegislationId?legislationId=…` (empty body = none), then `POST /json/RollCall/GetRollCallVoteByRollCallId` (`rollCallId`). The site's all-roll-calls grid was failing in November 2026, so votes are read bill by bill; only bills whose status time changed are re-read. |
+| Roll calls | `POST /json/BillDetail/GetVotingReportsByLegislationId?legislationId=…` (empty body = none), then `POST /json/RollCall/GetRollCallVoteByRollCallId` (`rollCallId`). The site's all-roll-calls grid was failing in November 2026, so votes are read bill by bill; only bills whose status time changed are re-read. A ceremonial resolution's roll call with fewer than 10% Nays (by the totals in the voting report) is not read or saved; when that rule changes, raise `CEREMONIAL_RULE` in `state_de.py` and each Assembly's resolutions are read again once (`meta.json` `ceremonial_rule`). |
 | Members | `POST /json/House/GetRepresentatives`, `/json/Senate/GetSenators` (current Assembly); member pages `/LegislatorDetail?personId=…` (email, service dates, portrait as base64). Members of an earlier Assembly who left: `/AssemblyMember/{GA}/{LastName}`. A member who moved to the other chamber is placed by elimination on that Assembly's roll calls (the only district no other member holds). |
 
 New Jersey sources (pub.njleg.state.nj.us and www.njleg.state.nj.us; no key):

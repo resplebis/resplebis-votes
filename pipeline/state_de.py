@@ -74,6 +74,7 @@ CONFIG = {
                  "<b>Absent:</b> as recorded on the roll call. <b>Not in office:</b> the member was not serving when the vote happened. Outcomes (Passed, "
                  "Defeated…) are as recorded on the roll call. Each roll call lists the share of votes it needed (for example a majority or three-fourths).",
         "listed": "Every recorded roll call on a bill, resolution or amendment in the 153rd General Assembly (2025-2026) and the 154th (from 2027). "
+                  "Ceremonial resolutions (honors, recognitions and commemorative days) adopted with fewer than 10% voting no are not listed. "
                   "Votes on nominations (Senate confirmations) and committee votes are not included yet.",
         "who": "Party is shown as listed by the General Assembly.",
     },
@@ -83,7 +84,18 @@ NEEDED = {"SM": "a simple majority", "2/3": "two-thirds", "3/4": "three-fourths"
 VOTE_CODE = {"Y": "Y", "N": "N", "X": "X", "NV": "X", "C": "E", "A": "A"}   # X = not voting (as the official PDF counts it)
 CHAMBER = {1: "s", 2: "h"}
 TOTALS = {"Y": "YesTotal", "N": "NoTotal", "X": "NotVotingTotal", "E": "ConflictTotal", "A": "AbsentTotal"}
+# A ceremonial resolution (honors, recognitions, commemorative days) is left out only when the vote on it was
+# nearly unanimous (fewer than 10% Nays): a divided vote is news, whatever the resolution says. A title that
+# also urges, declares, supports or proposes something is never ceremonial (the same rule as Pennsylvania's).
 CEREMONIAL = re.compile(r"\b(recogniz\w*|honoring|commemorat\w*|congratulat\w*|mourning|memory of|designating .* as .* (day|week|month))\b", re.I)
+NOT_CEREMONIAL = re.compile(r"constitutional amendment|\b(urg(es|ing)?|declar(es|ing)?|condemn(s|ing)?|reiterat\w*|support(s|ing)?|oppos(es|ing)?|"
+                            r"call(s|ing)? (on|upon)|request(s|ing)?|direct(s|ing)?|establish(es|ing)?|requir(es|ing)?|amend(s|ing)|"
+                            r"appropriat\w*|propos(es|ing)|petition(s|ing)?|disapprov\w*|rules? of the|memorializ\w*|encourag\w*|"
+                            r"calling for|should)\b", re.I)
+RESOLUTION = re.compile(r"^(H|S)(R|CR|JR)\d")
+# Raised when the rule above changes: each Assembly's resolutions are then read again once (meta.json "ceremonial_rule").
+# 2 (December 2026): before this, a ceremonial resolution was left out however the vote went.
+CEREMONIAL_RULE = 2
 # Delaware roll calls do not name the step; on a bill or resolution they are passage votes.
 KEY_STEP = re.compile(r"^Roll call(?! on an amendment)", re.I)
 AMEND = re.compile(r"amendment", re.I)
@@ -150,6 +162,15 @@ def area_key(ch: str, d: str) -> str:
 
 def public_config(meta: dict) -> dict:
     return {}
+
+
+def is_ceremonial(key: str, title: str) -> bool:
+    return bool(RESOLUTION.match(key or "") and CEREMONIAL.search(title or "") and not NOT_CEREMONIAL.search(title or ""))
+
+
+def skip_ceremonial(key: str, title: str, tot: dict) -> bool:
+    """Left out: a ceremonial resolution adopted with fewer than 10% Nays."""
+    return is_ceremonial(key, title) and tot.get("N", 0) < 0.1 * max(1, tot.get("Y", 0) + tot.get("N", 0))
 
 
 def lines_of(page: str) -> list[str]:
@@ -468,6 +489,17 @@ def update_votes(run: Run, ga: int, members: dict, meta: dict) -> None:
         run.problem(f"the bill list for GA {ga} came back empty; kept the saved list and votes")
         return
     write_json(path, {"session": session, "checked": run.today.isoformat(), "bills": bills})
+    rule = meta.setdefault("ceremonial_rule", {})
+    if rule.get(session) != CEREMONIAL_RULE:
+        # The rule for leaving out ceremonial resolutions changed, and roll calls it left out were not
+        # saved: forget that this Assembly's resolutions were read, so they are read again (once).
+        again = 0
+        for b in items:
+            lid = str(b.get("LegislationId") or "")
+            if RESOLUTION.match(item_key(b.get("LegislationDisplayCode") or "") or "") and state.pop(lid, None) is not None:
+                again += 1
+        rule[session] = CEREMONIAL_RULE
+        print(f"Delaware GA {ga}: the ceremonial rule changed; {again} resolutions are read again", flush=True)
     folder = run.dir / "votes" / session
     folder.mkdir(parents=True, exist_ok=True)
     by_chamber = {ch: [m for m in members.values() if m.get("ch") == ch] for ch in ("h", "s")}
@@ -506,8 +538,13 @@ def update_votes(run: Run, ga: int, members: dict, meta: dict) -> None:
             hk = f"{session}:{ch}-{rid}"
             if p.exists() and hk not in held:
                 continue
+            # A nearly unanimous ceremonial resolution is left out, by the totals the General Assembly gives
+            # for it, before its member-by-member record is read.
+            if skip_ceremonial(key, bills.get(key, {}).get("title", ""), {"Y": int(rc.get("YesTotal") or 0), "N": int(rc.get("NoTotal") or 0)}):
+                held.pop(hk, None)
+                continue
             try:
-                detail = (run.post("/json/RollCall/GetRollCallVoteByRollCallId", {"rollCallId": rid}) or {}).get("Model") or {}
+                detail =(run.post("/json/RollCall/GetRollCallVoteByRollCallId", {"rollCallId": rid}) or {}).get("Model") or {}
                 run.failures = 0
             except FetchError as e:
                 run.failures += 1
@@ -572,8 +609,6 @@ def update_votes(run: Run, ga: int, members: dict, meta: dict) -> None:
                    "res": res, "tot": tot,
                    "src": f"{SITE}/json/RollCallController/GenerateRollCallPdf?rollCallId={rid}&chamberId={rc.get('ChamberId')}",
                    "bill_url": bills.get(key, {}).get("url", ""), "pos": pos, "d": d}
-            if CEREMONIAL.search(bills.get(key, {}).get("title", "")) and re.match(r"^(H|S)(R|CR|JR)\d", key):
-                continue
             write_json(p, rec)
             run.changed.append(rec["id"])
             new += 1
