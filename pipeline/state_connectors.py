@@ -13,7 +13,8 @@ import state_md  # noqa: E402
 import state_dc  # noqa: E402
 import state_de  # noqa: E402
 import state_nj  # noqa: E402
+import state_ny  # noqa: E402
 import state_pa  # noqa: E402
 import state_va  # noqa: E402
 
-CONNECTORS = {"MD": state_md, "VA": state_va, "DC": state_dc, "DE": state_de, "NJ": state_nj, "PA": state_pa}
+CONNECTORS = {"MD": state_md, "VA": state_va, "DC": state_dc, "DE": state_de, "NJ": state_nj, "PA": state_pa, "NY": state_ny}

@@ -1,0 +1,41 @@
+# TEMPORARY, for building the New York connector: when the new-york branch is pushed (or this run is
+# re-run), read New York's data with the NY_OPENLEG_API_KEY secret and save the result as a run artifact
+# ("ny-data") for testing the page. The key is never printed or saved. Publishes nothing. Deleted before
+# the New York page goes live.
+name: New York data check (temporary)
+
+on:
+  push:
+    branches: [new-york]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pipeline/requirements.txt
+      - run: pip install -r pipeline/requirements.txt
+      - name: Read New York data
+        env:
+          NY_OPENLEG_API_KEY: ${{ secrets.NY_OPENLEG_API_KEY }}
+          NY_MODE: ${{ github.event_name == 'workflow_dispatch' && 'full' || 'probe' }}
+        run: |
+          if [ "$NY_MODE" = probe ]; then
+            python pipeline/states_update.py --data /tmp/ny-data --state NY --skip-photos --probe || true
+          else
+            python pipeline/states_update.py --data /tmp/ny-data --state NY || true
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ny-data
+          path: /tmp/ny-data/states/ny
+          retention-days: 3

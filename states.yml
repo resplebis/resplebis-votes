@@ -40,3 +40,7 @@
 - state: PA
   status: open
   note: General Assembly · 253 lawmakers · 2025-26 votes · 2027 session from Jan. 5
+
+- state: NY
+  status: next
+  note: Legislature · 213 lawmakers · being built

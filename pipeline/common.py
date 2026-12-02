@@ -56,7 +56,8 @@ class FetchError(Exception):
 
 
 def _redact(text: str) -> str:
-    return re.sub(r"api_key=[^&\s]+", "api_key=***", str(text))
+    """Hide keys sent in a web address (Congress.gov's api_key=, the New York Senate's key=)."""
+    return re.sub(r"([?&](?:api_)?key=)[^&\s]+", r"\1***", str(text))
 
 
 def fetch(url: str, *, headers: dict | None = None, tries: int = 4, timeout: int = 45,
