@@ -211,7 +211,8 @@ Differences worth knowing:
   their vote after the roll call); those show both sets of numbers.
 - Ceremonial resolutions (titles that start by honoring, recognizing or commemorating, or that
   designate a day, week or month, unless they also urge, declare, support or propose something)
-  and committee votes are not listed. Motions to table show the totals but no outcome, because the official history line for
+  are not listed when fewer than 10% voted no; a divided vote is always listed. Committee votes
+  are not listed. Motions to table show the totals but no outcome, because the official history line for
   them gives only the totals.
 - The page shows the 222nd Legislature (2026-2027). Both houses are elected in November 2027;
   before the 223rd takes office in January 2028, Claude needs to update the term in
@@ -232,8 +233,10 @@ Differences worth knowing:
   it; otherwise it is listed under "Votes not shown yet". Outcomes (Passed, Concurred, Adopted…)
   come from the bill's official history line with the same date and totals.
 - "Uncontested calendar" roll calls adopt several resolutions or bills in one vote; they are shown
-  as one vote on all of them. Attendance roll calls ("master roll call") and ceremonial
-  resolutions (honors, recognitions, commemorative days) are not listed.
+  as one vote on all of them. Not listed: attendance roll calls ("master roll call"), ceremonial
+  resolutions (honors, recognitions, commemorative days) when fewer than 10% voted no, and votes
+  not tied to a bill (confirmations, recesses, journal approvals, rule suspensions). Votes that
+  organize a chamber, such as electing the Speaker, are listed. Motions show only their totals.
 - The General Assembly does not publish members' email addresses; the page shows their Capitol
   office and phone. New members take office on Dec. 1 after an election; the page switches when
   the official member list does.

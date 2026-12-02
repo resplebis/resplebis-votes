@@ -87,7 +87,7 @@ CONFIG = {
                  "the history gives only the totals. Each roll call here matches, member by member, the vote list on the bill’s official page.",
         "listed": "Every floor roll call on a bill or resolution in the 222nd Legislature (2026-2027): final passage, concurring in the other "
                   "house’s amendments, the Governor’s recommendations, amendments and procedural motions. Ceremonial resolutions (honors, recognitions "
-                  "and commemorative days) are not listed. "
+                  "and commemorative days) adopted with fewer than 10% voting no are not listed. "
                   "Committee votes are not included yet.",
         "who": "Party is shown as listed by the Legislature.",
     },
@@ -137,6 +137,14 @@ def parse_bill(text: str):
 def is_ceremonial(key: str, title: str) -> bool:
     return bool(re.match(r"^(AR|SR|ACR|SCR|AJR|SJR)\d", key or "") and CEREMONIAL.search(title or "")
                 and not NOT_CEREMONIAL.search(title or ""))
+
+
+def skip_ceremonial(rc: dict, title: str) -> bool:
+    """Left out: a ceremonial resolution adopted with fewer than 10% Nays (a divided vote is always listed)."""
+    if not is_ceremonial(rc.get("bill", ""), title):
+        return False
+    codes = [VOTE_CODE.get(v) for v in rc["names"].values()]
+    return codes.count("N") < 0.1 * max(1, codes.count("Y") + codes.count("N"))
 
 
 def name_key(name: str) -> str:
@@ -586,7 +594,7 @@ def update_votes(run: Run, session: str, members: dict, bills: dict, hist: dict,
     by_bill = collections.defaultdict(list)
     for rc in rcs:
         b = bills.get(rc["bill"], {})
-        if not is_ceremonial(rc["bill"], b.get("title", "")):
+        if not skip_ceremonial(rc, b.get("title", "")):
             by_bill[rc["bill"]].append(rc)
     new = 0
     used_hist: set = set()
