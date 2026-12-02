@@ -496,6 +496,10 @@ def bill_info(run: Run, yr: int, key: str) -> dict | None:
             "sub": ((b.get("substitutedBy") or {}).get("basePrintNo") or ""), "actions": acts, "floor": floor, "checked": run.today.isoformat()}
 
 
+def act_of(res: str) -> str:
+    return "Final passage" if res in ("Passed", "Failed") else "Adoption of the resolution" if res == "Adopted" else "Floor vote"
+
+
 def outcome(actions: list, ch: str, date: str, used: set) -> str:
     """The outcome the bill's actions record for that house on that day (each action used once)."""
     house = {"s": "SENATE", "h": "ASSEMBLY"}[ch]
@@ -687,7 +691,7 @@ def update_votes(run: Run, yr: int, members: dict, meta: dict) -> None:
                     continue
                 res = outcome(info["actions"], "s", date, used) if not why else ""
                 rec = {"id": f"{session}-s-{seq}", "ch": "s", "session": session, "seq": seq, "date": date, "bill": key, "q": "",
-                       "act": "Final passage" if res in ("Passed", "Failed") else "Floor vote", "res": res, "tot": tot,
+                       "act": act_of(res), "res": res, "tot": tot,
                        "src": bill_url(key, session), "bill_url": bill_url(key, session), "pos": pos, "d": d}
                 save(rec, why, f"{session}:s-{seq}", bill_url(key, session), f"Senate floor vote on {key} ({date})")
     if mark:
@@ -746,7 +750,7 @@ def update_votes(run: Run, yr: int, members: dict, meta: dict) -> None:
                     continue
                 res = outcome(info.get("actions", []), "h", iso, used) if not why else ""
                 rec = {"id": f"{session}-h-{seq}", "ch": "h", "session": session, "seq": seq, "date": iso, "bill": key, "q": "",
-                       "act": "Final passage" if res in ("Passed", "Failed") else "Floor vote", "res": res, "tot": tot,
+                       "act": act_of(res), "res": res, "tot": tot,
                        "src": url, "bill_url": bill_url(key, session), "pos": pos, "d": d}
                 save(rec, why, f"{session}:h-{seq}", url, f"Assembly vote on {key} ({iso})")
         if complete:
