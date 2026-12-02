@@ -1,0 +1,140 @@
+# NEW YORK TOPIC WATCHLIST
+#
+# Works like the Congress topics.yml. Every morning, each new New York roll call is checked
+# against these topics. A vote is tagged when any of a topic's words appear in the bill's
+# official title or synopsis. Tagged passage votes show up as "Watchlist" cards for 45 days and
+# go into the morning watchlist email, in its New York section.
+#
+# How to edit (on GitHub.com: open this file, click the pencil icon, then "Commit changes"):
+#   words:       matched anywhere, capitals ignored ("deport" also matches "deportation")
+#   exact_case:  matched only with these exact capitals, as whole words (use for ICE, SNAP)
+#   (New York's bill data has no official subjects, so topics use words only; they are matched
+#   against each bill's official title and summary.)
+#   exclude:     a vote is NOT tagged if its text contains one of these
+#
+# The "id" is used in links and in states/ny/highlights.yml. Keep it short, lowercase, no
+# spaces, and don't change it once in use. Topics appear on the site in this order.
+
+- id: ice
+  name: Immigration & ICE
+  words:
+    - immigration and customs enforcement
+    - immigra
+    - deport
+    - 287(g)
+    - detainer
+    - sanctuar
+    - asylum
+    - refugee
+  exact_case: [ICE]
+  exclude: [ice cream]
+
+- id: budget
+  name: Budget & taxes
+  words:
+    - state operations
+    - aid to localities
+    - budget
+    - capital projects
+    - gross income tax
+    - income tax
+    - sales and use tax
+    - corporation business tax
+    - property tax
+
+- id: energy
+  name: Energy & utilities
+  words:
+    - electric utilit
+    - electricity
+    - utility rate
+    - ratepayer
+    - renewable energy
+    - clean energy
+    - solar
+    - net metering
+    - data center
+    - natural gas
+    - offshore wind
+    - Public Service Commission
+    - NYSERDA
+  exact_case: [PSC]
+
+- id: environment
+  name: Environment
+  words:
+    - Department of Environmental Conservation
+    - Adirondack
+    - Long Island Sound
+    - fracking
+    - climate
+    - pollution
+    - stormwater
+    - Department of Environmental Protection
+  exact_case: [DEP]
+
+- id: health
+  name: Health care
+  words:
+    - medicaid
+    - essential plan
+    - health insurance
+    - health benefit plan
+    - hospitals
+    - prescription drug
+    - mental health
+    - behavioral health
+
+- id: housing
+  name: Housing
+  words:
+    - eviction
+    - tenant
+    - landlord
+    - affordable housing
+    - rent stabiliz
+    - rent regulat
+    - residential rental
+
+- id: education
+  name: Education
+  words:
+    - public school
+    - school board
+    - school district
+    - school funding
+    - teacher
+    - higher education
+
+- id: elections
+  name: Elections
+  words:
+    - election
+    - voter
+    - ballot
+    - campaign finance
+    - redistricting
+    - registrar
+  exclude: [election of judges]
+
+- id: safety
+  name: Public safety & courts
+  words:
+    - firearm
+    - police
+    - law-enforcement
+    - assault weapon
+    - sentencing
+    - parole
+
+- id: labor
+  name: Labor & jobs
+  words:
+    - minimum wage
+    - collective bargaining
+    - labor union
+    - workers' compensation
+    - unemployment compensation
+    - paid sick
+    - paid family
+    - wage theft

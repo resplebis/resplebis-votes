@@ -645,13 +645,13 @@ def update_votes(run: Run, yr: int, members: dict, meta: dict) -> None:
     announced = set(meta.setdefault("announced", {}).get(session, []))
     new = 0
 
-    def save(rec: dict, why: str, hk: str, url: str, label: str) -> None:
+    def save(rec: dict, why: str, hk: str, url: str, label: str, bill: str = "") -> None:
         nonlocal new
         if why:
             if hk not in held:
                 run.problem(f"{label} held back: {why}")
             held[hk] = {"since": (held.get(hk) or {}).get("since", run.today.isoformat()), "ch": rec["ch"], "seq": 0, "session": session,
-                        "url": url, "why": why, "label": label}
+                        "url": url, "why": why, "label": label, "bill": bill}
             return
         held.pop(hk, None)
         p = folder / f"{rec['ch']}-{rec['seq']}.json"
@@ -664,6 +664,7 @@ def update_votes(run: Run, yr: int, members: dict, meta: dict) -> None:
 
     # Senate floor votes, from Open Legislation.
     keys, mark = senate_bills(run, yr, meta)
+    keys |= {h["bill"] for h in held.values() if h.get("session") == session and h.get("ch") == "s" and h.get("bill")}
     quick = run.args.max_new < 2500          # a quick test (--max-new): a sample of bills and the last two Assembly days
     if quick:
         keys, mark = set(sorted(keys)[:run.args.max_new]), None
@@ -693,7 +694,7 @@ def update_votes(run: Run, yr: int, members: dict, meta: dict) -> None:
                 rec = {"id": f"{session}-s-{seq}", "ch": "s", "session": session, "seq": seq, "date": date, "bill": key, "q": "",
                        "act": act_of(res), "res": res, "tot": tot,
                        "src": bill_url(key, session), "bill_url": bill_url(key, session), "pos": pos, "d": d}
-                save(rec, why, f"{session}:s-{seq}", bill_url(key, session), f"Senate floor vote on {key} ({date})")
+                save(rec, why, f"{session}:s-{seq}", bill_url(key, session), f"Senate floor vote on {key} ({date})", key)
     if mark:
         meta.setdefault("senate_since", {})[str(yr)] = mark
 
@@ -708,9 +709,10 @@ def update_votes(run: Run, yr: int, members: dict, meta: dict) -> None:
         date, key = item.split("|")
         if pending[item] < (run.today - dt.timedelta(days=14)).isoformat():
             iso = f"{date[6:]}-{date[:2]}-{date[3:5]}"
-            save({"ch": "h"}, "the bill’s Assembly page does not show this vote", f"{session}:h-{iso}-{key}",
-                 f"{ASM}/leg/?bn={asm_bill_code(key)}&term={yr}", f"Assembly vote on {key} ({iso})")
-            pending.pop(item)
+            if not any(h.get("bill") == key and h.get("label", "").endswith(f"({iso})") for h in held.values()):
+                save({"ch": "h"}, "the bill’s Assembly page does not show this vote", f"{session}:h-{iso}-{key}",
+                     f"{ASM}/leg/?bn={asm_bill_code(key)}&term={yr}", f"Assembly vote on {key} ({iso})", key)
+            pending.pop(item)          # after two weeks it stays listed as held back and is no longer read
         else:
             days.setdefault(date, []).append(key)
     pages: dict = {}
@@ -743,16 +745,20 @@ def update_votes(run: Run, yr: int, members: dict, meta: dict) -> None:
                 continue
             pending.pop(f"{date}|{key}", None)
             used: set = set()
+            any_held = False
             for n, v in enumerate(todays, 1):
                 seq = seq_of(iso, key, n)
                 pos, d, tot, why = check_asm(v, match)
+                any_held = any_held or bool(why)
                 if not why and skip_ceremonial(key, info.get("title", ""), tot):
                     continue
                 res = outcome(info.get("actions", []), "h", iso, used) if not why else ""
                 rec = {"id": f"{session}-h-{seq}", "ch": "h", "session": session, "seq": seq, "date": iso, "bill": key, "q": "",
                        "act": act_of(res), "res": res, "tot": tot,
                        "src": url, "bill_url": bill_url(key, session), "pos": pos, "d": d}
-                save(rec, why, f"{session}:h-{seq}", url, f"Assembly vote on {key} ({iso})")
+                save(rec, why, f"{session}:h-{seq}", url, f"Assembly vote on {key} ({iso})", key)
+            if any_held:
+                pending.setdefault(f"{date}|{key}", run.today.isoformat())          # tried again for two weeks
         if complete:
             if date not in meta["asm_dates"][str(yr)] and not quick:
                 meta["asm_dates"][str(yr)].append(date)

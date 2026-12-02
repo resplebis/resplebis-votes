@@ -1,0 +1,32 @@
+# NEW YORK EDITOR'S HIGHLIGHTS (votes.resplebis.com/states/new-york)
+#
+# Works like the Congress highlights.yml. These lead the New York page, newest first. Each
+# highlight follows a bill through every floor vote on it, in both chambers. When a new vote
+# happens on a tracked bill, it is added automatically the next morning.
+#
+# How to edit on GitHub.com: open this file, click the pencil icon, make the change, then
+# click "Commit changes". The site updates within a few minutes. Full instructions: EDITING.md
+#
+# Fields:
+#   headline   (required) what readers see as the card title
+#   short      (optional) a short name used in vote lists
+#   topic      (optional) one topic id from states/ny/topics.yml, e.g. ice, budget, energy
+#   track      (required) the bill number(s), e.g. S1234, A2612. New York bills have a Senate
+#              number and an Assembly number; list both (a substituted bill is voted under one).
+#   session    (optional) the two-year session the numbers belong to: 2025 (the 2025-2026
+#              session) or 2027 (2027-2028); either year of a session works. Defaults to the
+#              session sitting on the date in "added". Bill numbers restart each session.
+#   summary    (optional) your plain-English summary. Shown as "Res Plebis summary".
+#   note       (optional) a short factual note shown under the summary
+#   added      (required) the date you added it, YYYY-MM-DD
+#   hide       (optional) set to true to take a highlight off the page without deleting it
+#
+# Example (delete the # signs to use it):
+#
+# - headline: The state budget for fiscal 2027
+#   short: State budget
+#   topic: budget
+#   track: [S3000, A3000]
+#   session: 2025
+#   added: 2026-12-01
+#   summary: One to three plain-English sentences in Res Plebis's voice.

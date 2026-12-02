@@ -244,6 +244,23 @@ Differences worth knowing:
   office and phone. New members take office on Dec. 1 after an election; the page switches when
   the official member list does.
 
+**New York** (https://votes.resplebis.com/states/new-york) has its own
+https://github.com/resplebis/resplebis-votes/blob/main/states/ny/highlights.yml and
+https://github.com/resplebis/resplebis-votes/blob/main/states/ny/topics.yml (same topic ids).
+Differences worth knowing:
+
+- Like Virginia and Pennsylvania, the 150 Assembly and 63 Senate districts are drawn separately.
+- Bill numbers are written like `track: [S1234]` or `track: [A2612]`. A New York bill usually has
+  a Senate number and an Assembly number (one is "substituted" for the other before the final
+  vote), so list both: `track: [S1234, A2612]`. `session:` is a year of the two-year session:
+  `session: 2025` (2025-2026) or `session: 2027` (2027-2028).
+- Senate votes, members and bills come from the Senate's Open Legislation service, which needs
+  the free key in the GitHub secret `NY_OPENLEG_API_KEY`. If the key stops working, the daily run
+  flags it and the page keeps the votes it has. Assembly votes come from the Assembly's website and
+  are checked against the Yea/Nay totals printed on each vote.
+- Party is not shown: neither source lists it, and New York candidates can run on several lines.
+- Members elected in November take office on Jan. 1.
+
 ## 4. Run an update right now
 
 Go to https://github.com/resplebis/resplebis-votes/actions/workflows/update.yml, click

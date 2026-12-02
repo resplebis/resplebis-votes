@@ -120,6 +120,15 @@ Pennsylvania sources (www.palegis.us; no key; robots.txt answers 403, which the 
 | Members | `/{house|senate}/members` (`data-district`, `data-party`, `data-county`, `data-leadership`, bio link, portrait); member pages for the Capitol office, phone and committees, read weekly. Members who left are created from the roll calls that list them. |
 | District map, lookup | Census TIGERweb 500K House and Senate layers (2022 plan), `make_state_map.py PA --separate`; Census geocoder |
 
+New York sources:
+
+| What | Source |
+|---|---|
+| Members (both houses), bills, Senate floor votes | Senate Open Legislation API `legislation.nysenate.gov/api/3` with `?key=` from the `NY_OPENLEG_API_KEY` secret (redacted in logs by `common._redact`; 10 requests/second, no daily quota). `/members/{year}?full=true` (memberId, chamber, incumbent, session short names as printed on roll calls, district; senators' portraits at `/static/img/business_assets/members/mini/{imgName}`), `/bills/{year}/search?term=votes.items.voteType:FLOOR` (first run) then `/bills/updates/{from}?filter=vote&detail=true` (daily), `/bills/{year}/{printNo}?view=no_fulltext` (title, status, actions, FLOOR votes with every senator by memberId). Outcomes from the bill's actions in that house on that day ("PASSED SENATE", "PASSED ASSEMBLY"). |
+| Assembly floor votes | nyassembly.gov (no data service): `POST /leg/?sh=advanced` lists the floor vote days and the bills voted each day; each bill's page (`/leg/?bn=A02612&term=2025&Floor%26nbspVotes=Y`) lists each vote's date, "YEA/NAY" totals and every member by short name (matched to the session's Assembly short names; long names are cut at 15 characters; "Mr. Speaker"). Days already read are kept in `meta.json` (`asm_dates`); a bill whose page does not show that day's vote yet is retried for two weeks (`asm_pending`). |
+| Assembly contacts | `nyassembly.gov/mem/` (email, LOB office, phone, portrait by district); the Speaker from `/mem/leadership/`; a seat Open Legislation has no current member for is filled from this directory. |
+| Map, lookup | Census TIGERweb 500K Assembly and Senate layers, `make_state_map.py NY --separate`; Census geocoder |
+
 Adding a state: write `pipeline/state_<st>.py` with a `CONFIG` and `update()` like Maryland's
 or Virginia's (plus `parse_bill`, `bill_label`, and optionally `bill_url`, `area_key`,
 `public_config`, `KEY_STEP`, `AMEND`), add it to `pipeline/state_connectors.py`, run
