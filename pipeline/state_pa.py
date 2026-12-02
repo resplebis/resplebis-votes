@@ -291,7 +291,7 @@ class Run:
 def parse_member_list(page: str, ch: str) -> list[dict]:
     out = []
     for part in page.split('data-name="')[1:]:
-        head = part[:3000]
+        head = part.split('class="col-6')[0][:3000]          # this member's entry only
         attr = lambda k: (re.search(k + r'="([^"]*)"', head) or [None, ""])[1]  # noqa: E731
         link = re.search(r"href=['\"]\s*(/(?:house|senate)/members/bio/(\d+)/[^'\"]*)['\"]", head)
         name = re.search(r'thumb-info-inner">([^<]+)<', head)
@@ -305,7 +305,9 @@ def parse_member_list(page: str, ch: str) -> list[dict]:
             continue
         out.append({"pid": link.group(2), "path": link.group(1), "name": htmlmod.unescape((name.group(1) if name else "")).strip(),
                     "party": attr("data-party"), "county": county, "d": str(int(district)),
-                    "leadership": htmlmod.unescape(attr("data-leadership")).strip(), "img": img.group(1) if img else ""})
+                    "leadership": htmlmod.unescape(attr("data-leadership")).strip(), "img": img.group(1) if img else "",
+                    # Until the new session opens (January), the official list labels newly elected members "-elect".
+                    "elect": any(ln.endswith("-elect") for ln in lines_of(head))})
     return out
 
 
@@ -365,6 +367,7 @@ def update_members(run: Run) -> dict:
                     "id": f"{ch}{r['pid']}", "ch": ch, "name": r["name"], "last": last, "d": r["d"], "party": r["party"],
                     "county": r["county"],
                     "leader": leader, "role": {"h": "Speaker of the House", "s": "President Pro Tempore of the Senate"}.get(leader or "", ""),
+                    "title": (CONFIG["chambers"][ch]["member"] + "-elect") if r["elect"] else None,
                     "position": lead, "url": SITE + r["path"].strip(), "photo_url": r["img"].replace("/members/200/", "/members/300/").split("?")[0]}
     except FetchError as e:
         run.problem(f"member lists could not be read ({e}); kept the saved list")
