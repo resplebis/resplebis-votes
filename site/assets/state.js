@@ -45,11 +45,14 @@
   function once(map, key, path) { if (!map.has(key)) map.set(key, getJSON(path).catch(e => { map.delete(key); throw e; })); return map.get(key); }
   const num = sd => String(sd || '').replace(/[A-C]$/, '');
   const chName = ch => CFG.chambers[ch].name;
-  const chWord = ch => ch === 'h' ? 'House' : 'Senate';
+  // The word for each chamber's map ('House', or New York's 'Assembly').
+  const chWord = ch => ch !== 'h' ? 'Senate' : /^House/.test(CFG.chambers.h.name) ? 'House' : CFG.chambers.h.name;
   // The district shapes on the map now, and the file each member's recent votes are filed under.
   const LD = () => SEP ? GEO.layers[S.layer] : GEO.d;
   const UNITS = () => Object.keys(LD());
   const areaOf = m => SEP ? m.ch + m.d : WARDS ? m.d : num(m.d);
+  // A member's title inside a sentence: 'delegate', 'representative', but New York's 'Assembly member' keeps its capital.
+  const memberWord = ch => CFG.chambers[ch].member.replace(/^(?!Assembly\b)\S+/, w => w.toLowerCase());
   const distName = key => chWord(key[0]) + ' District ' + key.slice(1);
   const seatName = d => d === 'AL' ? 'At-large' : 'Ward ' + d;
   // Is the map shaded by the vote on it? (In the separate layout, only on that vote's chamber's map.)
@@ -211,7 +214,7 @@
     $('#g-sel').innerHTML = sel;
     $('#legend').innerHTML = shading() ? ['ya','ym','sp','nm','na','none'].map(k => '<span><span class="sw" style="background:' + (k === 'none' ? 'repeating-linear-gradient(45deg,#F1EDE5 0 3px,#CFC8BC 3px 5px)' : BIN[k].fill) + '"></span>' + BIN[k].label + '</span>').join('') : '';
     $('#legend-note').textContent = !shading() ? (SEP && CUR ? 'This map shows ' + chWord(S.layer) + ' districts; the vote above was in the ' + chName(CUR.ch) + '. Switch to the ' + chWord(CUR.ch) + ' map to see it.' : '') :
-      (SEP ? 'Each district is shaded by its ' + CFG.chambers[CUR.ch].member.toLowerCase() + '’s vote.' : WARDS ? 'Each ward is shaded by its ward Councilmember’s vote.' : CUR.ch === 'h' ? 'Each district' + (SUBS.length > CFG.districts ? ' or subdistrict' : '') + ' is shaded by how its ' + CFG.chambers.h.member.toLowerCase() + 's voted.' : 'Each district is shaded by its senator’s vote.') + ' Only Yea and Nay votes count toward the shading.';
+      (SEP ? 'Each district is shaded by its ' + memberWord(CUR.ch) + '’s vote.' : WARDS ? 'Each ward is shaded by its ward Councilmember’s vote.' : CUR.ch === 'h' ? 'Each district' + (SUBS.length > CFG.districts ? ' or subdistrict' : '') + ' is shaded by how its ' + memberWord('h') + 's voted.' : 'Each district is shaded by its senator’s vote.') + ' Only Yea and Nay votes count toward the shading.';
     if (WARDS) renderCitywide();
     renderMapTable();
   }
@@ -308,7 +311,7 @@
     const here = new Set(CUR_MEM.filter(x => x.ch === m.ch && x.d === m.d).map(x => x.id));
     const prev = Object.keys(CUR.pos).filter(id => dOf(id) === m.d && !here.has(id));
     if (!prev.length) return '';
-    return '<p class="held-note">At the time of this vote, ' + (SEP ? esc(distName(m.ch + m.d)) : WARDS ? esc(seatName(m.d)) : (m.ch === 'h' ? esc(CFG.chambers.h.member.toLowerCase()) + ' district ' : 'district ') + esc(m.d)) + ' was represented by ' +
+    return '<p class="held-note">At the time of this vote, ' + (SEP ? esc(distName(m.ch + m.d)) : WARDS ? esc(seatName(m.d)) : (m.ch === 'h' ? esc(memberWord('h')) + ' district ' : 'district ') + esc(m.d)) + ' was represented by ' +
       prev.map(id => esc(nameOf(id)) + ' (' + WORD[CUR.pos[id]] + ')').join(' and ') + '.</p>';
   }
   function profile(m) {
@@ -360,7 +363,7 @@
     if (!CUR || CUR.ch !== ch) return '';
     const ids = Object.keys(CUR.pos).filter(id => dOf(id) === d);
     return '<p class="del-summary">On the vote on the map (' + esc(chName(CUR.ch)) + ', ' + apDate(CUR.date, false) + '), ' + esc(distName(ch + d)) + '’s ' +
-      esc(CFG.chambers[ch].member.toLowerCase()) + ': ' + (ids.map(id => '<b>' + esc(WORD[CUR.pos[id]]) + '</b>').join(' · ') || 'no record') + '</p>';
+      esc(memberWord(ch)) + ': ' + (ids.map(id => '<b>' + esc(WORD[CUR.pos[id]]) + '</b>').join(' · ') || 'no record') + '</p>';
   }
   function renderPanelSep() {
     const p = $('#panel');
@@ -369,19 +372,19 @@
       p.innerHTML = '<div class="kicker">Your lawmakers</div><h2>' + esc(distName('h' + S.you.h)) + ' · ' + esc(distName('s' + S.you.s)) + '</h2>' +
         '<p class="state-sub">' + esc((del || sen || {}).county || '') + '</p>' +
         '<p class="you-box">Your address is in <b>' + esc(distName('h' + S.you.h)) + '</b> and <b>' + esc(distName('s' + S.you.s)) + '</b>. ' +
-        esc(CFG.name) + '’s House and Senate districts are drawn separately, so the two numbers differ.</p>' +
+        esc(CFG.name) + '’s ' + esc(chWord('h')) + ' and Senate districts are drawn separately, so the two numbers differ.</p>' +
         (CUR ? districtSummary(CUR.ch, S.you[CUR.ch]) : '') + chamberBlock('s', S.you.s, true) + chamberBlock('h', S.you.h, true);
       return;
     }
     if (!S.dist) {
-      p.innerHTML = '<div class="kicker">Your lawmakers</div><h2>Pick a district</h2><p class="prompt">Enter your address above to see your ' + esc(CFG.chambers.h.member.toLowerCase()) +
+      p.innerHTML = '<div class="kicker">Your lawmakers</div><h2>Pick a district</h2><p class="prompt">Enter your address above to see your ' + esc(memberWord('h')) +
         ' and your senator, or click a district on the map or choose one from the list.</p>';
       return;
     }
     const ch = S.dist[0], d = S.dist.slice(1), m0 = CUR_MEM.find(m => m.ch === ch && m.d === d);
     p.innerHTML = '<div class="kicker">' + esc(chName(ch)) + '</div><h2>' + esc(distName(S.dist)) + '</h2><p class="state-sub">' + esc((m0 || {}).county || '') + '</p>' +
       districtSummary(ch, d) + chamberBlock(ch, d, false) +
-      '<p class="note">' + esc(chWord(ch === 'h' ? 's' : 'h')) + ' districts are drawn separately. Enter an address to see both your ' + esc(CFG.chambers.h.member.toLowerCase()) + ' and your senator.</p>';
+      '<p class="note">' + esc(chWord(ch === 'h' ? 's' : 'h')) + ' districts are drawn separately. Enter an address to see both your ' + esc(memberWord('h')) + ' and your senator.</p>';
   }
   // Wards layout (D.C.): a ward's Councilmember, plus the five members elected citywide.
   function renderPanelWards() {
@@ -407,7 +410,7 @@
     if (WARDS) { renderPanelWards(); return; }
     const p = $('#panel'), n = S.dist;
     if (!n) {
-      p.innerHTML = '<div class="kicker">Your lawmakers</div><h2>Pick a district</h2><p class="prompt">Enter your address above, click a district on the map, or choose one from the list to see its senator and ' + esc(CFG.chambers.h.member.toLowerCase()) + 's.</p>';
+      p.innerHTML = '<div class="kicker">Your lawmakers</div><h2>Pick a district</h2><p class="prompt">Enter your address above, click a district on the map, or choose one from the list to see its senator and ' + esc(memberWord('h')) + 's.</p>';
       return;
     }
     const sen = CUR_MEM.filter(m => m.ch === 's' && num(m.d) === n);
@@ -420,22 +423,22 @@
     let h = '<div class="kicker">' + (mySub ? 'Your lawmakers' : 'Legislative district') + '</div><h2>District ' + esc(n) + '</h2><p class="state-sub">' + esc(county) + '</p>';
     if (mySub && split) {
       const mine = dels.filter(m => m.d === mySub).length;
-      h += '<p class="you-box">Your address is in <b>subdistrict ' + esc(mySub) + '</b>. District ' + esc(n) + '’s ' + esc(CFG.chambers.h.member.toLowerCase()) + 's are elected from ' + subsHere.length + ' subdistricts (' + subsHere.join(', ') + '). ' +
-        (mine > 1 ? 'Your ' + mine + ' ' + esc(CFG.chambers.h.member.toLowerCase()) + 's are the ones elected from ' : 'Your ' + esc(CFG.chambers.h.member.toLowerCase()) + ' is the one elected from ') + esc(mySub) + '.</p>';
-    } else if (mySub) h += '<p class="you-box">Your address is in District ' + esc(n) + '. The whole district elects ' + (perDistrict === 2 ? 'both ' : 'all ' + perDistrict + ' ') + esc(CFG.chambers.h.member.toLowerCase()) + 's.</p>';
+      h += '<p class="you-box">Your address is in <b>subdistrict ' + esc(mySub) + '</b>. District ' + esc(n) + '’s ' + esc(memberWord('h')) + 's are elected from ' + subsHere.length + ' subdistricts (' + subsHere.join(', ') + '). ' +
+        (mine > 1 ? 'Your ' + mine + ' ' + esc(memberWord('h')) + 's are the ones elected from ' : 'Your ' + esc(memberWord('h')) + ' is the one elected from ') + esc(mySub) + '.</p>';
+    } else if (mySub) h += '<p class="you-box">Your address is in District ' + esc(n) + '. The whole district elects ' + (perDistrict === 2 ? 'both ' : 'all ' + perDistrict + ' ') + esc(memberWord('h')) + 's.</p>';
     else if (split) h += '<p class="you-box">' + esc(CFG.chambers.h.member) + 's here are elected from subdistricts ' + subsHere.join(', ') + '. Enter an address to see which one is yours.</p>';
     if (CUR) {
       const t = {}; Object.keys(CUR.pos).filter(id => num(dOf(id)) === n).forEach(id => { const c = CUR.pos[id]; t[c] = (t[c] || 0) + 1; });
       const parts = ['Y', 'N', 'X', 'E', 'A'].filter(c => t[c]).map(c => '<b>' + t[c] + '</b> ' + WORD[c]);
-      h += '<p class="del-summary">On the vote on the map (' + esc(chName(CUR.ch)) + ', ' + apDate(CUR.date, false) + '), District ' + esc(n) + '’s ' + (CUR.ch === 'h' ? esc(CFG.chambers.h.member.toLowerCase()) + 's' : 'senator') + ': ' + (parts.join(' · ') || 'no record') + '</p>';
+      h += '<p class="del-summary">On the vote on the map (' + esc(chName(CUR.ch)) + ', ' + apDate(CUR.date, false) + '), District ' + esc(n) + '’s ' + (CUR.ch === 'h' ? esc(memberWord('h')) + 's' : 'senator') + ': ' + (parts.join(' · ') || 'no record') + '</p>';
     }
     h += '<div class="chamber-head"><h3>' + esc(CFG.chambers.s.name) + '</h3><span>1 senator</span></div>' + (sen.length ? sen.map(m => card(m, !!mySub)).join('') : '<div class="vacant">Vacant</div>');
     const mine = mySub && split ? dels.filter(m => m.d === mySub) : dels;
     const others = mySub && split ? dels.filter(m => m.d !== mySub) : [];
-    h += '<div class="chamber-head"><h3>' + esc(CFG.chambers.h.name) + '</h3><span>' + (mySub && split ? 'Subdistrict ' + esc(mySub) + ' · ' : '') + mine.length + ' ' + esc(CFG.chambers.h.member.toLowerCase()) + (mine.length === 1 ? '' : 's') + '</span></div>';
+    h += '<div class="chamber-head"><h3>' + esc(CFG.chambers.h.name) + '</h3><span>' + (mySub && split ? 'Subdistrict ' + esc(mySub) + ' · ' : '') + mine.length + ' ' + esc(memberWord('h')) + (mine.length === 1 ? '' : 's') + '</span></div>';
     h += mine.map(m => card(m, !!mySub)).join('');
     if (dels.length < perDistrict) h += '<div class="vacant">' + (perDistrict - dels.length) + ' seat' + (perDistrict - dels.length > 1 ? 's' : '') + ' in District ' + esc(n) + ' ' + (perDistrict - dels.length > 1 ? 'are' : 'is') + ' vacant on the official list.</div>';
-    if (others.length) h += '<details class="others"><summary>Other ' + esc(CFG.chambers.h.member.toLowerCase()) + 's in District ' + esc(n) + ' (' + others.length + ')</summary>' + others.map(m => card(m, false)).join('') + '</details>';
+    if (others.length) h += '<details class="others"><summary>Other ' + esc(memberWord('h')) + 's in District ' + esc(n) + ' (' + others.length + ')</summary>' + others.map(m => card(m, false)).join('') + '</details>';
     h += electedBlock(n, mySub && split ? mySub : null);
     p.innerHTML = h;
   }
