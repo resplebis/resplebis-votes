@@ -299,16 +299,19 @@ def asm_bills_on(run: Run, yr: int, date: str) -> list[str] | None:
 
 
 def parse_asm_votes(page: str) -> list[dict]:
-    """Every Assembly floor vote on a bill page: date, the printed Yea/Nay totals, and each member's vote."""
+    """Every Assembly floor vote on a bill page: date, what was voted on ('Assembly Vote' on the bill, or a
+    motion such as 'Stirpe; To reconsider'), the printed Yea/Nay totals, and each member's vote."""
     out, cur = [], None
     for part in re.split(r"(<table[^>]*>.*?</table>)", page, flags=re.S):
         if part.startswith("<table"):
-            spans = [htmlmod.unescape(re.sub(r"<[^>]+>", "", s)).strip() for s in re.findall(r"<span[^>]*>(.*?)</span>", part, re.S)]
-            m = re.search(r"YEA/NAY:\s*(\d+)/(\d+)", part)
-            dm = re.search(r"(\d\d)/(\d\d)/(\d{4})", part)
-            if "DATE:" in part and m and dm:
-                cur = {"date": f"{dm.group(3)}-{dm.group(1)}-{dm.group(2)}", "label": next((s for s in spans[2:] if s and "YEA/NAY" not in s), ""),
-                       "Y": int(m.group(1)), "N": int(m.group(2)), "names": []}
+            cap = re.sub(r"\s+", " ", htmlmod.unescape(re.sub(r"<[^>]+>", " ", part))).strip()
+            m = re.search(r"YEA/NAY:\s*(\d+)/(\d+)", cap)
+            dm = re.search(r"(\d\d)/(\d\d)/(\d{4})", cap)
+            if "DATE:" in cap and m and dm:
+                mo = re.search(r"MOTION:\s*(.*?)\s*YEA/NAY", cap)
+                cur = {"date": f"{dm.group(3)}-{dm.group(1)}-{dm.group(2)}",
+                       "kind": "motion" if mo else "bill" if "Assembly Vote" in cap else "",
+                       "motion": mo.group(1).strip() if mo else "", "Y": int(m.group(1)), "N": int(m.group(2)), "names": []}
                 out.append(cur)
             else:
                 cur = None
@@ -500,39 +503,72 @@ def act_of(res: str) -> str:
     return "Final passage" if res in ("Passed", "Failed") else "Adoption of the resolution" if res == "Adopted" else "Floor vote"
 
 
-def outcome(actions: list, ch: str, date: str, used: set) -> str:
-    """The outcome the bill's actions record for that house on that day (each action used once)."""
+RESULTS = {          # what a bill's official actions say about each kind of roll call, and the result shown
+    "bill": [(r"(RE)?PASSED {house}", "Passed"), (r"ADOPTED$", "Adopted"), (r"(LOST|DEFEATED|FAILED)", "Failed")],
+    "reconsider": [(r"VOTE RECONSIDERED", "Agreed to")],
+    "discharge": [(r"MOTION TO DISCHARGE (LOST|DEFEATED|FAILED)", "Failed"), (r"MOTION TO DISCHARGE (CARRIED|ADOPTED|AGREED)", "Agreed to")],
+}
+
+
+def outcome(actions: list, ch: str, date: str, used: set, kind: str = "bill", roll_dates=()) -> str:
+    """The outcome the bill's actions record for that house on that day (each action used once). A session that
+    runs past midnight dates its roll calls the next day while the actions keep the session's date, so when that
+    house has no action on the vote's day and no roll call on the day before, the day before is read instead."""
     house = {"s": "SENATE", "h": "ASSEMBLY"}[ch]
-    for a in actions:
-        if a["ch"] != ch or a["date"] != date or (a["seq"], a["text"]) in used:
-            continue
-        t = a["text"].upper()
-        if t.startswith(f"PASSED {house}") or t == "ADOPTED":
-            used.add((a["seq"], a["text"]))
-            return "Passed" if t.startswith("PASSED") else "Adopted"
-        if re.match(r"^(LOST|DEFEATED|FAILED)", t):
-            used.add((a["seq"], a["text"]))
-            return "Failed"
+    pats = [(p.format(house=house), r) for p, r in RESULTS.get(kind, [])]
+    days = [date]
+    prev = (dt.date.fromisoformat(date) - dt.timedelta(days=1)).isoformat()
+    if prev not in roll_dates and not any(a["ch"] == ch and a["date"] == date for a in actions):
+        days.append(prev)
+    for day in days:
+        for a in actions:
+            if a["ch"] != ch or a["date"] != day or (a["seq"], a["text"]) in used:
+                continue
+            t = a["text"].upper().strip()
+            for p, r in pats:
+                if re.match(p, t):
+                    used.add((a["seq"], a["text"]))
+                    return r
     return ""
+
+
+def asm_motion(text: str) -> tuple[str, str]:
+    """A motion as the Assembly's page gives it ('Stirpe; To reconsider': who moved it; what) -> (the step's
+    name on the page, the kind of roll call used to read its outcome)."""
+    what = text.split(";", 1)[-1].strip()
+    w = what.lower()
+    if w.startswith("to reconsider"):
+        return "Motion to reconsider", "reconsider"
+    if w.startswith("to discharge"):
+        return "Motion to discharge the committee", "discharge"
+    if "appeal" in w and "chair" in w:
+        return "Appeal of the chair’s ruling", "appeal"
+    if not what:
+        return "Motion", "motion"
+    return ("Motion " + what[0].lower() + what[1:]) if w.startswith("to ") else f"Motion: {what}", "motion"
 
 
 # ---------------------------------------------------------------- roll calls
 
-def senate_bills(run: Run, yr: int, meta: dict) -> tuple[set, str | None]:
+def senate_bills(run: Run, yr: int, meta: dict, bills: dict) -> tuple[set, str | None]:
     """Bills with Senate floor votes to read: all of them the first time, then those whose votes changed since the
-    last run (the change list). Returns (bills, the new watermark) or (set(), None) if they could not be listed."""
+    last run (the change list). Returns (bills, the new watermark) or (set(), None) if they could not be listed.
+    A first read that runs out of time goes on where it stopped the next day; the watermark is then the time
+    the first read began, so votes taken in between are picked up from the change list."""
     since = (meta.get("senate_since") or {}).get(str(yr))
     started = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()[:19]
     try:
         if not since:
+            fill = meta.setdefault("senate_fill", {}).setdefault(str(yr), started)
             items = run.api_all(f"/bills/{yr}/search", term="votes.items.voteType:FLOOR")
             keys = {parse_bill((it.get("result") or it).get("basePrintNo") or "") for it in items}
-        else:
-            frm = (dt.datetime.fromisoformat(since) - dt.timedelta(days=1)).isoformat()[:19]
-            items = run.api_all(f"/bills/updates/{frm}", filter="vote", detail=True)
-            keys = {parse_bill((it.get("id") or {}).get("basePrintNo") or "") for it in items
-                    if str((it.get("fields") or {}).get("Vote Type") or "").lower() == "floor"
-                    and int((it.get("id") or {}).get("session") or yr) == yr}
+            keys = {k for k in keys if k and (bills.get(k) or {}).get("senate_read", "") < fill[:10]}
+            return keys, fill
+        frm = (dt.datetime.fromisoformat(since) - dt.timedelta(days=1)).isoformat()[:19]
+        items = run.api_all(f"/bills/updates/{frm}", filter="vote", detail=True)
+        keys = {parse_bill((it.get("id") or {}).get("basePrintNo") or "") for it in items
+                if str((it.get("fields") or {}).get("Vote Type") or "").lower() == "floor"
+                and int((it.get("id") or {}).get("session") or yr) == yr}
     except FetchError as e:
         run.problem(f"the Senate's list of bills with floor votes could not be read ({e}); kept the saved votes")
         return set(), None
@@ -663,7 +699,7 @@ def update_votes(run: Run, yr: int, members: dict, meta: dict) -> None:
             new += 1
 
     # Senate floor votes, from Open Legislation.
-    keys, mark = senate_bills(run, yr, meta)
+    keys, mark = senate_bills(run, yr, meta, bills)
     keys |= {h["bill"] for h in held.values() if h.get("session") == session and h.get("ch") == "s" and h.get("bill")}
     quick = run.args.max_new < 2500          # a quick test (--max-new): a sample of bills and the last two Assembly days
     if quick:
@@ -679,7 +715,7 @@ def update_votes(run: Run, yr: int, members: dict, meta: dict) -> None:
             mark = None          # read the change list from the same point again next time
             continue
         read += 1
-        bills[key] = info
+        bills[key] = info | {"senate_read": run.today.isoformat()}
         used: set = set()
         by_day: dict = {}
         for v in sorted(info["floor"], key=lambda v: (v["date"], v["seq"])):
@@ -690,17 +726,18 @@ def update_votes(run: Run, yr: int, members: dict, meta: dict) -> None:
                 pos, d, tot, why = check_senate(v, members)
                 if not why and skip_ceremonial(key, info["title"], tot):
                     continue
-                res = outcome(info["actions"], "s", date, used) if not why else ""
+                res = outcome(info["actions"], "s", date, used, "bill", by_day) if not why else ""
                 rec = {"id": f"{session}-s-{seq}", "ch": "s", "session": session, "seq": seq, "date": date, "bill": key, "q": "",
                        "act": act_of(res), "res": res, "tot": tot,
                        "src": bill_url(key, session), "bill_url": bill_url(key, session), "pos": pos, "d": d}
                 save(rec, why, f"{session}:s-{seq}", bill_url(key, session), f"Senate floor vote on {key} ({date})", key)
     if mark:
         meta.setdefault("senate_since", {})[str(yr)] = mark
+        (meta.get("senate_fill") or {}).pop(str(yr), None)
 
     # Assembly floor votes, from the Assembly's website (each new session day's bills).
     match = asm_matcher(members)
-    days, _ = asm_new_dates(run, yr, meta)
+    days, all_dates = asm_new_dates(run, yr, meta)
     if quick:
         days = dict(sorted(days.items(), key=lambda kv: (kv[0][6:], kv[0][:5]))[-2:])
     # A bill listed for a day whose page does not show that day's vote yet is tried again for two weeks.
@@ -746,15 +783,18 @@ def update_votes(run: Run, yr: int, members: dict, meta: dict) -> None:
             pending.pop(f"{date}|{key}", None)
             used: set = set()
             any_held = False
+            roll_dates = {x["date"] for x in votes}
             for n, v in enumerate(todays, 1):
                 seq = seq_of(iso, key, n)
                 pos, d, tot, why = check_asm(v, match)
                 any_held = any_held or bool(why)
                 if not why and skip_ceremonial(key, info.get("title", ""), tot):
                     continue
-                res = outcome(info.get("actions", []), "h", iso, used) if not why else ""
-                rec = {"id": f"{session}-h-{seq}", "ch": "h", "session": session, "seq": seq, "date": iso, "bill": key, "q": "",
-                       "act": act_of(res), "res": res, "tot": tot,
+                # The page says what each roll call was on: the bill itself ('Assembly Vote') or a motion.
+                act, kind = asm_motion(v["motion"]) if v["kind"] == "motion" else ("", v["kind"])
+                res = outcome(info.get("actions", []), "h", iso, used, kind, roll_dates) if not why and kind else ""
+                rec = {"id": f"{session}-h-{seq}", "ch": "h", "session": session, "seq": seq, "date": iso, "bill": key,
+                       "q": f"Motion: {v['motion']}" if v["motion"] else "", "act": act or act_of(res), "res": res, "tot": tot,
                        "src": url, "bill_url": bill_url(key, session), "pos": pos, "d": d}
                 save(rec, why, f"{session}:h-{seq}", url, f"Assembly vote on {key} ({iso})", key)
             if any_held:
@@ -764,6 +804,11 @@ def update_votes(run: Run, yr: int, members: dict, meta: dict) -> None:
                 meta["asm_dates"][str(yr)].append(date)
         else:
             break          # read this day again (and the later ones) on the next run
+    left = sorted(set(all_dates) - set(meta["asm_dates"][str(yr)]), key=lambda x: (x[6:], x[:5]))
+    if left and not quick:
+        run.problem(f"stopped for today with {len(left)} Assembly floor session days still to read; they are read on the next run"
+                    if run.out_of_time() else
+                    f"{len(left)} Assembly floor session days could not be read in full ({', '.join(left[:3])}); tried again on the next run")
     meta["announced"][session] = sorted(announced)
     write_json(bills_path, {"session": session, "checked": run.today.isoformat(),
                             "bills": {k: {x: y for x, y in b.items() if x not in ("floor",)} for k, b in bills.items()}})

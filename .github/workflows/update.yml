@@ -78,6 +78,7 @@ jobs:
         env:
           EMAIL_RUN: ${{ github.event_name == 'workflow_dispatch' || github.event.schedule == '15 10 * * *' }}
           DC_LIMS_API_KEY: ${{ secrets.DC_LIMS_API_KEY }}   # D.C. Council data service key (sent only to lims.dccouncil.gov)
+          NY_OPENLEG_API_KEY: ${{ secrets.NY_OPENLEG_API_KEY }}   # New York Senate Open Legislation key (sent only to legislation.nysenate.gov)
         run: |
           set +e
           python pipeline/states_update.py --data data $([ "$EMAIL_RUN" = true ] && echo --email-run)
