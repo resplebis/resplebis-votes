@@ -286,7 +286,14 @@ def probe(run: Run, yr: int) -> None:
 def asm_floor_dates(run: Run, yr: int) -> list[str]:
     page = run.asm(f"{ASM}/leg/?sh=advanced", {"term": yr, "leg_type": "A", "house": "", "by": "a", "evt_fld": "Term"})
     m = re.search(r"<select[^>]*name='floor_vote'[^>]*>(.*?)</select>", page, re.S)
-    return [d for d in re.findall(r"<option value='(\d\d/\d\d/\d{4})'", m.group(1))] if m else []
+    if not m:
+        raise FetchError("the bill search form no longer has its list of floor vote days")
+    return re.findall(r"<option value='(\d\d/\d\d/\d{4})'", m.group(1))
+
+
+def asm_iso(date: str) -> str:
+    """The Assembly website's '06/17/2025' -> '2025-06-17'."""
+    return f"{date[6:]}-{date[:2]}-{date[3:5]}"
 
 
 def asm_bills_on(run: Run, yr: int, date: str) -> list[str] | None:
@@ -332,13 +339,11 @@ def asm_directory(run: Run) -> dict:
         slug = re.search(r'<a href="([A-Za-z0-9.\-\']+)"', it)
         img = re.search(r'<img src="(/write/upload/member_files/\d+/headshot/\d+\.jpg)', it)
         email = next((x for x in L if re.fullmatch(r"[\w.+-]+@nyassembly\.gov", x)), "")
-        albany = []
-        if "Albany, NY 12248" in " ".join(L):
-            k = next(i for i, x in enumerate(L) if x.startswith("Albany, NY 12248"))
+        albany, phone = [], ""
+        k = next((i for i, x in enumerate(L) if x.startswith("Albany, NY 12248")), None)
+        if k:
             albany = [L[k - 1], L[k]]
             phone = L[k + 1] if k + 1 < len(L) and re.fullmatch(r"\d{3}-\d{3}-\d{4}", L[k + 1]) else ""
-        else:
-            phone = ""
         if d.isdigit() and name:
             out[d] = {"name": htmlmod.unescape(name.group(1)).strip(), "url": f"{ASM}/mem/{slug.group(1)}" if slug else f"{ASM}/mem/",
                       "email": email, "office": albany,
@@ -367,6 +372,25 @@ def skip_ceremonial(key: str, title: str, tot: dict) -> bool:
             and tot.get("N", 0) < 0.1 * max(1, tot.get("Y", 0) + tot.get("N", 0)))
 
 
+def last_name(name: str) -> str:
+    """'Frank Jereis' -> 'Jereis'; 'John Doe, Jr.' or 'John Doe III' -> 'Doe'."""
+    parts = [p for p in name.replace(",", " ").split() if not re.fullmatch(r"(jr|sr)\.?|i{2,3}|iv", p, re.I)]
+    return parts[-1] if parts else name.strip()
+
+
+def move_votes(run: Run, old: str, new: str) -> None:
+    """Record the votes saved under one member id under another (a directory stand-in replaced by the member)."""
+    for p in (run.dir / "votes").glob("*/h-*.json"):
+        rec = read_json(p, None)
+        if not rec or old not in (rec.get("pos") or {}):
+            continue
+        rec["pos"][new] = rec["pos"].pop(old)
+        if old in (rec.get("d") or {}):
+            rec["d"][new] = rec["d"].pop(old)
+        write_json(p, rec)
+    (run.dir / "photos" / f"{old}.jpg").unlink(missing_ok=True)
+
+
 def update_members(run: Run, yr: int) -> dict:
     path = run.dir / "members.json"
     doc = read_json(path, {}) or {}
@@ -376,11 +400,17 @@ def update_members(run: Run, yr: int) -> dict:
     except FetchError as e:
         run.problem(f"the Senate's member list could not be read ({e}); kept the saved list")
         return members
+    # The Assembly's directory and leadership page. If either cannot be read, what was saved is kept.
     try:
-        directory, speaker = asm_directory(run), asm_speaker(run)
+        directory = asm_directory(run)
     except FetchError as e:
         run.problem(f"the Assembly member directory could not be read ({e}); Assembly contact details kept as saved")
-        directory, speaker = {}, ""
+        directory = None
+    try:
+        speaker = asm_speaker(run) or None
+    except FetchError as e:
+        print(f"  the Assembly's leadership page could not be read ({e}); the Speaker kept as saved", flush=True)
+        speaker = None
     found = {}
     for it in items:
         ch = {"SENATE": "s", "ASSEMBLY": "h"}.get(it.get("chamber") or "")
@@ -392,32 +422,36 @@ def update_members(run: Run, yr: int) -> dict:
         d = str((sess[-1] if sess else it).get("districtCode") or it.get("districtCode") or "")
         m = {"id": mid, "ch": ch, "name": person.get("fullName") or it.get("fullName") or "", "last": person.get("lastName") or "",
              "d": d, "party": "", "shorts": sorted({x["shortName"] for x in sess if x.get("shortName")} | {it.get("shortName") or ""} - {""}),
-             "current": bool(it.get("incumbent")), "leader": None, "role": ""}
+             "current": bool(it.get("incumbent"))}
         if ch == "s":
-            m["url"] = f"{SENATE_SITE}/district/{d}"
-            m["email"] = person.get("email") or ""
+            m.update({"leader": None, "role": "", "url": f"{SENATE_SITE}/district/{d}", "email": person.get("email") or ""})
             img = it.get("imgName") or person.get("imgName") or ""
             m["photo_url"] = OPENLEG_IMG + urllib.parse.quote(img) if img and not img.startswith("no_image") else ""
         else:
-            dr = directory.get(d) or {}
+            dr = (directory or {}).get(d) or {}
             if dr and fold(m["last"]).lower() in fold(dr["name"]).lower():
                 m.update({"url": dr["url"], "email": dr["email"], "office": dr["office"], "phone": dr["phone"], "photo_url": dr["img"]})
-            else:
-                m.setdefault("url", f"{ASM}/mem/")
-            sp, nm = fold(speaker).lower().replace(".", "").split(), fold(m["name"]).lower().replace(".", "").split()
-            if sp and nm and m["current"] and (sp[0], sp[-1]) == (nm[0], nm[-1]):          # "Carl E. Heastie" = "Carl Heastie"
-                m["leader"], m["role"] = "h", "Speaker of the Assembly"
+            elif directory is not None or mid not in members:
+                m.update({"url": f"{ASM}/mem/", "email": "", "office": [], "phone": "", "photo_url": ""})
+            if speaker is not None:          # otherwise the saved Speaker stays
+                sp, nm = fold(speaker).lower().replace(".", "").split(), fold(m["name"]).lower().replace(".", "").split()
+                is_sp = bool(sp and nm and m["current"] and (sp[0], sp[-1]) == (nm[0], nm[-1]))          # "Carl E. Heastie" = "Carl Heastie"
+                m["leader"], m["role"] = ("h", "Speaker of the Assembly") if is_sp else (None, "")
+            elif not m["current"]:
+                m["leader"], m["role"] = None, ""
         found[mid] = m
     # An Assembly seat the Senate's list has no current member for yet (a special election winner it has not
     # added): the member the Assembly's own directory lists for it.
     held_seats = {m["d"] for m in found.values() if m["ch"] == "h" and m["current"]}
-    for d, dr in directory.items():
+    for d, dr in (directory or {}).items():
         if d not in held_seats:
-            last = dr["name"].split()[-1]
+            last = last_name(dr["name"])
             mid = f"hdir{d}-{re.sub(r'[^a-z]', '', fold(last).lower())}"
             found[mid] = {"id": mid, "ch": "h", "name": dr["name"], "last": last, "d": d, "party": "", "shorts": [last.upper()],
                           "current": True, "leader": None, "role": "", "url": dr["url"], "email": dr["email"], "office": dr["office"],
                           "phone": dr["phone"], "photo_url": dr["img"], "source": "Assembly directory"}
+    if directory is None:          # the directory's own members stay as saved until it can be read again
+        found.update({mid: members[mid] for mid in members if mid.startswith("hdir") and members[mid].get("current")})
     for ch, seats in (("s", 63), ("h", 150)):
         n = sum(1 for m in found.values() if m["ch"] == ch and m["current"])
         if n < seats * 0.85:
@@ -428,11 +462,26 @@ def update_members(run: Run, yr: int) -> dict:
         m = members.get(mid) or {"id": mid, "first_seen": today}
         was = m.get("current")
         m.update(r)
+        m["sessions"] = sorted(set(m.get("sessions") or []) | {yr})
         if r["current"]:
             m.pop("left", None)
         elif was:
             m["left"] = today
         members[mid] = m
+    # Members no longer on the list (after a new session starts, or a directory stand-in) are former members.
+    for mid, m in members.items():
+        if mid not in found and m.get("current"):
+            m.update({"current": False, "left": today, "leader": None, "role": ""})
+    # A seat filled from the Assembly's directory, once the Senate's list adds that member: the votes recorded
+    # for the stand-in move to the member, and the stand-in is removed.
+    for mid in [k for k in members if k.startswith("hdir")]:
+        old = members[mid]
+        new = next((m for m in found.values() if m["ch"] == "h" and not m["id"].startswith("hdir") and m["current"]
+                    and m["d"] == old["d"] and fold(m["last"]).lower() == fold(old["last"]).lower()), None)
+        if new:
+            move_votes(run, mid, new["id"])
+            del members[mid]
+            print(f"  {old['name']} (Assembly District {old['d']}) is now on the Senate's member list; votes moved", flush=True)
     photos = run.dir / "photos"
     photos.mkdir(parents=True, exist_ok=True)
     from PIL import Image, ImageOps
@@ -599,13 +648,14 @@ def asm_new_dates(run: Run, yr: int, meta: dict) -> tuple[dict, list]:
     return out, dates
 
 
-def asm_matcher(members: dict):
+def asm_matcher(members: dict, yr: int):
+    """Roll call names -> Assembly members of this session (a stand-in from the directory only while it is current)."""
     by_short: dict = {}
     for m in members.values():
-        if m["ch"] == "h":
+        if m["ch"] == "h" and yr in (m.get("sessions") or []) and (m.get("current") or not m["id"].startswith("hdir")):
             for s in m.get("shorts") or []:
                 by_short.setdefault(short_key(s), []).append(m)
-    speaker = [m for m in members.values() if m["ch"] == "h" and m.get("leader") == "h"]
+    speaker = [m for m in members.values() if m["ch"] == "h" and m.get("leader") == "h" and m.get("current")]
 
     def match(name: str) -> list:
         k = short_key(name)
@@ -640,6 +690,8 @@ def check_asm(v: dict, match) -> tuple[dict, dict, dict, str]:
         m = next(iter(ms.values()))
         if m["id"] in pos:
             return {}, {}, {}, f"{name} is listed twice"
+        if m["d"] in d.values():
+            return {}, {}, {}, f"two names on it were matched to members for Assembly District {m['d']}"
         pos[m["id"]], d[m["id"]] = c, m["d"]
     tot = {c: 0 for c in "YNXEA"}
     for c in pos.values():
@@ -698,8 +750,21 @@ def update_votes(run: Run, yr: int, members: dict, meta: dict) -> None:
             run.changed.append(rec["id"])
             new += 1
 
+    today = run.today.isoformat()
+
+    def ago(days: int) -> str:
+        return (run.today - dt.timedelta(days=days)).isoformat()
+
+    # Read again on later runs: Senate bills that could not be read (two weeks), and recent votes whose result
+    # the bill's actions did not give yet, since the actions can lag a day behind the vote (one week).
+    s_retry = meta.setdefault("senate_retry", {}).setdefault(str(yr), {})
+    recheck = meta.setdefault("recheck", {}).setdefault(str(yr), {})
+    for item in [i for i, since in recheck.items() if since < ago(7)]:
+        recheck.pop(item)
+
     # Senate floor votes, from Open Legislation.
     keys, mark = senate_bills(run, yr, meta, bills)
+    keys |= set(s_retry) | {i.split("|")[1] for i in recheck if i.startswith("s|")}
     keys |= {h["bill"] for h in held.values() if h.get("session") == session and h.get("ch") == "s" and h.get("bill")}
     quick = run.args.max_new < 2500          # a quick test (--max-new): a sample of bills and the last two Assembly days
     if quick:
@@ -712,10 +777,12 @@ def update_votes(run: Run, yr: int, members: dict, meta: dict) -> None:
             break
         info = bill_info(run, yr, key)
         if not info:
-            mark = None          # read the change list from the same point again next time
+            s_retry.setdefault(key, today)
             continue
+        s_retry.pop(key, None)
+        recheck.pop(f"s|{key}", None)
         read += 1
-        bills[key] = info | {"senate_read": run.today.isoformat()}
+        bills[key] = info | {"senate_read": today}
         used: set = set()
         by_day: dict = {}
         for v in sorted(info["floor"], key=lambda v: (v["date"], v["seq"])):
@@ -723,38 +790,55 @@ def update_votes(run: Run, yr: int, members: dict, meta: dict) -> None:
         for date, vs in by_day.items():
             for n, v in enumerate(vs, 1):
                 seq = seq_of(date, key, n)
+                hk = f"{session}:s-{seq}"
                 pos, d, tot, why = check_senate(v, members)
                 if not why and skip_ceremonial(key, info["title"], tot):
+                    held.pop(hk, None)
                     continue
                 res = outcome(info["actions"], "s", date, used, "bill", by_day) if not why else ""
+                if not why and not res and date >= ago(7):
+                    recheck.setdefault(f"s|{key}", today)
                 rec = {"id": f"{session}-s-{seq}", "ch": "s", "session": session, "seq": seq, "date": date, "bill": key, "q": "",
                        "act": act_of(res), "res": res, "tot": tot,
                        "src": bill_url(key, session), "bill_url": bill_url(key, session), "pos": pos, "d": d}
-                save(rec, why, f"{session}:s-{seq}", bill_url(key, session), f"Senate floor vote on {key} ({date})", key)
+                save(rec, why, hk, bill_url(key, session), f"Senate floor vote on {key} ({date})", key)
     if mark:
         meta.setdefault("senate_since", {})[str(yr)] = mark
         (meta.get("senate_fill") or {}).pop(str(yr), None)
+    stale = sorted(k for k, since in s_retry.items() if since <= ago(3))
+    if stale:
+        run.problem(f"{len(stale)} Senate bills could not be read for three days or more ({', '.join(stale[:5])}); "
+                    "each is tried again for two weeks")
+    for k in [k for k, since in s_retry.items() if since < ago(14)]:
+        s_retry.pop(k)
 
     # Assembly floor votes, from the Assembly's website (each new session day's bills).
-    match = asm_matcher(members)
+    match = asm_matcher(members, yr)
     days, all_dates = asm_new_dates(run, yr, meta)
+    done = meta["asm_dates"][str(yr)]
     if quick:
         days = dict(sorted(days.items(), key=lambda kv: (kv[0][6:], kv[0][:5]))[-2:])
-    # A bill listed for a day whose page does not show that day's vote yet is tried again for two weeks.
+    # A bill listed for a day whose page does not show that day's vote yet, could not be read, or had a roll
+    # call held back is tried again for two weeks.
     pending = meta.setdefault("asm_pending", {}).setdefault(str(yr), {})
     for item in list(pending):
         date, key = item.split("|")
-        if pending[item] < (run.today - dt.timedelta(days=14)).isoformat():
-            iso = f"{date[6:]}-{date[:2]}-{date[3:5]}"
+        if pending[item] < ago(14):
+            iso = asm_iso(date)
             if not any(h.get("bill") == key and h.get("label", "").endswith(f"({iso})") for h in held.values()):
-                save({"ch": "h"}, "the bill’s Assembly page does not show this vote", f"{session}:h-{iso}-{key}",
+                save({"ch": "h"}, "the bill’s Assembly page has not shown this vote, or could not be read", f"{session}:h-{iso}-{key}",
                      f"{ASM}/leg/?bn={asm_bill_code(key)}&term={yr}", f"Assembly vote on {key} ({iso})", key)
             pending.pop(item)          # after two weeks it stays listed as held back and is no longer read
-        else:
-            days.setdefault(date, []).append(key)
+        elif key not in days.setdefault(date, []):
+            days[date].append(key)
+    for item in [i for i in recheck if i.startswith("h|")]:
+        _, date, key = item.split("|")
+        if key not in days.setdefault(date, []):
+            days[date].append(key)
     pages: dict = {}
     for date, day_bills in days.items():
         complete = True
+        iso = asm_iso(date)
         for key in day_bills:
             if run.out_of_time():
                 complete = False
@@ -767,44 +851,52 @@ def update_votes(run: Run, yr: int, members: dict, meta: dict) -> None:
                 except FetchError as e:
                     run.failures += 1
                     print(f"  Assembly page for {key} could not be read ({e}); will retry", flush=True)
-                    complete = False
+                    pending.setdefault(f"{date}|{key}", today)
                     continue
             votes, url = pages[key]
-            if key not in bills or bills[key].get("checked", "") < run.today.isoformat():
+            if key not in bills or bills[key].get("checked", "") < today:
                 info = bill_info(run, yr, key)
                 if info:
                     bills[key] = (bills.get(key) or {}) | info
-            info = bills.get(key, {})
-            iso = f"{date[6:]}-{date[:2]}-{date[3:5]}"
+            if key not in bills:          # no title or actions yet: read again on the next run
+                pending.setdefault(f"{date}|{key}", today)
+                continue
+            info = bills[key]
             todays = [v for v in votes if v["date"] == iso]
             if not todays:
-                pending.setdefault(f"{date}|{key}", run.today.isoformat())
+                pending.setdefault(f"{date}|{key}", today)
                 continue
-            pending.pop(f"{date}|{key}", None)
+            since = pending.pop(f"{date}|{key}", None)
+            recheck.pop(f"h|{date}|{key}", None)
             used: set = set()
             any_held = False
             roll_dates = {x["date"] for x in votes}
             for n, v in enumerate(todays, 1):
                 seq = seq_of(iso, key, n)
+                hk = f"{session}:h-{seq}"
                 pos, d, tot, why = check_asm(v, match)
                 any_held = any_held or bool(why)
                 if not why and skip_ceremonial(key, info.get("title", ""), tot):
+                    held.pop(hk, None)
                     continue
                 # The page says what each roll call was on: the bill itself ('Assembly Vote') or a motion.
                 act, kind = asm_motion(v["motion"]) if v["kind"] == "motion" else ("", v["kind"])
                 res = outcome(info.get("actions", []), "h", iso, used, kind, roll_dates) if not why and kind else ""
+                if not why and not res and kind in RESULTS and iso >= ago(7):
+                    recheck.setdefault(f"h|{date}|{key}", today)
                 rec = {"id": f"{session}-h-{seq}", "ch": "h", "session": session, "seq": seq, "date": iso, "bill": key,
                        "q": f"Motion: {v['motion']}" if v["motion"] else "", "act": act or act_of(res), "res": res, "tot": tot,
                        "src": url, "bill_url": bill_url(key, session), "pos": pos, "d": d}
-                save(rec, why, f"{session}:h-{seq}", url, f"Assembly vote on {key} ({iso})", key)
+                save(rec, why, hk, url, f"Assembly vote on {key} ({iso})", key)
             if any_held:
-                pending.setdefault(f"{date}|{key}", run.today.isoformat())          # tried again for two weeks
+                pending[f"{date}|{key}"] = since or today          # tried again for two weeks from the first try
         if complete:
-            if date not in meta["asm_dates"][str(yr)] and not quick:
-                meta["asm_dates"][str(yr)].append(date)
+            # A day is read again until it is two days old: the evening run can read a day still in session.
+            if date not in done and not quick and iso <= ago(2):
+                done.append(date)
         else:
             break          # read this day again (and the later ones) on the next run
-    left = sorted(set(all_dates) - set(meta["asm_dates"][str(yr)]), key=lambda x: (x[6:], x[:5]))
+    left = sorted((x for x in set(all_dates) - set(done) if asm_iso(x) <= ago(2)), key=asm_iso)
     if left and not quick:
         run.problem(f"stopped for today with {len(left)} Assembly floor session days still to read; they are read on the next run"
                     if run.out_of_time() else
