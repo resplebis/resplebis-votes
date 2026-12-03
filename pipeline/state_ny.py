@@ -348,6 +348,8 @@ def asm_directory(run: Run) -> dict:
             out[d] = {"name": htmlmod.unescape(name.group(1)).strip(), "url": f"{ASM}/mem/{slug.group(1)}" if slug else f"{ASM}/mem/",
                       "email": email, "office": albany,
                       "phone": phone, "img": ASM + img.group(1) if img else ""}
+    if len(out) < 128:          # fewer than 85% of the 150 seats: the page has changed, not the Assembly
+        raise FetchError(f"only {len(out)} members could be read from the member directory")
     return out
 
 
@@ -378,6 +380,19 @@ def last_name(name: str) -> str:
     return parts[-1] if parts else name.strip()
 
 
+def name_words(name: str) -> list[str]:
+    """'Rodneyse Bichotte Hermelyn' -> ['rodneyse', 'bichotte', 'hermelyn'] (no initials, suffixes or punctuation)."""
+    words = re.sub(r"[^a-z]+", " ", fold(name).lower()).split()
+    return [w for w in words if len(w) > 1 and w not in ("jr", "sr", "ii", "iii", "iv")]
+
+
+def same_person(directory_name: str, full: str, last: str) -> bool:
+    """The directory's 'Frank Jereis' and the Senate list's 'Frank Jereis' (last name 'Jereis'): same first name and
+    the same last name (a two-word last name such as 'Bichotte Hermelyn' counts as one)."""
+    a, b, ln = name_words(directory_name), name_words(full), name_words(last)
+    return bool(a and b and ln and a[0] == b[0] and " ".join(a).endswith(" ".join(ln)))
+
+
 def move_votes(run: Run, old: str, new: str) -> None:
     """Record the votes saved under one member id under another (a directory stand-in replaced by the member)."""
     for p in (run.dir / "votes").glob("*/h-*.json"):
@@ -395,6 +410,8 @@ def update_members(run: Run, yr: int) -> dict:
     path = run.dir / "members.json"
     doc = read_json(path, {}) or {}
     members = {m["id"]: m for m in doc.get("members", [])}
+    for m in members.values():          # saved before members listed their sessions: the session of that list
+        m.setdefault("sessions", [session_start(int((doc.get("checked") or str(yr))[:4]))])
     try:
         items = run.api_all(f"/members/{yr}", full=True)
     except FetchError as e:
@@ -451,7 +468,8 @@ def update_members(run: Run, yr: int) -> dict:
                           "current": True, "leader": None, "role": "", "url": dr["url"], "email": dr["email"], "office": dr["office"],
                           "phone": dr["phone"], "photo_url": dr["img"], "source": "Assembly directory"}
     if directory is None:          # the directory's own members stay as saved until it can be read again
-        found.update({mid: members[mid] for mid in members if mid.startswith("hdir") and members[mid].get("current")})
+        found.update({mid: members[mid] for mid in members if mid.startswith("hdir") and members[mid].get("current")
+                      and members[mid]["d"] not in held_seats})
     for ch, seats in (("s", 63), ("h", 150)):
         n = sum(1 for m in found.values() if m["ch"] == ch and m["current"])
         if n < seats * 0.85:
@@ -477,7 +495,7 @@ def update_members(run: Run, yr: int) -> dict:
     for mid in [k for k in members if k.startswith("hdir")]:
         old = members[mid]
         new = next((m for m in found.values() if m["ch"] == "h" and not m["id"].startswith("hdir") and m["current"]
-                    and m["d"] == old["d"] and fold(m["last"]).lower() == fold(old["last"]).lower()), None)
+                    and m["d"] == old["d"] and same_person(old["name"], m["name"], m["last"])), None)
         if new:
             move_votes(run, mid, new["id"])
             del members[mid]
@@ -750,6 +768,22 @@ def update_votes(run: Run, yr: int, members: dict, meta: dict) -> None:
             run.changed.append(rec["id"])
             new += 1
 
+    # A new session: what the last session still had to retry is listed as held back (no longer read).
+    for name in ("asm_pending", "senate_retry", "recheck"):
+        for old in [k for k in (meta.get(name) or {}) if k != str(yr)]:
+            osess = ny_session(int(old))
+            for item, since in meta[name].pop(old).items():
+                if name == "recheck":
+                    continue          # those votes are published; only their result line stays blank
+                if name == "asm_pending":
+                    date, key = item.split("|")
+                    hk, url, label = f"{osess}:h-{asm_iso(date)}-{key}", f"{ASM}/leg/?bn={asm_bill_code(key)}&term={old}", f"Assembly vote on {key} ({asm_iso(date)})"
+                else:
+                    key = item
+                    hk, url, label = f"{osess}:s-bill-{key}", bill_url(key, osess), f"Senate floor votes on {key}"
+                if not any(h.get("bill") == key and h.get("session") == osess and h.get("label") == label for h in held.values()):
+                    held.setdefault(hk, {"since": since, "ch": "h" if name == "asm_pending" else "s", "seq": 0, "session": osess, "url": url,
+                                         "why": "not read again after the session ended", "label": label, "bill": key})
     today = run.today.isoformat()
 
     def ago(days: int) -> str:
@@ -777,9 +811,11 @@ def update_votes(run: Run, yr: int, members: dict, meta: dict) -> None:
             break
         info = bill_info(run, yr, key)
         if not info:
-            s_retry.setdefault(key, today)
+            if f"{session}:s-bill-{key}" not in held:          # already listed as held back: just read again next run
+                s_retry.setdefault(key, today)
             continue
         s_retry.pop(key, None)
+        held.pop(f"{session}:s-bill-{key}", None)
         recheck.pop(f"s|{key}", None)
         read += 1
         bills[key] = info | {"senate_read": today}
@@ -809,7 +845,9 @@ def update_votes(run: Run, yr: int, members: dict, meta: dict) -> None:
     if stale:
         run.problem(f"{len(stale)} Senate bills could not be read for three days or more ({', '.join(stale[:5])}); "
                     "each is tried again for two weeks")
-    for k in [k for k, since in s_retry.items() if since < ago(14)]:
+    for k in [k for k, since in s_retry.items() if since < ago(14)]:          # listed as held back, and still read each run
+        save({"ch": "s"}, "the bill could not be read from the Senate’s Open Legislation service for two weeks",
+             f"{session}:s-bill-{k}", bill_url(k, session), f"Senate floor votes on {k}", k)
         s_retry.pop(k)
 
     # Assembly floor votes, from the Assembly's website (each new session day's bills).
@@ -818,6 +856,7 @@ def update_votes(run: Run, yr: int, members: dict, meta: dict) -> None:
     done = meta["asm_dates"][str(yr)]
     if quick:
         days = dict(sorted(days.items(), key=lambda kv: (kv[0][6:], kv[0][:5]))[-2:])
+    listed = set(days)          # days whose full bill list was read this run (only these can be marked done)
     # A bill listed for a day whose page does not show that day's vote yet, could not be read, or had a roll
     # call held back is tried again for two weeks.
     pending = meta.setdefault("asm_pending", {}).setdefault(str(yr), {})
@@ -892,7 +931,7 @@ def update_votes(run: Run, yr: int, members: dict, meta: dict) -> None:
                 pending[f"{date}|{key}"] = since or today          # tried again for two weeks from the first try
         if complete:
             # A day is read again until it is two days old: the evening run can read a day still in session.
-            if date not in done and not quick and iso <= ago(2):
+            if date in listed and date not in done and not quick and iso <= ago(2):
                 done.append(date)
         else:
             break          # read this day again (and the later ones) on the next run
