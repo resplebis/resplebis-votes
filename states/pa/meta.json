@@ -1893,6 +1893,10 @@
    "votes": 1753
   }
  },
- "last_checked": "2026-12-04T11:20:01+00:00",
- "problems": []
+ "last_checked": "2026-12-05T11:15:29+00:00",
+ "problems": [
+  "member lists could not be read (HTTP 503 for https://www.palegis.us/house/members); kept the saved list",
+  "the House of Representatives roll call list could not be read (HTTP 503 for https://www.palegis.us/house/roll-calls?sessYr=2025&sessInd=0); kept the saved votes",
+  "the Senate roll call list could not be read (HTTP 503 for https://www.palegis.us/senate/roll-calls?sessYr=2025&sessInd=0); kept the saved votes"
+ ]
 }
