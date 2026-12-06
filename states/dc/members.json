@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-05",
+ "checked": "2026-12-06",
  "members": [
   {
    "id": "brianne-k-nadeau",
@@ -14,7 +14,7 @@
    "title": "Councilmember",
    "county": "Ward 1",
    "current": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "party": "D",
    "since": "2015-01-01",
    "since_exact": false,
@@ -33,7 +33,7 @@
     "Housing"
    ],
    "img": "https://dccouncil.gov/wp-content/uploads/2017/03/Copy-of-IMG_0900_Fotor-scaled.jpg",
-   "details_checked": "2026-11-29"
+   "details_checked": "2026-12-06"
   },
   {
    "id": "brooke-pinto",
@@ -48,7 +48,7 @@
    "title": "Councilmember",
    "county": "Ward 2",
    "current": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "party": "D",
    "since": "2020-01-01",
    "since_exact": false,
@@ -67,7 +67,7 @@
     "Youth Affairs"
    ],
    "img": "https://dccouncil.gov/wp-content/uploads/2025/02/CM-Pinto-Headshot.jpg",
-   "details_checked": "2026-11-29"
+   "details_checked": "2026-12-06"
   },
   {
    "id": "matthew-frumin",
@@ -82,7 +82,7 @@
    "title": "Councilmember",
    "county": "Ward 3",
    "current": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "party": "D",
    "since": "2023-01-01",
    "since_exact": false,
@@ -101,7 +101,7 @@
     "Housing"
    ],
    "img": "https://dccouncil.gov/wp-content/uploads/2023/01/Headshot1-scaled.jpg",
-   "details_checked": "2026-11-29"
+   "details_checked": "2026-12-06"
   },
   {
    "id": "janeese-lewis-george",
@@ -116,7 +116,7 @@
    "title": "Councilmember",
    "county": "Ward 4",
    "current": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "party": "D",
    "since": "2021-01-01",
    "since_exact": false,
@@ -135,7 +135,7 @@
     "Transportation and the Environment"
    ],
    "img": "https://dccouncil.gov/wp-content/uploads/2025/02/Lewis-George-Photo-scaled.jpg",
-   "details_checked": "2026-11-29"
+   "details_checked": "2026-12-06"
   },
   {
    "id": "zachary-parker",
@@ -150,7 +150,7 @@
    "title": "Councilmember",
    "county": "Ward 5",
    "current": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "party": "D",
    "since": "2023-01-01",
    "since_exact": false,
@@ -169,7 +169,7 @@
     "Transportation and the Environment"
    ],
    "img": "https://dccouncil.gov/wp-content/uploads/2023/01/phs-scaled.jpg",
-   "details_checked": "2026-11-29"
+   "details_checked": "2026-12-06"
   },
   {
    "id": "charles-allen",
@@ -184,7 +184,7 @@
    "title": "Councilmember",
    "county": "Ward 6",
    "current": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "party": "D",
    "since": "2015-01-01",
    "since_exact": false,
@@ -203,7 +203,7 @@
     "Sub-Committee on Local Business Development"
    ],
    "img": "https://dccouncil.gov/wp-content/uploads/2017/06/CM-Allen-Headshot-edit.jpg",
-   "details_checked": "2026-11-29"
+   "details_checked": "2026-12-06"
   },
   {
    "id": "wendell-felder",
@@ -218,7 +218,7 @@
    "title": "Councilmember",
    "county": "Ward 7",
    "current": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "party": "D",
    "since": "2025-01-01",
    "since_exact": false,
@@ -238,7 +238,7 @@
     "Public Works and Operations"
    ],
    "img": "https://dccouncil.gov/wp-content/uploads/2025/02/Felder-Photo.jpg",
-   "details_checked": "2026-11-29"
+   "details_checked": "2026-12-06"
   },
   {
    "id": "trayon-white",
@@ -253,7 +253,7 @@
    "title": "Councilmember",
    "county": "Ward 8",
    "current": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "party": "D",
    "since": "2017-01-01",
    "since_exact": false,
@@ -266,7 +266,7 @@
    "phone": "(202)724-8045",
    "committees": [],
    "img": "https://dccouncil.gov/wp-content/uploads/2017/06/tw.jpg",
-   "details_checked": "2026-11-29"
+   "details_checked": "2026-12-06"
   },
   {
    "id": "anita-bonds",
@@ -281,7 +281,7 @@
    "title": "Councilmember",
    "county": "All of D.C. (at-large)",
    "current": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "party": "D",
    "since": "2012-01-01",
    "since_exact": false,
@@ -300,7 +300,7 @@
     "Judiciary and Public Safety"
    ],
    "img": "https://dccouncil.gov/wp-content/uploads/2017/03/20201025_225755.jpg",
-   "details_checked": "2026-11-29"
+   "details_checked": "2026-12-06"
   },
   {
    "id": "doni-crawford",
@@ -327,7 +327,7 @@
    "title": "Councilmember",
    "county": "All of D.C. (at-large)",
    "current": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "party": "I",
    "since": "2021-01-01",
    "since_exact": false,
@@ -346,7 +346,7 @@
     "Transportation and the Environment"
    ],
    "img": "https://dccouncil.gov/wp-content/uploads/2025/02/Henderson_Christina-Photo-scaled.jpg",
-   "details_checked": "2026-11-29"
+   "details_checked": "2026-12-06"
   },
   {
    "id": "jamal-holtz",
@@ -361,7 +361,7 @@
    "title": "Councilmember",
    "county": "All of D.C. (at-large)",
    "current": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "since": "2026-11-01",
    "since_exact": false,
    "office": [
@@ -372,7 +372,7 @@
    "phone": "(202) 724-8174",
    "committees": [],
    "img": "https://dccouncil.gov/wp-content/uploads/2026/11/JamalHoltz4.jpg",
-   "details_checked": "2026-11-29"
+   "details_checked": "2026-12-06"
   },
   {
    "id": "kenyan-r-mcduffie",
@@ -399,7 +399,7 @@
    "title": "Chairman",
    "county": "All of D.C. (at-large)",
    "current": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "party": "D",
    "since": "1999-01-01",
    "since_exact": false,
@@ -414,7 +414,7 @@
     "Committee of the Whole (Chair)"
    ],
    "img": "https://dccouncil.gov/wp-content/uploads/2017/03/Photo-107-002.jpg",
-   "details_checked": "2026-11-29"
+   "details_checked": "2026-12-06"
   },
   {
    "id": "elissa-silverman",
@@ -429,7 +429,7 @@
    "title": "Councilmember",
    "county": "All of D.C. (at-large)",
    "current": true,
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "party": "I",
    "since": "2015-01-01",
    "since_exact": false,
@@ -447,7 +447,7 @@
     "Youth Affairs"
    ],
    "img": "https://dccouncil.gov/wp-content/uploads/2017/03/cmes.jpg",
-   "details_checked": "2026-11-29"
+   "details_checked": "2026-12-06"
   },
   {
    "id": "robert-c-white",
