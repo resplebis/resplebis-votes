@@ -349,6 +349,30 @@ Differences worth knowing:
 - **No photos**, and no office or phone for senators: there is no open official list of them. Each
   member's card links to the official page.
 
+**Florida** (https://votes.resplebis.com/states/florida) has its own
+https://github.com/resplebis/resplebis-votes/blob/main/states/fl/highlights.yml and
+https://github.com/resplebis/resplebis-votes/blob/main/states/fl/topics.yml (same topic ids).
+Differences worth knowing:
+
+- The 120 House and 40 Senate districts are drawn separately.
+- Bill numbers are written like `track: [HB 1205]`, `track: [SB 4]` or `track: [HJR 1215]`. Leave out
+  "CS/", which only means that a committee rewrote the bill. Numbers start again every year and in every
+  special session: `session: 2026` is the 2026 regular session and `session: 2026F` is a special
+  session, whose bill numbers end in the same letter (`track: [HJR 1F]`).
+- Often the same bill is filed in both chambers (companions) and only one is voted on. The other shows
+  as "Set aside … for a companion bill that passed", with its number. Track the one that passed.
+- Each vote shows the Legislature's own **official summary** of the bill. It describes the bill's latest
+  version, so it may not fit a vote taken before the bill was changed; the page says so.
+- Most amendments are decided by voice, which leaves no record of who voted how. Only recorded votes are
+  listed.
+- **Photos** are the official House and Senate portraits, credited under each one.
+- The Senate's website asks automated readers to wait 10 seconds between pages, so on a busy day some
+  votes can arrive a day later. The update says how many bills are still to open.
+- A vote is shown only when every name matches one member serving that day and the votes add up to the
+  official totals; otherwise it is listed under "Votes not shown yet".
+- After voters decide on a constitutional amendment, ask Claude to add the official result: the
+  Legislature's website does not give it.
+
 ## 4. Run an update right now
 
 Go to https://github.com/resplebis/resplebis-votes/actions/workflows/update.yml, click

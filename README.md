@@ -159,6 +159,17 @@ Georgia sources (www.legis.ga.gov; no key). The site's pages load votes from a d
 | Members | `housemember_publicinfo.xls` (House: office, phone, email, counties, committees; home addresses, birth dates and family details in it are not read), the Senate seating chart (weekly, only to notice a change), `members.yml` (counties of the Senate districts, from the official results of Nov. 3, 2026) |
 | Map, lookup | Census TIGERweb 500K House and Senate layers, `make_state_map.py GA --separate`; Census geocoder |
 
+Florida sources (no key). www.flsenate.gov covers both chambers; its robots.txt asks for 10 seconds between requests and closes `/api/`. www.flhouse.gov (2 seconds) is used for representatives. Because of the pauses, `states_update.py` reads Florida alongside the other states (`slow_site`), and its first load was run once on a computer (about 10 hours):
+
+| What | Source |
+|---|---|
+| Which bills to open | `/Session/Bills/{2026|2026F}?chamber=both&PageNumber=1`: every bill with its latest action. A bill is opened when it has been on the floor (`EARLY` lists the actions that come before) and its latest action is new; `bills/<session>.json` keeps the last action seen in `seen`. |
+| Votes | The bill's page, `/Session/Bill/{2026}/{1205}`, lists every floor vote in both chambers with its amendment number; each links to a one-page PDF with the question, totals and every member by name and district. The outcome comes from the bill's history. House votes are numbered through the term; Senate votes start again at 1 each day, so the id adds the date (`2026s6-s-602005` = June 2, vote 5). Sessions: `2026rs`, and `2026s6` for 2026F (the letter's place in the alphabet). |
+| Bills | The same page: title, official summary (`sum`, written only into each vote's own file), history, chapter number. `VOTERS` holds the voters' decisions on constitutional amendments, from the Division of Elections. |
+| Representatives | `/Sections/Representatives/representatives.aspx` (party, district, counties, dates of service; `?LegislativeTermId=91` for 2024-2026), `contactmember.aspx` (offices), the committees' pages, `/FileStores/Web/Imaging/Member/{id}.jpg` (portrait) |
+| Senators | `/Senators` and `/Senators/2024-2026` (party, district, counties, dates), each senator's page (offices, committees, portrait) |
+| Map, lookup | Census TIGERweb 500K House and Senate layers, `make_state_map.py FL --separate`; Census geocoder |
+
 Adding a state: write `pipeline/state_<st>.py` with a `CONFIG` and `update()` like Maryland's
 or Virginia's (plus `parse_bill`, `bill_label`, and optionally `bill_url`, `area_key`,
 `public_config`, `KEY_STEP`, `AMEND`), add it to `pipeline/state_connectors.py`, run

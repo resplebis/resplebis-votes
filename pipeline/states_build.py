@@ -125,7 +125,7 @@ def load_state_highlights(path: Path, st: str, mod, topic_ids: list[str], bills_
         if hasattr(mod, "highlight_session"):          # Delaware: General Assemblies (session: 153)
             session = mod.highlight_session(h.get("session"), added_d)
             if not session:
-                raise ConfigError(f"{where}: session should be a General Assembly number like 153, or a year like 2026.")
+                raise ConfigError(f"{where}: session should be {getattr(mod, 'SESSION_HINT', 'a General Assembly number like 153, or a year like 2026')}.")
         elif re.fullmatch(r"\d{4}(rs)?", sv):
             session = f"{sv[:4]}rs"
         elif re.fullmatch(r"\d{4}s\d", sv):

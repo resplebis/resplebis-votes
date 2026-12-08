@@ -50,6 +50,7 @@ CONFIG = {
     # Members take office upon election (Fla. Const. art. III, sec. 15(d)); the 2026-2028 members are serving now.
     "term": {"start": "2026-11-04", "first_year": 2025, "last_year": 2028, "elected": 2026, "election": "2026-11-03"},
     "majority": {},
+    "slow_site": True,          # read alongside the other states (states_update.py)
     "zooms": [
         ["Miami area", [-80.90, 25.40, -80.08, 25.98]],
         ["Fort Lauderdale and Palm Beach", [-80.50, 25.95, -79.98, 26.98]],
@@ -72,7 +73,31 @@ CONFIG = {
     },
     "geocoder": None,
     "district_layer": {"s": TIGER + "/1/query", "h": TIGER + "/2/query", "field": "BASENAME", "where": "STATE='12'"},
-    "about": {},
+    "about": {
+        "sources": "Votes, bills and official summaries: the <a href=\"https://www.flsenate.gov/Session/Bills\" rel=\"noopener\">Florida Senate’s official website</a>, which "
+                   "covers both chambers and posts a record of every floor vote with each member’s name. Members: the <a href=\"https://www.flhouse.gov/\" rel=\"noopener\">Florida "
+                   "House</a> and <a href=\"https://www.flsenate.gov/Senators\" rel=\"noopener\">Senate</a>. Official portraits: Florida House of Representatives (representatives) and "
+                   "The Florida Senate (senators). Voters’ decisions on constitutional amendments: the Florida Division of Elections. District map: the U.S. Census "
+                   "Bureau’s copy of Florida’s House and Senate districts. Address lookup: the U.S. Census Bureau geocoder.",
+        "districts_title": "House and Senate districts",
+        "districts": "Florida has 120 House districts and 40 Senate districts. They are drawn separately, so a House district and the Senate district with the "
+                     "same number are different places. Your address has one representative and one senator. Use the House and Senate buttons above the map to "
+                     "switch maps. Near a district line, check your voter record on the Division of Elections’ <a "
+                     "href=\"https://registration.dos.fl.gov/CheckVoterStatus\" rel=\"noopener\">voter lookup</a>.",
+        "terms": "<b>Yea / Nay:</b> yes or no. <b>Excused:</b> the chamber had excused the member. <b>Abstained:</b> the record marks the member as abstaining. "
+                 "<b>Not voting:</b> the record lists the member without a vote and gives no reason. <b>Not in office:</b> the member was not serving when the vote "
+                 "happened. <b>Passage:</b> a bill needs a majority of the members voting. Some need more: two-thirds for a new exemption from the public records "
+                 "or open meetings laws, for raising state taxes or fees, and for overriding a veto; three-fifths of all the members (72 representatives and 24 "
+                 "senators) to propose a change to the state constitution, which then needs at least 60% of the voters. <b>Final passage:</b> when one chamber "
+                 "changes the other’s bill, the first must accept the changes and vote on the bill again. <b>Conference report:</b> one version worked out by members "
+                 "of both chambers. <b>Companion bill:</b> the same or a similar bill filed in the other chamber; when one passes, the other is set aside. "
+                 "<b>Official summaries</b> are the Legislature’s own, and describe the latest version of each bill, which can differ from the version "
+                 "voted on earlier.",
+        "listed": "Every recorded floor vote on a bill or resolution in the House and Senate since the 2025 regular session, special sessions included: passage, "
+                  "amendments, conference reports, veto overrides and motions about a bill. Not listed: votes taken by voice, which have no member-by-member record "
+                  "(most amendments are decided that way); Senate votes on the governor’s appointments; and motions not about a bill. Committee votes are not included yet.",
+        "who": "Party is shown as the House and Senate list it today, or as they last listed it for members who have left.",
+    },
 }
 
 CODE = {"h": "House", "s": "Senate"}
@@ -153,6 +178,9 @@ def session_id(name: str) -> str:
     if not m:
         return ""
     return m.group(1) + ("rs" if not m.group(2) else "s0" if m.group(2) == "O" else f"s{ord(m.group(2)) - 64}")
+
+
+SESSION_HINT = "a year like 2027, or a special session’s official name, like 2026F"
 
 
 def highlight_session(value, added: dt.date) -> str | None:
@@ -662,11 +690,9 @@ def parse_vote(text: str) -> dict | None:
     if not (seq and when and a is not None and tot and a < b):
         return None
     out = {"seq": int(seq.group(1)), "ch": "h" if seq.group(2)[0] == "H" else "s", "date": us_date(seq.group(3)), "time": clock(when.group(1)),
-           "doc": L[a + 1] if a + 1 < b else "", "q": L[a + 2:b], "y": int(tot.group(1)), "n": int(tot.group(2)), "nv": int(tot.group(3)), "chair": "", "names": [], "odd": []}
+           "doc": L[a + 1] if a + 1 < b else "", "q": L[a + 2:b], "y": int(tot.group(1)), "n": int(tot.group(2)), "nv": int(tot.group(3)), "names": [], "odd": []}
     for x in L[b + 1:]:
-        m = re.match(r"Presiding - (.*)", x)
-        if m:
-            out["chair"] = m.group(1)
+        if x.startswith("Presiding - "):          # the member in the chair is also in the list below, with any vote
             continue
         out["names"] += [(n.strip(), str(int(d)), MARKS[k]) for k, n, d in NAME.findall(x)]
         rest = NAME.sub("", x).strip()

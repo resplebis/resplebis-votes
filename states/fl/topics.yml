@@ -25,8 +25,10 @@
     - sanctuar
     - asylum
     - refugee
-    - border protection
+    - migrant
+    - unauthorized alien
     - illegal alien
+    - border protection
   exact_case: [ICE]
   exclude: [ice cream]
 
@@ -35,48 +37,86 @@
   words:
     - budget
     - appropriations
-    - revenue laws
-    - income tax
-    - sales tax
-    - property tax
-    - tax relief
-    - tax reduction
-    - tax levy
-    - lower taxes
     - taxation
-    - reappraisal
+    - property tax
+    - fuel tax
+    - sales tax
+    - income tax
+    - local option tax
+    - business tax
+    - stamp tax
+    - excessive property taxes
+    - ad valorem
+    - homestead
+    - tax exemption
+    - tax credit
+    - tax relief
+    - tax rate
+    - property assessment
+    - residential purposes
+    - internal revenue code
+    - debt reduction
+    - state revenue
+  exclude: [tax credit scholarship]
 
 - id: energy
   name: Energy & utilities
   words:
     - energy
     - electric
-    - ratepayer
-    - power bill
     - nuclear
     - solar
     - natural gas
+    - oil and gas
     - data center
-    - utilities commission
-    - utility commission
-    - util. comm
+    - public service commission
+    - utilities
+    - utility service
+    - utility rate
+    - utility relocation
+    - power bill
+  exclude: [electric bicycle, electric vehicle]
 
 - id: environment
   name: Environment
   words:
     - environment
-    - farm act
     - pfas
+    - polyfluoroalkyl
     - pollut
     - stormwater
+    - wastewater
+    - sewage
+    - biosolids
     - coastal
+    - resilien
     - climate
+    - greenhouse
+    - geoengineering
     - wildlife
+    - endangered species
+    - threatened species
+    - everglades
+    - natural resources
     - drinking water
     - water quality
-    - shrimp trawl
+    - water resource
+    - water management
+    - spring restoration
+    - beach management
+    - conservation land
+    - state land
+    - state-owned land
+    - state park
+    - mitigation bank
+    - mining land
+    - petroleum cleanup
     - landfill
-  exact_case: [DEQ, CAMA]
+    - solid waste
+    - waste management
+    - waste reduction
+    - waste incineration
+    - drilling
 
 - id: health
   name: Health care
@@ -85,27 +125,58 @@
     - health
     - hospital
     - prescription
+    - prescribing
     - pharmac
+    - drug price
     - physician
     - nurse
     - nursing
     - medical
-    - certificate of need
+    - medicine
+    - patient
     - opioid
-    - planned parenthood
     - abortion
-  exact_case: [DHHS, HHS]
-  exclude: [animal health]
+    - pregnan
+    - unborn
+    - cancer
+    - diabetes
+    - alzheimer
+    - parkinson
+    - rare disease
+    - dental
+    - optometry
+    - surgical
+    - surgery
+    - stem cell
+    - assisted living
+    - memory care
+    - newborn screening
+    - breast
+    - fertility
+    - immuniz
+    - vaccin
+    - substance abuse
+  exact_case: [AHCA]
+  exclude: [veterinary, animal health, medical examiner, relief of, relief/]
 
 - id: housing
-  name: Housing
+  name: Housing & property insurance
   words:
     - housing
     - eviction
     - tenant
     - landlord
     - homeowner
-    - residential
+    - homebuyer
+    - condominium
+    - community association
+    - residential propert
+    - residential dwelling
+    - residential property insurance
+    - property insurance
+    - property reinsurance
+    - home hardening
+    - vacation rental
     - squatter
   exact_case: [HOA]
 
@@ -114,70 +185,95 @@
   words:
     - school
     - education
+    - educator
     - teacher
     - student
-    - bd. of ed
-    - community college
+    - classroom
+    - early learning
+    - prekindergarten
+    - college
     - university
     - universities
-    - higher ed
-    - graduation requirements
-  exact_case: [UNC, DPI, NCCCS]
+    - scholarship
+    - baccalaureate
+    - reading intervention
+    - cursive writing
+    - interscholastic
+    - school diploma
+  exact_case: [FSU, FAMU, USF]
+  exclude: [non-school property, driving school, umpire school, continuing education, relief of, relief/]
 
 - id: elections
   name: Elections
   words:
     - election
     - voter
+    - voting
     - ballot
+    - polling location
     - campaign finance
+    - candidate qualif
     - redistrict
-    - realign congressional
-    - partisan
-    - unaffiliated candidates
-  exact_case: [SBOE]
-  exclude: [board of governors elections, bog elections]
+    - congressional district
+    - amendments to the state constitution
+    - initiative petition
+  exclude: [selection, election law center, relief of, relief/]
 
 - id: safety
   name: Public safety & courts
   words:
     - criminal
     - crime
+    - felon
+    - misdemeanor
+    - offense
+    - offender
+    - sexual predator
     - firearm
-    - gun
     - handgun
+    - weapon
     - police
     - law enforcement
     - sheriff
     - sentenc
     - parole
+    - probation
     - pretrial
+    - bail bond
     - prison
+    - inmate
+    - corrections
+    - correctional
     - court
-    - juvenile
-    - iryna
+    - juvenile justice
     - death penalty
-    - concealed carry
-    - freedom to carry
+    - aggravating factor
+    - battery
+    - trafficking
+    - domestic violence
+    - dating violence
+    - injunctions for protection
+    - protective injunction
+    - controlled substance
+    - fentanyl
+    - search warrant
     - public safety
-    - law and order
-    - human trafficking
-    - adult correction
-  exact_case: [CCW, LEO]
-  exclude: [begun]
+    - terroris
+  exclude: [relief of, relief/, pension]
 
 - id: labor
   name: Labor & jobs
   words:
     - minimum wage
+    - reemployment assistance
     - unemployment
     - workforce
     - workplace
-    - workers
+    - workers’ comp
+    - workers' comp
+    - apprentice
+    - collective bargaining
+    - labor pool
     - employee
     - employment
-    - occupational licens
-    - right to work
-    - worker safety
-    - worker protection
-  exact_case: [Labor]
+  exclude: [improvement district, relief of, relief/]
