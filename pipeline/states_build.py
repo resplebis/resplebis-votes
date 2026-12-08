@@ -253,7 +253,7 @@ def build_state(st: str, mod, data: Path, out: Path, site: Path, today: dt.date,
                     rec["title"] = f"Block vote on {len(block)} bills"
             if v.get("title") and b.get("title") and not same_title(v["title"], b["title"]):
                 rec["now"] = b["title"]
-            for k in ("printed", "chair", "swap"):
+            for k in ("printed", "chair", "swap", "note"):
                 if v.get(k):
                     rec[k] = v[k]
             votes.append(rec)
@@ -328,7 +328,7 @@ def build_state(st: str, mod, data: Path, out: Path, site: Path, today: dt.date,
     html = (site / "states" / "state.html").read_text(encoding="utf-8")
     # Page wording; a state's CONFIG["page"] can change any of it (D.C.: Councilmembers, wards).
     words = {"LAWMAKERS": "state lawmakers", "WHERE": f"in {cfg['capital']}", "UNIT": "district", "UNITS": "legislative districts",
-             "VOTE": "floor vote",
+             "VOTE": "floor vote", "FRESH": "Updated daily",
              # The backup address lookup is mentioned only for states that have one (Maryland, Virginia).
              "BACKUP": f" (or, if that does not answer, the State of {cfg['name']}’s)" if cfg.get("geocoder") else ""} | cfg.get("page", {})
     for k, val in {"ST": st, "SLUG": cfg["slug"], "NAME": cfg["name"], "BODY": cfg["body"], "CAPITAL": cfg["capital"]}.items() | words.items():

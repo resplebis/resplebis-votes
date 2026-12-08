@@ -1,0 +1,157 @@
+# GEORGIA TOPIC WATCHLIST
+#
+# Works like the Congress topics.yml. Each Georgia roll call is checked against these topics. A
+# vote is tagged when any of a topic's words appear in the bill's official name or in the opening
+# of its full caption in the Journal. Georgia's votes come out after the session, so they are not in
+# the "Watchlist" cards or the morning email, which cover only the last few weeks. Readers can still
+# filter the list of votes by topic.
+#
+# How to edit (on GitHub.com: open this file, click the pencil icon, then "Commit changes"):
+#   words:       matched anywhere, capitals ignored ("deport" also matches "deportation")
+#   exact_case:  matched only with these exact capitals, as whole words (use for ICE, SNAP)
+#   exclude:     a vote is NOT tagged if its text contains one of these
+#   (A bill that is missed can be added in states/ga/highlights.yml.)
+#
+# The "id" is used in links and in states/ga/highlights.yml. Keep it short, lowercase, no
+# spaces, and don't change it once in use. Topics appear on the site in this order.
+
+- id: ice
+  name: Immigration & ICE
+  words:
+    - immigra
+    - deport
+    - 287(g)
+    - detainer
+    - sanctuar
+    - asylum
+    - refugee
+    - illegal alien
+
+- id: budget
+  name: Budget & taxes
+  words:
+    - appropriations
+    - income tax
+    - sales tax
+    - property tax
+    - ad valorem
+    - tax credit
+    - taxation
+
+- id: energy
+  name: Energy & utilities
+  words:
+    - energy
+    - electric
+    - ratepayer
+    - nuclear
+    - solar
+    - natural gas
+    - data center
+    - public service commission
+
+- id: environment
+  name: Environment
+  words:
+    - environment
+    - pfas
+    - pollut
+    - stormwater
+    - coastal
+    - climate
+    - wildlife
+    - drinking water
+    - water quality
+    - beach
+    - landfill
+    - natural resources
+
+- id: health
+  name: Health care
+  words:
+    - medicaid
+    - health
+    - hospital
+    - prescription
+    - pharmac
+    - physician
+    - nurse
+    - nursing
+    - medical
+    - opioid
+    - abortion
+    - insulin
+
+- id: housing
+  name: Housing
+  words:
+    - housing
+    - eviction
+    - tenant
+    - landlord
+    - homeowner
+    - squatter
+  exclude:
+    - tenants-in-common
+
+- id: education
+  name: Education
+  words:
+    - school
+    - education
+    - teacher
+    - student
+    - university
+    - universities
+    - higher education
+    - technical college
+
+- id: elections
+  name: Elections
+  words:
+    - election commission
+    - elections
+    - voter
+    - ballot
+    - campaign finance
+    - redistrict
+    - congressional districts
+    - primary election
+
+- id: safety
+  name: Public safety & courts
+  words:
+    - criminal
+    - crime
+    - firearm
+    - handgun
+    - police
+    - law enforcement
+    - sheriff
+    - sentenc
+    - parole
+    - prison
+    - court
+    - juvenile
+    - death penalty
+    - human trafficking
+    - driving under the influence
+  exclude:
+    - interstate compact
+    - licensure
+    - public service commission
+
+- id: labor
+  name: Labor & jobs
+  words:
+    - minimum wage
+    - unemployment
+    - workforce
+    - workplace
+    - workers
+    - workers' compensation
+    - employment
+    - occupational licens
+    - right to work
+  exclude:
+    - post-employment benefits

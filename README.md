@@ -149,6 +149,16 @@ South Carolina sources (www.scstatehouse.gov; no key; `state_sc.py` waits 2 seco
 | Members | `/member.php?chamber={H|S}` (district, party, office; `&session=126` for a past session, without party or dates), `&order=O` (officers), `/member.php?code=…` (counties, committees, Columbia office and business phone; home details are not used) |
 | Map, lookup | Census TIGERweb 500K House and Senate layers, `make_state_map.py SC --separate`; Census geocoder |
 
+Georgia sources (www.legis.ga.gov; no key). The site's pages load votes from a data service that needs a key the General Assembly has not given us; `state_ga.py` does not use it. It reads only open documents, under `/api/document/docs/default-source/`, 2 seconds apart:
+
+| What | Source |
+|---|---|
+| Roll calls | The House and Senate Journals, one large PDF per chamber and session, published after the session (`states/ga/journals.yml`; new regular-session ones are looked for weekly from mid-April, `look_for_new`). `ga_journal.py` reads every roll call list (Y, N, E, blank) with its printed totals and works out the bill, question and outcome from the text around it. Official tally links open the PDF at the page. A Journal is downloaded again every 60 days (`RECHECK`) and read again when it changed, when `READER` is raised, or when that term's list in `members.yml` changes. `SEARCH` holds the session numbers of the official bill search, for bill links: add each new session's. |
+| Who is on a roll call | `states/ga/members.yml`: every member by term, with first and last days. A roll call is published only when every member serving that day is on it once, vacant seats are vacant, and the names add up to the totals. |
+| Bills | The yearly "composite status" reports (`journals.yml`, read by `ga_status.py` from the column positions): official short name, dates of each step, Act number. The official name does not change when a chamber replaces a bill's text, so each vote's caption is compared with the name and the bill's first caption (`another_text`); a vote on another text gets its own `title`. The special session has no report: names come from the captions and `SPECIAL`. |
+| Members | `housemember_publicinfo.xls` (House: office, phone, email, counties, committees; home addresses, birth dates and family details in it are not read), the Senate seating chart (weekly, only to notice a change), `members.yml` (counties of the Senate districts, from the official results of Nov. 3, 2026) |
+| Map, lookup | Census TIGERweb 500K House and Senate layers, `make_state_map.py GA --separate`; Census geocoder |
+
 Adding a state: write `pipeline/state_<st>.py` with a `CONFIG` and `update()` like Maryland's
 or Virginia's (plus `parse_bill`, `bill_label`, and optionally `bill_url`, `area_key`,
 `public_config`, `KEY_STEP`, `AMEND`), add it to `pipeline/state_connectors.py`, run

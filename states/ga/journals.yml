@@ -1,0 +1,28 @@
+# WHERE GEORGIA'S VOTES COME FROM (votes.resplebis.com/states/georgia)
+#
+# The General Assembly publishes one Journal per chamber and session, after the session ends:
+#   https://www.legis.ga.gov/house/journals
+#   https://www.legis.ga.gov/senate/journals
+#
+# The daily update looks for new Journals of the regular sessions by itself. If it reports that one was
+# not found, open the page above, copy the Journal's address (right-click the link, "Copy link") and add
+# it here. A special session's Journals must always be added here.
+#
+#   chamber   house or senate
+#   session   2025rs for the 2025-2026 regular session, 2027rs for the next; 2026s1 for a special session
+#   year      the year printed on the Journal
+#   file      the address, whole or from the part after /docs/default-source/
+
+journals:
+  - {chamber: house, session: 2025rs, year: 2025, file: house-journal-document-library/2025-house-journal.pdf}
+  - {chamber: senate, session: 2025rs, year: 2025, file: senate-journal-document-library/2025-senate-journal.pdf}
+  - {chamber: house, session: 2025rs, year: 2026, file: house-journal-document-library/2026-regular-session-house-journal.pdf}
+  - {chamber: senate, session: 2025rs, year: 2026, file: senate-journal-document-library/2026-senate-journal.pdf}
+  - {chamber: house, session: 2026s1, year: 2026, file: house-journal-document-library/2026-special-session-journal.pdf}
+  - {chamber: senate, session: 2026s1, year: 2026, file: senate-journal-document-library/2026-special-session-senate-journal.pdf}
+
+# The final "composite status" report of each year: every bill's official short name and outcome. Either
+# chamber's will do. Without one, bills show a name taken from the Journals.
+status_reports:
+  - {year: 2025, file: senate-calendars/20252026/scomposite.pdf}
+  - {year: 2026, file: house-calendars/20252026/hcomposite8e0ed763e5394e828987c524d59e9ec6.pdf}

@@ -103,11 +103,11 @@
       h += '<div class="ch-label">' + esc(chName(ch)) + '</div><ol class="steps' + (long ? ' long' : '') + '">' + list.map(id => {
         const v = BYID[id];
         return '<li class="' + (id === S.vote ? 'on' : '') + '"><span class="d">' + apDate(v.date, false) + '</span>' +
-          '<button type="button" class="step" data-vote="' + id + '" title="Show on the map">' + esc(stepLabel(v)) + (v.now ? '<span class="then">Titled “' + esc(v.title) + '” on this roll call</span>' : '') + '</button>' +
+          '<button type="button" class="step" data-vote="' + id + '" title="Show on the map">' + esc(stepLabel(v)) + (v.now ? '<span class="then">' + (CFG.st === 'GA' ? 'Text voted on: “' + esc(v.title) + '”' : 'Titled “' + esc(v.title) + '” on this roll call') + '</span>' : '') + '</button>' +
           '<span class="res"><b>' + esc(v.res || '') + '</b> ' + v.tot[0] + '–' + v.tot[1] + '</span></li>';
       }).join('') + '</ol>' + (long ? '<button type="button" class="linkish more-steps" data-more>Show all ' + list.length + ' votes</button>' : '');
     }
-    if (card.waiting) h += '<div class="ch-label">' + esc(chName(card.waiting)) + '</div><p class="pending">No floor vote yet. Votes in the ' + esc(chName(card.waiting)) + ' will appear here automatically the morning after they happen.</p>';
+    if (card.waiting) h += '<div class="ch-label">' + esc(chName(card.waiting)) + '</div><p class="pending">No floor vote yet. ' + (CFG.late ? esc(CFG.late) : 'Votes in the ' + esc(chName(card.waiting)) + ' will appear here automatically the morning after they happen.') + '</p>';
     return h;
   }
   function statusLine(c) {
@@ -292,7 +292,9 @@
     else if (['VA', 'NC'].includes(CFG.st) && v.ch === 's' && v.tot[0] === v.tot[1] && /Passed|Agreed|Adopted|Concurred/.test(v.res || '')) notes.push('The senators’ votes are tied. In ' + esc(CFG.name) + ' the Lieutenant Governor, who presides over the Senate, may break a tie; the official record of this vote does not list that vote.');
     // North Carolina: a bill can be rewritten and retitled after a chamber votes on it.
     if (v.swap) notes.push('Before this vote, the ' + esc(chName(v.swap)) + ' adopted an amendment that replaced the bill’s whole text. The bill’s official name, shown here, may not describe that text.');
-    if (v.now) notes.push('“' + esc(v.title) + '” is ' + (CFG.st === 'SC' ? 'from the title printed with this vote.' : 'the title printed on this roll call.') + ' The bill’s title today is “' + esc(v.now) + (/[.?!…]$/.test(v.now) ? '' : '.') + '” A bill’s contents can change along with its title.');
+    if (v.now && CFG.st === 'GA') notes.push('“' + esc(v.title) + '” is from the text voted on, which is on a different subject from the bill’s official name, “' + esc(v.now) + (/[.?!…]$/.test(v.now) ? '' : '.') + '” A chamber can replace a bill’s whole text and keep its number.');
+    else if (v.now) notes.push('“' + esc(v.title) + '” is ' + (CFG.st === 'SC' ? 'from the title printed with this vote.' : 'the title printed on this roll call.') + ' The bill’s title today is “' + esc(v.now) + (/[.?!…]$/.test(v.now) ? '' : '.') + '” A bill’s contents can change along with its title.');
+    if (v.note) notes.push(esc(v.note));
     if (v.printed) notes.push('The bill’s official history lists this vote as ' + v.printed[0] + '–' + v.printed[1] + (v.printed[2] ? ' with ' + v.printed[2] + ' abstaining' : '') +
       '. The member-by-member record, shown here, has ' + v.tot[0] + '–' + v.tot[1] + (v.tot[4] ? ' with ' + v.tot[4] + ' abstaining' : '') + '.');
     $('#map-shows').innerHTML = '<div class="shows-top"><div class="kicker">Map shows · ' + esc(chName(v.ch)) + ' · ' + apDate(v.date) + '</div>' +
@@ -474,7 +476,7 @@
   }
   function renderVotes() {
     const list = filtered(), shown = list.slice(0, S.shown);
-    $('#vote-list').innerHTML = (shown.length ? '' : '<li class="empty">' + (INDEX.length ? 'No votes match these filters.' : 'No floor votes yet this term. They appear here the morning after each one.') + '</li>') + shown.map(v => {
+    $('#vote-list').innerHTML = (shown.length ? '' : '<li class="empty">' + (INDEX.length ? 'No votes match these filters.' : 'No floor votes yet this term. ' + (CFG.late ? esc(CFG.late) : 'They appear here the morning after each one.')) + '</li>') + shown.map(v => {
       const sel = v.id === S.vote;
       return '<li class="vote-row' + (sel ? ' is-selected' : '') + '"><button type="button" class="vote-btn" data-vote="' + v.id + '" aria-pressed="' + sel + '">' +
         '<div class="v-top"><span class="chamber ' + v.ch + '">' + esc(CFG.chambers[v.ch].tag || chWord(v.ch)) + '</span><span>' + apDate(v.date) + '</span>' +
@@ -673,13 +675,13 @@
     const upd = [];
     if (CFG.latestVote) upd.push('Latest vote ' + apDate(CFG.latestVote));
     if (CFG.lastChecked) upd.push('Checked ' + apDate(new Date(CFG.lastChecked).toLocaleDateString('en-CA', {timeZone: 'America/New_York'})));
-    $('#updated').textContent = 'Official records from the ' + CFG.body + ' · Updated daily' + (upd.length ? ' · ' + upd.join(' · ') : '');
+    $('#updated').textContent = 'Official records from the ' + CFG.body + ' · ' + (CFG.fresh || 'Updated daily') + (upd.length ? ' · ' + upd.join(' · ') : '');
     if (CFG.chambers.h) $('#seg-h').textContent = CFG.chambers.h.name.replace(/^House of Delegates$/, 'House');
     let notes = '';
     if (CFG.transition) notes += '<p class="transition"><b>New legislature.</b> Members elected ' + apDate(CFG.term.election) + ' take office when the session opens <b>' + apDate(CFG.term.start) + '</b>. Until then this page shows the members serving now' + (CFG.elected ? ', and each district lists who was elected.' : '. Each district will list who was elected once the results are official.') + '</p>';
     if (!INDEX.length) notes += CFG.transition || CFG.term.start > TODAY
-      ? '<p class="transition"><b>No floor votes yet this term.</b> The ' + apDate(CFG.term.start).replace(/, \d{4}$/, '') + ' session opening starts the record; each vote appears here the morning after it happens.</p>'
-      : '<p class="transition"><b>No recorded votes yet.</b> Each vote appears here the morning after it happens.</p>';
+      ? '<p class="transition"><b>No floor votes yet this term.</b> The ' + apDate(CFG.term.start).replace(/, \d{4}$/, '') + ' session opening starts the record. ' + (CFG.late ? esc(CFG.late) : 'Each vote appears here the morning after it happens.') + '</p>'
+      : '<p class="transition"><b>No recorded votes yet.</b> ' + (CFG.late ? esc(CFG.late) : 'Each vote appears here the morning after it happens.') + '</p>';
     if (CFG.notice) notes += '<p class="transition">' + esc(CFG.notice) + '</p>';
     $('#notice').innerHTML = notes;
     const byNum = (a, b) => +a - +b;

@@ -312,6 +312,40 @@ Differences worth knowing:
 - Representatives take office the Monday after the November election, so new members show as "Not in
   office" on votes from before then.
 
+**Georgia** (https://votes.resplebis.com/states/georgia) has its own
+https://github.com/resplebis/resplebis-votes/blob/main/states/ga/highlights.yml and
+https://github.com/resplebis/resplebis-votes/blob/main/states/ga/topics.yml (same topic ids), and two
+more files: `members.yml` (who holds each seat) and `journals.yml` (where the votes come from).
+Differences worth knowing:
+
+- **Votes arrive late.** Georgia's website shows votes through a data service that needs a key, which
+  the General Assembly has not given us. This page reads the official House and Senate Journals
+  instead. They list every member's vote, but are published after the session: the 2026 files are
+  dated July (House) and December (Senate). The page says so at the top.
+- The update looks for each year's new Journals by itself from mid-April. If it reports that one was
+  not found, or after a special session, add the Journal's address to
+  https://github.com/resplebis/resplebis-votes/blob/main/states/ga/journals.yml (the steps are at the
+  top of that file). Add each year's final "composite status" report there too: it has the bills'
+  official names and outcomes.
+- **Members are kept by hand.** When someone resigns or wins a special election, update
+  https://github.com/resplebis/resplebis-votes/blob/main/states/ga/members.yml (the steps are at the
+  top). The update compares it with the House's own list and the Senate's seating chart and flags
+  differences. It already has the members elected in November 2026, who take office Jan. 11, 2027.
+- The 180 House and 56 Senate districts are drawn separately.
+- Bill numbers are written like `track: [HB 111]` or `track: [SB 68]`; a bill keeps its number in both
+  chambers. `session:` is a year of the two-year session (`session: 2025` or `session: 2027`), or
+  `2026s1` for the special session of June 2026, whose bills end in EX (`track: [SB 3EX]`).
+- **A bill can become something else.** A chamber sometimes replaces a bill's whole text while its
+  number and official name stay. HB 14 is still officially about a state bread; the votes were on a
+  state music office. Such votes show a title from the text voted on, and say so. Before writing a
+  highlight, check what each vote was on.
+- Bills that affect one county or city are usually passed many at a time, with one roll call. They show
+  as "Block vote on N bills".
+- A bill needs a majority of all the seats (91 in the House, 29 in the Senate), and some need
+  two-thirds, so a bill can fail with more Yeas than Nays. The page says so on those votes.
+- **No photos**, and no office or phone for senators: there is no open official list of them. Each
+  member's card links to the official page.
+
 ## 4. Run an update right now
 
 Go to https://github.com/resplebis/resplebis-votes/actions/workflows/update.yml, click

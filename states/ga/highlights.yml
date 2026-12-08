@@ -1,0 +1,38 @@
+# GEORGIA EDITOR'S HIGHLIGHTS (votes.resplebis.com/states/georgia)
+#
+# Works like the Congress highlights.yml. These lead the Georgia page, newest first. Each highlight
+# follows a bill through every floor vote on it, in both chambers. Georgia's votes come from the
+# official Journals, which are published after the session, so a new vote on a tracked bill is
+# added when the Journal comes out, not the next morning.
+#
+# How to edit on GitHub.com: open this file, click the pencil icon, make the change, then
+# click "Commit changes". The site updates within a few minutes. Full instructions: EDITING.md
+#
+# Fields:
+#   headline   (required) what readers see as the card title
+#   short      (optional) a short name used in vote lists
+#   topic      (optional) one topic id from states/ga/topics.yml, e.g. ice, budget, energy
+#   track      (required) the bill number(s), e.g. HB 111 or SB 68. A bill keeps its number in both
+#              chambers. Special session bills end in EX, e.g. SB 3EX.
+#   session    (optional) the session the numbers belong to: 2025 (the 2025-2026 session) or 2027
+#              (2027-2028); either year of a session works. For the special session of June 2026,
+#              write 2026s1. Defaults to the session sitting on the date in "added". Bill numbers
+#              restart each session.
+#   summary    (optional) your plain-English summary. Shown as "Res Plebis summary".
+#   note       (optional) a short factual note shown under the summary
+#   added      (required) the date you added it, YYYY-MM-DD
+#   hide       (optional) set to true to take a highlight off the page without deleting it
+#
+# Georgia's chambers sometimes replace a bill's whole text and keep its number and official name
+# (HB 14 began as a bill on a state bread and became one on a state music office). Votes on another text show its
+# title instead of your headline. Before writing a highlight, check what each vote was on.
+#
+# Example (delete the # signs to use it):
+#
+# - headline: The 2025 lawsuit rules bill
+#   short: Lawsuit rules
+#   topic: safety
+#   track: [SB 68]
+#   session: 2025
+#   added: 2026-12-08
+#   summary: One to three plain-English sentences in Res Plebis's voice.

@@ -1,0 +1,576 @@
+# GEORGIA MEMBERS (votes.resplebis.com/states/georgia)
+#
+# Who holds each seat, term by term. The roll calls in the Journals are matched against these lists, so
+# every vote can be traced to the person serving that day. Made in December 2026 from official sources:
+# the General Assembly's member pages, the House's own list of members, the House and Senate Journals,
+# and the Secretary of State's official results of Nov. 3, 2026.
+#
+# The daily update also reads the House's list (offices, committees, counties) and, once a week, the
+# Senate's seating chart. If either shows someone who is not in this file, it reports a problem: then
+# add the person here. When someone leaves, give the line a last day (to:). When someone is sworn in
+# during a term, add a line with a first day (from:).
+#
+#   d          district
+#   party      as listed by the General Assembly (2027: as on the ballot)
+#   last       the last name, if it is more than the final word of the name
+#   page       the number in the address of the member's page: www.legis.ga.gov/members/senate/754
+#   from, to   first and last day in office, if not the whole term
+#   near       true if the first day is known only to within a few days (it is then not shown)
+#   also       another last name the Journals use for the same person
+#   suspended  suspended from office from this day on, and left out of roll calls since
+#
+# If a line here cannot be read, the Georgia update stops with a message and the page keeps showing the
+# last good version. Changing a term's list makes the update read that term's Journals again.
+
+2025:          # Jan. 13, 2025, to Jan. 10, 2027
+  begins: 2025-01-13
+  senate:
+    - {d: 1, name: Ben Watson, party: R, page: 784}
+    - {d: 2, name: Derek Mallow, party: D, page: 5007}
+    - {d: 3, name: Mike Hodges, party: R, page: 5013}
+    - {d: 4, name: Billy Hickman, party: R, page: 4972}
+    - {d: 5, name: Sheikh Rahman, party: D, page: 4924}
+    - {d: 6, name: Matt Brass, party: R, page: 4907}
+    - {d: 7, name: Nabilah Parkes, party: D, page: 5015, to: 2026-03-13, also: Islam Parkes}
+    - {d: 7, name: Adrienne White Carden, party: D, page: 5097, from: 2026-06-24, near: true}          # sworn in between June 23 and 26, 2026; no votes were taken then
+    - {d: 8, name: Russ Goodman, party: R, page: 4977}
+    - {d: 9, name: Nikki Merritt, party: D, page: 4978}
+    - {d: 10, name: Emanuel Jones, party: D, page: 28}
+    - {d: 11, name: Sam Watson, party: R, page: 837}
+    - {d: 12, name: Freddie Powell Sims, party: D, page: 209}
+    - {d: 13, name: Carden Summers, party: R, page: 4971}
+    - {d: 14, name: Josh McLaurin, party: D, page: 4942}
+    - {d: 15, name: Ed Harbison, party: D, page: 17}
+    - {d: 16, name: Marty Harbin, party: R, page: 850}
+    - {d: 17, name: Gail Davenport, party: D, page: 10}
+    - {d: 18, name: John F. Kennedy, party: R, page: 852, to: 2025-12-09}
+    - {d: 18, name: Steven McNeel, party: R, page: 5093, from: 2026-02-24}
+    - {d: 19, name: Blake Tillery, party: R, page: 4908}
+    - {d: 20, name: Larry Walker III, party: R, page: 4878}
+    - {d: 21, name: Brandon Beach, party: R, page: 840, to: 2025-05-05}
+    - {d: 21, name: Jason T. Dickerson, party: R, page: 5088, from: 2025-10-14}
+    - {d: 22, name: Harold Jones II, party: D, page: 851}
+    - {d: 23, name: Max Burns, party: R, page: 4979}
+    - {d: 24, name: Lee Anderson, party: R, page: 723}
+    - {d: 25, name: Rick Williams, party: R, page: 4905}
+    - {d: 26, name: David Lucas, party: D, page: 157}
+    - {d: 27, name: Greg Dolezal, party: R, page: 4925}
+    - {d: 28, name: Donzella James, party: D, page: 372}
+    - {d: 29, name: Randy Robertson, party: R, page: 4926}
+    - {d: 30, name: Timothy Bearden, party: R, page: 62}
+    - {d: 31, name: Jason Anavitarte, party: R, page: 4980}
+    - {d: 32, name: Kay Kirkpatrick, party: R, page: 4910}
+    - {d: 33, name: 'Michael "Doc" Rhett', party: D, page: 855}
+    - {d: 34, name: Kenya Wicks, party: D, page: 5065}
+    - {d: 35, name: Jason Esteves, party: D, page: 5014, to: 2025-09-10}
+    - {d: 35, name: Jaha Howard, party: D, page: 5090, from: 2025-12-31}
+    - {d: 36, name: Nan Orrock, party: D, page: 33}
+    - {d: 37, name: Ed Setzler, party: R, page: 203}
+    - {d: 38, name: RaShaun Kemp, party: D, page: 5066}
+    - {d: 39, name: Sonya Halpern, party: D, page: 4985}
+    - {d: 40, name: Sally Harrell, party: D, page: 311}
+    - {d: 41, name: Kim Jackson, party: D, page: 4981}
+    - {d: 42, name: Brian Strickland, party: R, page: 835}
+    - {d: 43, name: Tonya Anderson, party: D, page: 807}
+    - {d: 44, name: Elena Parent, party: D, page: 768}
+    - {d: 45, name: Clint Dixon, party: R, page: 4982}
+    - {d: 46, name: Bill Cowsert, party: R, page: 9}
+    - {d: 47, name: Frank Ginn, party: R, page: 751}
+    - {d: 48, name: Shawn Still, party: R, page: 5016}
+    - {d: 49, name: Drew Echols, party: R, page: 5067}
+    - {d: 50, name: Bo Hatchett, party: R, page: 4984}
+    - {d: 51, name: Steve Gooch, party: R, page: 752}
+    - {d: 52, name: Chuck Hufstetler, party: R, page: 838}
+    - {d: 53, name: Colton Moore, party: R, page: 4933, to: 2026-01-13}
+    - {d: 53, name: Lanny Thomas, party: R, page: 5094, from: 2026-04-23}
+    - {d: 54, name: Chuck Payne, party: R, page: 4909}
+    - {d: 55, name: Randal Mangham, party: D, page: 161}
+    - {d: 56, name: John Albers, party: R, page: 754}
+  house:
+    - {d: 1, name: Mike Cameron, party: R, page: 4986}
+    - {d: 2, name: Steve Tarvin, party: R, page: 849}
+    - {d: 3, name: Mitchell Horner, party: R, page: 5018}
+    - {d: 4, name: Kasey Carpenter, party: R, page: 4911}
+    - {d: 5, name: Matt Barton, party: R, page: 4966}
+    - {d: 6, name: Jason Ridley, party: R, page: 4883}
+    - {d: 7, name: Johnny Chastain, party: R, page: 5057}
+    - {d: 8, name: Stan Gunter, party: R, page: 4987}
+    - {d: 9, name: Will Wade, party: R, page: 4988}
+    - {d: 10, name: Victor Anderson, party: R, page: 4989}
+    - {d: 11, name: Rick Jasperse, party: R, page: 755}
+    - {d: 12, name: Eddie Lumsden, party: R, page: 826}
+    - {d: 13, name: Katie Dempsey, party: R, page: 92}
+    - {d: 14, name: Mitchell Scoggins, party: R, page: 4964}
+    - {d: 15, name: Matthew Gambill, party: R, page: 4934}
+    - {d: 16, name: Trey Kelley, party: R, page: 825}
+    - {d: 17, name: Martin Momtahan, party: R, page: 4935}
+    - {d: 18, name: Tyler Paul Smith, party: R, page: 4990}
+    - {d: 19, name: Joseph Gullett, party: R, page: 4936}
+    - {d: 20, name: Charlice Byrd, party: R, page: 75}
+    - {d: 21, name: Brad Thomas, party: R, page: 4991}
+    - {d: 22, name: Jordan Ridley, party: R, page: 5019}
+    - {d: 23, name: Mandi Ballinger, party: R, page: 808, to: 2025-10-12}
+    - {d: 23, name: Bill Fincher, party: R, page: 5092, from: 2026-01-10}
+    - {d: 24, name: Carter Barrett, party: R, page: 5020}
+    - {d: 25, name: Todd Jones, party: R, page: 4885}
+    - {d: 26, name: Lauren McDonald III, party: R, page: 4992}
+    - {d: 27, name: Lee Hawkins, party: R, page: 19}
+    - {d: 28, name: Brent Cox, party: R, page: 5021}
+    - {d: 29, name: Matt Dubnik, party: R, page: 4886}
+    - {d: 30, name: Derrick McCollum, party: R, page: 5022}
+    - {d: 31, name: Emory Dunahoo Jr., party: R, page: 797}
+    - {d: 32, name: Chris Erwin, party: R, page: 4965}
+    - {d: 33, name: Alan Powell, party: R, page: 187}
+    - {d: 34, name: Devan Seabaugh, party: R, page: 5009}
+    - {d: 35, name: Lisa Campbell, party: D, page: 5023}
+    - {d: 36, name: Ginny Ehrhart, party: R, page: 4937}
+    - {d: 37, name: Mary Frances Williams, party: D, page: 4938}
+    - {d: 38, name: David Wilkerson, party: D, page: 760}
+    - {d: 39, name: Terry Cummings, party: D, page: 5024}
+    - {d: 40, name: Kimberly New, party: R, page: 5030}
+    - {d: 41, name: Michael Smith, party: D, page: 832}
+    - {d: 42, name: Gabriel Sanchez, party: D, page: 5068}
+    - {d: 43, name: Solomon Adesanya, party: D, page: 5025}
+    - {d: 44, name: Don Parsons, party: R, page: 184}
+    - {d: 45, name: Sharon Cooper, party: R, page: 86}
+    - {d: 46, name: John Carson, party: R, page: 795}
+    - {d: 47, name: Jan Jones, party: R, page: 142}
+    - {d: 48, name: Scott Hilton, party: R, page: 4899}
+    - {d: 49, name: Chuck Martin, party: R, page: 164}
+    - {d: 50, name: Michelle Au, party: D, page: 4983}
+    - {d: 51, name: Esther Panitch, party: D, page: 5026}
+    - {d: 52, name: Shea Roberts, party: D, page: 4994}
+    - {d: 53, name: Deborah Silcox, party: R, page: 4887}
+    - {d: 54, name: Betsy Holland, party: D, page: 4943}
+    - {d: 55, name: Inga Willis, party: D, page: 5027}
+    - {d: 56, name: Bryce Berry, party: D, page: 5069}
+    - {d: 57, name: Stacey Evans, party: D, page: 762}
+    - {d: 58, name: Park Cannon, party: D, page: 4880}
+    - {d: 59, name: Phil Olaleye, party: D, page: 5028}
+    - {d: 60, name: Sheila Jones, party: D, page: 143}
+    - {d: 61, name: Mekyah McQueen, party: D, page: 5070}
+    - {d: 62, name: Tanya F. Miller, party: D, page: 5029}
+    - {d: 63, name: Kim Schofield, party: D, page: 4916}
+    - {d: 64, name: Sylvia Wayfer Baker, party: D, page: 5071}
+    - {d: 65, name: Robert Dawson, party: D, page: 5072}
+    - {d: 66, name: Kimberly Alexander, party: D, page: 806}
+    - {d: 67, name: Lydia Glaize, party: D, page: 5031}
+    - {d: 68, name: Derrick Jackson, party: D, page: 4891}
+    - {d: 69, name: Debra Bazemore, party: D, page: 4890}
+    - {d: 70, name: Lynn Smith, party: R, page: 212}
+    - {d: 71, name: Jutt Howard, party: R, page: 5073}
+    - {d: 72, name: David Huddleston, party: R, page: 5033}
+    - {d: 73, name: Josh Bonner, party: R, page: 4893}
+    - {d: 74, name: Robert Flournoy Jr., party: D, page: 5074}
+    - {d: 75, name: Eric Bell, party: D, page: 5061}
+    - {d: 76, name: Sandra Scott, party: D, page: 766}
+    - {d: 77, name: Rhonda Burnough, party: D, page: 4895}
+    - {d: 78, name: Demetrius Douglas, party: D, page: 817}
+    - {d: 79, name: Yasmin Neal, party: D, page: 765}
+    - {d: 80, name: Long Tran, party: D, page: 5034}
+    - {d: 81, name: Noelle Kahaian, party: R, page: 5075}
+    - {d: 82, name: Karen Mathiak, party: R, page: 4894}
+    - {d: 83, name: Karen Lupton, party: D, page: 5035}
+    - {d: 84, name: Mary Margaret Oliver, party: D, page: 181}
+    - {d: 85, name: Karla Drenner, party: D, page: 95}
+    - {d: 86, name: Imani Barnes, party: D, page: 5037}
+    - {d: 87, name: Viola Davis, party: D, page: 4947}
+    - {d: 88, name: Billy Mitchell, party: D, page: 172}
+    - {d: 89, name: Omari Crawford, party: D, page: 5036}
+    - {d: 90, name: Saira Draper, party: D, page: 5038}
+    - {d: 91, name: Angela Moore, party: D, page: 5008}
+    - {d: 92, name: Rhonda Taylor, party: D, page: 4998}
+    - {d: 93, name: Doreen Carter, party: D, page: 3877}
+    - {d: 94, name: Karen Bennett, party: D, page: 810, to: 2026-01-01}
+    - {d: 94, name: Venola Mason, party: D, page: 5095, from: 2026-04-18}
+    - {d: 95, name: 'Dar''shun Kendrick', party: D, page: 770}
+    - {d: 96, name: Arlene Beckles, party: D, page: 5076}
+    - {d: 97, name: Ruwa Romman, party: D, page: 5039}
+    - {d: 98, name: Marvin Lim, party: D, page: 4999}
+    - {d: 99, name: Matt Reeves, party: R, page: 5040}
+    - {d: 100, name: David Clark, party: R, page: 867}
+    - {d: 101, name: Scott Holcomb, party: D, page: 769}
+    - {d: 102, name: Gabe Okoye, party: D, page: 5041}
+    - {d: 103, name: Soo Hong, party: R, page: 5042}
+    - {d: 104, name: Chuck Efstration, party: R, page: 846}
+    - {d: 105, name: Sandy Donatucci, party: R, page: 5077}
+    - {d: 106, name: Shelly Hutchinson, party: D, page: 4952, to: 2025-09-05}
+    - {d: 106, name: Akbar Ali, party: D, page: 5089, from: 2025-12-18}
+    - {d: 107, name: Sam Park, party: D, page: 4901}
+    - {d: 108, name: Jasmine Clark, party: D, page: 4953}
+    - {d: 109, name: Dewey McClain, party: D, page: 845}
+    - {d: 110, name: Segun Adeyina, party: D, page: 5044}
+    - {d: 111, name: 'Reynaldo "Rey" Martinez', party: R, page: 5045}
+    - {d: 112, name: Bruce Williamson, party: R, page: 778}
+    - {d: 113, name: Sharon Henderson, party: D, page: 5003, suspended: 2026-01-22}
+    - {d: 114, name: Tim Fleming, party: R, page: 5046}
+    - {d: 115, name: Regina Lewis-Ward, party: D, page: 5001}
+    - {d: 116, name: El-Mahdi Holly, party: D, page: 4954}
+    - {d: 117, name: Mary Ann Santos, party: D, page: 5078}
+    - {d: 118, name: Clint Crowe, party: R, page: 5002}
+    - {d: 119, name: Holt Persinger, party: R, page: 5060}
+    - {d: 120, name: Houston Gaines, party: R, page: 4955}
+    - {d: 121, name: Marcus Wiedower, party: R, page: 4956, to: 2025-10-28}
+    - {d: 121, name: Eric Gisler, party: D, page: 5091, from: 2026-01-08}
+    - {d: 122, name: Spencer Frye, party: D, page: 819}
+    - {d: 123, name: Rob Leverett, party: R, page: 4993}
+    - {d: 124, name: Trey Rhodes, party: R, page: 876}
+    - {d: 125, name: Gary Richardson, party: R, page: 5063}
+    - {d: 126, name: L.C. Myles Jr., party: D, page: 5079}
+    - {d: 127, name: Mark Newton, party: R, page: 4902}
+    - {d: 128, name: Mack Jackson, party: D, page: 738}
+    - {d: 129, name: Karlton Howard, party: D, page: 5056}
+    - {d: 130, name: Lynn Heffner, party: D, page: 5048, to: 2026-01-05}
+    - {d: 130, name: Sheila Clark Nelson, party: D, page: 4903, from: 2026-04-15}
+    - {d: 131, name: Rob Clifton, party: R, page: 5080}
+    - {d: 132, name: Brian Prince, party: D, page: 847}
+    - {d: 133, name: Danny Mathis, party: R, page: 4959}
+    - {d: 134, name: Robert Dickey, party: R, page: 791}
+    - {d: 135, name: Beth Camp, party: R, page: 5004}
+    - {d: 136, name: David Jenkins, party: R, page: 5005}
+    - {d: 137, name: Debbie Buckner, party: D, page: 71}
+    - {d: 138, name: Vance Smith, party: R, page: 215}
+    - {d: 139, name: Carmen Rice, party: R, page: 5064}
+    - {d: 140, name: Tremaine Teddy Reese, party: D, page: 5050}
+    - {d: 141, name: Carolyn Hugley, party: D, page: 133}
+    - {d: 142, name: Miriam Paris, party: D, page: 794}
+    - {d: 143, name: Anissa Jones, party: D, page: 5081}
+    - {d: 144, name: Dale Washburn, party: R, page: 4958}
+    - {d: 145, name: Tangie Herring, party: D, page: 5082}
+    - {d: 146, name: Shaw Blackmon, party: R, page: 1878}
+    - {d: 147, name: Bethany Ballard, party: R, page: 5051}
+    - {d: 148, name: Noel Williams Jr., party: R, page: 4960}
+    - {d: 149, name: Floyd Griffin, party: D, page: 5083}
+    - {d: 150, name: Patty Marie Stinson, party: D, page: 811}
+    - {d: 151, name: Mike Cheokas, party: R, page: 81}
+    - {d: 152, name: Bill Yearta, party: R, page: 4969}
+    - {d: 153, name: David Sampson, party: D, page: 5052}
+    - {d: 154, name: Gerald Greene, party: R, page: 115}
+    - {d: 155, name: Matt Hatchett, party: R, page: 781}
+    - {d: 156, name: Leesa Hagan, party: R, page: 5010}
+    - {d: 157, name: Bill Werkheiser, party: R, page: 863}
+    - {d: 158, name: Butch Parrish, party: R, page: 183}
+    - {d: 159, name: Jon Burns, party: R, page: 73}
+    - {d: 160, name: Lehman Franklin, party: R, page: 5053}
+    - {d: 161, name: Bill Hitchens, party: R, page: 823}
+    - {d: 162, name: Carl Gilliard, party: D, page: 4881}
+    - {d: 163, name: Anne Allen Westbrook, party: D, page: 5054}
+    - {d: 164, name: Ron Stephens, party: R, page: 219}
+    - {d: 165, name: Edna Jackson, party: D, page: 5011}
+    - {d: 166, name: Jesse Petrea, party: R, page: 862}
+    - {d: 167, name: Buddy DeLoach, party: R, page: 303}
+    - {d: 168, name: Al Williams, party: D, page: 230}
+    - {d: 169, name: 'Angie O''Steen', party: R, page: 5084}
+    - {d: 170, name: Jaclyn Ford, party: R, page: 5085}
+    - {d: 171, name: Joe Campbell, party: R, page: 4970}
+    - {d: 172, name: Chas Cannon, party: R, page: 5058}
+    - {d: 173, name: Darlene Taylor, party: R, page: 786}
+    - {d: 174, name: John Corbett, party: R, page: 859}
+    - {d: 175, name: John LaHood, party: R, page: 4923}
+    - {d: 176, name: James Burchett, party: R, page: 4967}
+    - {d: 177, name: Dexter Sharper, party: D, page: 831, to: 2026-03-09}
+    - {d: 177, name: Alvin Payton, party: D, page: 5096, from: 2026-06-16}
+    - {d: 178, name: Steven Meeks, party: R, page: 4961}
+    - {d: 179, name: Rick Townsend, party: R, page: 5055}
+    - {d: 180, name: Steven Sainz, party: R, page: 4962}
+
+# Elected Nov. 3, 2026. New members have no page number until the General Assembly lists them.
+2027:          # Jan. 11, 2027, to Jan. 7, 2029
+  begins: 2027-01-11
+  senate:
+    - {d: 1, name: Ben Watson, party: R, page: 784}
+    - {d: 2, name: Derek Mallow, party: D, page: 5007}
+    - {d: 3, name: Mike Hodges, party: R, page: 5013}
+    - {d: 4, name: Billy Hickman, party: R, page: 4972}
+    - {d: 5, name: Sheikh Rahman, party: D, page: 4924}
+    - {d: 6, name: Matt Brass, party: R, page: 4907}
+    - {d: 7, name: Ruwa Romman, party: D}
+    - {d: 8, name: Russ Goodman, party: R, page: 4977}
+    - {d: 9, name: Nikki Merritt, party: D, page: 4978}
+    - {d: 10, name: Larry Johnson, party: D}
+    - {d: 11, name: Sam Watson, party: R, page: 837}
+    - {d: 12, name: Edward Brown, party: D}
+    - {d: 13, name: Carden Summers, party: R, page: 4971}
+    - {d: 14, name: Kevin Abel, party: D}
+    - {d: 15, name: 'Tremaine "Teddy" Reese', party: D}
+    - {d: 16, name: Marty Harbin, party: R, page: 850}
+    - {d: 17, name: Gail Davenport, party: D, page: 10}
+    - {d: 18, name: Steven McNeel, party: R, page: 5093}
+    - {d: 19, name: David Sikes, party: R}
+    - {d: 20, name: Larry Walker III, party: R, page: 4878}
+    - {d: 21, name: Jason T. Dickerson, party: R, page: 5088}
+    - {d: 22, name: Harold Jones II, party: D, page: 851}
+    - {d: 23, name: Max Burns, party: R, page: 4979}
+    - {d: 24, name: Lee Anderson, party: R, page: 723}
+    - {d: 25, name: Rick Williams, party: R, page: 4905}
+    - {d: 26, name: David Lucas, party: D, page: 157}
+    - {d: 27, name: Mike Dudgeon, party: R}
+    - {d: 28, name: Donzella James, party: D, page: 372}
+    - {d: 29, name: Randy Robertson, party: R, page: 4926}
+    - {d: 30, name: Timothy Bearden, party: R, page: 62}
+    - {d: 31, name: Jason Anavitarte, party: R, page: 4980}
+    - {d: 32, name: Kay Kirkpatrick, party: R, page: 4910}
+    - {d: 33, name: 'Michael "Doc" Rhett', party: D, page: 855}
+    - {d: 34, name: Kenya Wicks, party: D, page: 5065}
+    - {d: 35, name: Jaha Howard, party: D, page: 5090}
+    - {d: 36, name: Nan Orrock, party: D, page: 33}
+    - {d: 37, name: Darcy Castro, party: D}
+    - {d: 38, name: RaShaun Kemp, party: D, page: 5066}
+    - {d: 39, name: Sonya Halpern, party: D, page: 4985}
+    - {d: 40, name: Sally Harrell, party: D, page: 311}
+    - {d: 41, name: Kim Jackson, party: D, page: 4981}
+    - {d: 42, name: Eric W. Lee Sr., party: D}
+    - {d: 43, name: Tonya Anderson, party: D, page: 807}
+    - {d: 44, name: Saira Draper, party: D}
+    - {d: 45, name: Scott Tippetts, party: D}
+    - {d: 46, name: Marc McMain, party: R}
+    - {d: 47, name: Frank Ginn, party: R, page: 751}
+    - {d: 48, name: Laura Murvartian, party: D}
+    - {d: 49, name: Drew Echols, party: R, page: 5067}
+    - {d: 50, name: Bo Hatchett, party: R, page: 4984}
+    - {d: 51, name: Will Wade, party: R}
+    - {d: 52, name: Chuck Hufstetler, party: R, page: 838}
+    - {d: 53, name: Lanny Thomas, party: R, page: 5094}
+    - {d: 54, name: Chuck Payne, party: R, page: 4909}
+    - {d: 55, name: Randal Mangham, party: D, page: 161}
+    - {d: 56, name: John Albers, party: R, page: 754}
+  house:          # District 151 was decided in the Dec. 1, 2026, runoff; until it is added here, the House's own list is used
+    - {d: 1, name: Mike Cameron, party: R, page: 4986}
+    - {d: 2, name: Steve Tarvin, party: R, page: 849}
+    - {d: 3, name: Mitchell Horner, party: R, page: 5018}
+    - {d: 4, name: Kasey Carpenter, party: R, page: 4911}
+    - {d: 5, name: Matt Barton, party: R, page: 4966}
+    - {d: 6, name: Jason Ridley, party: R, page: 4883}
+    - {d: 7, name: Johnny Chastain, party: R, page: 5057}
+    - {d: 8, name: Stan Gunter, party: R, page: 4987}
+    - {d: 9, name: Chris Dockery, party: R}
+    - {d: 10, name: Victor Anderson, party: R, page: 4989}
+    - {d: 11, name: Rick Jasperse, party: R, page: 755}
+    - {d: 12, name: Eddie Lumsden, party: R, page: 826}
+    - {d: 13, name: Katie Dempsey, party: R, page: 92}
+    - {d: 14, name: Mitchell Scoggins, party: R, page: 4964}
+    - {d: 15, name: Matthew Gambill, party: R, page: 4934}
+    - {d: 16, name: Trey Kelley, party: R, page: 825}
+    - {d: 17, name: Martin Momtahan, party: R, page: 4935}
+    - {d: 18, name: Tyler Paul Smith, party: R, page: 4990}
+    - {d: 19, name: Cynthia Starke-Jones, party: D}
+    - {d: 20, name: Charlice Byrd, party: R, page: 75}
+    - {d: 21, name: Brad Thomas, party: R, page: 4991}
+    - {d: 22, name: Jordan Ridley, party: R, page: 5019}
+    - {d: 23, name: Bill Fincher, party: R, page: 5092}
+    - {d: 24, name: Carter Barrett, party: R, page: 5020}
+    - {d: 25, name: Todd Jones, party: R, page: 4885}
+    - {d: 26, name: Lauren McDonald III, party: R, page: 4992}
+    - {d: 27, name: Lee Hawkins, party: R, page: 19}
+    - {d: 28, name: Brent Cox, party: R, page: 5021}
+    - {d: 29, name: Scott Soracco, party: D}
+    - {d: 30, name: Derrick McCollum, party: R, page: 5022}
+    - {d: 31, name: Chad Bingham, party: R}
+    - {d: 32, name: Chris Erwin, party: R, page: 4965}
+    - {d: 33, name: Alan Powell, party: R, page: 187}
+    - {d: 34, name: Devan Seabaugh, party: R, page: 5009}
+    - {d: 35, name: Lisa Campbell, party: D, page: 5023}
+    - {d: 36, name: Ginny Ehrhart, party: R, page: 4937}
+    - {d: 37, name: Mary Frances Williams, party: D, page: 4938}
+    - {d: 38, name: David Wilkerson, party: D, page: 760}
+    - {d: 39, name: Terry Cummings, party: D, page: 5024}
+    - {d: 40, name: Elisa Lassiter, party: D}
+    - {d: 41, name: Michael Smith, party: D, page: 832}
+    - {d: 42, name: Gabriel Sanchez, party: D, page: 5068}
+    - {d: 43, name: Solomon Adesanya, party: D, page: 5025}
+    - {d: 44, name: Danielle Bell, party: D}
+    - {d: 45, name: Sharon Cooper, party: R, page: 86}
+    - {d: 46, name: John Carson, party: R, page: 795}
+    - {d: 47, name: Jack Miller, party: R}
+    - {d: 48, name: Adam Cleveland, party: D}
+    - {d: 49, name: Chuck Martin, party: R, page: 164}
+    - {d: 50, name: Michelle Au, party: D, page: 4983}
+    - {d: 51, name: Esther Panitch, party: D, page: 5026}
+    - {d: 52, name: Shea Roberts, party: D, page: 4994}
+    - {d: 53, name: Beth Fuller, party: D}
+    - {d: 54, name: Betsy Holland, party: D, page: 4943}
+    - {d: 55, name: Inga Willis, party: D, page: 5027}
+    - {d: 56, name: Bryce Berry, party: D, page: 5069}
+    - {d: 57, name: Stacey Evans, party: D, page: 762}
+    - {d: 58, name: Mathewos Samson, party: D}
+    - {d: 59, name: Phil Olaleye, party: D, page: 5028}
+    - {d: 60, name: Sheila Jones, party: D, page: 143}
+    - {d: 61, name: Mekyah McQueen, party: D, page: 5070}
+    - {d: 62, name: Kenn Collier, party: D}
+    - {d: 63, name: Kim Schofield, party: D, page: 4916}
+    - {d: 64, name: Sylvia Wayfer Baker, party: D, page: 5071}
+    - {d: 65, name: Robert Dawson, party: D, page: 5072}
+    - {d: 66, name: Kimberly Alexander, party: D, page: 806}
+    - {d: 67, name: Lydia Glaize, party: D, page: 5031}
+    - {d: 68, name: Timoria McQueen Saba, party: D}
+    - {d: 69, name: Debra Bazemore, party: D, page: 4890}
+    - {d: 70, name: Melissa Stuckey, party: R}
+    - {d: 71, name: Jutt Howard, party: R, page: 5073}
+    - {d: 72, name: David Huddleston, party: R, page: 5033}
+    - {d: 73, name: Josh Bonner, party: R, page: 4893}
+    - {d: 74, name: Robert Flournoy Jr., party: D, page: 5074}
+    - {d: 75, name: Eric Bell, party: D, page: 5061}
+    - {d: 76, name: Sandra Scott, party: D, page: 766}
+    - {d: 77, name: Rhonda Burnough, party: D, page: 4895}
+    - {d: 78, name: Demetrius Douglas, party: D, page: 817}
+    - {d: 79, name: Yasmin Neal, party: D, page: 765}
+    - {d: 80, name: Long Tran, party: D, page: 5034}
+    - {d: 81, name: Mishael White, party: D}
+    - {d: 82, name: Karen Mathiak, party: R, page: 4894}
+    - {d: 83, name: Karen Lupton, party: D, page: 5035}
+    - {d: 84, name: Mary Margaret Oliver, party: D, page: 181}
+    - {d: 85, name: Karla Drenner, party: D, page: 95}
+    - {d: 86, name: Imani Barnes, party: D, page: 5037}
+    - {d: 87, name: Viola Davis, party: D, page: 4947}
+    - {d: 88, name: Billy Mitchell, party: D, page: 172}
+    - {d: 89, name: Omari Crawford, party: D, page: 5036}
+    - {d: 90, name: Bentley Hudgins, party: D}
+    - {d: 91, name: Angela Moore, party: D, page: 5008}
+    - {d: 92, name: Rhonda Taylor, party: D, page: 4998}
+    - {d: 93, name: Doreen Carter, party: D, page: 3877}
+    - {d: 94, name: Venola Mason, party: D, page: 5095}
+    - {d: 95, name: 'Dar''shun Kendrick', party: D, page: 770}
+    - {d: 96, name: Arlene Beckles, party: D, page: 5076}
+    - {d: 97, name: Jyot Singh, party: D}
+    - {d: 98, name: Marvin Lim, party: D, page: 4999}
+    - {d: 99, name: Michelle Kang, party: D}
+    - {d: 100, name: Josh Clark, party: R}
+    - {d: 101, name: Scott Holcomb, party: D, page: 769}
+    - {d: 102, name: Gabe Okoye, party: D, page: 5041}
+    - {d: 103, name: Chris Luchey, party: D}
+    - {d: 104, name: Chuck Efstration, party: R, page: 846}
+    - {d: 105, name: Farooq Mughal, party: D}
+    - {d: 106, name: Akbar Ali, party: D, page: 5089}
+    - {d: 107, name: Sam Park, party: D, page: 4901}
+    - {d: 108, name: Rahim Asani, party: D}
+    - {d: 109, name: Juan Estrada, party: D}
+    - {d: 110, name: Segun Adeyina, party: D, page: 5044}
+    - {d: 111, name: 'Reynaldo "Rey" Martinez', party: R, page: 5045}
+    - {d: 112, name: Bruce Williamson, party: R, page: 778}
+    - {d: 113, name: Karla Daniels Hooper, party: D}
+    - {d: 114, name: Brett Mauldin, party: R}
+    - {d: 115, name: Regina Lewis-Ward, party: D, page: 5001}
+    - {d: 116, name: El-Mahdi Holly, party: D, page: 4954}
+    - {d: 117, name: Kim Thomas Smith, party: D}
+    - {d: 118, name: Clint Crowe, party: R, page: 5002}
+    - {d: 119, name: Holt Persinger, party: R, page: 5060}
+    - {d: 120, name: 'Gary "Ward" Black Jr.', party: R}
+    - {d: 121, name: 'Mack "Dutch" Guest IV', party: R}
+    - {d: 122, name: Spencer Frye, party: D, page: 819}
+    - {d: 123, name: Rob Leverett, party: R, page: 4993}
+    - {d: 124, name: Trey Rhodes, party: R, page: 876}
+    - {d: 125, name: Gary Richardson, party: R, page: 5063}
+    - {d: 126, name: L.C. Myles Jr., party: D, page: 5079}
+    - {d: 127, name: Mark Newton, party: R, page: 4902}
+    - {d: 128, name: Trey Sheppard, party: R}
+    - {d: 129, name: Karlton Howard, party: D, page: 5056}
+    - {d: 130, name: Sheila Clark Nelson, party: D, page: 4903}
+    - {d: 131, name: Rob Clifton, party: R, page: 5080}
+    - {d: 132, name: Brian Prince, party: D, page: 847}
+    - {d: 133, name: Danny Mathis, party: R, page: 4959}
+    - {d: 134, name: Robert Dickey, party: R, page: 791}
+    - {d: 135, name: Beth Camp, party: R, page: 5004}
+    - {d: 136, name: David Jenkins, party: R, page: 5005}
+    - {d: 137, name: Debbie Buckner, party: D, page: 71}
+    - {d: 138, name: Vance Smith, party: R, page: 215}
+    - {d: 139, name: Carmen Rice, party: R, page: 5064}
+    - {d: 140, name: 'Marquese "Skinny" Averett', party: D}
+    - {d: 141, name: Carolyn Hugley, party: D, page: 133}
+    - {d: 142, name: Miriam Paris, party: D, page: 794}
+    - {d: 143, name: Anissa Jones, party: D, page: 5081}
+    - {d: 144, name: Dale Washburn, party: R, page: 4958}
+    - {d: 145, name: Tangie Herring, party: D, page: 5082}
+    - {d: 146, name: Shaw Blackmon, party: R, page: 1878}
+    - {d: 147, name: Renita A. Duncan, party: D}
+    - {d: 148, name: Noel Williams Jr., party: R, page: 4960}
+    - {d: 149, name: Floyd Griffin, party: D, page: 5083}
+    - {d: 150, name: Patty Marie Stinson, party: D, page: 811}
+    - {d: 152, name: Bill Yearta, party: R, page: 4969}
+    - {d: 153, name: David Sampson, party: D, page: 5052}
+    - {d: 154, name: Gerald Greene, party: R, page: 115}
+    - {d: 155, name: Matt Hatchett, party: R, page: 781}
+    - {d: 156, name: Leesa Hagan, party: R, page: 5010}
+    - {d: 157, name: Bradley B. Anderson, party: R}
+    - {d: 158, name: Butch Parrish, party: R, page: 183}
+    - {d: 159, name: Jon Burns, party: R, page: 73}
+    - {d: 160, name: Lehman Franklin, party: R, page: 5053}
+    - {d: 161, name: David Dillie, party: D}
+    - {d: 162, name: Orlando Scott, party: D}
+    - {d: 163, name: Anne Allen Westbrook, party: D, page: 5054}
+    - {d: 164, name: Stephanie O. Burgess, party: D}
+    - {d: 165, name: MiQuan Green, party: D}
+    - {d: 166, name: Jesse Petrea, party: R, page: 862}
+    - {d: 167, name: Buddy DeLoach, party: R, page: 303}
+    - {d: 168, name: Al Williams, party: D, page: 230}
+    - {d: 169, name: 'Angie O''Steen', party: R, page: 5084}
+    - {d: 170, name: Jaclyn Ford, party: R, page: 5085}
+    - {d: 171, name: Joe Campbell, party: R, page: 4970}
+    - {d: 172, name: Chas Cannon, party: R, page: 5058}
+    - {d: 173, name: Darlene Taylor, party: R, page: 786}
+    - {d: 174, name: John Corbett, party: R, page: 859}
+    - {d: 175, name: John LaHood, party: R, page: 4923}
+    - {d: 176, name: James Burchett, party: R, page: 4967}
+    - {d: 177, name: Elsie Cason Napier, party: D}
+    - {d: 178, name: Steven Meeks, party: R, page: 4961}
+    - {d: 179, name: Rick Townsend, party: R, page: 5055}
+    - {d: 180, name: Steven Sainz, party: R, page: 4962}
+
+# The counties in each Senate district, whole or in part, from the Secretary of State's official results of
+# Nov. 3, 2026. (The House's own list of members has the counties of the House districts.)
+senate_counties:
+  1: Bryan, Chatham, Liberty
+  2: Chatham
+  3: Brantley, Camden, Charlton, Glynn, McIntosh, Ware
+  4: Bulloch, Candler, Chatham, Effingham, Evans
+  5: Gwinnett
+  6: Carroll, Coweta, Heard
+  7: Gwinnett
+  8: Atkinson, Clinch, Echols, Lanier, Lowndes, Pierce, Ware
+  9: Gwinnett
+  10: DeKalb, Henry
+  11: Brooks, Colquitt, Cook, Decatur, Grady, Seminole, Thomas
+  12: Baker, Calhoun, Clay, Dougherty, Early, Miller, Mitchell, Quitman, Randolph, Stewart, Sumter, Terrell, Webster
+  13: Ben Hill, Berrien, Coffee, Crisp, Irwin, Lee, Tift, Turner, Worth
+  14: Fulton
+  15: Chattahoochee, Macon, Marion, Muscogee, Schley, Talbot, Taylor
+  16: Fayette, Lamar, Pike, Spalding
+  17: Clayton, Henry
+  18: Bibb, Crawford, Houston, Monroe, Peach, Upson
+  19: Appling, Bacon, Coffee, Jeff Davis, Long, Montgomery, Tattnall, Telfair, Toombs, Wayne, Wheeler
+  20: Bleckley, Dodge, Dooly, Houston, Laurens, Pulaski, Treutlen, Wilcox
+  21: Cherokee, Fulton
+  22: Richmond
+  23: Burke, Columbia, Emanuel, Glascock, Jefferson, Jenkins, McDuffie, Richmond, Screven, Taliaferro, Warren
+  24: Columbia, Elbert, Greene, Hart, Lincoln, Oglethorpe, Wilkes
+  25: Baldwin, Bibb, Butts, Henry, Jasper, Jones, Putnam
+  26: Bibb, Hancock, Houston, Johnson, Twiggs, Washington, Wilkinson
+  27: Forsyth
+  28: Cobb, Douglas, Fulton
+  29: Harris, Meriwether, Muscogee, Troup
+  30: Carroll, Douglas, Haralson, Paulding
+  31: Paulding, Polk
+  32: Cherokee, Cobb
+  33: Cobb
+  34: Clayton, Fayette
+  35: Cobb, Fulton
+  36: Fulton
+  37: Bartow, Cobb
+  38: Fulton
+  39: Fulton
+  40: DeKalb, Gwinnett
+  41: DeKalb
+  42: Henry, Morgan, Newton, Walton
+  43: DeKalb, Gwinnett, Newton, Rockdale
+  44: Clayton, DeKalb
+  45: Barrow, Gwinnett
+  46: Barrow, Clarke, Gwinnett, Oconee, Walton
+  47: Barrow, Clarke, Jackson, Madison
+  48: Forsyth, Fulton, Gwinnett
+  49: Hall
+  50: Banks, Franklin, Habersham, Hall, Jackson, Rabun, Stephens, Towns, White
+  51: Dawson, Fannin, Gilmer, Lumpkin, Pickens, Union, White
+  52: Bartow, Floyd, Gordon
+  53: Catoosa, Chattooga, Dade, Floyd, Walker
+  54: Gordon, Murray, Whitfield
+  55: DeKalb, Gwinnett
+  56: Cherokee, Cobb, Fulton
