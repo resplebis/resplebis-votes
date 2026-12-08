@@ -387,7 +387,7 @@ def describe(lines: list, rc: dict, ch: str, people=lambda s: "") -> dict:
     both = f"{q} {o}"
     if re.search(r"\bappointments?\b.*\bconfirm|\bconfirmation of\b|\bduly elected\b|\bnominat|\bnominees\b|\bslate of\b", both, re.I):
         return none
-    if re.search(r"\b(adjourn(ed|s)?(?! debate)|receded?|recess|stand at ease)\b", q or o, re.I) or \
+    if re.search(r"\b(adjourn(ed|s)?(?! (?:\(postpone\) )?debate)|receded?|recess|stand at ease)\b", q or o, re.I) or \
             any(re.match(r"The following named (Senators|Representatives)\b", x[0]) for x in lines[max(0, rc["at"] - 3):rc["at"] + 4]):          # a joint assembly
         return none
 
@@ -850,8 +850,8 @@ def parse_bills(page: str, yr: int) -> dict:
         acts = [(us_date(a), text_of(c), text_of(re.sub(r"\(<a .*?</a>\)", "", t, flags=re.S))) for a, c, t in
                 re.findall(r'<td class="actiondate[^>]*>(.*?)</td>\s*<td class="actionchamber[^>]*>(.*?)</td>\s*<td class="actionitem[^>]*>(.*?)</td>', it, re.S)]
         law = re.search(r"Act #\s*0*(\d+) of (\d{4})", info)
-        out[key] = {"title": short_title(short, full), "synopsis": full[:1500], "chapter": f"Act No. {law.group(1)} of {law.group(2)}" if law else "",
-                    "kind": (re.search(r"(General Bill|Local Bill|Joint Resolution|Concurrent Resolution|House Resolution|Senate Resolution|Local)", info) or [0, ""])[1],
+        out[key] = {"title": short_title(short, full), "synopsis": full[:500], "chapter": f"Act No. {law.group(1)} of {law.group(2)}" if law else "",
+                    "kind": (re.search(r"(General Bill|Local Bill|Joint Resolution|Concurrent Resolution|House Resolution|Senate Resolution|Resolution|Local)", info) or [0, ""])[1],
                     "acts": acts, "sponsors": [(p.zfill(10), squash(htmlmod.unescape(n))) for p, n in
                                                re.findall(r'<a href="/member\.php\?code=(\d+)[^"]*">(.*?)</a>', head.group(3), re.S)]}
         out[key] |= status_of(out[key], yr)
@@ -869,16 +869,18 @@ def us_date(text: str) -> str:
 
 def short_title(short: str, full: str) -> str:
     """The official short summary, with the name the bill gives itself: 'Electrical Utilities (South Carolina Energy Security Act)'."""
-    m = re.search(r'\b(?:TO ENACT|BY ENACTING|ENACT) THE "([^"]{6,90}?)[,.]?"', full)
+    m = re.search(r'\b(?:TO ENACT|BY ENACTING|ENACT) THE "([^"]{6,120}?)[,.;]*"', full)
     name = capital_words(m.group(1)) if m else ""
     if not short:
         return name or (full[:160].rsplit(" ", 1)[0] + "…" if len(full) > 160 else full).capitalize()
+    if name and short.endswith(" Act"):          # the summary is another form of the same name
+        return name
     return f"{short} ({name})" if name and fold(name) not in fold(short) and fold(short) not in fold(name) else name if name and fold(short) in fold(name) else short
 
 
 def capital_words(s: str) -> str:
     small = {"a", "an", "and", "as", "at", "by", "for", "from", "in", "of", "on", "or", "the", "to", "with"}
-    words = [w if re.search(r"\d|\.\w", w) else w.lower() if i and w.lower() in small else "-".join(p[:1].upper() + p[1:].lower() for p in w.split("-"))
+    words = [w if re.search(r"\d|\.\w|^\([A-Z-]{2,6}\)", w) else w.lower() if i and w.lower() in small else "-".join(p[:1].upper() + p[1:].lower() for p in w.split("-"))
              for i, w in enumerate(s.split())]
     return re.sub(r"\bSc\b", "SC", " ".join(words))
 
@@ -891,9 +893,9 @@ def status_of(b: dict, yr: int) -> dict:
     if not acts:
         return {"status": "", "passed": False}
     date, where, what = acts[-1]
-    if b["kind"] in ("House Resolution", "Senate Resolution") and re.search(r"\badopted\b", what, re.I):
-        return {"status": "Adopted", "passed": True}
-    if b["kind"] == "Concurrent Resolution" and any(re.search(r"returned (to \w+ )?with concurrence|adopted.*returned to (House|Senate) with concurrence", a[2], re.I) for a in acts):
+    if b["kind"] in ("House Resolution", "Senate Resolution", "Resolution") and re.search(r"\badopted\b", what, re.I):          # needs only its own chamber
+        return {"status": f"Adopted by the {where}" if where in ("House", "Senate") else "Adopted", "passed": True}
+    if b["kind"] == "Concurrent Resolution" and any(re.search(r"returned (to \w+ )?with concurrence|adopted.*returned to (House|Senate) with concurrence|^concurred in (House|Senate) amendments?\b.*\benrolled", a[2], re.I) for a in acts):
         return {"status": "Adopted by both chambers", "passed": True}
     return {"status": f"Last action: {what}" + (f" ({where})" if where in ("House", "Senate") and where not in what else "") + (f", {ap(date)}" if date else ""), "passed": False}
 
@@ -1187,7 +1189,7 @@ def update_bills(run: Run, yr: int, saved: dict, members: dict, path_of) -> None
             compare(k, b.pop("acts"), saved, path_of)
             if today >= over and not b["passed"]:
                 b["over"] = True
-                b["status"] = b["status"].replace("Last action: ", f"Not enacted in the {yr}-{yr + 1} session. Last action: ", 1)
+                b["status"] = b["status"].replace("Last action: ", f"Not {'adopted by both chambers' if b['kind'] == 'Concurrent Resolution' else 'enacted'} in the {yr}-{yr + 1} session. Last action: ", 1)
             bills[k] = b | {"checked": today}
     for k in last:
         bills.setdefault(k, {"title": "Title not available yet", "synopsis": "", "status": "", "chapter": "", "passed": False, "kind": ""})

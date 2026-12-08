@@ -92,6 +92,8 @@
     - landlord
     - homeowner
     - squatter
+  exclude:
+    - tenants-in-common
 
 - id: education
   name: Education
@@ -135,6 +137,10 @@
     - death penalty
     - human trafficking
     - driving under the influence
+  exclude:
+    - interstate compact
+    - licensure
+    - public service commission
 
 - id: labor
   name: Labor & jobs
@@ -148,3 +154,5 @@
     - employment
     - occupational licens
     - right to work
+  exclude:
+    - post-employment benefits
