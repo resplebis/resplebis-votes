@@ -299,7 +299,7 @@ Differences worth knowing:
 - Votes come from the official daily House and Senate Journals, which print the name of every member
   who voted. A roll call is shown only when every name matches one member serving that day and the
   names add up to the printed totals; otherwise it is listed under "Votes not shown yet". Journals
-  are corrected after they are posted, so each one is read again after 7, 45 and 100 days.
+  are corrected after they are posted, so each one is read again after 2, 7, 45 and 100 days.
 - A member the Journal does not name on a vote shows as "No vote recorded". That can mean absent, on
   leave, presiding or abstaining.
 - State law requires a roll call on each section of the yearly budget bill, so that bill has hundreds

@@ -349,6 +349,7 @@ def roll_calls(lines: list) -> list[dict]:
 
 PART = re.compile(r"PART I([AB])\s*$|Debate was resumed\b.*\bconsideration of Part I([AB])\b", re.I)
 ITEM = re.compile(r"Veto (?:No\. ?)?(\d+)\b(?! ?-)(.*?)(?:(?:,| -) (?:Part|Section|Page)\b.*)?$")          # "Veto 1 Department of Education, Part IB, Section 1, …"
+AGAIN = re.compile(r"\bmoved to reconsider the vote whereby (?:the )?Veto (?:No\. ?)?(\d+)()\b")
 ASKS = re.compile(r"\b(moved|question|motion|unanimous consent to)\b|\bshall\b.*\?", re.I)          # puts a question to the chamber
 DECIDED = re.compile(r", which was (agreed to|adopted|rejected|tabled|not agreed to)\.?$", re.I)          # a motion already settled without a roll call
 
@@ -428,16 +429,21 @@ def describe(lines: list, rc: dict, ch: str, people=lambda s: "") -> dict:
         part = next(((m.group(1) or m.group(2)).upper() for j in range(rc["at"] - 1, -1, -1) if not lines[j][2] and (m := PART.match(lines[j][0]))), "")
         act += f", Part 1{part}" if part else ""
     if act.startswith("Veto override"):          # the budget's items are vetoed, and voted on, one by one
-        item = next((m for j in range(rc["at"] - 1, max(rc["since"], at - 4) - 1, -1) if not lines[j][2] and (m := ITEM.match(lines[j][0]))), None)
+        near = range(rc["at"] - 1, max(rc["since"], at - 4) - 1, -1)
+        item = next((m for j in near if not lines[j][2] and (m := ITEM.match(lines[j][0]) or AGAIN.search(lines[j][0]))), None)
+        if item and item.re is AGAIN:          # taken up again: what it is about was printed the first time
+            item = next((m for j in range(near[-1], -1, -1) if not lines[j][2] and (m := ITEM.match(lines[j][0])) and m.group(1) == item.group(1)), item)
         if item:
             of = item.group(2).strip(" .,:-")
             act = act.replace("Veto override", f"Veto override, item {item.group(1)}" + (f" ({of})" if 3 < len(of) < 80 else ""), 1)
-    return {"bill": bill, "act": act, "res": res, "q": q, "o": o}
+    # About a veto: the words say so, or the bill is headed as already ratified ("R. 271, H. 5150").
+    veto = bool(re.search(r"\bveto", f"{act} {both}", re.I)) or at >= 0 and bool(re.match(r"\(?R\.?\s*\d", lines[at][0]))
+    return {"bill": bill, "act": act, "res": res, "q": q, "o": o, "veto": veto}
 
 
 # "H. 3305 (Word version) -- Rep. W. Newton: A BILL TO AMEND …"
 PRINTED = re.compile(r": ?(AN? (?:BILL|ACT|JOINT RESOLUTION|CONCURRENT RESOLUTION|HOUSE RESOLUTION|SENATE RESOLUTION|RESOLUTION)\b.*)")
-CODE = re.compile(r"\b(\d{1,2}[A-Z]?-\d{1,3})-\d+")          # a chapter of the Code of Laws: 15-38 in "Section 15-38-15"
+CODE = re.compile(r"\b\d{1,2}[A-Z]?-\d{1,3}-\d+")          # a section of the Code of Laws: 15-38-15
 COMMON = set("relating section sections bill amend amending adding south carolina code laws that with from such other chapter title article provide provides providing "
              "require requirements purposes certain define necessary conforming changes make terms repealing reserved subsection state must this shall resolution joint".split())
 
@@ -464,7 +470,7 @@ def printed_title(lines: list, key: str, upto: int) -> str:
 
 def replaced(lines: list, R: list) -> dict:
     """Bills whose whole text was replaced that day with something else: {'H3430': how many of the day's roll calls came before}. The
-    amendment must strike everything, be printed as adopted, change other chapters of the Code and share few words with the bill's title."""
+    amendment must strike everything, be printed as adopted, change other sections of the Code and share few words with the bill's title."""
     out = {}
     for i, (t, _, pre) in enumerate(lines):
         if pre or not re.search(r"\b(?:striking|deleting) all after the (?:enacting|resolving) words", t, re.I) or not any(
@@ -532,7 +538,7 @@ def question(q: str, o: str, ch: str, y: int, n: int, amendment: str, fate: str 
         return sure(f"Budget section {s}", "Adopted", "Rejected")
 
     # ---- a veto
-    if re.search(r"\bveto\b", o, re.I) or re.search(r"\bveto\b.*\bnotwithstanding", q, re.I):
+    if re.search(r"\bveto\b.*\b(overridden|sustained)\b", o, re.I) or re.search(r"\bveto\b.*\bnotwithstanding", q, re.I):          # not "moved to continue Veto Nos. 45 through 73"
         if re.search(r"\boverridden\b", o, re.I) and won:
             return "Veto override", "Overridden"
         if re.search(r"\bsustained\b", o, re.I):
@@ -977,6 +983,10 @@ def status_of(b: dict, yr: int) -> dict:
         return {"status": "", "passed": False}
     date, where, what = acts[-1]
     veto = next((a[0] for a in reversed(acts) if re.match(r"Vetoed by Governor", a[2], re.I)), None)          # not "Certain items vetoed by Governor"
+    since = acts[max((i for i, a in enumerate(acts) if re.match(r"Vetoed by Governor", a[2], re.I)), default=0):]
+    won = {a[1]: a[0] for a in since if re.match(r"Veto overridden\b", a[2], re.I)}
+    if veto is not None and {"House", "Senate"} <= set(won):          # its Act number can come months later
+        return {"status": "Became law over the Governor’s veto" + (f", {ap(max(won.values()))}" if all(won.values()) else ""), "passed": True}
     if veto is not None:          # whole bill vetoed, and it has not become an act
         words = re.sub(r"\s*\b(?:Yeas|Ayes)-(\d+)\s+Nays-(\d+)", r" \1-\2", what)
         return {"status": "Vetoed by the Governor" + (f", {ap(veto)}" if veto else "") + ("" if re.match(r"Vetoed", what, re.I) else
@@ -1085,7 +1095,7 @@ def read_journal(page: str, ch: str, date: str, path: str, yr: int, members: dic
             continue
         # Wording this page does not know is shown as the Journal has it.
         act = about["act"] or f"Roll call: “{(about['q'] or about['o'])[:160].rstrip(' .')}”"
-        good.append(base | {"q": "", "act": act, "res": about["res"], "tot": tot, "raw": [about["q"][:300], about["o"][:300]],
+        good.append(base | {"veto": about["veto"], "q": "", "act": act, "res": about["res"], "tot": tot, "raw": [about["q"][:300], about["o"][:300]],
                             "src": link(rc["pg"], rc["tally"]), "bill_url": bill_url(key, session), "heading": printed_title(lines, key, rc["at"])[:500], "pos": pos, "d": d})
     # A roll call announced with no totals this page can read (an attendance call lists names only).
     at = {rc["at"] for rc in R}
@@ -1098,7 +1108,7 @@ def read_journal(page: str, ch: str, date: str, path: str, yr: int, members: dic
 
 def earlier_bill(run: Run, rec: dict, yr: int) -> None:
     """A new General Assembly can vote on the Governor's vetoes of the last one's bills, whose numbers start over: link such a vote to the right bill."""
-    if not rec["act"].startswith("Veto override") or rec["date"] >= f"{yr + 1}":
+    if not rec.pop("veto") or rec["date"] >= f"{yr + 1}":
         return
     before = f"{yr - 2}rs"
     b = ((read_json(run.dir / "bills" / f"{before}.json", {}) or {}).get("bills") or {}).get(rec["bill"])
@@ -1111,7 +1121,7 @@ def earlier_bill(run: Run, rec: dict, yr: int) -> None:
 
 def name_votes(key: str, full: str, saved: dict, swaps: list, path_of) -> None:
     """A bill can be turned into something else after a vote. Votes taken before keep the title printed with them. Where the official title was
-    never changed, votes on passing the new text say that it was replaced."""
+    never changed, votes on passing the new text say which chamber replaced it."""
     votes = sorted((v for v in saved.values() if v["bill"] == key and not v.get("bill_session")), key=lambda v: (v["date"], v["seq"]))
     last = ""
     for v in votes:
@@ -1119,7 +1129,7 @@ def name_votes(key: str, full: str, saved: dict, swaps: list, path_of) -> None:
         # The other chamber can only have taken the new text up after it was adopted.
         after = [c for date, c, n in swaps if date < v["date"] or date == v["date"] and (c != v["ch"] or n < v["seq"])]
         new = bool(last) and unrelated(last, full)
-        want = {"title": heading_words(last) if new and not after else "", "swap": v["ch"] in after and not new and v["act"].startswith("Passage")}
+        want = {"title": heading_words(last) if new and not after else "", "swap": after[-1] if after and not new and v["act"].startswith("Passage") else ""}
         if any((v.get(f) or "") != (x or "") for f, x in want.items()):
             for f, x in want.items():
                 v.pop(f, None)
@@ -1133,7 +1143,7 @@ def update_votes(run: Run, yr: int, members: dict, meta: dict) -> None:
     folder = run.dir / "votes" / session
     held, unread, done = meta.setdefault("held", {}), meta.setdefault("unread", {}), meta.setdefault("finished", [])
     jpath = run.dir / "journals.json"
-    seen = read_json(jpath, {}) or {}          # {"h-2025-02-26": {"read", "votes", "held"}}
+    seen = read_json(jpath, {}) or {}          # {"h-2025-02-26": {"read", "votes", "held", …}}
     saved = {}
     for p in sorted(folder.glob("*.json")):
         v = read_json(p, {}) or {}
@@ -1181,13 +1191,13 @@ def update_votes(run: Run, yr: int, members: dict, meta: dict) -> None:
                 due = [(dt.date.fromisoformat(date) + dt.timedelta(days=n)).isoformat() for n in LOOKS]
                 if not j:
                     todo.append((0, date, ch, path, y))
-                elif any(j["read"] < x <= today for x in due):
+                elif any(j["read"] < x <= today for x in due + [j.get("again") or "9"]) or j.get("fewer") and j["fewer"][0] < today:
                     todo.append((1, date, ch, path, y))
                 elif j.get("held") and j["read"] < today:
                     todo.append((2, date, ch, path, y))
                 elif j.get("reader") != READER:
                     todo.append((3, date, ch, path, y))
-                settled = settled and bool(j) and not j.get("held") and j["read"] >= due[-1] and j.get("reader") == READER
+                settled = settled and bool(j) and not j.get("held") and not j.get("again") and not j.get("fewer") and j["read"] >= due[-1] and j.get("reader") == READER
             if settled and rows and y < run.today.year:
                 done.append(f"{ch}{y}")
     # New Journals first, the newest first; then second looks. Pages that failed before go last, so bad pages never keep the rest from being read.
@@ -1215,13 +1225,16 @@ def update_votes(run: Run, yr: int, members: dict, meta: dict) -> None:
         read += 1
         unread.pop(k, None)
         good, bad, swaps = got
-        j, n = seen.get(k), len(good) + len(bad)
-        if j and n < j["votes"] + j["held"]:          # votes are gone: believed only if another day's reading shows the same
-            day, count = j.get("fewer") or ["", -1]
+        j, n, again = seen.get(k), [len(good), len(bad)], ""
+        if j and (sum(n) < j["votes"] + j["held"] or n[0] < j["votes"]):          # votes are gone or no longer add up: believed only if another day's reading shows the same
+            day, count = j.get("fewer") or ["", []]
+            now_has = f"the {cname} Journal of {ap(date)} now shows {n[0]} roll calls on bills that can be used, not {j['votes']}"
             if count != n or day >= today:
                 seen[k] = j | {"fewer": [day if count == n else today, n]}
-                run.problem(f"the {cname} Journal of {ap(date)} now shows {n} roll calls on bills, not {j['votes'] + j['held']}; kept the saved votes and will check again")
+                run.problem(f"{now_has}; kept the saved votes and will check again")
                 continue
+            run.problem(f"{now_has}, as on {ap(day)}; followed the Journal, and will read it once more in five days")
+            again = (run.today + dt.timedelta(days=5)).isoformat()
         known = j and j.get("reader") == READER          # otherwise this page reads the same Journal in a new way, which is not news
         for rec in good:
             earlier_bill(run, rec, yr)
@@ -1255,7 +1268,7 @@ def update_votes(run: Run, yr: int, members: dict, meta: dict) -> None:
             if hk not in held:
                 run.problem(f"{b['label']} held back: {b['why']}")
             held[hk] = {"since": (held.get(hk) or {}).get("since", today)} | {f: b[f] for f in ("ch", "seq", "session", "url", "label", "bill", "why")}
-        seen[k] = {"read": today, "year": y, "votes": len(good), "held": len(bad), "reader": READER} | ({"swaps": swaps} if swaps else {})
+        seen[k] = {"read": today, "year": y, "votes": len(good), "held": len(bad), "reader": READER} | ({"swaps": swaps} if swaps else {}) | ({"again": again} if again else {})
 
     # ---- Journals unread since an earlier day
     for k, u in unread.items():
@@ -1271,6 +1284,7 @@ def update_votes(run: Run, yr: int, members: dict, meta: dict) -> None:
         for b, n in (j.get("swaps") or {}).items():
             if session_start(j["year"]) == yr:
                 swaps.setdefault(b, []).append((k[2:], k[0], n))
+                swaps[b].sort()
     update_bills(run, yr, saved, members, path_of, swaps)
     left = sum(1 for x in new if uk(x) not in seen)
     if not listed and not done:
@@ -1285,10 +1299,10 @@ def update_bills(run: Run, yr: int, saved: dict, members: dict, path_of, swaps: 
     session, today = f"{yr}rs", run.today.isoformat()
     bpath = run.dir / "bills" / f"{session}.json"
     bills = (read_json(bpath, {}) or {}).get("bills", {})
-    last: dict[str, str] = {}
+    last, read_on = {}, {}
     for v in saved.values():
         if not v.get("bill_session"):
-            last[v["bill"]] = max(last.get(v["bill"], ""), v["date"])
+            last[v["bill"]], read_on[v["bill"]] = max(last.get(v["bill"], ""), v["date"]), max(read_on.get(v["bill"], ""), v["read"])
     over = term_begins(yr + 2)          # bills end with the General Assembly that took them up
     ago = lambda n: (run.today - dt.timedelta(days=n)).isoformat()  # noqa: E731
 
@@ -1298,10 +1312,11 @@ def update_bills(run: Run, yr: int, saved: dict, members: dict, path_of, swaps: 
             return True
         if b["checked"] >= today:
             return False
-        if b["checked"] <= last[k]:
+        if b["checked"] <= max(last[k], read_on[k]):          # voted on, or a vote on it read, since
             return True
         if b["passed"] or b["checked"] > over:
-            return b["checked"] < ago(30) and last[k] > ago(120)
+            # An override can take months to get its Act number.
+            return b["checked"] < ago(30) and last[k] > ago(400 if b["passed"] and not b["chapter"] and not b["kind"].endswith("Resolution") else 120)
         return b["checked"] < (ago(0) if last[k] > ago(45) else ago(6))
 
     todo = sorted((k for k in last if stale(k)), key=lambda k: ((bills.get(k) or {}).get("checked", ""), k))
@@ -1338,7 +1353,8 @@ def update_bills(run: Run, yr: int, saved: dict, members: dict, path_of, swaps: 
     opath = run.dir / "bills" / f"{yr - 2}rs.json"
     doc = read_json(opath, {}) or {}
     again = sorted({v["bill"] for v in saved.values() if v.get("bill_session") == f"{yr - 2}rs" and v["bill"] in doc.get("bills", {})
-                    and (doc["bills"][v["bill"]].get("checked") or "") <= max(v["date"], ago(30) if v["date"] > ago(120) else "")})
+                    and not doc["bills"][v["bill"]].get("checked") == today
+                    and (doc["bills"][v["bill"]].get("checked") or "") <= max(v["date"], v["read"], ago(30) if v["date"] > ago(120 if doc["bills"][v["bill"]].get("chapter") else 400) else "")})
     if again and not run.out_of_time():
         try:
             got = parse_bills(run.get(f"/billsearch.php?billnumbers={','.join(k[1:] for k in again[:PER_PAGE])}&session={assembly(yr - 2)}&summary=B"), yr - 2)
@@ -1365,7 +1381,7 @@ def compare(key: str, acts: list, saved: dict, path_of) -> None:
     there, the page says so."""
     rolls: dict[tuple, list] = {}
     for date, where, what in acts:
-        m = re.match(r"Roll call (?:Yeas|Ayes)-(\d+)\s+Nays-(\d+)", what, re.I)
+        m = re.match(r"(?:Roll call|Veto (?:overridden|sustained)\b.*?) (?:Yeas|Ayes)-(\d+)\s+Nays-(\d+)", what, re.I)
         if m and where in ("House", "Senate"):
             rolls.setdefault((where[0].lower(), date), []).append([int(m.group(1)), int(m.group(2))])
     for (ch, date), official in rolls.items():
@@ -1404,14 +1420,14 @@ def update(data, today: dt.date, args) -> Run:
                 update_votes(run, yr, members, meta)
             run.failures = 0
             update_details(run, members)
-        meta["notice"] = notice(today, meta)
+        meta["notice"] = notice(today, meta, any(f"{serving_session(today)}rs" in (m.get("terms") or {}) for m in members.values() if m["ch"] == "h"))
     finally:
         save_members(run, members)
         finish(run, meta)
     return run
 
 
-def notice(today: dt.date, meta: dict) -> str:
+def notice(today: dt.date, meta: dict, listed: bool = True) -> str:
     """From the start of a term until its members have voted: why the earlier votes show new members as not in office."""
     yr = serving_session(today)
     votes = ((meta.get("sessions") or {}).get(f"{yr}rs") or {}).get("votes", 0)
@@ -1420,6 +1436,9 @@ def notice(today: dt.date, meta: dict) -> str:
     start = dt.date.fromisoformat(term_begins(yr))
     opens = dt.date(yr, 1, 8) + dt.timedelta(days=(1 - dt.date(yr, 1, 8).weekday()) % 7)          # the second Tuesday in January
     who = "representatives and senators" if (yr - 1) % 4 == 0 else "representatives"
+    if not listed:
+        return (f"The {who} elected {ap(general_election(yr - 1).isoformat())} began their terms {ap(start.isoformat())}. The General Assembly’s website does not list "
+                "them yet, so this page still shows the members who served before.")
     return (f"This page shows the {who} elected {ap(general_election(yr - 1).isoformat())}, whose terms began {ap(start.isoformat())}. The {yr - 2}-{yr - 1} votes were cast by "
             f"the members serving then, so new members show as “Not in office” on them. The {yr}-{yr + 1} session {'opens' if today <= opens else 'opened'} {ap(opens.isoformat())}.")
 

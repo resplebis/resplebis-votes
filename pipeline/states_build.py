@@ -231,7 +231,9 @@ def build_state(st: str, mod, data: Path, out: Path, site: Path, today: dt.date,
             sig = kind == "bill" and not block and not amd and bool(key_step.search((v.get("act") or "") + " " + v.get("q", "")))
             # North Carolina: the title printed on this roll call, which a later rewrite of the bill can change.
             title = v.get("title") or b.get("title") or v.get("pdf_title") or ""
-            text = " ".join(x for x in (v.get("title") or b.get("title"), b.get("synopsis"), v.get("q"), v.get("act")) if x)
+            # A bill that became something else after this vote is tagged by what it was then (South Carolina keeps that title in "heading").
+            then = v["heading"] if v.get("title") and v.get("heading") else b.get("synopsis")
+            text = " ".join(x for x in (v.get("title") or b.get("title"), then, v.get("q"), v.get("act")) if x)
             subjects = {x.lower() for x in (b.get("broad") or []) + (b.get("narrow") or []) + (b.get("subjects") or [])}
             t = v["tot"]
             rec = {
