@@ -1,0 +1,68 @@
+# GEORGIA TITLES OF REWRITTEN BILLS (votes.resplebis.com/states/georgia)
+#
+# Georgia's House and Senate sometimes replace a bill's whole text. The bill keeps its number and its
+# official name, so the name can describe something the chamber did not vote on. The site compares
+# each text voted on with the official name and, when the two have little in common, takes a title
+# from the text's own caption. This file is for the votes where that comparison misses a change or
+# picks a title that says too little.
+#
+# How to edit (on GitHub.com: open this file, click the pencil icon, then "Commit changes"):
+#   bill      (required) the bill number, e.g. HB 134
+#   session   (required) 2025 for the 2025-2026 session, 2027 for 2027-2028, 2026s1 for the special
+#             session of June 2026
+#   words     (required) a few words copied exactly from the caption of the text voted on, and found
+#             in no other version of the bill. Capitals do not matter. The first entry that fits is used.
+#   title     (required) what readers see. Keep to the caption's own words, shortened; no opinion.
+#             Write official to show the bill's official name.
+#
+# The caption is in the Journal, just above the vote: on the vote's page, click the link to the
+# official tally. If an entry's words are found in no vote, the daily update reports it.
+
+# ---- the official name describes another text
+
+- {bill: HB 66, session: 2025, words: "for certain modified rental vehicles", title: "Provide for an alternative method for payment of ad valorem tax for certain modified rental vehicles"}
+- {bill: HB 117, session: 2025, words: "foreign imported shrimp", title: "Food service; require notification of foreign imported shrimp"}
+- {bill: HB 134, session: 2025, words: "reduce the personal income tax rate", title: "Reduce the personal income tax rate; reduce the rates of taxation on corporate and partnership income; increase the standard deduction"}
+- {bill: HB 165, session: 2025, words: "provide for a standard deduction from income taxes", title: "Provide for a standard deduction from income taxes"}
+- {bill: HB 165, session: 2025, words: "sales tax exemption for manufactured homes", title: "Revise and expand a sales tax exemption for manufactured homes"}
+- {bill: HB 217, session: 2025, words: "for an additional five years", title: "Extend the Dual Achievement Program for an additional five years"}
+- {bill: HB 266, session: 2025, words: "exempt from taxation certain income received as retirement benefits", title: "Exempt from income taxes certain retirement benefits derived from service in the armed forces or the reserve components"}
+- {bill: HB 266, session: 2025, words: "exempt from taxation all income received as retirement benefits", title: "Exempt from income taxes all retirement benefits derived from service in the armed forces or the reserve components"}
+- {bill: HB 288, session: 2025, words: "candidate for sheriff", title: "Require candidates for sheriff to be peace officers not under revocation; require notice before a peace officer is placed on a Giglio list"}
+- {bill: HB 288, session: 2025, words: "Giglio list", title: "Require notice by prosecuting attorneys that intend to question the credibility of a peace officer and place the officer's name on a Giglio list"}
+- {bill: HB 297, session: 2025, words: "abolish the Georgia Regional Transportation Authority", title: "Abolish the Georgia Regional Transportation Authority; change the name, jurisdiction, governance, and powers of the Atlanta-region Transit Link \"ATL\" Authority"}
+- {bill: HB 327, session: 2025, words: "appointment of a trust director", title: "Provide for the appointment of a trust director regarding certain estates; update certain fiduciary provisions"}
+- {bill: HB 445, session: 2025, words: "hearing officer review for tax reassessment", title: "Add hearing officer review for tax reassessment of certain business personal property"}
+- {bill: HB 641, session: 2025, words: "written policy regarding discontinuation", title: "Require certain electric suppliers to have a written policy on discontinuing service to residential consumers with serious, life-threatening conditions"}
+- {bill: SB 10, session: 2025, words: "superior court judicial officers in certain judicial circuits", title: "Provide for superior court judicial officers in certain judicial circuits"}
+- {bill: SB 23, session: 2025, words: "option to invest in real estate", title: "Provide certain retirement systems the option to invest in real estate; increase their allowable alternative investments"}
+- {bill: SB 76, session: 2025, words: "optional five-year motor vehicle registration", title: "Provide for an optional five-year motor vehicle registration for certain motor vehicles"}
+- {bill: SB 76, session: 2025, words: "additional military medal awards", title: "Provide for additional military medal awards eligible for special veteran license plates; authorize multipurpose off-highway vehicles on certain highways"}
+- {bill: SB 84, session: 2025, words: "importance of organ donation", title: "Establish a specialty license plate recognizing the importance of organ donation"}
+- {bill: SB 93, session: 2025, words: "aligned to the science of reading", title: "Georgia Early Literacy Act; criteria for core curricula for state approved educator preparation programs"}
+- {bill: SB 143, session: 2025, words: "Georgia Tax Court", title: "Georgia Firefighter's Pension Fund; certain members to continue working while receiving retirement benefits; retirement system membership for Georgia Tax Court judges"}
+- {bill: SB 151, session: 2025, words: "shall not operate within certain municipalities", title: "Provide that county development authorities for certain counties shall not operate within certain municipalities"}
+- {bill: SB 160, session: 2025, words: "device limited driving permits", title: "Provide for intelligent speed assistance device limited driving permits after certain license suspensions for reckless stunt driving"}
+- {bill: SB 190, session: 2025, words: "fee waivers for veterans and family members", title: "Parks, Historic Areas; certain fee waivers for veterans and family members"}
+- {bill: SB 207, session: 2025, words: "create a preclearance process", title: official}          # the last version has both parts
+- {bill: SB 207, session: 2025, words: "to obtain employment as a firefighter", title: "Provide for the reporting of guilty pleas taken under first offender treatment to obtain employment as a firefighter"}
+- {bill: SB 214, session: 2025, words: "as of January 1, 2028", title: "Provide for new voting equipment as of January 1, 2028, that may include hand marked paper ballots; provide for ballot on demand printing"}
+- {bill: SB 214, session: 2025, words: "optical scanning voting system and hand marked paper ballots", title: "Provide for new voting equipment using an optical scanning voting system and hand marked paper ballots"}
+- {bill: SB 230, session: 2025, words: "increase the maximum amount of insurance deductibles", title: "Condominiums; increase the maximum amount of insurance deductibles payable by unit owners"}
+- {bill: SB 293, session: 2025, words: "revise penalties for certain offenses relative to license plates", title: "Revise penalties for certain offenses relative to license plates, titles, and odometers; revise provisions for used motor vehicle and parts dealers"}
+- {bill: SB 594, session: 2025, words: "fraudulent election interference", title: "Establish criminal offenses of fraudulent election interference and digital identity fraud; prohibit distribution of computer generated obscene material depicting a child"}
+
+# ---- the automatic title was cut off, or left out the main part
+
+- {bill: HB 61, session: 2025, words: "unlawful squatting", title: "Revise provisions on unlawful squatting and the removal of squatters; provide for guest removal procedures for innkeepers"}
+- {bill: HB 127, session: 2025, words: "diversity, equity, and inclusion", title: "Provide that local education agencies and postsecondary institutions shall not promote, support, or maintain programs or activities that advocate for diversity, equity, and inclusion"}
+- {bill: HB 413, session: 2025, words: "transfer-on-death deeds", title: "Modify certain provisions regarding transfer-on-death deeds; prohibit certain local government entities from regulating certain livestock or owners"}
+- {bill: HB 451, session: 2025, words: "religious moral instruction", title: "Permit public school students to attend courses in religious moral instruction provided independently of a public school, subject to certain conditions"}
+- {bill: HB 531, session: 2025, words: "sovereign immunity of the other participating local government", title: "Revise provisions on the liability of municipal corporations: immunity in joint undertakings, notice of claims, and limits on damages"}
+- {bill: HB 960, session: 2025, words: "list of eligible voters is posted", title: "Revise provisions on elections: public lists of eligible voters, election equipment to be used after July 1, 2026, and ballot design"}
+- {bill: HB 1396, session: 2025, words: "cursive handwriting", title: "Require instruction in cursive handwriting by no later than third grade in schools that receive state funding"}
+- {bill: SB 17, session: 2025, words: "distressed municipalities", title: "Provide for a review commission for distressed municipalities and for petitions to appoint a receiver"}
+- {bill: SB 170, session: 2025, words: "backup generators", title: "Provide for a grant program for certain rural hospitals to acquire or install backup generators"}
+- {bill: SB 411, session: 2025, words: "certification of community health workers", title: "Provide for the certification of community health workers; revise the definition of \"rural hospital organization\""}
+- {bill: SB 503, session: 2025, words: "orthotic devices and prosthetic devices", title: "Require health benefit plans executed by the state to cover medically necessary orthotic devices and prosthetic devices"}
+- {bill: SB 586, session: 2025, words: "financial interest in certain state contracts", title: "Prohibit state public officials from having financial interest in certain state contracts or from transacting business with the state"}

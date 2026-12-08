@@ -206,8 +206,24 @@ class Run:
 
 # ---------------------------------------------------------------- members
 
+def read_yaml(name: str, kind: type):
+    """A file of states/ga, with a message an editor can act on if it can't be read."""
+    path = ROOT / "states" / "ga" / name
+    try:
+        doc = yaml.safe_load(path.read_text(encoding="utf-8"))
+    except yaml.YAMLError as e:
+        mark = getattr(e, "problem_mark", None)
+        raise ValueError(f"states/ga/{name}" + (f", line {mark.line + 1}" if mark else "") + f": this line can't be read ({getattr(e, 'problem', None) or 'check its punctuation'}). "
+                         "Compare it with the lines around it: spaces at the start, a comma between fields, and both braces") from None
+    except ValueError as e:
+        raise ValueError(f"states/ga/{name}: a date in it does not exist ({e}). Dates are written YYYY-MM-DD") from None
+    if doc is not None and not isinstance(doc, kind):
+        raise ValueError(f"states/ga/{name}: the file is not laid out as its instructions say")
+    return doc
+
+
 def members_file() -> dict:
-    return yaml.safe_load((ROOT / "states" / "ga" / "members.yml").read_text(encoding="utf-8")) or {}
+    return read_yaml("members.yml", dict) or {}
 
 
 def load_terms() -> dict:
@@ -476,6 +492,53 @@ def another_text(name: str, first: str, cap: str) -> bool:
     return like_first < 0.3 and like_name <= 0.4 or like_first <= 0.4 and like_name < 0.3 and named >= 0.3
 
 
+def texts_of(votes: dict) -> dict:
+    """{vote: the caption of the text voted on}. A Journal often reprints only the caption a bill was introduced with, so a vote without
+    a text of its own is on the version last voted on: the one a chamber approved or, for a motion, the last one in the same chamber."""
+    out: dict = {}
+    by_bill: dict = {}
+    for stem, v in sorted(votes.items(), key=lambda x: (x[1]["date"], x[1]["seq"])):
+        if not v.get("bills") and not v.get("bill_session"):
+            by_bill.setdefault(v["bill"], []).append((stem, v))
+    for mine in by_bill.values():
+        for n, (stem, v) in enumerate(mine):
+            out[stem] = v.get("cap") or ""
+            if v.get("own") or v["act"].startswith("Withdrawing"):
+                continue
+            motion = v["act"].startswith("Motion")
+            back = v["act"].startswith(("Agreeing", "Conference")) or motion          # this chamber is answering the other one
+            for old, w in reversed(mine[:n] if not back else [x for x in mine if x[1]["date"] <= v["date"] and (x[1]["ch"] != v["ch"] or x[1]["seq"] < v["seq"] or x[1]["date"] < v["date"])]):
+                if not w.get("own") or old not in out and w["ch"] == v["ch"]:
+                    continue
+                if w["ch"] == v["ch"] and motion or w["res"] in ("Passed", "Agreed to", "Adopted") and KEY_STEP.match(w["act"]) and (w["date"] < v["date"] or w["ch"] == v["ch"] or back):
+                    out[stem] = w["cap"]
+                    break
+    return out
+
+
+def load_titles() -> dict:
+    """states/ga/titles.yml: {(session, bill): [{'words', 'title', 'shown'}, …]}"""
+    where, out = "states/ga/titles.yml", {}
+    for x in read_yaml("titles.yml", list) or []:
+        if not isinstance(x, dict) or set(x) != {"bill", "session", "words", "title"} or not all(str(v or "").strip() for v in x.values()):
+            raise ValueError(f"{where}: an entry needs bill, session, words and title, and nothing else: {x}")
+        key, session = parse_bill(x["bill"]), highlight_session(x["session"], dt.date(2025, 1, 1))
+        if not key or not session:
+            raise ValueError(f"{where}: the bill number or the session can't be read: {x}")
+        title = str(x["title"]).strip()
+        out.setdefault((session, key), []).append({"words": fold(str(x["words"])), "title": "" if title.lower() == "official" else title, "shown": str(x["bill"]), "used": False})
+    return out
+
+
+def title_of(key: str, session: str, cap: str, b: dict, first: str, titles: dict) -> str:
+    """A title for a vote on a text that differs from the bill's official name; '' if the official name fits."""
+    for x in titles.get((session, key), []):
+        if x["words"] in fold(re.sub(r"- (?=[a-z])", "-", cap)):
+            x["used"] = True
+            return x["title"]
+    return caption_title(cap) if b.get("named") != "caption" and another_text(b.get("title", ""), first, cap) else ""
+
+
 def caption_title(cap: str) -> str:
     """A short name from an official caption: the act's own name, or the first thing it does."""
     m = re.search(r'(?:enact(?: the)?|cited as(?: the)?|create(?: the)?) ["“]([^"”]{6,110}?),?["”]', cap)
@@ -497,15 +560,15 @@ def caption_title(cap: str) -> str:
     return (("Constitutional amendment: " + t) if const else t[:1].upper() + t[1:]) if t else ""
 
 
-# Official names and outcomes of the special session's bills, which no status report covers (from the official bill pages, Dec. 8, 2026).
-SPECIAL = {
+# Official names and outcomes of a special session's bills, which no status report covers (from the official bill pages, Dec. 8, 2026).
+SPECIAL = {"2026s1": {
     "SB3EX": {"title": "Election Equipment Specifications and Standards Committee; establish", "status": "Signed by the Governor, June 25, 2026", "passed": True},
     "SB10EX": {"title": "Sales and Use Taxes; any existing special district option sales and use tax (FLOST) cease; require"},
     "HR3EX": {"title": "General Assembly; motor fuel and diesel fuel taxes; ratify Governor Brian P. Kemp's Executive Order",
               "status": "Adopted by both chambers", "passed": True},
     "SR1EX": {"title": "Senate Rules; adopt"},
     "HR1EX": {"title": "House of Representatives convened; notify Senate"},
-}
+}}
 
 
 def tidy(title: str) -> str:
@@ -515,34 +578,59 @@ def tidy(title: str) -> str:
     return re.sub(r"""^["'](.{4,110}?)["'](?=;|$| \(const)""", r"\1", re.sub(r"( (?:Acts?|Law)(?: of [\w ]+)?[\"']?(?: - [\w ]+)?); enact$", r"\1", t))
 
 
-def bill_record(key: str, report: dict, year: int, dates: dict) -> dict:
-    """What the page needs from a status report. dates: {(chamber, '3/3'): '2025-03-03'}, from the votes themselves."""
+BOTH = re.compile(r"\(constitutional amendment\)|\bcompensat|^Joint\b|\bJoint Study\b|; dedicate$|\bU\.?S\.? Congress\b", re.I)          # resolutions both chambers must adopt
+
+
+def bill_record(key: str, report: dict, year: int, dates: dict, caption: str) -> dict:
+    """What the page needs from a status report. dates: {(chamber, '3/3'): '2025-03-03'}, from the votes themselves.
+    A two-year session ends with its even year: until that year's report is out, a bill passed by one chamber can still go on."""
     b = report[key]
     own = "h" if key[0] == "H" else "s"
-    out = {"title": tidy(b["title"]), "chapter": "", "kind": "Bill" if key[1] == "B" else "Resolution", "passed": False, "over": True, "status": "", "report": year}
+    names, word = {"h": "House", "s": "Senate"}, "adopted" if key[1] == "R" else "passed"
+    final = year % 2 == 0
+    title = tidy(b["title"])
+    if fold(caption).startswith("a resolution proposing an amendment to the constitution") and "constitutional amendment" not in title.lower():
+        title += " (constitutional amendment)"
+    out = {"title": title, "chapter": "", "kind": "Bill" if key[1] == "B" else "Resolution", "passed": False, "over": final, "status": "", "report": year}
     steps = {c: b[c] for c in "hs"}
     act = next((x for c in "hs" for x in steps[c].get("act", [])), "")
     signed = next((x for c in "hs" for x in steps[c].get("signed", [])), "")
     when = ap(f"{year}-{int(signed.split('/')[0]):02}-{int(signed.split('/')[1]):02}") if signed else ""
     done = {c: [x for k in ("passed", "agreed", "conference") for x in steps[c].get(k, [])] for c in "hs"}
 
-    def day(c: str) -> str:
-        iso = [dates[c, x] for x in steps[c].get("passed", []) if (c, x) in dates]
-        return f", {ap(max(iso))}" if iso else ""
+    def days(c: str) -> list[str]:
+        return [dates[c, x] for x in steps[c].get("passed", []) if (c, x) in dates]
     if act.startswith("V"):
-        out["status"] = "Vetoed by the Governor" + (f", {when}" if when else "")
+        out |= {"status": "Vetoed by the Governor" + (f", {when}" if when else ""), "over": True}
     elif act:
-        out |= {"chapter": f"Act {act}" + (f", signed {when}" if when else ""), "status": f"Became law: Act {act}" + (f", signed {when}" if when else ""), "passed": True}
+        law = f"Act {act}" + (f", signed {when}" if when else "")
+        if "(constitutional amendment)" in title:
+            out |= {"status": f"Adopted by both chambers ({law}). It takes effect only if voters approve it", "passed": True, "over": True}
+        else:
+            out |= {"chapter": law, "status": f"Became law: {law}", "passed": True, "over": True}
     elif done["h"] and done["s"]:
-        out |= {"status": "Adopted by both chambers", "passed": True} if key[1] == "R" else {"status": "Passed both chambers, but was not sent to the Governor"}
+        if key[1] == "R":
+            out |= {"status": "Adopted by both chambers", "passed": True, "over": True}
+        else:
+            out["status"] = "Passed by both chambers" + (", but did not become law: the official report shows no final version sent to the Governor" if final else "")
     elif done["h"] or done["s"]:
-        c = "h" if done["h"] else "s"
-        word = "Adopted" if key[1] == "R" else "Passed"
-        names = {"h": "House", "s": "Senate"}
-        out["status"] = f"{word} by the {names[c]}{day(c)}" + ("" if key[1] == "R" and c == own else f". Not {word.lower()} by the {names['s' if c == 'h' else 'h']} before the session ended")
-        out["passed"] = key[1] == "R" and c == own
-    elif any(steps[c].get("lost") for c in "hs"):
-        out["status"] = "Defeated in the " + ("House" if steps["h"].get("lost") else "Senate")
+        c, other = ("h", "s") if done["h"] else ("s", "h")
+        when = days(c)
+        out["status"] = f"{word.capitalize()} by the {names[c]}" + (f", {ap(max(when))}" if when else "")
+        # A resolution of one chamber is finished when that chamber adopts it; one still listed the year after needed the other chamber too.
+        needs = key[1] == "B" or c != own or bool(BOTH.search(title)) or final and bool(when) and int(max(when)[:4]) < year
+        if not needs:
+            out |= {"passed": True, "over": True}
+        elif final:
+            out["status"] += f". Not {word} by the {names[other]} before the session ended"
+    else:
+        lost = next((c for c in "hs" if steps[c].get("lost")), "")
+        if lost and len(steps[lost].get("reconsidered", [])) >= len(steps[lost]["lost"]):
+            out["status"] = f"Defeated in the {names[lost]}, which then voted to reconsider" + (f". Not {word} before the session ended" if final else "")
+        elif lost:
+            out |= {"status": f"Defeated in the {names[lost]}", "over": True}
+        elif final:
+            out["status"] = f"Not {word} by either chamber before the session ended"
     return out
 
 
@@ -550,7 +638,7 @@ def bill_record(key: str, report: dict, year: int, dates: dict) -> dict:
 
 def load_sources() -> dict:
     """states/ga/journals.yml: {'journals': [{ch, session, year, file}], 'reports': [{session, year, file}]}"""
-    doc = yaml.safe_load((ROOT / "states" / "ga" / "journals.yml").read_text(encoding="utf-8")) or {}
+    doc = read_yaml("journals.yml", dict) or {}
     out = {"journals": [], "reports": []}
     for x in doc.get("journals") or []:
         ch = {"house": "h", "senate": "s"}.get(str(x.get("chamber", "")).lower())
@@ -631,7 +719,7 @@ def read_journal(raw: bytes, src: dict, terms: dict) -> tuple[list[dict], list[d
         n = count[date, keys[0]] = count.get((date, keys[0]), 0) + 1
         rec = {"id": f"{session}-{ch}-{date.replace('-', '')}-{keys[0].lower()}-{n}", "ch": ch, "session": session, "seq": order[date], "date": date, "bill": keys[0],
                "q": "", "act": v["act"], "res": v["res"], "tot": {c: sum(x == c for x in pos.values()) for c in "YNXEA"}, "src": link, "journal": src["file"],
-               "page": v["page"], "heading": v.get("cap", ""), "pos": pos, "d": d}
+               "page": v["page"], "cap": v.get("cap", ""), "pos": pos, "d": d} | ({"own": True} if v.get("own") else {})
         if len(keys) > 1:
             rec["bills"] = keys
             if v.get("note"):
@@ -707,7 +795,7 @@ def update_votes(run: Run, terms: dict, sources: dict, meta: dict) -> None:
         done[src["file"]] = {"mark": mark, "sha": digest, "read": run.today.isoformat(), "next": later, "votes": len(votes), "held": len(back)}
 
 
-def update_bills(run: Run, sources: dict, meta: dict) -> None:
+def update_bills(run: Run, sources: dict, meta: dict, titles: dict) -> None:
     """Names and outcomes from the status reports, saved for the bills that were voted on, and the titles of votes on another text."""
     reports = meta.setdefault("reports", {})
     saved = {s.name: {p.stem: read_json(p) for p in s.glob("*.json")} for s in (run.dir / "votes").glob("*") if s.is_dir()}
@@ -721,6 +809,10 @@ def update_bills(run: Run, sources: dict, meta: dict) -> None:
             if not v.get("bill_session"):
                 dates[v["ch"], f"{int(v['date'][5:7])}/{int(v['date'][8:])}"] = v["date"]
         twice = {k for k in dates if len({v["date"] for v in votes.values() if (v["ch"], f"{int(v['date'][5:7])}/{int(v['date'][8:])}") == k}) > 1}
+        # The first captions are kept only for bills that came to a roll call.
+        cpath = run.dir / "captions" / f"{session}.json"
+        first = {k: c for k, c in (read_json(cpath, {}) or {}).items() if k in keys}
+        write_json(cpath, first)
         for src in sorted((r for r in sources["reports"] if r["session"] == session), key=lambda r: r["year"]):
             seen = reports.get(src["file"]) or {}
             if seen.get("reader") == READER and run.today.isoformat() < seen.get("next", "") and keys <= set(bills):
@@ -739,36 +831,30 @@ def update_bills(run: Run, sources: dict, meta: dict) -> None:
                 for v in votes.values():          # a date without a year: take it from this bill's own votes
                     if k in (v.get("bills") or [v["bill"]]) and not v.get("bill_session"):
                         own[v["ch"], f"{int(v['date'][5:7])}/{int(v['date'][8:])}"] = v["date"]
-                bills[k] = bill_record(k, report, src["year"], {x: y for x, y in dates.items() if x not in twice} | own)
+                bills[k] = bill_record(k, report, src["year"], {x: y for x, y in dates.items() if x not in twice} | own, (first.get(k) or [0, ""])[1])
             reports[src["file"]] = {"reader": READER, "read": run.today.isoformat(), "next": (run.today + dt.timedelta(days=RECHECK)).isoformat(), "bills": len(report)}
-        # The first captions are kept only for bills that came to a roll call.
-        cpath = run.dir / "captions" / f"{session}.json"
-        first = {k: c for k, c in (read_json(cpath, {}) or {}).items() if k in keys}
-        write_json(cpath, first)
-        newest: dict = {}
-        text: dict = {}          # what each vote was on; a motion right after a vote on the bill was on the same text
-        for stem, v in sorted(votes.items(), key=lambda x: (x[1]["date"], x[1]["seq"])):
-            if not v.get("bills") and not v.get("bill_session"):
-                at = v["bill"], v["ch"], v["date"]
-                text[at] = text[stem] = v.get("heading") or text.get(at, "")
-                newest[v["bill"]] = v.get("heading") or newest.get(v["bill"], "")
         for k in keys:
             b = bills.setdefault(k, {"title": "", "chapter": "", "kind": "Bill" if k[1] == "B" else "Resolution", "passed": False, "over": False, "status": ""})
             if session[4] == "s":
-                b |= {"over": True} | SPECIAL.get(k, {})
-            intro = (first.get(k) or [0, ""])[1]
-            b["synopsis"] = (newest.get(k) or intro)[:500]
+                b |= {"over": True} | SPECIAL.get(session, {}).get(k, {})
+            intro = (first.get(k) or [0, ""])[1] or next((v["cap"] for _, v in sorted(votes.items(), key=lambda x: (x[1]["date"], x[1]["seq"])) if v["bill"] == k and not v.get("bills") and v.get("cap")), "")
+            b["synopsis"] = intro[:500]
             if not b["title"] or b.get("named") == "caption":          # no status report yet
-                b |= {"title": caption_title(intro) or caption_title(newest.get(k, "")) or bill_label(k), "named": "caption"}
+                b |= {"title": caption_title(intro) or bill_label(k), "named": "caption"}
         write_json(path, {"bills": dict(sorted(bills.items()))}, pretty=True)
+        texts = texts_of(votes)
         for stem, v in votes.items():
             b = bills.get(v["bill"]) or {}
-            cap = text.get(stem) or ""
-            want = caption_title(cap) if cap and b.get("named") != "caption" and another_text(b.get("title", ""), (first.get(v["bill"]) or [0, ""])[1], cap) else ""
-            if (v.get("title") or "") != want:
-                v.pop("title", None)
-                write_json(run.dir / "votes" / session / f"{stem}.json", v | ({"title": want} if want else {}))
+            cap = texts.get(stem) or ""
+            want = title_of(v["bill"], session, cap, b, (first.get(v["bill"]) or [0, ""])[1], titles) if cap else ""
+            new = {k: x for k, x in v.items() if k not in ("title", "heading")} | ({"title": want, "heading": cap[:700]} if want else {})
+            if new != v:
+                write_json(run.dir / "votes" / session / f"{stem}.json", new)
         meta.setdefault("sessions", {})[session] = {"votes": len(votes), "bills": len(keys)}
+    for (session, _), entries in titles.items():
+        for x in entries:
+            if not x["used"] and session in saved:
+                run.problem(f"states/ga/titles.yml: no vote on {x['shown']} was on a text with these words: {x['words'][:80]}")
 
 
 # ---------------------------------------------------------------- the daily update
@@ -777,14 +863,14 @@ def update(data, today: dt.date, args) -> Run:
     run = Run(data, today, args)
     run.dir.mkdir(parents=True, exist_ok=True)
     meta = read_json(run.dir / "meta.json", {}) or {}
-    terms, sources = load_terms(), load_sources()          # a mistake in either file stops the update with its message
+    terms, sources, titles = load_terms(), load_sources(), load_titles()          # a mistake in one of the files stops the update with its message
     fixed = load_terms()          # votes are matched only against members.yml, so reading a Journal again gives the same result
     members = update_members(run, terms, meta)
     write_json(run.dir / "members.json", {"checked": today.isoformat(), "members": sorted(members.values(), key=lambda m: (m["ch"], int(m["d"]), m["last"], m["id"]))}, pretty=True)
     try:
         look_for_new(run, sources, meta)
         update_votes(run, fixed, sources, meta)
-        update_bills(run, sources, meta)
+        update_bills(run, sources, meta, titles)
         meta["notice"] = notice(today, terms, sources)
     finally:
         meta.update({"last_checked": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(), "problems": run.problems})

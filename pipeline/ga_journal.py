@@ -104,7 +104,7 @@ def roll_calls(L: list, read) -> list[dict]:
     """Every list of names printed after 'the vote was as follows:', up to the sentence that gives its totals."""
     out, i, last = [], 0, 0
     while i < len(L):
-        if not re.search(r"\bfollows:\s*\d{0,3}\s*$", L[i][0]) or not re.search(r"\bvote was\b|\bwas as\b", " ".join(x[0] for x in L[max(0, i - 2):i + 1])):
+        if not re.search(r"\bfollows:\s*\d{0,3}\s*$", L[i][0]) or not re.search(r"\bvote was\b|\bwas as\b", " ".join([x[0] for x in L[max(0, i - 12):i + 1] if x[0].strip()][-3:])):
             i += 1
             continue
         names, odd, j, end = [], [], i + 1, 0
@@ -181,20 +181,78 @@ def taken_up(P: list) -> list[tuple[int, str]]:
     return out
 
 
-def caption(P: list, a: int, b: int) -> str:
-    """The official caption of the version voted on: the one under the bill's heading, or the last substitute's printed after it."""
-    found = ""
-    for n in range(a + 1, min(b, len(P))):
-        if not re.match(r"(?:A BILL\b|A RESOLUTION\b|AN ACT\b|(?:Proposing|Creating|Urging|Encouraging|Commending|Recognizing|Authorizing|Honoring|Designating|Ratifying) \w)", P[n][1]):
-            continue
+OPENING = re.compile(r"(?:A BILL\b|A RESOLUTION\b|AN ACT\b|(?:Proposing|Creating|Urging|Encouraging|Commending|Recognizing|Authorizing|Honoring|Designating|Ratifying) \w)")
+# An amendment that puts a new caption on the bill: "Amend the substitute to SB 33 (LC 44 3560S) by deleting lines 1 through the end and inserting … : To amend …"
+WHOLE = re.compile(r"\b(?:replacing|deleting|striking|substituting)\b.{0,60}?\blines? 1 through\b.{0,120}?\bfollowing:\s*[\"“]?\s*(?=To [a-z]|A BILL|A RESOLUTION|AN ACT|Proposing |$)", re.I)
+# What introduces a substitute or an amendment, and what the House or Senate then did with it
+READ = re.compile(r"The following (?P<who>[\w ]*?)\s*\b(?P<kind>substitute|amendment)s?\b.{0,200}? (?:was|were) (?:again )?read\b(?:,? and (?P<fate>\w+))?", re.I)
+OFFERED = re.compile(r"(?P<who>.{3,700}?) (?P<how>offered|filed|offers|offer) the following (?P<kind>substitute|amendment)s? ?(?:#\s?(?P<num>\w+))?")
+OTHERS = re.compile(r"The (?P<who>House|Senate) (?P<kind>substitute|amendment)s? (?:was|were) as follows")
+REPORT = re.compile(r"The (?P<kind>Conference Committee Report) was as follows|The following (?P<kind2>report of the Committee of Conference) was read", re.I)
+MOTION = re.compile(r"\bas amended by the following (?P<kind>amendment)")
+DONE = re.compile(r"\b(?:the|The|and)\b(?P<who>[^.;]{0,80}?)\b(?P<kind>substitute|amendment)\b ?(?:#\s?(?P<num>\w+))?[^.;]{0,160}? (?:was|were) (?P<fate>adopted|lost|withdrawn|not adopted|ruled|not germane)\b")
+
+
+def whole(P: list, n: int) -> str:
+    """The caption that starts in paragraph n; it can run over a page end."""
+    t = P[n][1]
+    for _, x in P[n + 1:n + 5]:
+        if re.search(r"other purposes\b", t) or HEAD.match(x) or re.match(r"(?:BE IT|The report|The following|On the|By (?:replac|delet|insert|strik))", x) or len(t) > 60 and not ACT.match(t) and not re.search(r"[,;]$|\b(?:the|of|to|and|for|a|in|by|AN ACT)$", t):
+            break
+        t = f"{t} {x}"
+    m = re.search(r"\bother purposes\b\W?", t)          # a caption's last words
+    return t[:m.end()] if m else t
+
+
+def text_voted_on(P: list, a: int, b: int, ch: str) -> tuple[str, bool]:
+    """(caption, True) of the substitute or amendment before the chamber at paragraph b, if it has its own; otherwise (the caption under the bill's
+    heading at paragraph a, False). A text that was withdrawn, lost or only filed does not count."""
+    base, offers, moved = "", [], -9
+    for n in range(a, min(b, len(P))):
         t = P[n][1]
-        for _, x in P[n + 1:n + 5]:          # a caption can run over a page end
-            if re.search(r"other purposes\W*$", t) or HEAD.match(x) or re.match(r"(?:BE IT|The report|The following|On the)\b", x) or len(t) > 60 and not ACT.match(t):
-                break
-            t = f"{t} {x}"
-        if len(t) > 40:
-            found = t
-    return found
+        m = READ.match(t) if ch == "h" else OFFERED.match(t) or OTHERS.match(t)
+        r, q = REPORT.match(t), MOTION.search(t)
+        if m or r or q:
+            g = (m or r or q).groupdict()
+            fate = {"adopted": "in", "withdrawn": "out", "lost": "out", "ruled": "out"}.get((g.get("fate") or "").lower(), "")
+            # A text from the other chamber, a conference report and an amendment in the motion itself are what the vote is on.
+            other = bool(r or q) or bool(re.search(r"\b(?:Senate)\b" if ch == "h" else r"^The House\b|^House$", g.get("who") or ""))
+            offers.append({"kind": "amendment" if g.get("kind") == "amendment" else "substitute", "num": g.get("num") or "", "fate": "out" if g.get("how") == "filed" else fate, "other": other, "cap": ""})
+            if m and n - moved < 4:          # "moved that the Senate agree … as amended by the following amendment:", "Senator Dixon … offered the following amendment #1:"
+                offers[-1]["other"], offers[-1]["fate"] = True, ""
+            if q and not (m or r):
+                moved = n
+                continue
+        for x in re.findall(r"as amended by amendment #\s?(\w+)", t):
+            for o in offers:
+                if o["kind"] == "amendment" and o["num"] == x:
+                    o["fate"] = "in"
+        if re.search(r"\bmoved that the (?:House|Senate) agree\b.{0,200}\bas amended\b", t) and not q:          # "… agree to the House substitute to SB 17 as amended by the Senate"
+            for o in offers:
+                o["fate"] = o["fate"] or "in"
+        d = None if m else DONE.search(t) if len(t) < 700 else None
+        if d:
+            mine = [o for o in offers if o["kind"] == d.group("kind") and (o["num"] == (d.group("num") or "") or not d.group("num"))]
+            mine = [o for o in mine if not o["fate"]] or mine
+            if mine:
+                mine[-1]["fate"] = "in" if d.group("fate") == "adopted" else "out"
+        if n + 1 < b and re.search(r"\blines? 1 through\b[^:]{0,80}$", t) and re.match(r"(?:with )?the following:", P[n + 1][1]):          # the introduction runs over a page end
+            t = f"{t} {P[n + 1][1]}"
+        w = WHOLE.search(t)
+        if w and offers and not re.match(r"Amend (?:the )?(?:\w+ ){0,3}amendment\b", t):
+            c = (whole(P, n) if t == P[n][1] else t)[w.end():] if t[w.end():] else whole(P, n + 1) if n + 1 < b and re.match(r"[\"“]?(?:To [a-z]|A BILL|A RESOLUTION|AN ACT|Proposing )", P[n + 1][1]) else ""
+            if len(c) > 40:
+                offers[-1]["cap"] = c
+        elif OPENING.match(t) and n > a:
+            c = whole(P, n)
+            if len(c) > 40 and offers:
+                offers[-1]["cap"] = c
+            elif len(c) > 40:
+                base = c
+        elif m and re.search(r"\bA BILL TO BE ENTITLED\b", t):          # run together with the sentence before it
+            offers[-1]["cap"] = whole(P, n)[t.index("A BILL TO BE"):]
+    good = [o for o in offers if o["cap"] and (o["fate"] == "in" or not o["fate"] and (o["kind"] == "substitute" or o["other"]))]
+    return (good[-1]["cap"], True) if good else (base, False)
 
 
 # ---- how a vote is named on the page: (what was voted on, outcome)
@@ -203,13 +261,14 @@ def agreeing(text: str, ch: str) -> str:
     """'the Senate substitute, as amended by the House, to HB 1' -> 'Agreeing to Senate substitute with House changes'."""
     here, there = ("House", "Senate") if ch == "h" else ("Senate", "House")
     t = re.split(r"\bto (?:HB|SB|HR|SR)\b", text)[0]
-    what = "substitute" if re.search(rf"\b{there} substitute", t) else "amendments" if re.search(rf"\b{there} amendments", t) else "amendment"
+    m = re.search(rf"\b{there}(?:'s)? (substitute|amendments?)\b", t)          # the first one: "the Senate amendment to the House amendment to the Senate substitute"
+    what = m.group(1) if m else "amendment"
     return f"Agreeing to {there} {what}" + (f" with {here} changes" if re.search(rf"\bas amended\b|amended by (?:the )?{here}\b", text) else "")
 
 
-def passage(q: str, result: str) -> tuple[str, str]:
+def passage(q: str, result: str, key: str = "") -> tuple[str, str]:
     """A vote on passing a bill or adopting a resolution."""
-    act = "Adoption of the resolution" if re.search(r"\badoption\b", q) else "Passage"
+    act = "Adoption of the resolution" if re.search(r"\badoption\b", q) or key[1:2] == "R" else "Passage"
     lost = bool(re.search(r"\bfailed to receive\b|\b(?:was|were) lost\b", result))
     more = []
     if re.search(r"\bby substitute\b", q + " " + result):
@@ -270,6 +329,10 @@ class Journal:
         """Every roll call with its description. A motion to reconsider a whole local calendar names no bills: they are
         the ones voted on again next, or else the last calendar that failed."""
         out = [r | self.describe(r) for r in self.rolls]
+        for v in out:          # "C" has no key in the Journal; on some days it says that the senator was excused
+            if any(c == "C" for c, _ in v["names"]):
+                said = " ".join(t for k, t in self.P[:self.para(v["at"])] if self.L[k][2] == v["day"])
+                v["names"] = [("E" if c == "C" and re.search(rf"\bSenator {re.escape(x.split(',')[0])} was excused\b", said) else c, x) for c, x in v["names"]]
         for i, v in enumerate(out):
             if v.get("local"):
                 failed = [x["bills"] for x in out[:i] if x.get("res") == "Failed" and len(x.get("bills", [])) > 1]
@@ -287,9 +350,12 @@ class Journal:
     def one(self, key: str, n: int) -> dict:
         """{bills, cap} for a vote on one bill, with its caption if it is the last one taken up before the vote."""
         a, k = self.heading(n)
+        if k == key and not HEAD.match(self.P[a][1]):          # taken from the table, without its heading
+            a = max((x for x, y in self.taken if y == key and x < a and self.L[self.at[x]][2] == self.L[self.at[a]][2]), default=a)
         if k != key:          # a local calendar lists the bill by its sponsors, without the usual heading: "SB 331 Dixon of the 45th … BARROW COUNTY"
             a = next((i for i in range(n - 1, a, -1) if (g := ENTRY.match(self.P[i][1])) and key_of(g) == key and re.match(r"A (?:BILL|RESOLUTION)\b", self.P[i + 1][1])), n)
-        return {"bills": [key] if key else [], "cap": caption(self.P, a, n)}
+        cap, own = text_voted_on(self.P, a, n, self.ch)
+        return {"bills": [key] if key else [], "cap": cap, "own": own}
 
     # ------------------------------------------------ the House
 
@@ -311,7 +377,7 @@ class Journal:
             return {"bills": bills} | self.together(q, res, bills)
         key = self.heading(n)[1]
         if re.match(r"the (?:passage|adoption) of the (?:Bill|Resolution)\b", q):
-            act, won = passage(q, res)
+            act, won = passage(q, res, key)
             return self.one(key, n) | {"act": act, "res": won}
         if q == "the adoption of the amendment":
             g = re.search(r"\bamendment\b.*? was (adopted|lost)\b", res)
@@ -368,7 +434,7 @@ class Journal:
         if lost:
             failed = [k for x in lost for k in keys_in(x)]
             rest = [k for k in bills if k not in failed]
-            some = f"{listed([name(k) for k in failed])} failed. {listed([name(k) for k in rest])} passed" if rest else ""
+            some = f"{listed([name(k) for k in failed])} failed. {listed([name(k) for k in rest])} {'were approved' if 'agreement' in q else 'passed'}" if rest else ""
             return {"act": act + " (some needed more than a simple majority)", "res": "Mixed result", "note": f"The bills had different outcomes. {some}.", "failed": failed} if rest else {"act": act, "res": "Failed"}
         if re.search(r"having failed to receive", res):
             return {"act": act, "res": "Failed"}
@@ -400,6 +466,8 @@ class Journal:
             num = g.group(2) or ""
             to = re.search(r"\bto (?:the )?amendment(?: #\s?(\w+))?", g.group(3), re.I)
             act = f"Amendment{' ' + num if num else ''} ({g.group(1)})" + (" to " + (f"amendment {to.group(1)}" if to.group(1) else "another amendment") if to else "")
+            if re.search(r"\b(?:adopted|lost) as amended\b", res) or re.search(r"\bas amended\b", q):
+                act += ", as amended"
             return self.about(key, n, r) | {"act": act, "res": "Adopted" if re.search(r"\bwas adopted\b", g.group(3)) else "Rejected"}
         if re.search(r"\b(?:passage|adoption)\b", q):
             if re.search(r"\bCalendar\b", res):
@@ -407,7 +475,9 @@ class Journal:
             keys = keys_in(res.split("having")[0])
             if not keys and re.search(r"the resolution was (?:adopted|lost)", res):
                 keys = [key]
-            act, won = passage(q, res)
+            h = self.heading(n)[0]          # a defeat is announced without "by substitute" or "as amended"
+            said = next((t for _, t in reversed(self.P[h:n]) if t.startswith("The report of the committee")), "") if "failed to receive" in res else ""
+            act, won = passage(q, f"{res} {' by substitute' if 'by substitute' in said else ' as amended' if said.endswith('as amended.') else ''}", (keys or [""])[0])
             if not keys or not re.search(r"\b(?:passed|adopted|lost)\b", res):
                 return {"why": "the Journal does not name the bill with the result"}
             return self.one(keys[0], n) | {"bills": keys, "act": act, "res": won}
