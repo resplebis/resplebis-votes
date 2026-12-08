@@ -68,13 +68,25 @@
    "phone": "919-715-0850",
    "room": "Rm. 1319",
    "office": [
-    "Rm. 1319",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 1319",
+    "Raleigh, NC 27601-1096"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture and Environment",
+    "Appropriations",
+    "Appropriations, Agriculture and Natural and Economic Resources",
+    "Energy and Public Utilities",
+    "State and Local Government",
+    "Wildlife Resources",
+    "Legislative Ethics Committee",
+    "Joint Legislative Emergency Management Oversight Committee",
+    "Joint Legislative Oversight Committee on the North Carolina State Lottery"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h774",
@@ -195,13 +207,24 @@
    "phone": "919-733-5780",
    "room": "Rm. 306A2",
    "office": [
-    "Rm. 306A2",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 306A2",
+    "Raleigh, NC 27603-5925"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "Appropriations, General Government",
+    "Election Law",
+    "Federal Relations and American Indian Affairs (Chairman)",
+    "Judiciary 3",
+    "State and Local Government",
+    "Joint Legislative Oversight Committee on Justice and Public Safety",
+    "Joint Legislative Elections Oversight Committee"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h808",
@@ -228,13 +251,22 @@
    "phone": "919-733-5906",
    "room": "Rm. 542",
    "office": [
-    "Rm. 542",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 542",
+    "Raleigh, NC 27603-5925"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Alcoholic Beverage Control",
+    "Finance",
+    "Homeland Security and Military and Veterans Affairs (Chairman)",
+    "Pensions and Retirement",
+    "State and Local Government",
+    "Joint Legislative Oversight Committee on General Government"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h776",
@@ -309,13 +341,22 @@
    "phone": "919-715-3023",
    "room": "Rm. 403",
    "office": [
-    "Rm. 403",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 403",
+    "Raleigh, NC 27603-5925"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "Appropriations, Agriculture and Natural and Economic Resources",
+    "Education - K-12",
+    "Higher Education",
+    "Housing and Development",
+    "Joint Legislative Oversight Committee on the North Carolina State Lottery"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h811",
@@ -342,13 +383,25 @@
    "phone": "919-733-5757",
    "room": "Rm. 416B",
    "office": [
-    "Rm. 416B",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 416B",
+    "Raleigh, NC 27603-5925"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations (Vice Chairman)",
+    "Appropriations, Health and Human Services (Chairman)",
+    "Commerce and Economic Development",
+    "Health (Chairman)",
+    "Higher Education (Vice Chairman)",
+    "House Select Committee on Involuntary Commitment and Public Safety (Chairman)",
+    "House Select Committee on Oversight and Reform",
+    "Oversight",
+    "Joint Legislative Oversight Committee on Health and Human Services"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h661",
@@ -516,13 +569,25 @@
    "phone": "919-733-6275",
    "room": "Rm. 530",
    "office": [
-    "Rm. 530",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 530",
+    "Raleigh, NC 27603-5925"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Alcoholic Beverage Control (Chairman)",
+    "Appropriations",
+    "Appropriations, Agriculture and Natural and Economic Resources (Vice Chairman)",
+    "Commerce and Economic Development (Vice Chairman)",
+    "Energy and Public Utilities",
+    "Homeland Security and Military and Veterans Affairs",
+    "House Select Committee on Blockchain and Digital Assets",
+    "Joint Legislative Oversight Committee on Agriculture and Natural and Economic Resources",
+    "Governmental Operations, Subcommittee on Prisons"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h837",
@@ -549,13 +614,23 @@
    "phone": "919-715-6707",
    "room": "Rm. 609",
    "office": [
-    "Rm. 609",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 609",
+    "Raleigh, NC 27603-5925"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "Appropriations, Education",
+    "Higher Education",
+    "Homeland Security and Military and Veterans Affairs",
+    "House Select Committee on Government Efficiency",
+    "Housing and Development",
+    "Joint Legislative Education Oversight Committee"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h628",
@@ -762,13 +837,34 @@
    "phone": "919-733-5830",
    "room": "Rm. 417B",
    "office": [
-    "Rm. 417B",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 417B",
+    "Raleigh, NC 27603-5925"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Alcoholic Beverage Control",
+    "Appropriations (Vice Chairman)",
+    "Appropriations, Justice and Public Safety (Chairman)",
+    "Energy and Public Utilities (Vice Chairman)",
+    "Health",
+    "House Select Committee on Government Efficiency",
+    "House Select Committee on Helene Recovery",
+    "House Select Committee on Involuntary Commitment and Public Safety",
+    "House Select Committee on Oversight and Reform",
+    "House Select Committee on Redistricting",
+    "Hse Select Comm to Investigate Alleged Misconduct/Other Matters Incl in Charges Against Rep Brockman",
+    "Judiciary 2",
+    "Rules, Calendar, and Operations of the House",
+    "Environmental Review Commission",
+    "Legislative Ethics Committee (Co-Chair)",
+    "Joint Legislative Oversight Committee on Justice and Public Safety (Vice Chair)",
+    "Joint Legislative Commission on Energy Policy",
+    "Joint Legislative Oversight Committee on the North Carolina State Lottery (Co-Chair)"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h637",
@@ -846,13 +942,23 @@
    "phone": "919-733-5863",
    "room": "Rm. 404",
    "office": [
-    "Rm. 404",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 404",
+    "Raleigh, NC 27603-5925"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "Appropriations, Health and Human Services",
+    "Health",
+    "House Select Committee on Involuntary Commitment and Public Safety",
+    "Housing and Development",
+    "Judiciary 2",
+    "Joint Legislative Oversight Committee on Health and Human Services"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h558",
@@ -983,13 +1089,20 @@
    "phone": "919-733-5898",
    "room": "Rm. 1311",
    "office": [
-    "Rm. 1311",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 1311",
+    "Raleigh, NC 27601-1096"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "Appropriations, Capital and Information Technology",
+    "Commerce and Economic Development",
+    "Emergency Management and Disaster Recovery"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h799",
@@ -1016,13 +1129,28 @@
    "phone": "919-733-5802",
    "room": "Rm. 418B",
    "office": [
-    "Rm. 418B",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 418B",
+    "Raleigh, NC 27603-5925"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations (Vice Chairman)",
+    "Appropriations, Transportation (Chairman)",
+    "Health",
+    "Homeland Security and Military and Veterans Affairs (Vice Chairman)",
+    "House Select Committee on Blockchain and Digital Assets (Chairman)",
+    "House Select Committee on Oversight and Reform",
+    "Oversight",
+    "Regulatory Reform (Chairman)",
+    "Joint Legislative Transportation Oversight Committee",
+    "Joint Legislative Administrative Procedure Oversight Committee (Co-Chair)",
+    "Joint Legislative Oversight Committee on Capital Improvements",
+    "Governmental Operations, Subcommittee on Prisons"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h728",
@@ -1095,13 +1223,20 @@
    "phone": "919-733-5662",
    "room": "Rm. 1421",
    "office": [
-    "Rm. 1421",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 1421",
+    "Raleigh, NC 27601-1096"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "Appropriations, General Government",
+    "Homeland Security and Military and Veterans Affairs",
+    "Insurance"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h727",
@@ -1307,13 +1442,20 @@
    "phone": "919-733-5824",
    "room": "Rm. 1211",
    "office": [
-    "Rm. 1211",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 1211",
+    "Raleigh, NC 27601-1096"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Alcoholic Beverage Control",
+    "Appropriations",
+    "Appropriations, Justice and Public Safety",
+    "Commerce and Economic Development"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h834",
@@ -1340,13 +1482,20 @@
    "phone": "919-733-5880",
    "room": "Rm. 2221",
    "office": [
-    "Rm. 2221",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 2221",
+    "Raleigh, NC 27601-1096"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "Appropriations, Education",
+    "Emergency Management and Disaster Recovery",
+    "Higher Education"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h818",
@@ -1373,13 +1522,21 @@
    "phone": "919-733-5773",
    "room": "Rm. 1315",
    "office": [
-    "Rm. 1315",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 1315",
+    "Raleigh, NC 27601-1096"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Finance",
+    "Higher Education",
+    "Judiciary 3",
+    "Rules, Calendar, and Operations of the House",
+    "Joint Legislative Administrative Procedure Oversight Committee"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h840",
@@ -1406,13 +1563,28 @@
    "phone": "919-715-3010",
    "room": "Rm. 533",
    "office": [
-    "Rm. 533",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 533",
+    "Raleigh, NC 27603-5925"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "Appropriations, Transportation",
+    "Education - K-12",
+    "House Select Committee on Blockchain and Digital Assets",
+    "House Select Committee on Oversight and Reform",
+    "House Select Committee on Property Tax Reduction and Reform",
+    "Hse Select Comm to Investigate Alleged Misconduct/Other Matters Incl in Charges Against Rep Brockman",
+    "Judiciary 1",
+    "Oversight",
+    "Joint Legislative Transportation Oversight Committee",
+    "Governmental Operations, Subcommittee on Hurricane Response and Recovery",
+    "Governmental Operations, Subcommittee on Prisons"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h758",
@@ -1529,13 +1701,24 @@
    "phone": "919-733-5758",
    "room": "Rm. 1219",
    "office": [
-    "Rm. 1219",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 1219",
+    "Raleigh, NC 27601-1096"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "Appropriations, Justice and Public Safety",
+    "Higher Education",
+    "House Select Committee on Property Tax Reduction and Reform",
+    "Judiciary 1",
+    "Wildlife Resources",
+    "Joint Legislative Oversight Committee on Justice and Public Safety",
+    "Joint Legislative Oversight Committee on Capital Improvements"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h786",
@@ -1562,13 +1745,27 @@
    "phone": "919-733-5974",
    "room": "Rm. 511",
    "office": [
-    "Rm. 511",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 511",
+    "Raleigh, NC 27603-5925"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "Appropriations, Agriculture and Natural and Economic Resources",
+    "Higher Education",
+    "House Select Committee on Helene Recovery",
+    "House Select Committee on Property Tax Reduction and Reform",
+    "Insurance",
+    "Pensions and Retirement",
+    "State and Local Government",
+    "Transportation",
+    "Joint Legislative Education Oversight Committee",
+    "Environmental Review Commission"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h722",
@@ -1627,13 +1824,21 @@
    "phone": "919-733-5530",
    "room": "Rm. 1013",
    "office": [
-    "Rm. 1013",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 1013",
+    "Raleigh, NC 27601-1096"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "Appropriations, General Government",
+    "Election Law",
+    "House Select Committee on Government Efficiency",
+    "Pensions and Retirement"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h798",
@@ -1660,13 +1865,24 @@
    "phone": "919-733-5602",
    "room": "Rm. 1209",
    "office": [
-    "Rm. 1209",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 1209",
+    "Raleigh, NC 27601-1096"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "Appropriations, Health and Human Services",
+    "Energy and Public Utilities",
+    "Health",
+    "House Select Committee on North Carolina's Transportation Future",
+    "House Select Committee on Oversight and Reform",
+    "House Select Committee on Property Tax Reduction and Reform",
+    "Oversight"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h831",
@@ -1693,13 +1909,19 @@
    "phone": "919-733-5775",
    "room": "Rm. 1023",
    "office": [
-    "Rm. 1023",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 1023",
+    "Raleigh, NC 27601-1096"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Alcoholic Beverage Control",
+    "Finance",
+    "Homeland Security and Military and Veterans Affairs"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h785",
@@ -1726,13 +1948,26 @@
    "phone": "919-733-5959",
    "room": "Rm. 301N",
    "office": [
-    "Rm. 301N",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 301N",
+    "Raleigh, NC 27603-5925"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Alcoholic Beverage Control",
+    "Education - K-12 (Vice Chairman)",
+    "Finance",
+    "Health",
+    "Higher Education",
+    "Homeland Security and Military and Veterans Affairs",
+    "House Select Committee on Involuntary Commitment and Public Safety",
+    "House Select Committee on Property Tax Reduction and Reform",
+    "Pensions and Retirement (Chairman)",
+    "Joint Legislative Education Oversight Committee"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h813",
@@ -1759,13 +1994,26 @@
    "phone": "919-733-5601",
    "room": "Rm. 2123",
    "office": [
-    "Rm. 2123",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 2123",
+    "Raleigh, NC 27601-1096"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "Appropriations, Justice and Public Safety",
+    "Federal Relations and American Indian Affairs",
+    "Homeland Security and Military and Veterans Affairs",
+    "House Select Committee on Blockchain and Digital Assets",
+    "House Select Committee on Involuntary Commitment and Public Safety",
+    "House Select Committee on North Carolina's Transportation Future",
+    "Judiciary 2",
+    "Wildlife Resources",
+    "Joint Legislative Administrative Procedure Oversight Committee"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h803",
@@ -1792,13 +2040,24 @@
    "phone": "919-733-9892",
    "room": "Rm. 1017",
    "office": [
-    "Rm. 1017",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 1017",
+    "Raleigh, NC 27601-1096"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Finance",
+    "Homeland Security and Military and Veterans Affairs",
+    "House Select Committee on Property Tax Reduction and Reform",
+    "House Select Committee on Redistricting",
+    "Insurance",
+    "State and Local Government",
+    "Transportation",
+    "Joint Legislative Oversight Committee on Capital Improvements"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h723",
@@ -1872,13 +2131,23 @@
    "phone": "919-715-0875",
    "room": "306B2",
    "office": [
-    "306B2",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, 306B2",
+    "Raleigh, NC 27603-5925"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture and Environment",
+    "Emergency Management and Disaster Recovery",
+    "Federal Relations and American Indian Affairs (Vice Chairman)",
+    "Finance",
+    "Pensions and Retirement",
+    "Joint Legislative Economic Development and Global Engagement Oversight Committee",
+    "Joint Legislative Oversight Committee on the North Carolina State Lottery"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h807",
@@ -2031,13 +2300,23 @@
    "phone": "919-715-3019",
    "room": "Rm. 1321",
    "office": [
-    "Rm. 1321",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 1321",
+    "Raleigh, NC 27601-1096"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "Appropriations, Agriculture and Natural and Economic Resources",
+    "Higher Education",
+    "Judiciary 3",
+    "Regulatory Reform",
+    "Rules, Calendar, and Operations of the House",
+    "Joint Legislative Oversight Committee on Information Technology"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h393",
@@ -2105,13 +2384,24 @@
    "phone": "919-733-5903",
    "room": "Rm. 306A3",
    "office": [
-    "Rm. 306A3",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 306A3",
+    "Raleigh, NC 27603-5925"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture and Environment (Vice Chairman)",
+    "Appropriations",
+    "Appropriations, Transportation",
+    "House Select Committee on Oversight and Reform",
+    "Oversight",
+    "Transportation",
+    "Wildlife Resources (Chairman)",
+    "Joint Legislative Transportation Oversight Committee"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h768",
@@ -2277,13 +2567,24 @@
    "phone": "919-733-7208",
    "room": "Rm. 514",
    "office": [
-    "Rm. 514",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 514",
+    "Raleigh, NC 27603-5925"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "Appropriations, Health and Human Services",
+    "Election Law",
+    "Health",
+    "Higher Education",
+    "House Select Committee on Helene Recovery",
+    "Insurance",
+    "Revenue Laws Study Committee"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h822",
@@ -2310,13 +2611,21 @@
    "phone": "919-733-5781",
    "room": "Rm. 1213",
    "office": [
-    "Rm. 1213",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 1213",
+    "Raleigh, NC 27601-1096"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "Appropriations, Transportation",
+    "Health",
+    "House Select Committee on Involuntary Commitment and Public Safety",
+    "State and Local Government"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h725",
@@ -2387,13 +2696,25 @@
    "phone": "919-733-5191",
    "room": "Rm. 604",
    "office": [
-    "Rm. 604",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 604",
+    "Raleigh, NC 27603-5925"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "Appropriations, Transportation",
+    "Higher Education",
+    "House Select Committee on North Carolina's Transportation Future",
+    "House Select Committee on Property Tax Reduction and Reform",
+    "Judiciary 3",
+    "State and Local Government",
+    "Transportation (Vice Chairman)",
+    "Joint Legislative Economic Development and Global Engagement Oversight Committee"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h691",
@@ -2452,13 +2773,21 @@
    "phone": "919-733-5825",
    "room": "Rm. 2223",
    "office": [
-    "Rm. 2223",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 2223",
+    "Raleigh, NC 27601-1096"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture and Environment",
+    "Appropriations",
+    "Appropriations, Education",
+    "Education - K-12",
+    "Energy and Public Utilities"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h504",
@@ -2578,13 +2907,28 @@
    "phone": "919-733-5820",
    "room": "Rm. 1229",
    "office": [
-    "Rm. 1229",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 1229",
+    "Raleigh, NC 27601-1096"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Commerce and Economic Development (Chairman)",
+    "Finance (Chairman)",
+    "House Select Committee on Blockchain and Digital Assets",
+    "House Select Committee on Helene Recovery",
+    "House Select Committee on Oversight and Reform",
+    "Oversight",
+    "Pensions and Retirement",
+    "State and Local Government",
+    "Transportation",
+    "Revenue Laws Study Committee",
+    "Joint Legislative Economic Development and Global Engagement Oversight Committee (Co-Chair)",
+    "Governmental Operations, Subcommittee on Hurricane Response and Recovery"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h665",
@@ -2659,13 +3003,31 @@
    "phone": "919-733-5779",
    "room": "Rm. 417A",
    "office": [
-    "Rm. 417A",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 417A",
+    "Raleigh, NC 27603-5925"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Alcoholic Beverage Control (Chairman)",
+    "Appropriations",
+    "Appropriations, Justice and Public Safety (Vice Chairman)",
+    "Energy and Public Utilities",
+    "Health",
+    "House Select Committee on Government Efficiency",
+    "House Select Committee on Helene Recovery",
+    "House Select Committee on Involuntary Commitment and Public Safety",
+    "House Select Committee on Oversight and Reform",
+    "Judiciary 2",
+    "Rules, Calendar, and Operations of the House",
+    "Legislative Ethics Committee",
+    "Joint Legislative Oversight Committee on Justice and Public Safety (Vice Chair)",
+    "Joint Legislative Oversight Committee on Information Technology",
+    "Joint Legislative Oversight Committee on the North Carolina State Lottery (Co-Chair)"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h800",
@@ -2692,13 +3054,22 @@
    "phone": "919-733-5823",
    "room": "Rm. 1323",
    "office": [
-    "Rm. 1323",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 1323",
+    "Raleigh, NC 27601-1096"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture and Environment",
+    "Appropriations",
+    "Appropriations, Health and Human Services",
+    "Energy and Public Utilities",
+    "Health",
+    "Joint Legislative Oversight Committee on Medicaid"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h833",
@@ -2725,13 +3096,24 @@
    "phone": "919-733-5908",
    "room": "Rm. 537",
    "office": [
-    "Rm. 537",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 537",
+    "Raleigh, NC 27603-5925"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture and Environment",
+    "Appropriations",
+    "Appropriations, Health and Human Services",
+    "Health",
+    "Insurance",
+    "Wildlife Resources",
+    "Joint Legislative Oversight Committee on Health and Human Services",
+    "Joint Legislative Oversight Committee on Unemployment Insurance (Advisory Member)"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h779",
@@ -2758,13 +3140,26 @@
    "phone": "919-733-2406",
    "room": "Rm. 420",
    "office": [
-    "Rm. 420",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 420",
+    "Raleigh, NC 27603-5925"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Alcoholic Beverage Control (Vice Chairman)",
+    "Appropriations (Vice Chairman)",
+    "Appropriations, Education (Chairman)",
+    "Education - K-12 (Chairman)",
+    "Homeland Security and Military and Veterans Affairs",
+    "House Select Committee on Blockchain and Digital Assets (Chairman)",
+    "House Select Committee on Helene Recovery",
+    "Housing and Development",
+    "Joint Legislative Education Oversight Committee",
+    "Joint Legislative Oversight Committee on Information Technology"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h640",
@@ -2839,13 +3234,24 @@
    "phone": "919-733-5865",
    "room": "Rm. 416A",
    "office": [
-    "Rm. 416A",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 416A",
+    "Raleigh, NC 27603-5925"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture and Environment",
+    "Appropriations (Vice Chairman)",
+    "Appropriations, Education (Chairman)",
+    "Education - K-12 (Chairman)",
+    "Health",
+    "House Select Committee on Property Tax Reduction and Reform",
+    "Transportation",
+    "Joint Legislative Education Oversight Committee"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h795",
@@ -2872,13 +3278,22 @@
    "phone": "919-733-5777",
    "room": "Rm. 1317",
    "office": [
-    "Rm. 1317",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 1317",
+    "Raleigh, NC 27601-1096"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture and Environment",
+    "Alcoholic Beverage Control",
+    "Appropriations",
+    "Appropriations, General Government",
+    "Commerce and Economic Development",
+    "Joint Legislative Economic Development and Global Engagement Oversight Committee"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h782",
@@ -2905,13 +3320,24 @@
    "phone": "919-733-5829",
    "room": "Rm. 1006",
    "office": [
-    "Rm. 1006",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 1006",
+    "Raleigh, NC 27601-1096"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Election Law",
+    "Federal Relations and American Indian Affairs",
+    "Finance",
+    "House Select Committee on Oversight and Reform",
+    "Oversight",
+    "Regulatory Reform",
+    "Joint Legislative Oversight Committee on Unemployment Insurance",
+    "Governmental Operations, Subcommittee on Prisons"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h843",
@@ -2938,13 +3364,23 @@
    "phone": "919-715-8361",
    "room": "Rm. 602",
    "office": [
-    "Rm. 602",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 602",
+    "Raleigh, NC 27603-5925"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "Appropriations, Health and Human Services",
+    "Election Law",
+    "House Select Committee on Property Tax Reduction and Reform",
+    "Insurance",
+    "Judiciary 3",
+    "Regulatory Reform"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h775",
@@ -3160,13 +3596,25 @@
    "phone": "919-715-4946",
    "room": "Rm. 406",
    "office": [
-    "Rm. 406",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 406",
+    "Raleigh, NC 27603-5925"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture and Environment",
+    "Energy and Public Utilities (Vice Chairman)",
+    "Finance (Senior Chairman)",
+    "Higher Education",
+    "House Select Committee on Blockchain and Digital Assets",
+    "House Select Committee on Property Tax Reduction and Reform (Vice Chairman)",
+    "House Select Committee on Redistricting",
+    "Rules, Calendar, and Operations of the House",
+    "Revenue Laws Study Committee (Vice Chair)"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h749",
@@ -3333,13 +3781,24 @@
    "phone": "919-733-5861",
    "room": "Rm. 536",
    "office": [
-    "Rm. 536",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 536",
+    "Raleigh, NC 27603-5925"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Finance",
+    "House Select Committee on Government Efficiency",
+    "House Select Committee on Oversight and Reform",
+    "House Select Committee on Property Tax Reduction and Reform (Vice Chairman)",
+    "House Select Committee on Redistricting",
+    "Oversight",
+    "Regulatory Reform",
+    "Transportation"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h830",
@@ -3366,13 +3825,27 @@
    "phone": "919-715-2009",
    "room": "Rm. 306C",
    "office": [
-    "Rm. 306C",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 306C",
+    "Raleigh, NC 27603-5925"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "Appropriations, Health and Human Services",
+    "Health",
+    "Homeland Security and Military and Veterans Affairs",
+    "House Select Committee on Involuntary Commitment and Public Safety",
+    "House Select Committee on Oversight and Reform",
+    "House Select Committee on Property Tax Reduction and Reform",
+    "Oversight",
+    "North Carolina Child Fatality Task Force",
+    "Joint Legislative Oversight Committee on Health and Human Services",
+    "Governmental Operations, Subcommittee on Prisons"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h761",
@@ -3670,13 +4143,15 @@
    "phone": "919-715-1883",
    "room": "Rm. 418A",
    "office": [
-    "Rm. 418A",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 418A",
+    "Raleigh, NC 27603-5925"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h592",
@@ -3783,13 +4258,23 @@
    "phone": "919-733-5654",
    "room": "Rm. 509",
    "office": [
-    "Rm. 509",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 509",
+    "Raleigh, NC 27603-5925"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "Appropriations, Transportation",
+    "Energy and Public Utilities",
+    "Higher Education",
+    "House Select Committee on Involuntary Commitment and Public Safety",
+    "Judiciary 3",
+    "Regulatory Reform"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h772",
@@ -3864,13 +4349,24 @@
    "phone": "919-733-5935",
    "room": "Rm. 2219",
    "office": [
-    "Rm. 2219",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 2219",
+    "Raleigh, NC 27601-1096"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture and Environment",
+    "Appropriations",
+    "Appropriations, Agriculture and Natural and Economic Resources",
+    "House Select Committee on Government Efficiency",
+    "House Select Committee on Helene Recovery",
+    "Rules, Calendar, and Operations of the House",
+    "Wildlife Resources",
+    "Joint Legislative Emergency Management Oversight Committee"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h842",
@@ -3897,13 +4393,21 @@
    "phone": "919-733-5741",
    "room": "Rm. 603",
    "office": [
-    "Rm. 603",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 603",
+    "Raleigh, NC 27603-5925"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Finance",
+    "Higher Education",
+    "Judiciary 2",
+    "Regulatory Reform",
+    "Joint Legislative Emergency Management Oversight Committee"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h697",
@@ -3977,13 +4481,26 @@
    "phone": "919-733-5782",
    "room": "Rm. 531",
    "office": [
-    "Rm. 531",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 531",
+    "Raleigh, NC 27603-5925"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "Appropriations, Health and Human Services",
+    "Education - K-12 (Vice Chairman)",
+    "Health",
+    "Higher Education",
+    "House Select Committee on Involuntary Commitment and Public Safety",
+    "House Select Committee on Redistricting",
+    "Oversight",
+    "Joint Legislative Education Oversight Committee",
+    "Joint Legislative Oversight Committee on Medicaid"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h832",
@@ -4010,13 +4527,20 @@
    "phone": "919-733-5828",
    "room": "Rm. 1019",
    "office": [
-    "Rm. 1019",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 1019",
+    "Raleigh, NC 27601-1096"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "Appropriations, Transportation",
+    "Higher Education",
+    "Homeland Security and Military and Veterans Affairs"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h752",
@@ -4088,13 +4612,20 @@
    "phone": "919-715-0706",
    "room": "Rm. 2121",
    "office": [
-    "Rm. 2121",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 2121",
+    "Raleigh, NC 27601-1096"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture and Environment",
+    "Appropriations",
+    "Appropriations, Transportation",
+    "Education - K-12"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h750",
@@ -4216,13 +4747,23 @@
    "phone": "919-733-5800",
    "room": "Rm. 1015",
    "office": [
-    "Rm. 1015",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 1015",
+    "Raleigh, NC 27601-1096"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "Appropriations, Transportation",
+    "Education - K-12",
+    "House Select Committee on Helene Recovery",
+    "House Select Committee on Involuntary Commitment and Public Safety (Advisory Member)",
+    "Judiciary 2",
+    "Transportation"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h751",
@@ -4293,13 +4834,27 @@
    "phone": "919-733-5886",
    "room": "Rm. 528",
    "office": [
-    "Rm. 528",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 528",
+    "Raleigh, NC 27603-5925"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations (Vice Chairman)",
+    "Appropriations, Education (Chairman)",
+    "Education - K-12 (Chairman)",
+    "Election Law",
+    "Energy and Public Utilities",
+    "Health (Vice Chairman)",
+    "House Select Committee on North Carolina's Transportation Future",
+    "House Select Committee on Property Tax Reduction and Reform",
+    "Housing and Development",
+    "Rules, Calendar, and Operations of the House (Vice Chairman)",
+    "Joint Legislative Education Oversight Committee (Co-Chair)"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h642",
@@ -4382,13 +4937,21 @@
    "phone": "919-733-5778",
    "room": "Rm. 1021",
    "office": [
-    "Rm. 1021",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 1021",
+    "Raleigh, NC 27601-1096"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Education - K-12",
+    "Finance",
+    "House Select Committee on Property Tax Reduction and Reform",
+    "House Select Committee on Redistricting",
+    "Pensions and Retirement"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h606",
@@ -4462,13 +5025,26 @@
    "phone": "919-733-5809",
    "room": "Rm. 608",
    "office": [
-    "Rm. 608",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 608",
+    "Raleigh, NC 27603-5925"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations (Vice Chairman)",
+    "Appropriations, General Government (Chairman)",
+    "Health",
+    "Homeland Security and Military and Veterans Affairs (Chairman)",
+    "House Select Committee on Helene Recovery",
+    "State and Local Government",
+    "Transportation",
+    "Joint Legislative Transportation Oversight Committee",
+    "North Carolina Child Fatality Task Force",
+    "Joint Legislative Oversight Committee on General Government (Co-Chair)"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h618",
@@ -4539,13 +5115,25 @@
    "phone": "919-733-4838",
    "room": "Rm. 610",
    "office": [
-    "Rm. 610",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 610",
+    "Raleigh, NC 27603-5925"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Alcoholic Beverage Control",
+    "Federal Relations and American Indian Affairs",
+    "Finance",
+    "Health",
+    "House Select Committee on Blockchain and Digital Assets",
+    "House Select Committee on Helene Recovery",
+    "Joint Legislative Oversight Committee on Justice and Public Safety",
+    "North Carolina Child Fatality Task Force",
+    "Joint Legislative Commission on Energy Policy (Advisory Member)"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h835",
@@ -4572,13 +5160,19 @@
    "phone": "919-733-5749",
    "room": "Rm. 1325",
    "office": [
-    "Rm. 1325",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 1325",
+    "Raleigh, NC 27601-1096"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Finance",
+    "Housing and Development",
+    "Transportation"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h762",
@@ -4654,13 +5248,26 @@
    "phone": "919-715-2013",
    "room": "Rm. 504",
    "office": [
-    "Rm. 504",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 504",
+    "Raleigh, NC 27603-5925"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture and Environment",
+    "Emergency Management and Disaster Recovery",
+    "Finance",
+    "House Select Committee on Helene Recovery",
+    "House Select Committee on Oversight and Reform",
+    "House Select Committee on Property Tax Reduction and Reform",
+    "Oversight",
+    "Regulatory Reform",
+    "Joint Legislative Oversight Committee on Agriculture and Natural and Economic Resources (Advisory Member)",
+    "Governmental Operations, Subcommittee on Hurricane Response and Recovery"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h809",
@@ -4687,13 +5294,23 @@
    "phone": "919-733-5746",
    "room": "Rm. 1301",
    "office": [
-    "Rm. 1301",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 1301",
+    "Raleigh, NC 27601-1096"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "Appropriations, Education",
+    "Higher Education",
+    "House Select Committee on Helene Recovery",
+    "Pensions and Retirement",
+    "State and Local Government",
+    "Governmental Operations, Subcommittee on Prisons"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h696",
@@ -4764,13 +5381,25 @@
    "phone": "919-733-5956",
    "room": "Rm. 2215",
    "office": [
-    "Rm. 2215",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 2215",
+    "Raleigh, NC 27601-1096"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture and Environment",
+    "Appropriations (Vice Chairman)",
+    "Appropriations, Agriculture and Natural and Economic Resources (Chairman)",
+    "Commerce and Economic Development",
+    "Education - K-12",
+    "House Select Committee on Helene Recovery (Vice Chairman)",
+    "Insurance (Chairman)",
+    "Joint Legislative Commission on Governmental Operations",
+    "Joint Legislative Oversight Committee on Capital Improvements"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h773",
@@ -4875,13 +5504,22 @@
    "phone": "919-715-3005",
    "room": "Rm. 633",
    "office": [
-    "Rm. 633",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 633",
+    "Raleigh, NC 27603-5925"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "Appropriations, Justice and Public Safety",
+    "Emergency Management and Disaster Recovery",
+    "Federal Relations and American Indian Affairs (Vice Chairman)",
+    "Health",
+    "Higher Education"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "h771",
@@ -4991,13 +5629,15 @@
    "phone": "(919) 715-8293",
    "room": "Rm. 629",
    "office": [
-    "Rm. 629",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 629",
+    "Raleigh, NC 27603"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s375",
@@ -5024,13 +5664,31 @@
    "phone": "(919) 733-5706",
    "room": "Rm. 309",
    "office": [
-    "Rm. 309",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 309",
+    "Raleigh, NC 27603"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture, Energy, and Environment (Chairman)",
+    "Appropriations on Agriculture, Natural, and Economic Resources (Chairman)",
+    "Appropriations on Justice and Public Safety",
+    "Appropriations/Base Budget",
+    "Education/Higher Education",
+    "Judiciary",
+    "Regulatory Reform",
+    "Rules and Operations of the Senate",
+    "Select Committee on Nominations",
+    "Agriculture and Forestry Awareness Study Commission (Co-Chair)",
+    "Environmental Review Commission (Co-Chair)",
+    "Joint Legislative Commission on Governmental Operations",
+    "Joint Legislative Oversight Committee on Justice and Public Safety",
+    "Joint Legislative Administrative Procedure Oversight Committee",
+    "Joint Legislative Oversight Committee on Agriculture and Natural and Economic Resources"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s448",
@@ -5057,13 +5715,24 @@
    "phone": "(919) 733-5621",
    "room": "Rm. 2115",
    "office": [
-    "Rm. 2115",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 2115",
+    "Raleigh, NC 27601"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture, Energy, and Environment",
+    "Appropriations on Agriculture, Natural, and Economic Resources",
+    "Education/Higher Education",
+    "Select Committee on Property Tax Reform",
+    "State and Local Government",
+    "Transportation",
+    "Joint Legislative Transportation Oversight Committee",
+    "Joint Legislative Emergency Management Oversight Committee"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s443",
@@ -5090,13 +5759,30 @@
    "phone": "(919) 733-5878",
    "room": "Rm. 308",
    "office": [
-    "Rm. 308",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 308",
+    "Raleigh, NC 27603"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture, Energy, and Environment",
+    "Appropriations on Justice and Public Safety (Chairman)",
+    "Education/Higher Education",
+    "Finance (Chairman)",
+    "Judiciary (Chairman)",
+    "Select Committee on Property Tax Reform (Chairman)",
+    "Transportation",
+    "Legislative Ethics Committee",
+    "Joint Legislative Commission on Governmental Operations",
+    "Joint Legislative Oversight Committee on Justice and Public Safety (Vice Chair)",
+    "Joint Legislative Transportation Oversight Committee",
+    "Joint Legislative Commission on Energy Policy (Vice Chair)",
+    "Joint Legislative Emergency Management Oversight Committee",
+    "Governmental Operations, Subcommittee on Prisons (Co-Chair)"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s447",
@@ -5123,13 +5809,25 @@
    "phone": "(919) 715-8363",
    "room": "Rm. 1113",
    "office": [
-    "Rm. 1113",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 1113",
+    "Raleigh, NC 27601"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture, Energy, and Environment",
+    "Appropriations on Agriculture, Natural, and Economic Resources",
+    "Education/Higher Education",
+    "Elections",
+    "State and Local Government",
+    "Transportation",
+    "Joint Legislative Oversight Committee on the North Carolina State Lottery",
+    "Joint Legislative Oversight Committee on Capital Improvements",
+    "Governmental Operations, Subcommittee on Hurricane Response and Recovery"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s426",
@@ -5156,13 +5854,29 @@
    "phone": "(919) 715-3034",
    "room": "Rm. 300-C",
    "office": [
-    "Rm. 300-C",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 300-C",
+    "Raleigh, NC 27603"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations on Department of Transportation (Chairman)",
+    "Finance",
+    "Judiciary",
+    "Regulatory Reform",
+    "Rules and Operations of the Senate",
+    "Select Committee on Property Tax Reform",
+    "State and Local Government",
+    "Transportation (Chairman)",
+    "Joint Legislative Oversight Committee on Justice and Public Safety",
+    "Joint Legislative Transportation Oversight Committee",
+    "Joint Legislative Oversight Committee on Unemployment Insurance (Co-Chair)",
+    "Joint Legislative Oversight Committee on the North Carolina State Lottery",
+    "Joint Legislative Oversight Committee on Capital Improvements"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s387",
@@ -5189,13 +5903,30 @@
    "phone": "(919) 715-2525",
    "room": "Rm. 300-B",
    "office": [
-    "Rm. 300-B",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 300-B",
+    "Raleigh, NC 27603"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations/Base Budget (Chairman)",
+    "Commerce and Insurance",
+    "Education/Higher Education (Chairman)",
+    "Health Care",
+    "Judiciary",
+    "Rules and Operations of the Senate",
+    "Select Committee on Nominations",
+    "Joint Legislative Education Oversight Committee",
+    "Joint Legislative Commission on Governmental Operations (Ex Officio)",
+    "Legislative Research Commission",
+    "Legislative Services Commission",
+    "Joint Legislative Oversight Committee on Justice and Public Safety",
+    "Joint Legislative Oversight Committee on the North Carolina State Lottery (Co-Chair)",
+    "Joint Legislative Oversight Committee on Capital Improvements"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s303",
@@ -5222,13 +5953,31 @@
    "phone": "(919) 733-5963",
    "room": "Rm. 2010",
    "office": [
-    "Rm. 2010",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 2010",
+    "Raleigh, NC 27601"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture, Energy, and Environment",
+    "Appropriations on Department of Transportation (Chairman)",
+    "Appropriations/Base Budget",
+    "Elections",
+    "Finance",
+    "Rules and Operations of the Senate (Chairman)",
+    "Select Committee on Nominations (Chairman)",
+    "Transportation (Chairman)",
+    "Joint Legislative Commission on Governmental Operations",
+    "Legislative Research Commission (Co-Chair)",
+    "Legislative Services Commission",
+    "Joint Legislative Transportation Oversight Committee (Co-Chair)",
+    "Revenue Laws Study Committee",
+    "Joint Legislative Economic Development and Global Engagement Oversight Committee",
+    "Joint Legislative Elections Oversight Committee"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s281",
@@ -5255,13 +6004,34 @@
    "phone": "(919) 733-5705",
    "room": "Rm. 2022",
    "office": [
-    "Rm. 2022",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 2022",
+    "Raleigh, NC 27601"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture, Energy, and Environment (Chairman)",
+    "Appropriations/Base Budget (Chairman)",
+    "Commerce and Insurance",
+    "Elections",
+    "Finance",
+    "Regulatory Reform",
+    "Rules and Operations of the Senate",
+    "Select Committee on Nominations",
+    "Select Committee on Property Tax Reform",
+    "Agriculture and Forestry Awareness Study Commission (Co-Chair)",
+    "Environmental Review Commission",
+    "Joint Legislative Commission on Governmental Operations",
+    "Revenue Laws Study Committee",
+    "Joint Legislative Economic Development and Global Engagement Oversight Committee",
+    "Joint Legislative Oversight Committee on the North Carolina State Lottery",
+    "Joint Legislative Oversight Committee on Agriculture and Natural and Economic Resources (Co-Chair)",
+    "Joint Legislative Oversight Committee on Capital Improvements (Co-Chair)",
+    "Governmental Operations, Subcommittee on Hurricane Response and Recovery (Co-Chair)"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s445",
@@ -5288,13 +6058,27 @@
    "phone": "(919) 715-3040",
    "room": "Rm. 521",
    "office": [
-    "Rm. 521",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 521",
+    "Raleigh, NC 27603"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations on Health and Human Services (Chairman)",
+    "Appropriations/Base Budget",
+    "Elections",
+    "Health Care (Chairman)",
+    "Judiciary",
+    "Rules and Operations of the Senate",
+    "Select Committee on Property Tax Reform",
+    "Joint Legislative Education Oversight Committee",
+    "Legislative Ethics Committee (Co-Chair)",
+    "Joint Legislative Oversight Committee on Health and Human Services",
+    "Joint Legislative Oversight Committee on Medicaid (Co-Chair)"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s427",
@@ -5321,13 +6105,31 @@
    "phone": "(919) 715-3030",
    "room": "Rm. 628",
    "office": [
-    "Rm. 628",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 628",
+    "Raleigh, NC 27603"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture, Energy, and Environment (Chairman)",
+    "Appropriations on Agriculture, Natural, and Economic Resources (Chairman)",
+    "Appropriations/Base Budget",
+    "Education/Higher Education",
+    "Health Care",
+    "Regulatory Reform",
+    "Rules and Operations of the Senate",
+    "Select Committee on Property Tax Reform (Chairman)",
+    "Agriculture and Forestry Awareness Study Commission (Co-Chair)",
+    "Joint Legislative Education Oversight Committee",
+    "Environmental Review Commission",
+    "Joint Legislative Commission on Governmental Operations",
+    "Joint Legislative Oversight Committee on Health and Human Services",
+    "Joint Legislative Oversight Committee on Agriculture and Natural and Economic Resources (Vice Chair)",
+    "Governmental Operations, Subcommittee on Prisons"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s412",
@@ -5354,13 +6156,30 @@
    "phone": "(919) 733-5748",
    "room": "Rm. 620",
    "office": [
-    "Rm. 620",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 620",
+    "Raleigh, NC 27603"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture, Energy, and Environment",
+    "Appropriations on Health and Human Services (Chairman)",
+    "Appropriations/Base Budget",
+    "Finance",
+    "Health Care (Chairman)",
+    "Pensions and Retirement and Aging",
+    "Select Committee on Property Tax Reform",
+    "State and Local Government",
+    "Joint Legislative Commission on Governmental Operations",
+    "North Carolina Child Fatality Task Force",
+    "Joint Legislative Oversight Committee on Information Technology",
+    "Joint Legislative Oversight Committee on Health and Human Services (Co-Chair)",
+    "Joint Legislative Commission on Energy Policy",
+    "Joint Legislative Oversight Committee on Medicaid"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s439",
@@ -5387,13 +6206,25 @@
    "phone": "(919) 733-9349",
    "room": "Rm. 1119",
    "office": [
-    "Rm. 1119",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 1119",
+    "Raleigh, NC 27601"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture, Energy, and Environment",
+    "Appropriations on Justice and Public Safety",
+    "Appropriations/Base Budget",
+    "Judiciary",
+    "Regulatory Reform",
+    "State and Local Government",
+    "Legislative Ethics Committee",
+    "Joint Legislative Economic Development and Global Engagement Oversight Committee",
+    "Joint Legislative Committee on Local Government"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s268",
@@ -5420,13 +6251,28 @@
    "phone": "(919) 733-5752",
    "room": "Rm. 1129",
    "office": [
-    "Rm. 1129",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 1129",
+    "Raleigh, NC 27601"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations on Health and Human Services",
+    "Appropriations/Base Budget",
+    "Commerce and Insurance",
+    "Finance",
+    "Judiciary",
+    "Rules and Operations of the Senate",
+    "Select Committee on Nominations",
+    "Select Committee on Property Tax Reform",
+    "Joint Legislative Commission on Governmental Operations",
+    "Legislative Research Commission",
+    "Revenue Laws Study Committee",
+    "Joint Legislative Elections Oversight Committee"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s395",
@@ -5453,13 +6299,25 @@
    "phone": "(919) 715-6400",
    "room": "Rm. 1117",
    "office": [
-    "Rm. 1117",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 1117",
+    "Raleigh, NC 27601"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture, Energy, and Environment",
+    "Appropriations on Education/Higher Education",
+    "Commerce and Insurance",
+    "Education/Higher Education",
+    "Rules and Operations of the Senate",
+    "Select Committee on Property Tax Reform",
+    "Transportation",
+    "Joint Legislative Economic Development and Global Engagement Oversight Committee",
+    "Joint Legislative Oversight Committee on Capital Improvements"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s436",
@@ -5486,13 +6344,26 @@
    "phone": "(919) 715-3036",
    "room": "Rm. 1104",
    "office": [
-    "Rm. 1104",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 1104",
+    "Raleigh, NC 27601"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations on Health and Human Services",
+    "Commerce and Insurance",
+    "Finance",
+    "Health Care",
+    "Rules and Operations of the Senate",
+    "State and Local Government",
+    "Revenue Laws Study Committee",
+    "North Carolina Child Fatality Task Force",
+    "Joint Legislative Oversight Committee on Health and Human Services",
+    "Joint Legislative Oversight Committee on Medicaid"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s434",
@@ -5519,13 +6390,28 @@
    "phone": "(919) 733-5653",
    "room": "Rm. 1026",
    "office": [
-    "Rm. 1026",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 1026",
+    "Raleigh, NC 27601"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations on Justice and Public Safety",
+    "Appropriations/Base Budget",
+    "Commerce and Insurance",
+    "Elections",
+    "Finance",
+    "Judiciary",
+    "Select Committee on Nominations",
+    "Joint Legislative Commission on Governmental Operations",
+    "Joint Legislative Oversight Committee on Justice and Public Safety",
+    "Joint Legislative Transportation Oversight Committee",
+    "North Carolina Child Fatality Task Force",
+    "Joint Legislative Elections Oversight Committee"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s453",
@@ -5584,13 +6470,20 @@
    "phone": "(919) 733-5850",
    "room": "Rm. 1419",
    "office": [
-    "Rm. 1419",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 1419",
+    "Raleigh, NC 27601"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations on General Government and Information Technology",
+    "Judiciary",
+    "Pensions and Retirement and Aging",
+    "Regulatory Reform"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s440",
@@ -5617,13 +6510,24 @@
    "phone": "(919) 733-5776",
    "room": "Rm. 516",
    "office": [
-    "Rm. 516",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 516",
+    "Raleigh, NC 27603"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations on Education/Higher Education",
+    "Appropriations/Base Budget",
+    "Finance",
+    "Health Care",
+    "Pensions and Retirement and Aging",
+    "State and Local Government",
+    "Environmental Review Commission",
+    "Joint Legislative Emergency Management Oversight Committee"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s422",
@@ -5650,13 +6554,24 @@
    "phone": "(919) 733-4599",
    "room": "Rm. 1118",
    "office": [
-    "Rm. 1118",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 1118",
+    "Raleigh, NC 27601"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture, Energy, and Environment",
+    "Appropriations on Department of Transportation",
+    "Appropriations/Base Budget",
+    "Finance",
+    "Health Care",
+    "Transportation",
+    "Joint Legislative Administrative Procedure Oversight Committee",
+    "Joint Legislative Economic Development and Global Engagement Oversight Committee"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s389",
@@ -5683,13 +6598,30 @@
    "phone": "(919) 733-5953",
    "room": "Rm. 314",
    "office": [
-    "Rm. 314",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 314",
+    "Raleigh, NC 27603"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture, Energy, and Environment",
+    "Commerce and Insurance",
+    "Education/Higher Education",
+    "Finance (Chairman)",
+    "Regulatory Reform (Chairman)",
+    "Rules and Operations of the Senate",
+    "Select Committee on Property Tax Reform (Chairman)",
+    "Transportation",
+    "Joint Legislative Education Oversight Committee",
+    "Joint Legislative Commission on Governmental Operations",
+    "Joint Legislative Transportation Oversight Committee",
+    "Revenue Laws Study Committee (Co-Chair)",
+    "Joint Legislative Oversight Committee on the North Carolina State Lottery",
+    "Joint Legislative Oversight Committee on Capital Improvements"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s452",
@@ -5716,13 +6648,22 @@
    "phone": "(919) 733-4809",
    "room": "Rm. 1111",
    "office": [
-    "Rm. 1111",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 1111",
+    "Raleigh, NC 27601"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations on Education/Higher Education",
+    "Education/Higher Education",
+    "Judiciary",
+    "Regulatory Reform",
+    "Joint Legislative Oversight Committee on Justice and Public Safety",
+    "Joint Legislative Oversight Committee on Information Technology"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s1001",
@@ -5749,13 +6690,20 @@
    "phone": "(919) 733-5804",
    "room": "Rm. 1121",
    "office": [
-    "Rm. 1121",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 1121",
+    "Raleigh, NC 27601"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations on General Government and Information Technology",
+    "Commerce and Insurance",
+    "Regulatory Reform",
+    "State and Local Government"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s437",
@@ -5814,13 +6762,30 @@
    "phone": "(919) 733-5651",
    "room": "Rm. 523",
    "office": [
-    "Rm. 523",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 523",
+    "Raleigh, NC 27603"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations on Justice and Public Safety (Chairman)",
+    "Appropriations/Base Budget",
+    "Commerce and Insurance (Chairman)",
+    "Health Care",
+    "Judiciary (Chairman)",
+    "Pensions and Retirement and Aging",
+    "Rules and Operations of the Senate",
+    "Joint Legislative Education Oversight Committee",
+    "Joint Legislative Commission on Governmental Operations",
+    "Joint Legislative Oversight Committee on Justice and Public Safety (Co-Chair)",
+    "Joint Legislative Administrative Procedure Oversight Committee",
+    "Joint Legislative Emergency Management Oversight Committee",
+    "Governmental Operations, Subcommittee on Hurricane Response and Recovery",
+    "Governmental Operations, Subcommittee on Prisons"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s429",
@@ -5847,13 +6812,32 @@
    "phone": "(919) 301-1446",
    "room": "Rm. 311",
    "office": [
-    "Rm. 311",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 311",
+    "Raleigh, NC 27603"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations on Health and Human Services (Chairman)",
+    "Appropriations/Base Budget",
+    "Education/Higher Education",
+    "Elections",
+    "Health Care (Chairman)",
+    "Judiciary",
+    "Rules and Operations of the Senate",
+    "Select Committee on Nominations",
+    "Legislative Ethics Committee",
+    "General Statutes Commission",
+    "Joint Legislative Commission on Governmental Operations",
+    "Joint Legislative Administrative Procedure Oversight Committee (Co-Chair)",
+    "Joint Legislative Elections Oversight Committee",
+    "Joint Legislative Oversight Committee on Health and Human Services (Vice Chair)",
+    "Joint Legislative Oversight Committee on Medicaid (Vice Chair)",
+    "Governmental Operations, Subcommittee on Prisons"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s64",
@@ -5880,13 +6864,19 @@
    "phone": "(919) 733-5708",
    "room": "Rm. 2007",
    "office": [
-    "Rm. 2007",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 2007",
+    "Raleigh, NC 27601"
    ],
    "leader": "s",
    "role": "President Pro Tempore of the Senate",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Joint Legislative Commission on Governmental Operations (Co-Chair)",
+    "Legislative Research Commission (Ex Officio)",
+    "Legislative Services Commission"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s414",
@@ -5913,13 +6903,25 @@
    "phone": "(919) 733-5856",
    "room": "Rm. 1109",
    "office": [
-    "Rm. 1109",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 1109",
+    "Raleigh, NC 27601"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture, Energy, and Environment",
+    "Appropriations on Department of Transportation",
+    "Commerce and Insurance",
+    "Education/Higher Education",
+    "Health Care",
+    "Rules and Operations of the Senate",
+    "Joint Legislative Education Oversight Committee",
+    "Joint Legislative Elections Oversight Committee",
+    "Governmental Operations, Subcommittee on Prisons"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s364",
@@ -5946,13 +6948,29 @@
    "phone": "(919) 715-3042",
    "room": "Rm. 1028",
    "office": [
-    "Rm. 1028",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 1028",
+    "Raleigh, NC 27601"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations on Health and Human Services",
+    "Appropriations/Base Budget",
+    "Education/Higher Education",
+    "Elections",
+    "Health Care (Advisory Member)",
+    "Pensions and Retirement and Aging",
+    "Select Committee on Nominations",
+    "Select Committee on Property Tax Reform",
+    "State and Local Government",
+    "Joint Legislative Education Oversight Committee",
+    "Legislative Ethics Committee",
+    "Joint Legislative Commission on Governmental Operations",
+    "Joint Legislative Oversight Committee on Medicaid"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s423",
@@ -5979,13 +6997,29 @@
    "phone": "(919) 733-5870",
    "room": "Rm. 2108",
    "office": [
-    "Rm. 2108",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 2108",
+    "Raleigh, NC 27601"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture, Energy, and Environment",
+    "Appropriations on Education/Higher Education",
+    "Commerce and Insurance",
+    "Finance (Chairman)",
+    "Judiciary",
+    "Pensions and Retirement and Aging",
+    "Regulatory Reform",
+    "Select Committee on Property Tax Reform",
+    "Environmental Review Commission",
+    "Joint Legislative Commission on Governmental Operations",
+    "Revenue Laws Study Committee (Vice Chair)",
+    "Joint Legislative Economic Development and Global Engagement Oversight Committee (Co-Chair)",
+    "Joint Legislative Commission on Energy Policy"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s430",
@@ -6012,13 +7046,30 @@
    "phone": "(919) 733-5743",
    "room": "Rm. 525",
    "office": [
-    "Rm. 525",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 525",
+    "Raleigh, NC 27603"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture, Energy, and Environment",
+    "Appropriations on General Government and Information Technology",
+    "Appropriations/Base Budget",
+    "Commerce and Insurance",
+    "Regulatory Reform (Chairman)",
+    "Select Committee on Property Tax Reform",
+    "State and Local Government",
+    "Transportation",
+    "Joint Legislative Commission on Governmental Operations",
+    "Joint Legislative Oversight Committee on Justice and Public Safety",
+    "Joint Legislative Oversight Committee on Information Technology (Vice Chair)",
+    "Joint Legislative Oversight Committee on Health and Human Services",
+    "Joint Legislative Committee on Local Government",
+    "Governmental Operations, Subcommittee on Hurricane Response and Recovery"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s449",
@@ -6045,13 +7096,24 @@
    "phone": "(919) 733-7850",
    "room": "Rm. 2113",
    "office": [
-    "Rm. 2113",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 2113",
+    "Raleigh, NC 27601"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations on Education/Higher Education",
+    "Education/Higher Education",
+    "Regulatory Reform",
+    "State and Local Government",
+    "Transportation",
+    "Joint Legislative Education Oversight Committee",
+    "North Carolina Child Fatality Task Force",
+    "Joint Legislative Oversight Committee on the North Carolina State Lottery"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s394",
@@ -6078,13 +7140,26 @@
    "phone": "(919) 733-5620",
    "room": "Rm. 1127",
    "office": [
-    "Rm. 1127",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 1127",
+    "Raleigh, NC 27601"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations on Agriculture, Natural, and Economic Resources",
+    "Appropriations/Base Budget",
+    "Commerce and Insurance",
+    "Elections",
+    "Finance",
+    "Rules and Operations of the Senate",
+    "Environmental Review Commission",
+    "Joint Legislative Commission on Governmental Operations",
+    "Legislative Services Commission",
+    "Joint Legislative Commission on Energy Policy"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s410",
@@ -6111,13 +7186,29 @@
    "phone": "(919) 733-5665",
    "room": "Rm. 625",
    "office": [
-    "Rm. 625",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 625",
+    "Raleigh, NC 27603"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations on General Government and Information Technology (Chairman)",
+    "Appropriations/Base Budget",
+    "Elections",
+    "Finance",
+    "Pensions and Retirement and Aging (Chairman)",
+    "Rules and Operations of the Senate",
+    "Select Committee on Property Tax Reform",
+    "State and Local Government (Chairman)",
+    "Joint Legislative Commission on Governmental Operations",
+    "Municipal Incorporations Subcommittee of the Joint Legislative Committee on Local Government",
+    "Joint Legislative Transportation Oversight Committee",
+    "Joint Legislative Elections Oversight Committee",
+    "Joint Legislative Oversight Committee on General Government (Co-Chair)"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s455",
@@ -6144,13 +7235,23 @@
    "phone": "(919) 733-7223",
    "room": "Rm. 2106",
    "office": [
-    "Rm. 2106",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 2106",
+    "Raleigh, NC 27601"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture, Energy, and Environment",
+    "Appropriations on General Government and Information Technology",
+    "Judiciary",
+    "Regulatory Reform",
+    "State and Local Government",
+    "Joint Legislative Committee on Local Government",
+    "Joint Legislative Oversight Committee on General Government"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s402",
@@ -6209,13 +7310,29 @@
    "phone": "(919) 733-7659",
    "room": "Rm. 310",
    "office": [
-    "Rm. 310",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 310",
+    "Raleigh, NC 27603"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations on Agriculture, Natural, and Economic Resources (Chairman)",
+    "Commerce and Insurance (Chairman)",
+    "Elections",
+    "Finance",
+    "Health Care",
+    "Rules and Operations of the Senate",
+    "Transportation",
+    "Environmental Review Commission",
+    "Joint Legislative Commission on Governmental Operations",
+    "Joint Legislative Oversight Committee on Information Technology",
+    "Joint Legislative Economic Development and Global Engagement Oversight Committee",
+    "Joint Legislative Emergency Management Oversight Committee (Co-Chair)",
+    "Joint Legislative Oversight Committee on Agriculture and Natural and Economic Resources"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s446",
@@ -6242,13 +7359,27 @@
    "phone": "(919) 733-5742",
    "room": "Rm. 2117",
    "office": [
-    "Rm. 2117",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 2117",
+    "Raleigh, NC 27601"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture, Energy, and Environment",
+    "Appropriations on Agriculture, Natural, and Economic Resources",
+    "Commerce and Insurance (Chairman)",
+    "Health Care",
+    "Select Committee on Property Tax Reform",
+    "State and Local Government",
+    "Transportation",
+    "Environmental Review Commission (Vice Chair)",
+    "Joint Legislative Transportation Oversight Committee",
+    "Joint Legislative Oversight Committee on Agriculture and Natural and Economic Resources",
+    "Joint Legislative Oversight Committee on Capital Improvements"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s405",
@@ -6275,13 +7406,28 @@
    "phone": "(919) 715-3038",
    "room": "Rm. 312",
    "office": [
-    "Rm. 312",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 312",
+    "Raleigh, NC 27603"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations on Department of Transportation (Chairman)",
+    "Appropriations/Base Budget",
+    "Commerce and Insurance",
+    "Finance",
+    "Regulatory Reform",
+    "Rules and Operations of the Senate",
+    "Transportation (Chairman)",
+    "Joint Legislative Commission on Governmental Operations",
+    "Joint Legislative Transportation Oversight Committee (Vice Chair)",
+    "Revenue Laws Study Committee",
+    "Joint Legislative Economic Development and Global Engagement Oversight Committee",
+    "Joint Legislative Oversight Committee on Health and Human Services"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s417",
@@ -6308,13 +7454,27 @@
    "phone": "(919) 733-5955",
    "room": "Rm. 517",
    "office": [
-    "Rm. 517",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 517",
+    "Raleigh, NC 27603"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations on Justice and Public Safety",
+    "Elections",
+    "Finance",
+    "Health Care",
+    "Judiciary",
+    "Select Committee on Nominations",
+    "Transportation",
+    "Legislative Ethics Committee",
+    "Joint Legislative Oversight Committee on Justice and Public Safety",
+    "Joint Legislative Administrative Procedure Oversight Committee",
+    "Joint Legislative Oversight Committee on Unemployment Insurance"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s431",
@@ -6341,13 +7501,24 @@
    "phone": "(919) 733-5655",
    "room": "Rm. 1120",
    "office": [
-    "Rm. 1120",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 1120",
+    "Raleigh, NC 27601"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture, Energy, and Environment",
+    "Appropriations on Agriculture, Natural, and Economic Resources",
+    "Commerce and Insurance",
+    "Finance",
+    "Rules and Operations of the Senate",
+    "Transportation",
+    "Joint Legislative Oversight Committee on Information Technology",
+    "Joint Legislative Oversight Committee on Agriculture and Natural and Economic Resources"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s393",
@@ -6374,13 +7545,27 @@
    "phone": "(919) 733-5650",
    "room": "Rm. 1106",
    "office": [
-    "Rm. 1106",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 1106",
+    "Raleigh, NC 27601"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations on Education/Higher Education",
+    "Appropriations/Base Budget",
+    "Finance",
+    "Health Care",
+    "Pensions and Retirement and Aging",
+    "Rules and Operations of the Senate",
+    "Joint Legislative Education Oversight Committee",
+    "Joint Legislative Commission on Governmental Operations",
+    "Legislative Research Commission",
+    "Joint Legislative Oversight Committee on Health and Human Services",
+    "Governmental Operations, Subcommittee on Hurricane Response and Recovery"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s451",
@@ -6407,13 +7592,23 @@
    "phone": "(919) 715-3050",
    "room": "Rm. 515",
    "office": [
-    "Rm. 515",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 515",
+    "Raleigh, NC 27603"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations on Department of Transportation",
+    "Education/Higher Education",
+    "Regulatory Reform",
+    "Select Committee on Property Tax Reform",
+    "Transportation",
+    "Revenue Laws Study Committee",
+    "Joint Legislative Oversight Committee on Information Technology"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s454",
@@ -6440,13 +7635,23 @@
    "phone": "(919) 715-8331",
    "room": "Rm. 518",
    "office": [
-    "Rm. 518",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 518",
+    "Raleigh, NC 27603"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations on General Government and Information Technology",
+    "Education/Higher Education",
+    "Pensions and Retirement and Aging",
+    "Regulatory Reform",
+    "Joint Legislative Oversight Committee on Health and Human Services",
+    "Joint Legislative Oversight Committee on General Government",
+    "Governmental Operations, Subcommittee on Prisons"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s444",
@@ -6473,13 +7678,26 @@
    "phone": "(919) 733-5734",
    "room": "Rm. 526",
    "office": [
-    "Rm. 526",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 526",
+    "Raleigh, NC 27603"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations on Education/Higher Education (Chairman)",
+    "Commerce and Insurance",
+    "Education/Higher Education (Chairman)",
+    "Elections (Chairman)",
+    "Finance",
+    "Judiciary",
+    "Joint Legislative Education Oversight Committee (Co-Chair)",
+    "Joint Legislative Economic Development and Global Engagement Oversight Committee",
+    "Joint Legislative Elections Oversight Committee",
+    "Joint Legislative Oversight Committee on the North Carolina State Lottery"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s416",
@@ -6506,13 +7724,30 @@
    "phone": "(919) 715-0690",
    "room": "Rm. 621",
    "office": [
-    "Rm. 621",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 621",
+    "Raleigh, NC 27603"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations on General Government and Information Technology (Chairman)",
+    "Appropriations/Base Budget",
+    "Commerce and Insurance",
+    "Elections",
+    "Finance",
+    "Pensions and Retirement and Aging (Chairman)",
+    "Select Committee on Property Tax Reform",
+    "State and Local Government (Chairman)",
+    "Joint Legislative Commission on Governmental Operations",
+    "Municipal Incorporations Subcommittee of the Joint Legislative Committee on Local Government",
+    "Joint Legislative Oversight Committee on Information Technology",
+    "Joint Legislative Economic Development and Global Engagement Oversight Committee",
+    "Joint Legislative Committee on Local Government (Co-Chair)",
+    "Joint Legislative Oversight Committee on General Government"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s450",
@@ -6539,13 +7774,24 @@
    "phone": "(919) 733-5876",
    "room": "Rm. 2119",
    "office": [
-    "Rm. 2119",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 2119",
+    "Raleigh, NC 27601"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations on Department of Transportation",
+    "Commerce and Insurance",
+    "Education/Higher Education",
+    "Health Care",
+    "State and Local Government",
+    "North Carolina Child Fatality Task Force",
+    "Joint Legislative Oversight Committee on Health and Human Services",
+    "Joint Legislative Oversight Committee on Medicaid"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s295",
@@ -6572,13 +7818,32 @@
    "phone": "(919) 715-7823",
    "room": "Rm. 627",
    "office": [
-    "Rm. 627",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 627",
+    "Raleigh, NC 27603"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations on Justice and Public Safety (Chairman)",
+    "Appropriations/Base Budget",
+    "Elections (Chairman)",
+    "Finance",
+    "Judiciary (Chairman)",
+    "Pensions and Retirement and Aging",
+    "Rules and Operations of the Senate (Vice Chairman)",
+    "Select Committee on Nominations",
+    "Joint Legislative Commission on Governmental Operations",
+    "Joint Legislative Oversight Committee on Justice and Public Safety",
+    "Joint Legislative Administrative Procedure Oversight Committee",
+    "Revenue Laws Study Committee",
+    "Joint Legislative Elections Oversight Committee (Co-Chair)",
+    "Joint Legislative Oversight Committee on Unemployment Insurance",
+    "Governmental Operations, Subcommittee on Hurricane Response and Recovery",
+    "Governmental Operations, Subcommittee on Prisons"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s298",
@@ -6605,13 +7870,32 @@
    "phone": "(919) 733-3460",
    "room": "Rm. 300-A",
    "office": [
-    "Rm. 300-A",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 300-A",
+    "Raleigh, NC 27603"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations/Base Budget (Chairman)",
+    "Elections (Chairman)",
+    "Finance",
+    "Health Care",
+    "Pensions and Retirement and Aging",
+    "Rules and Operations of the Senate",
+    "Select Committee on Nominations",
+    "Joint Legislative Commission on Governmental Operations (Ex Officio)",
+    "Legislative Research Commission",
+    "Legislative Services Commission",
+    "Revenue Laws Study Committee",
+    "Joint Legislative Oversight Committee on Information Technology (Co-Chair)",
+    "Joint Legislative Elections Oversight Committee",
+    "Joint Legislative Oversight Committee on Health and Human Services",
+    "Joint Legislative Oversight Committee on Medicaid",
+    "Governmental Operations, Subcommittee on Hurricane Response and Recovery"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s438",
@@ -6638,13 +7922,28 @@
    "phone": "(919) 733-5745",
    "room": "Rm. 520",
    "office": [
-    "Rm. 520",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 520",
+    "Raleigh, NC 27603"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations on Agriculture, Natural, and Economic Resources",
+    "Commerce and Insurance",
+    "Finance",
+    "Health Care",
+    "Regulatory Reform (Chairman)",
+    "Select Committee on Property Tax Reform",
+    "Transportation",
+    "Joint Legislative Administrative Procedure Oversight Committee",
+    "Joint Legislative Economic Development and Global Engagement Oversight Committee",
+    "Joint Legislative Commission on Energy Policy (Co-Chair)",
+    "Joint Legislative Oversight Committee on Unemployment Insurance",
+    "Governmental Operations, Subcommittee on Hurricane Response and Recovery"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s432",
@@ -6671,13 +7970,26 @@
    "phone": "(919) 715-3001",
    "room": "Rm. 1025",
    "office": [
-    "Rm. 1025",
-    "Raleigh, NC"
+    "16 West Jones Street, Rm. 1025",
+    "Raleigh, NC 27601"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture, Energy, and Environment",
+    "Appropriations on Agriculture, Natural, and Economic Resources",
+    "Elections",
+    "Health Care",
+    "Rules and Operations of the Senate",
+    "Select Committee on Property Tax Reform",
+    "Transportation",
+    "Joint Legislative Transportation Oversight Committee",
+    "Joint Legislative Administrative Procedure Oversight Committee",
+    "Governmental Operations, Subcommittee on Hurricane Response and Recovery"
+   ],
+   "details_checked": "2026-12-08"
   },
   {
    "id": "s433",
@@ -6704,13 +8016,29 @@
    "phone": "(919) 733-5875",
    "room": "Rm. 623",
    "office": [
-    "Rm. 623",
-    "Raleigh, NC"
+    "300 N. Salisbury Street, Rm. 623",
+    "Raleigh, NC 27603"
    ],
    "leader": null,
    "role": "",
    "last_seen": "2026-12-08",
-   "photo_for": "2025rs"
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations on Education/Higher Education (Chairman)",
+    "Appropriations on Health and Human Services",
+    "Appropriations/Base Budget",
+    "Commerce and Insurance",
+    "Education/Higher Education (Chairman)",
+    "Health Care",
+    "Pensions and Retirement and Aging",
+    "Select Committee on Property Tax Reform",
+    "State and Local Government",
+    "Joint Legislative Education Oversight Committee (Vice Chair)",
+    "Joint Legislative Oversight Committee on Justice and Public Safety",
+    "Joint Legislative Committee on Local Government",
+    "Joint Legislative Oversight Committee on Capital Improvements"
+   ],
+   "details_checked": "2026-12-08"
   }
  ]
 }

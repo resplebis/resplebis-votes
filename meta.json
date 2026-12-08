@@ -1,11 +1,11 @@
 {
- "last_checked": "2026-12-08T04:45:37+00:00",
+ "last_checked": "2026-12-08T11:15:42+00:00",
  "sessions": [
   "119-1",
   "119-2"
  ],
  "vote_files": 1654,
- "new_or_updated": 1,
+ "new_or_updated": 0,
  "congress_api_calls": 4,
  "problems": [],
  "latest_vote": "2026-12-07"
