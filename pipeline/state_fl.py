@@ -1,0 +1,691 @@
+"""Florida Legislature connector for the state legislatures pages.
+
+Official sources (no key needed):
+
+  www.flsenate.gov, the Florida Senate's website, which covers both chambers. Its robots.txt asks for 10 seconds
+  between requests and closes /api/; this reads one page every 10 seconds and nothing under /api/.
+    bill lists  /Session/Bills/2026?chamber=both&PageNumber=1 (50 bills a page, each with its latest action)
+    bills       /Session/Bill/2026/1205: title, summary, history, floor amendments and every floor vote
+    votes       the one-page PDF of each floor vote: the question, the totals, and every member by name and district
+    senators    /Senators (this term) and /Senators/2024-2026, and each senator's page (office, committees, portrait)
+  www.flhouse.gov, the Florida House's website:
+    members     /Sections/Representatives/representatives.aspx (party, district, counties and dates of service) and
+                each member's contact page and portrait
+    committees  /Sections/Committees/committees.aspx and each committee's page
+
+Florida holds a regular session every year and special sessions named 2025A, 2025B… Bill numbers start again in each,
+so sessions are kept apart: '2026rs', '2026s6' (2026F: the letter's place in the alphabet) and '2026s0' (2026O, the
+one-day organization session after an election).
+
+A vote is published only when its PDF and the bill's page give the same date, time, chamber and totals, every name and
+district on it matches one member serving that day, no district votes twice, and the marks add up to the totals.
+Anything else is held back, tried again on later runs and listed on the page.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import html as htmlmod
+import io
+import logging
+import re
+import time
+import unicodedata
+
+from common import FetchError, fetch, read_json, write_json
+
+SITE = "https://www.flsenate.gov"
+HOUSE = "https://www.flhouse.gov"
+TIGER = "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Legislative/MapServer"
+
+CONFIG = {
+    "st": "FL", "slug": "florida", "name": "Florida", "body": "Florida Legislature", "capital": "Tallahassee",
+    # 120 House and 40 Senate districts, drawn separately (they do not nest).
+    "layout": "separate",
+    "chambers": {
+        "s": {"name": "Senate", "member": "Senator", "short": "Sen.", "seats": 40, "district": "Senate district"},
+        "h": {"name": "House of Representatives", "member": "Representative", "short": "Rep.", "seats": 120,
+              "district": "House district"},
+    },
+    "districts": 120,
+    # Members take office upon election (Fla. Const. art. III, sec. 15(d)); the 2026-2028 members are serving now.
+    "term": {"start": "2026-11-04", "first_year": 2025, "last_year": 2028, "elected": 2026, "election": "2026-11-03"},
+    "majority": {},
+    "zooms": [
+        ["Miami area", [-80.90, 25.40, -80.08, 25.98]],
+        ["Fort Lauderdale and Palm Beach", [-80.50, 25.95, -79.98, 26.98]],
+        ["Tampa Bay area", [-82.90, 27.55, -82.05, 28.20]],
+        ["Orlando area", [-81.70, 28.25, -80.95, 28.85]],
+        ["Jacksonville area", [-82.05, 30.00, -81.30, 30.60]],
+        ["Tallahassee and the Panhandle", [-87.65, 29.55, -83.90, 31.05]],
+        ["Southwest Florida", [-82.55, 25.80, -81.25, 27.50]],
+    ],
+    "words": {"X": "Not voting", "E": "Excused", "A": "Abstained"},
+    "tally": [["X", "not voting"], ["E", "excused"], ["A", "abstained"]],
+    "links": {
+        "official": "http://www.leg.state.fl.us/",
+        "member": "{url}",
+        "bill": SITE + "/Session/Bill/{session}/{bill}",
+        "voter_lookup": "https://registration.elections.myflorida.com/CheckVoterStatus",
+        "boundaries": SITE + "/Session/Redistricting",
+        "elections": "https://dos.fl.gov/elections/",
+    },
+    "geocoder": None,
+    "district_layer": {"s": TIGER + "/1/query", "h": TIGER + "/2/query", "field": "BASENAME", "where": "STATE='12'"},
+    "about": {},
+}
+
+CODE = {"h": "House", "s": "Senate"}
+OTHER = {"h": "Senate", "s": "House"}
+PARTY = {"Republican": "R", "Democrat": "D", "Democratic": "D", "No Party Affiliation": "NPA"}
+MARKS = {"Y": "Y", "N": "N", "EX": "E", "AV": "A", "": "X"}
+KINDS = {"BILL": "B", "JOINT RESOLUTION": "JR", "CONCURRENT RESOLUTION": "CR", "RESOLUTION": "R", "MEMORIAL": "M"}
+PHOTO_SIZE = (208, 256)
+DELAY = {SITE: 10.0, HOUSE: 2.0}          # seconds between requests: flsenate.gov's robots.txt asks for 10
+BUDGET_MINUTES = 75        # Florida's share of the daily job; the rest is read on the next run
+JOB_MINUTES = 95           # and never past this long after the state update started (the GitHub job stops at 2 hours)
+PROCESS_START = time.monotonic()
+MAX_FAILURES = 6           # consecutive failed requests before a site is left alone for the day
+MONTHS = ["Jan.", "Feb.", "March", "April", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."]
+
+
+# ---------------------------------------------------------------- helpers (also used by the build)
+
+def fold(s: str) -> str:
+    return re.sub(r"\s+", " ", unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()).strip()
+
+
+def squeeze(s: str) -> str:
+    return re.sub(r"\s+", " ", s or "").strip()
+
+
+def text_of(fragment: str) -> str:
+    return squeeze(htmlmod.unescape(re.sub(r"<[^>]+>", " ", fragment or "")))
+
+
+def ap(iso: str) -> str:
+    """'2026-06-02' -> 'June 2, 2026'"""
+    return f"{MONTHS[int(iso[5:7]) - 1]} {int(iso[8:10])}, {iso[:4]}" if iso else ""
+
+
+def us_date(text: str) -> str:
+    """'6/2/2026 10:53 AM', '11/04/26' -> ISO date ('' if there is none)."""
+    m = re.search(r"\b(\d{1,2})/(\d{1,2})/(\d{4}|\d{2})\b", text or "")
+    try:
+        return dt.date(int(m.group(3)) + (2000 if len(m.group(3)) == 2 else 0), int(m.group(1)), int(m.group(2))).isoformat() if m else ""
+    except ValueError:
+        return ""
+
+
+def clock(text: str) -> str:
+    """'6/2/2026 1:53 PM' -> '13:53'"""
+    m = re.search(r"\b(\d{1,2}):(\d\d) ?([AP])M\b", text or "", re.I)
+    return f"{int(m.group(1)) % 12 + (12 if m.group(3).upper() == 'P' else 0):02}:{m.group(2)}" if m else ""
+
+
+def parse_bill(text: str):
+    """'HB 1205', 'CS/CS/HB 1205', 'House Bill 1205', 'HJR 1-F', 'SB 4F' -> 'HB1205', 'HJR1F', 'SB4F' (None otherwise)."""
+    t = squeeze(str(text or "")).upper().replace(".", "")
+    t = re.sub(r"^(?:CS/|COMMITTEE SUBSTITUTE FOR )+", "", t)
+    m = re.match(r"(HOUSE|SENATE) (JOINT RESOLUTION|CONCURRENT RESOLUTION|RESOLUTION|MEMORIAL|BILL) ", t)
+    if m:
+        t = m.group(1)[0] + KINDS[m.group(2)] + " " + t[m.end():]
+    m = re.fullmatch(r"([HS])\s?(B|JR|CR|R|M)?\s*0*(\d{1,5})\s*-?\s*(?:([A-Z])|ORG)?", t)
+    return f"{m.group(1)}{m.group(2) or 'B'}{int(m.group(3))}{m.group(4) or ('O' if t.endswith('ORG') else '')}" if m else None
+
+
+def bill_label(key: str) -> str:
+    m = re.fullmatch(r"([A-Z]+)(\d+[A-Z]?)", key or "")
+    return f"{m.group(1)} {m.group(2)}" if m else (key or "")
+
+
+def official(session: str) -> str:
+    """'2026rs' -> '2026', '2026s6' -> '2026F', '2026s0' -> '2026O' (the Legislature's own names)."""
+    m = re.fullmatch(r"(\d{4})(?:rs|s(\d))", session or "")
+    if not m:
+        return ""
+    return m.group(1) + ("" if m.group(2) is None else "O" if m.group(2) == "0" else chr(64 + int(m.group(2))))
+
+
+def session_id(name: str) -> str:
+    """'2026' -> '2026rs', '2026F' -> '2026s6', '2026O' -> '2026s0' ('' if it is something else)."""
+    m = re.fullmatch(r"(20\d\d)([A-IO])?", (name or "").strip().upper())
+    if not m:
+        return ""
+    return m.group(1) + ("rs" if not m.group(2) else "s0" if m.group(2) == "O" else f"s{ord(m.group(2)) - 64}")
+
+
+def highlight_session(value, added: dt.date) -> str | None:
+    """For highlights.yml: 'session: 2026', or 2026F for a special session."""
+    v = str(value or "").strip()
+    if re.fullmatch(r"\d{4}(rs|s\d)", v.lower()):
+        return v.lower()
+    return (session_id(v) or None) if v else f"{added.year}rs"
+
+
+def session_key(session: str) -> str:
+    """'2026s6' -> '2026F' (what promote.py writes as  session: …)."""
+    return official(session)
+
+
+def area_key(ch: str, d: str) -> str:
+    return f"{ch}{d}"
+
+
+def bill_url(key: str, session: str) -> str:
+    return f"{SITE}/Session/Bill/{official(session)}/{re.sub(r'^[A-Z]+', '', key)}"
+
+
+def term_of(date: str) -> str:
+    """The two-year term a date falls in, by its first year: members take office the day after the November election
+    of each even year ('2026-11-17' -> '2026', '2026-06-02' -> '2024')."""
+    y = int(date[:4])
+    if y % 2:
+        return str(y - 1)
+    return str(y if date >= term_start(y) else y - 2)
+
+
+def term_start(year: int) -> str:
+    """Nov. 4, 2026: the day after the Tuesday after the first Monday of November, as the House's own list gives it."""
+    d = dt.date(year, 11, 2)
+    return (d + dt.timedelta(days=(1 - d.weekday()) % 7 + 1)).isoformat()
+
+
+class Run:
+    def __init__(self, data, today: dt.date, args):
+        self.started = time.monotonic()
+        self.last_request = {SITE: -99.0, HOUSE: -99.0}
+        self.failures = {SITE: 0, HOUSE: 0}
+        self.dir = data / "states" / "fl"
+        self.today = today
+        self.args = args
+        self.problems: list[str] = []
+        self.changed: list[str] = []
+
+    def problem(self, msg: str) -> None:
+        print(f"PROBLEM (Florida): {msg}", flush=True)
+        self.problems.append(msg)
+
+    def get(self, path: str, site: str = SITE, **kw):
+        """One page, never sooner than the site asks after the last one ended. Consecutive failures are counted, so a
+        site that is down is left alone for the rest of the day."""
+        if self.failures[site] >= MAX_FAILURES:
+            raise FetchError(f"{site} did not answer earlier in this run")
+        for attempt in (1, 2):
+            wait = self.last_request[site] + DELAY[site] - time.monotonic()
+            if wait > 0:
+                time.sleep(wait)
+            try:
+                out = fetch(site + path, timeout=90, tries=1, **kw)
+                if isinstance(out, str) and "</html>" not in out[-2000:].lower():
+                    raise FetchError(f"the page {path} was cut short")
+                self.failures[site] = 0
+                return out
+            except FetchError as e:
+                if attempt == 2 or re.search(r"HTTP 4", str(e)):
+                    self.failures[site] += 1
+                    raise
+                time.sleep(30)
+            finally:
+                self.last_request[site] = time.monotonic()
+
+    def out_of_time(self) -> bool:
+        now = time.monotonic()
+        return (now - self.started > BUDGET_MINUTES * 60 or now - PROCESS_START > JOB_MINUTES * 60
+                or self.failures[SITE] >= MAX_FAILURES)
+
+
+# ---------------------------------------------------------------- members
+
+SUFFIX = re.compile(r"^(?:Jr|Sr|II|III|IV|V)\.?$")
+
+
+def split_name(listed: str) -> tuple[str, str]:
+    """'Massullo, Ralph E., Jr.' -> ('Ralph E. Massullo Jr.', 'Massullo'); 'Brannan III, Robert Charles "Chuck"' ->
+    ('Robert Charles “Chuck” Brannan III', 'Brannan')."""
+    parts = [x.strip() for x in squeeze(listed).lstrip("* ").split(",") if x.strip()]
+    last, rest = parts[0], parts[1:]
+    tail = [x for x in rest if SUFFIX.match(x)]
+    words = last.split()
+    if len(words) > 1 and SUFFIX.match(words[-1]):
+        last, tail = " ".join(words[:-1]), [words[-1]] + tail
+    first = " ".join(x for x in rest if not SUFFIX.match(x))
+    first = re.sub(r'"([^"]+)"', r"“\1”", re.sub(r"^Dr\. ", "", first))
+    return squeeze(" ".join([first, last, *tail])), last
+
+
+def places(text: str) -> str:
+    """'Consists of Osceola county and part of Orange county' -> 'Osceola and part of Orange County'."""
+    t = re.sub(r"^Consist(?:s|ed) of ", "", squeeze(text))
+    return (t[:1].upper() + t[1:]).replace(" county", " County") if t else ""
+
+
+def parse_senators(page: str) -> tuple[str, list[dict], set]:
+    """The term shown ('2026'), everyone who has served in it, and the districts listed as vacant."""
+    term = re.search(r'<option value="(\d{4})-\d{4}" selected', page)
+    out, vacant = [], set()
+    for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", page, re.S):
+        link = re.search(r'<a class="senatorLink" href="(/Senators/(?:\d{4}-\d{4}/)?S\d+(?:/\d+)?)"[^>]*>(.*?)</a>(.*?)</th>', tr, re.S)
+        cells = [text_of(x) for x in re.findall(r"<td[^>]*>(.*?)</td>", tr, re.S)]
+        if not link or len(cells) < 3 or not cells[0].isdigit():
+            continue
+        # The official member number is in the portrait's address (S27_5342_Thumbnail.jpg), on both this term's list and older ones.
+        pid = re.search(r"/Photos/S\d+_(\d+)_", tr, re.I) or re.search(r"/S\d+/(\d+)$", link.group(1))
+        if text_of(link.group(2)) == "Vacant":
+            vacant.add(str(int(cells[0])))
+            continue
+        name, last = split_name(text_of(link.group(2)))
+        r = {"pid": pid.group(1) if pid else "", "name": name, "last": last, "d": str(int(cells[0])), "party": PARTY.get(cells[1], cells[1]), "county": places(cells[2]),
+             "url": SITE + link.group(1), "from": "", "to": "", "role": "", "odd": ""}
+        for x in [text_of(x) for x in re.split(r"<br\s*/?>", link.group(3)) if text_of(x)]:
+            if re.match(r"(Elected|Appointed|Sworn) ", x) and us_date(x):
+                r["from"] = us_date(x)
+            elif re.match(r"(Resigned|Died|Deceased|Removed|Retired|Expelled)\b", x) and us_date(x):
+                r["to"] = us_date(x)
+            elif re.search(r"President|Leader|Whip|Chair", x):
+                r["role"] = "" if us_date(x) else x          # "Minority (Democratic) Leader 4/25/2025-11/3/2026" is over
+            else:
+                r["odd"] = x
+        out.append(r)
+    return term.group(1) if term else "", out, vacant
+
+
+def parse_representatives(page: str) -> tuple[str, list[dict]]:
+    """The term shown ('2026') and everyone who has served in it, with the dates of their service."""
+    out = []
+    for blk in page.split('<div class="team-box">')[1:]:
+        link = re.search(r'details\.aspx\?MemberId=(\d+)&(?:amp;)?LegislativeTermId=(\d+)', blk)
+        h5 = re.search(r"<h5>(.*?)</h5>", blk, re.S)
+        seat = re.search(r"<p>\s*([^<&]+?)\s*(?:&mdash;|—)\s*<span[^>]*>\s*District:\s*(\d+)", blk)
+        where = re.search(r'class="rep-counties"[^>]*?>(.*?)</p>', re.sub(r'title="[^"]*"', "", blk), re.S)
+        dates = re.search(r"(\d\d/\d\d/\d\d)\s*-\s*(\d\d/\d\d/\d\d)", blk)
+        if not (link and h5 and seat and dates):
+            continue
+        name, last = split_name(text_of(h5.group(1)))
+        why = re.search(r"<br\s*/?>\s*\(([A-Z][\w ]+)\)", blk)
+        out.append({"pid": link.group(1), "name": name, "last": last, "d": str(int(seat.group(2))), "party": PARTY.get(seat.group(1).strip(), seat.group(1).strip()),
+                    "county": counties(text_of(where.group(1)) if where else ""), "from": us_date(dates.group(1)), "to": us_date(dates.group(2)),
+                    "why": why.group(1) if why else "", "role": "", "odd": "",
+                    "url": f"{HOUSE}/Sections/Representatives/details.aspx?MemberId={link.group(1)}&LegislativeTermId={link.group(2)}"})
+    first = min((r["from"] for r in out), default="")
+    return (first[:4] if first and int(first[:4]) % 2 == 0 else ""), out
+
+
+def counties(text: str) -> str:
+    """'Parts of Martin, St. Lucie' -> 'Parts of Martin and St. Lucie counties'; 'Putnam and Parts of Clay, Marion' ->
+    'Putnam and parts of Clay and Marion counties'; 'Part of Orange' -> 'Part of Orange County'."""
+    def join(x: str, last: str = " and ") -> tuple[str, int]:
+        names = [n.strip() for n in re.sub(r",?\s+and\s+", ", ", x.strip(" ,")).split(",") if n.strip()]
+        return last.join([", ".join(names[:-1]), names[-1]] if len(names) > 1 else names), len(names)
+    m = re.fullmatch(r"(?:(.*?),?\s*(?:\band\s+)?)?\b(Parts? of)\b\s+(.+)", text, re.I)
+    if not text or m and re.search(r"parts? of", m.group(3), re.I):
+        return text
+    whole, n = join(m.group(1) or "", ", ") if m else join(text)
+    part, k = join(m.group(3)) if m else ("", 0)
+    words = f"{whole} and {m.group(2).lower()} {part}" if whole and part else f"{m.group(2)} {part}" if part else whole
+    return f"{words} {'County' if n + k == 1 else 'counties'}"
+
+
+def serving(m: dict, date: str) -> dict | None:
+    """The term in which a member was serving on that day."""
+    for t in (m.get("terms") or {}).values():
+        if t["from"] <= date <= (t["to"] or "9999"):
+            return t
+    return None
+
+
+def save_members(run: Run, members: dict) -> None:
+    write_json(run.dir / "members.json", {"checked": run.today.isoformat(),
+                                          "members": sorted(members.values(), key=lambda m: (m["ch"], int(m.get("d") or 0), m.get("last", ""), m["id"]))}, pretty=True)
+
+
+def update_members(run: Run) -> dict:
+    """This term's lists every day; last term's, whose votes are on the page, once."""
+    doc = read_json(run.dir / "members.json", {}) or {}
+    members = {m["id"]: m for m in doc.get("members", [])}
+    today, now = run.today.isoformat(), term_of(run.today.isoformat())
+    for ch in ("h", "s"):
+        cname, seats = CONFIG["chambers"][ch]["name"], CONFIG["chambers"][ch]["seats"]
+        terms = [now]
+        if int(now) > 2024 and not any(m["ch"] == ch and str(int(now) - 2) in (m.get("terms") or {}) for m in members.values()):
+            terms.insert(0, str(int(now) - 2))
+        for term in terms:
+            span = f"{term}-{int(term) + 2}"
+            try:
+                if ch == "s":
+                    shown, rows, vacant = parse_senators(run.get("/Senators" if term == now else f"/Senators/{span}"))
+                else:
+                    # Terms are numbered: 91 is 2024-2026, 92 is 2026-2028.
+                    shown, rows = parse_representatives(run.get(f"/Sections/Representatives/representatives.aspx?LegislativeTermId={91 + (int(term) - 2024) // 2}", HOUSE))
+                    vacant = set()
+            except FetchError as e:
+                run.problem(f"the {cname} member list could not be read ({e}); kept the saved list")
+                continue
+            if shown and shown != term:
+                # Around an election, the official list may change to the new term a few days late.
+                run.problem(f"the official {cname} list shows the term that began in {shown}, not {term}; kept the saved list")
+                continue
+            for r in rows:
+                r["from"] = r["from"] or term_start(int(term))
+                r["to"] = r["to"] or (dt.date.fromisoformat(term_start(int(term) + 2)) - dt.timedelta(days=1)).isoformat()
+            serve = [r for r in rows if r["from"] <= (today if term == now else r["from"]) and (term != now or today <= r["to"])]
+            if not shown or len({r["d"] for r in serve}) < seats * 0.85 or any(not r["pid"] for r in rows):
+                run.problem(f"only {len({r['d'] for r in serve})} of {seats} {cname} seats could be read on the official list for {span}; kept the saved list")
+                continue
+            listed = set()
+            for r in rows:
+                if r["odd"]:
+                    print(f"  note on {r['name']} not understood: {r['odd']}", flush=True)
+                if r["party"] not in PARTY.values():
+                    run.problem(f"the party listed for {r['name']} is new to this page: {r['party'] or 'none'}")
+                mid = f"{ch}{r['pid']}"
+                m = members.setdefault(mid, {"id": mid, "ch": ch, "pid": r["pid"], "first_seen": today})
+                if m.get("last") and not same_person(m["last"], r["last"]) and m["name"].split()[0] != r["name"].split()[0]:
+                    run.problem(f"member number {r['pid']} ({cname}) was {m['name']} and is now {r['name']}; kept the saved member")
+                    continue
+                listed.add(mid)
+                m.pop("missing", None)
+                m.setdefault("terms", {})[term] = {"d": r["d"], "from": r["from"], "to": r["to"]}
+                m.setdefault("names", [])
+                if r["last"] not in m["names"]:
+                    m["names"].append(r["last"])          # a surname can change between terms: both are on vote records
+                if term == max(m["terms"]):
+                    m.update({"name": r["name"], "last": r["last"], "d": r["d"], "party": r["party"], "county": r["county"], "url": r["url"],
+                              "current": term == now and r["from"] <= today <= r["to"]})
+                    if ch == "s":
+                        m["leader"] = "s" if r["role"] == "President" and m["current"] else None
+                        m["role"] = {"President": "President of the Senate", "President Pro Tempore": "President Pro Tempore of the Senate"}.get(
+                            r["role"], re.sub(r" \((?:Republican|Democratic)\)", "", r["role"])) if m["current"] else ""
+                    if not m["current"]:
+                        m["left"], m["leader"], m["role"] = r["to"], None, ""
+                    else:
+                        m.pop("left", None)
+            if term != now:
+                continue
+            for m in members.values():
+                if m["ch"] != ch or m["id"] in listed or not m.get("current"):
+                    continue
+                if now not in m["terms"]:          # did not return after the election
+                    m["current"], m["leader"], m["role"], m["left"] = False, None, "", m["terms"][max(m["terms"])]["to"]
+                elif m.setdefault("missing", today) != today or m["d"] in vacant or m["d"] in {r["d"] for r in serve}:
+                    m["current"], m["leader"], m["role"], m["left"] = False, None, "", m.pop("missing", today)
+                    m["terms"][now]["to"] = min(m["terms"][now]["to"], m["left"])
+                else:          # dropped with no date given: confirmed on a second day, in case the list was incomplete
+                    run.problem(f"{m['name']} ({cname} District {m['d']}) is no longer on the official list; checked again on the next run")
+            twice = sorted({r["d"] for r in serve if sum(x["d"] == r["d"] for x in serve) > 1}, key=int)
+            if twice:
+                run.problem(f"the official {cname} list shows two members serving District {', '.join(twice)}")
+    try:
+        home = run.get("/", HOUSE)
+        boss = re.search(r'MemberId=(\d+)"[^>]*>\s*Speaker(?:\'|&#39;|’)s District Page', home)
+        if boss and (members.get(f"h{boss.group(1)}") or {}).get("current"):
+            for m in members.values():
+                if m["ch"] == "h":
+                    m["leader"], m["role"] = ("h", "Speaker of the House") if m["pid"] == boss.group(1) else (None, "")
+        else:
+            print("  House: no Speaker found on the official home page; kept the saved one", flush=True)
+    except FetchError as e:
+        print(f"  the House's home page could not be read ({e}); kept the saved Speaker", flush=True)
+    save_members(run, members)
+    cur = [m for m in members.values() if m.get("current")]
+    print(f"Florida members: {sum(m['ch'] == 'h' for m in cur)} representatives, {sum(m['ch'] == 's' for m in cur)} senators, "
+          f"{len(members) - len(cur)} former", flush=True)
+    return members
+
+
+def same_person(a: str, b: str) -> bool:
+    """Do two surnames share a part? 'Hart' and 'Hart-Lowman', 'López' and 'Lopez' do."""
+    words = lambda x: set(re.split(r"[\s-]+", fold(x)))  # noqa: E731
+    return bool(words(a) & words(b))
+
+
+def save_photo(run: Run, m: dict, path: str, site: str) -> None:
+    """The official portrait: once per member, and again when a new term starts."""
+    from PIL import Image, ImageOps
+    photos = run.dir / "photos"
+    photos.mkdir(parents=True, exist_ok=True)
+    newest = max(m["terms"])
+    if run.args.skip_photos or m.get("photo_for") == newest and (photos / f"{m['id']}.jpg").exists():
+        return
+    try:
+        raw = run.get(path, site, binary=True)
+        img = ImageOps.fit(ImageOps.exif_transpose(Image.open(io.BytesIO(raw))).convert("RGB"), PHOTO_SIZE, Image.LANCZOS, centering=(0.5, 0.2))
+        out = io.BytesIO()
+        img.save(out, "JPEG", quality=82, optimize=True, progressive=True)
+        (photos / f"{m['id']}.jpg").write_bytes(out.getvalue())
+        m["photo_for"] = newest
+    except Exception as e:      # a missing portrait never stops the update
+        print(f"  photo for {m['name']} could not be read ({type(e).__name__})", flush=True)
+
+
+def parse_senator(page: str) -> dict | None:
+    """Tallahassee office, phone, email, committees and the portrait's address, from a senator's page."""
+    if 'class="senatorName"' not in page:
+        return None
+    out = {"office": [], "phone": "", "email": "", "committees": [], "photo": ""}
+    m = re.search(r"<h4>Tallahassee Office</h4>\s*<div[^>]*>(.*?)</div>", page, re.S)
+    for x in [text_of(x) for x in re.split(r"<br\s*/?>", m.group(1))] if m else []:
+        if re.fullmatch(r"\(\d{3}\) \d{3}-\d{4}", x):
+            out["phone"] = out["phone"] or x
+        elif x and not x.startswith("Senate VOIP"):
+            out["office"].append(re.sub(r"^(\d+) Senate Building$", r"\1 Senate Building", x))
+    m = re.search(r'href="mailto:([\w.+-]+@flsenate\.gov)"', page)
+    out["email"] = m.group(1) if m else ""
+    m = re.search(r"<h3>Committee Assignments</h3>\s*<ul>(.*?)</ul>", page, re.S)
+    for li in re.findall(r"<li>(.*?)</li>", m.group(1), re.S) if m else []:
+        name, _, role = text_of(li).partition(",") if re.search(r"<span>\s*,", li) else (text_of(li), "", "")
+        if re.search(r"<span>\s*,", li):          # the role is in the span; a committee's own name may have commas
+            name, role = text_of(re.sub(r"<span>.*?</span>", "", li, flags=re.S)), text_of(re.search(r"<span>(.*?)</span>", li, re.S).group(1)).strip(", ")
+        out["committees"].append(name + (f" ({role})" if role else ""))
+    m = re.search(r'src="(/PublishedContent/Senators/[^"]+/Photos/[^"]+\.jpg)" width="185"', page)
+    out["photo"] = m.group(1) if m else ""
+    return out
+
+
+def parse_rep_contact(page: str) -> dict | None:
+    """The Capitol office and phone on a representative's contact page."""
+    m = re.search(r">\s*Capitol Office\s*<(.*?)(?:Map/Driving Directions|District Office)", page, re.S)
+    if not m:
+        return None
+    L = [x for x in (squeeze(htmlmod.unescape(x)) for x in re.sub(r"<[^>]+>", "\n", "<" + m.group(1)).split("\n")) if x]
+    phone = next((x for x in L if re.fullmatch(r"\(\d{3}\) \d{3}-\d{4}", x)), "")
+    return {"office": [x for x in L if x != phone][:4], "phone": phone}
+
+
+def parse_house_committee(page: str) -> tuple[str, dict]:
+    """A House committee's name and {member number: role}."""
+    name = re.search(r"Leadership for\s+([^<]+?)\s*</h2>", page)
+    roles: dict[str, str] = {}
+    for blk in page.split('<div class="member-card">')[1:]:
+        who, role = re.search(r"details\.aspx\?MemberId=(\d+)", blk), re.search(r'class="textLargerBold">(.*?)</div>', blk, re.S)
+        if who and role:
+            roles.setdefault(who.group(1), text_of(role.group(1)))
+    for pid in re.findall(r"details\.aspx\?MemberId=(\d+)", page):
+        roles.setdefault(pid, "")
+    return text_of(name.group(1)) if name else "", roles
+
+
+def update_details(run: Run, members: dict) -> None:
+    """Offices, committees and portraits: new members first, then everyone about once a week."""
+    today, week = run.today.isoformat(), (run.today - dt.timedelta(days=6)).isoformat()
+    todo = sorted((m for m in members.values() if m.get("current") and ((m.get("details_checked") or "") < week or m.get("photo_for") != max(m["terms"]))),
+                  key=lambda m: m.get("details_checked") or "")
+    if run.args.max_details is not None:
+        todo = todo[:run.args.max_details]
+    never = sum(1 for m in todo if not m.get("details_checked"))
+    # Senators' pages are on the slow site: at most eight a day once everyone has been read.
+    sen = [m for m in todo if m["ch"] == "s"]
+    sen = sen[:max(sum(1 for m in sen if not m.get("details_checked")), 8)]
+    done = 0
+    for m in [x for x in todo if x["ch"] == "h"][:max(never, 25)] + sen:
+        if run.out_of_time():
+            break
+        try:
+            if m["ch"] == "s":
+                d = parse_senator(run.get(m["url"][len(SITE):]))
+            else:
+                d = parse_rep_contact(run.get(f"/Sections/Representatives/contactmember.aspx?MemberId={m['pid']}", HOUSE))
+        except FetchError as e:
+            print(f"  page for {m['name']} could not be read ({e})", flush=True)
+            continue
+        if not d:
+            print(f"  page for {m['name']} shows no office", flush=True)
+            continue
+        for k in ("office", "phone", "email", "committees"):
+            if k in d and (d[k] or k == "committees"):
+                m[k] = d[k]
+        m["details_checked"] = today
+        done += 1
+        photo = d.get("photo") if m["ch"] == "s" else f"/FileStores/Web/Imaging/Member/{m['pid']}.jpg"
+        if photo:
+            save_photo(run, m, photo, SITE if m["ch"] == "s" else HOUSE)
+    print(f"Florida: {done} members' offices read", flush=True)
+
+
+def update_house_committees(run: Run, members: dict, meta: dict) -> None:
+    """House committee assignments are listed only on the committees' own pages: read once a week."""
+    if (meta.get("committees_checked") or "") > (run.today - dt.timedelta(days=7)).isoformat() or run.args.max_details is not None:
+        return
+    got: dict[str, list] = {}
+    try:
+        page = run.get("/Sections/Committees/committees.aspx", HOUSE)
+        ids = list(dict.fromkeys(re.findall(r"committeesdetail\.aspx\?CommitteeId=(\d+)", page)))
+        for c in ids:
+            name, roles = parse_house_committee(run.get(f"/Sections/Committees/committeesdetail.aspx?CommitteeId={c}", HOUSE))
+            if not name:
+                raise FetchError(f"committee {c} shows no name")
+            for pid, role in roles.items():
+                got.setdefault(pid, []).append(name + (f" ({role})" if role and role != "Member" else ""))
+    except FetchError as e:
+        print(f"  House committees could not be read ({e}); kept the saved ones", flush=True)
+        return
+    if not ids:
+        return
+    for m in members.values():
+        if m["ch"] == "h" and m.get("current"):
+            m["committees"] = got.get(m["pid"], [])
+    meta["committees_checked"] = run.today.isoformat()
+    print(f"Florida: {len(ids)} House committees read", flush=True)
+
+
+# ---------------------------------------------------------------- bill lists and bill pages
+
+def parse_bill_list(page: str) -> list[dict]:
+    """Every bill on one page of the list: number, title and latest action."""
+    out = []
+    for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", page, re.S):
+        link = re.search(r'href="/Session/Bill/(20\d\d[A-Z]?)/(\d+[A-Z]?)', tr)
+        cells = [text_of(x) for x in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", tr, re.S)]
+        act = next((x for x in cells if x.startswith("Last Action:")), "")
+        key = parse_bill(cells[0]) if cells else None
+        if link and key and act:
+            out.append({"key": key, "session": link.group(1), "num": link.group(2), "title": cells[1], "act": squeeze(act[len("Last Action:"):])})
+    return out
+
+
+# A bill whose latest action is one of these, in the chamber where it was filed, has not been on the floor.
+EARLY = re.compile(r"^(?:Filed|Referred to|Now in|Reference|Introduced|On Committee agenda|Added to .* agenda|PCS? added|1st Reading|CS Filed|CS by .* read 1st time|"
+                   r"Favorable|CS/?.* by|Reported out|Reported Favorably|Unfavorable|Laid on Table under Rule|Temporarily postponed|Temporarily deferred|Not considered|Pending reference|"
+                   r"Pending review|Original reference|Remaining references?|Withdrawn|Died in (?!(?:returning )?Messages|Conference)|Died, not introduced|Died pending|"
+                   r"Indefinitely postponed and withdrawn from consideration$|Bill (?:referred|released)|Committee Substitute|Subcommittee)", re.I)
+
+
+def off_floor(row: dict) -> bool:
+    m = re.match(r"\S+ ([HS]) (.*)", row["act"])
+    return bool(m) and m.group(1) == row["key"][0] and bool(EARLY.match(m.group(2)))
+
+
+def parse_bill_page(page: str) -> dict | None:
+    """Title, summary, latest action, history, floor amendments and floor votes; None if it is not a bill's page."""
+    head = re.search(r"<h2>\s*([^<:]+?):\s*(.*?)</h2>\s*<p>\s*([A-Z ]+?)\s*<span>by</span>(.*?)</p>", page, re.S)
+    votes = page.rfind('id="Votes">Vote History - Floor')
+    if not head or votes < 0 or not parse_bill(text_of(head.group(1))):
+        return None
+    out = {"label": text_of(head.group(1)), "key": parse_bill(text_of(head.group(1))), "title": text_of(head.group(2)), "kind": text_of(head.group(3)).capitalize(),
+           "by": text_of(head.group(4)), "summary": "", "last": "", "history": [], "amendments": {}, "votes": []}
+    m = re.search(r'<p class="width80">\s*<span>(.*?)</span>(.*?)</p>', page[head.end():], re.S)
+    if m:
+        out["summary"] = text_of(m.group(2))
+        out["title"] = text_of(m.group(1)).rstrip("; ") or out["title"]
+    m = re.search(r">Last Action:</span>(.*?)<br", page, re.S)
+    out["last"] = text_of(m.group(1)) if m else ""
+    i = page.find('id="tabBodyBillHistory"')
+    table = page[page.find("<table", i):page.find("</table>", i)] if i >= 0 else ""
+    for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", table, re.S):
+        c = re.findall(r"<td[^>]*>(.*?)</td>", tr, re.S)
+        if len(c) == 3 and us_date(text_of(c[0])):
+            ch = {"House": "h", "Senate": "s"}.get(text_of(c[1]), "")
+            for x in re.split(r"<br\s*/?>", c[2]):
+                x = text_of(x).lstrip("•").strip()
+                if x:
+                    out["history"].append((us_date(text_of(c[0])), ch, x))
+    i = page.find('id="tabBodyAmendments"')
+    floor = page.find("Floor Amendments", i)
+    for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", page[floor:page.find('id="tabBody', floor)] if 0 < i < floor else "", re.S):
+        c = re.findall(r"<td[^>]*>(.*?)</td>", tr, re.S)
+        m = re.match(r"(\d{6}) - (.+)", text_of(re.sub(r"<span.*?</span>", "", c[0], flags=re.S))) if len(c) >= 4 else None
+        if m:
+            out["amendments"][m.group(1)] = {"kind": m.group(2), "by": text_of(c[1]), "result": text_of(c[3])}
+    table = page[page.find("<tbody", votes):page.find("</table>", votes)] if "<table" in page[votes:votes + 200] else ""
+    for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", table, re.S):
+        c = re.findall(r"<td[^>]*>(.*?)</td>", tr, re.S)
+        link = re.search(r'href="([^"]+)"[^>]*>\s*(\d+) Yeas? - (\d+) Nays?', c[3]) if len(c) == 4 else None
+        ch = {"House": "h", "Senate": "s"}.get(text_of(c[2])) if link else None
+        if not link or not ch:
+            out.setdefault("unclear", 0)
+            out["unclear"] += 1
+            continue
+        num = re.search(r"\b(\d{6})\b", text_of(c[0]))
+        out["votes"].append({"ch": ch, "date": us_date(text_of(c[1])), "time": clock(text_of(c[1])), "amendment": num.group(1) if num else "",
+                             "version": text_of(c[0]), "y": int(link.group(2)), "n": int(link.group(3)), "pdf": htmlmod.unescape(link.group(1))})
+    return out
+
+
+NAME = re.compile(r"(?:(?<!\S)(Y|N|EX|AV) )?(?<!\S)([^\d\s].*?)-(\d{1,3})(?!\S)")
+
+
+def parse_vote(text: str) -> dict | None:
+    """One vote record: who voted how, as printed. None if the page is not a vote record."""
+    L = [squeeze(x) for x in text.split("\n")]
+    L = [x for x in L if x]
+    top = " ".join(L[:8])
+    seq = re.search(r"Sequence: (\d+) The Florida (House of Representatives|Senate) Date: (\d\d/\d\d/\d{4})", top)
+    when = re.search(r"\bTime: (\d\d:\d\d [AP]M)", top)
+    a = next((i for i, x in enumerate(L) if x.startswith("Calendar Page:")), None)
+    b = next((i for i, x in enumerate(L) if re.match(r"Yeas - \d+", x)), None)
+    tot = re.match(r"Yeas - (\d+) Nays - (\d+) Not Voting - (\d+)", L[b]) if b else None
+    if not (seq and when and a is not None and tot and a < b):
+        return None
+    out = {"seq": int(seq.group(1)), "ch": "h" if seq.group(2)[0] == "H" else "s", "date": us_date(seq.group(3)), "time": clock(when.group(1)),
+           "doc": L[a + 1] if a + 1 < b else "", "q": L[a + 2:b], "y": int(tot.group(1)), "n": int(tot.group(2)), "nv": int(tot.group(3)), "chair": "", "names": [], "odd": []}
+    for x in L[b + 1:]:
+        m = re.match(r"Presiding - (.*)", x)
+        if m:
+            out["chair"] = m.group(1)
+            continue
+        out["names"] += [(n.strip(), str(int(d)), MARKS[k]) for k, n, d in NAME.findall(x)]
+        rest = NAME.sub("", x).strip()
+        if rest:
+            out["odd"].append(rest)
+    return out
+
+
+def match_votes(rec: dict, members: dict) -> tuple[dict, dict, str]:
+    """Each member's vote and district; problem text if anything does not add up."""
+    pos, d, seats = {}, {}, {}
+    if rec["odd"]:
+        return {}, {}, f"part of its record could not be read ({rec['odd'][0][:40]})"
+    for name, dist, code in rec["names"]:
+        who = re.sub(r"^(President|Speaker) ", "", name)
+        last = who.split(",")[0]
+        hits = [m for m in members.values() if m["ch"] == rec["ch"] and (serving(m, rec["date"]) or {}).get("d") == dist]
+        hits = [m for m in hits if any(same_person(x, last) for x in m["names"])]
+        if len(hits) != 1:
+            return {}, {}, f"{name} of District {dist} does not match exactly one member serving that day"
+        if dist in seats:
+            return {}, {}, f"two members are listed for District {dist}"
+        seats[dist] = pos[hits[0]["id"]] = code
+        d[hits[0]["id"]] = dist
+    n = {k: sum(1 for c in pos.values() if c == k) for k in "YNXEA"}
+    if not pos or (n["Y"], n["N"], n["X"] + n["E"] + n["A"]) != (rec["y"], rec["n"], rec["nv"]):
+        return {}, {}, "the members’ votes do not add up to the totals printed on it"
+    return pos, d, ""
