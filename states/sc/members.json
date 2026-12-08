@@ -1,0 +1,7797 @@
+{
+ "checked": "2026-12-08",
+ "members": [
+  {
+   "id": "h1914204316",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1914204316",
+   "name": "William R. \"Bill\" Whitmire",
+   "last": "Whitmire",
+   "d": "1",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1914204316",
+   "office": [
+    "436C Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 734-3068",
+   "terms": {
+    "2027rs": {
+     "d": "1",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "1",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "whitmire"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Ways and Means (Second Vice Chair)"
+   ],
+   "county": "Oconee and Pickens counties"
+  },
+  {
+   "id": "h0502272667",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0502272667",
+   "name": "Adam L. Duncan",
+   "last": "Duncan",
+   "d": "2",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0502272667",
+   "office": [
+    "530A Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-4472",
+   "terms": {
+    "2027rs": {
+     "d": "2",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "2",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "duncan"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Education and Public Works",
+    "Interstate Cooperation"
+   ],
+   "county": "Oconee and Pickens counties"
+  },
+  {
+   "id": "h0169318162",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0169318162",
+   "name": "Phillip Bowers",
+   "last": "Bowers",
+   "d": "3",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0169318162",
+   "office": [
+    "404D Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6908",
+   "terms": {
+    "2027rs": {
+     "d": "3",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "3",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "bowers"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Education and Public Works",
+    "Government Efficiency and Legislative Oversight"
+   ],
+   "county": "Pickens County"
+  },
+  {
+   "id": "h0415056768",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0415056768",
+   "name": "Clay C. Counts",
+   "last": "Counts",
+   "d": "4",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0415056768",
+   "office": [
+    "P.O. Box 11867",
+    "Columbia, SC 29211"
+   ],
+   "terms": {
+    "2027rs": {
+     "d": "4",
+     "from": "2026-11-09",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "details_checked": "2026-12-08",
+   "committees": [],
+   "county": "Pickens County"
+  },
+  {
+   "id": "h0848863535",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0848863535",
+   "name": "David R. Hiott",
+   "last": "Hiott",
+   "d": "4",
+   "party": "",
+   "current": false,
+   "left": "2026-11-09",
+   "leader": null,
+   "role": "",
+   "url": "https://www.scstatehouse.gov/member.php?code=0848863535&session=126",
+   "terms": {
+    "2025rs": {
+     "d": "4",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": [
+     "hiott"
+    ]
+   }
+  },
+  {
+   "id": "h0388636317",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0388636317",
+   "name": "Neal A. Collins",
+   "last": "Collins",
+   "d": "5",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0388636317",
+   "office": [
+    "418C Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6913",
+   "terms": {
+    "2027rs": {
+     "d": "5",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "5",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "collins"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Ethics",
+    "Ways and Means"
+   ],
+   "county": "Greenville and Pickens counties"
+  },
+  {
+   "id": "h0434090857",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0434090857",
+   "name": "April Cromer",
+   "last": "Cromer",
+   "d": "6",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0434090857",
+   "office": [
+    "434B Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6887",
+   "terms": {
+    "2027rs": {
+     "d": "6",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "6",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "cromer"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Agriculture, Natural Resources & Environmental Affairs"
+   ],
+   "county": "Anderson County"
+  },
+  {
+   "id": "h0675852192",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0675852192",
+   "name": "Thomas Lee Gilreath",
+   "last": "Gilreath",
+   "d": "7",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0675852192",
+   "office": [
+    "414A Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6954",
+   "terms": {
+    "2027rs": {
+     "d": "7",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "7",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "gilreath"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Education and Public Works"
+   ],
+   "county": "Abbeville, Anderson and Greenville counties"
+  },
+  {
+   "id": "h0347727231",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0347727231",
+   "name": "Donald G. \"Don\" Chapman",
+   "last": "Chapman",
+   "d": "8",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0347727231",
+   "office": [
+    "436D Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6919",
+   "terms": {
+    "2027rs": {
+     "d": "8",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "8",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "chapman"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Labor, Commerce and Industry",
+    "Operations and Management"
+   ],
+   "county": "Anderson County"
+  },
+  {
+   "id": "h1624999805",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1624999805",
+   "name": "Richard Blake Sanders",
+   "last": "Sanders",
+   "d": "9",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1624999805",
+   "office": [
+    "436A Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6889",
+   "terms": {
+    "2027rs": {
+     "d": "9",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "9",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "sanders"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Government Efficiency and Legislative Oversight",
+    "Medical, Military, Public and Municipal Affairs"
+   ],
+   "county": "Anderson County"
+  },
+  {
+   "id": "h0129545439",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0129545439",
+   "name": "Thomas E. Beach",
+   "last": "Beach",
+   "d": "10",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0129545439",
+   "office": [
+    "304B Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6931",
+   "terms": {
+    "2027rs": {
+     "d": "10",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "10",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "beach"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Medical, Military, Public and Municipal Affairs"
+   ],
+   "county": "Anderson, Greenville and Pickens counties"
+  },
+  {
+   "id": "h0632954470",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0632954470",
+   "name": "Craig A. Gagnon",
+   "last": "Gagnon",
+   "d": "11",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0632954470",
+   "office": [
+    "436B Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6934",
+   "terms": {
+    "2027rs": {
+     "d": "11",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "11",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "gagnon"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Labor, Commerce and Industry"
+   ],
+   "county": "Abbeville, Anderson and Laurens counties"
+  },
+  {
+   "id": "h0244034062",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0244034062",
+   "name": "Jumelle T Brooks",
+   "last": "Brooks",
+   "d": "12",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0244034062",
+   "office": [
+    "P.O. Box 11867",
+    "Columbia, SC 29211"
+   ],
+   "terms": {
+    "2027rs": {
+     "d": "12",
+     "from": "2026-11-09",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "details_checked": "2026-12-08",
+   "committees": [],
+   "county": "Greenwood and McCormick counties"
+  },
+  {
+   "id": "h0667045375",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0667045375",
+   "name": "Daniel Gibson",
+   "last": "Gibson",
+   "d": "12",
+   "party": "",
+   "current": false,
+   "left": "2026-11-09",
+   "leader": null,
+   "role": "",
+   "url": "https://www.scstatehouse.gov/member.php?code=0667045375&session=126",
+   "terms": {
+    "2025rs": {
+     "d": "12",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": [
+     "gibson"
+    ]
+   }
+  },
+  {
+   "id": "h1217045309",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1217045309",
+   "name": "John R. McCravy III",
+   "last": "McCravy",
+   "d": "13",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1217045309",
+   "office": [
+    "420B Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6939",
+   "terms": {
+    "2027rs": {
+     "d": "13",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "13",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "mccravy"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Judiciary",
+    "Government Efficiency and Legislative Oversight"
+   ],
+   "county": "Greenwood and Laurens counties"
+  },
+  {
+   "id": "h1510227092",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1510227092",
+   "name": "Luke S. Rankin",
+   "last": "Rankin",
+   "d": "14",
+   "party": "",
+   "current": false,
+   "left": "2026-11-09",
+   "leader": null,
+   "role": "",
+   "url": "https://www.scstatehouse.gov/member.php?code=1510227092&session=126",
+   "terms": {
+    "2025rs": {
+     "d": "14",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": [
+     "rankin"
+    ]
+   }
+  },
+  {
+   "id": "h1680113435",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1680113435",
+   "name": "Richard L. \"Rick\" Shealy",
+   "last": "Shealy",
+   "d": "14",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1680113435",
+   "office": [
+    "P.O. Box 11867",
+    "Columbia, SC 29211"
+   ],
+   "terms": {
+    "2027rs": {
+     "d": "14",
+     "from": "2026-11-09",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "details_checked": "2026-12-08",
+   "committees": [],
+   "county": "Laurens County"
+  },
+  {
+   "id": "h1356818019",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1356818019",
+   "name": "JA Moore",
+   "last": "Moore",
+   "d": "15",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1356818019",
+   "office": [
+    "432A Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6890",
+   "terms": {
+    "2027rs": {
+     "d": "15",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "15",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "jmoore"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Medical, Military, Public and Municipal Affairs",
+    "Regulations, Admin. Procedures, Artificial Intelligence and Cybersecurity"
+   ],
+   "county": "Berkeley and Charleston counties"
+  },
+  {
+   "id": "h1942613404",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1942613404",
+   "name": "Mark N. Willis",
+   "last": "Willis",
+   "d": "16",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1942613404",
+   "office": [
+    "326C Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6882",
+   "terms": {
+    "2027rs": {
+     "d": "16",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "16",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "willis"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Interstate Cooperation (Chair)",
+    "Ways and Means"
+   ],
+   "county": "Greenville and Laurens counties"
+  },
+  {
+   "id": "h0257954515",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0257954515",
+   "name": "James Mikell \"Mike\" Burns",
+   "last": "Burns",
+   "d": "17",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0257954515",
+   "office": [
+    "326D Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6891",
+   "terms": {
+    "2027rs": {
+     "d": "17",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "17",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "burns"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Agriculture, Natural Resources & Environmental Affairs"
+   ],
+   "county": "Greenville County"
+  },
+  {
+   "id": "h1374999835",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1374999835",
+   "name": "T. Alan Morgan, Jr.",
+   "last": "Morgan",
+   "d": "18",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1374999835",
+   "office": [
+    "312C Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6881",
+   "terms": {
+    "2027rs": {
+     "d": "18",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "18",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "morgan"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Agriculture, Natural Resources & Environmental Affairs"
+   ],
+   "county": "Greenville County"
+  },
+  {
+   "id": "h0733806731",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0733806731",
+   "name": "Patrick B. Haddon",
+   "last": "Haddon",
+   "d": "19",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0733806731",
+   "office": [
+    "534 Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 734-3141",
+   "terms": {
+    "2027rs": {
+     "d": "19",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "19",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "haddon"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Agriculture, Natural Resources & Environmental Affairs (First Vice Chair)",
+    "Operations and Management (Chair)"
+   ],
+   "county": "Greenville County"
+  },
+  {
+   "id": "h0614772654",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0614772654",
+   "name": "Stephen D. Frank",
+   "last": "Frank",
+   "d": "20",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0614772654",
+   "office": [
+    "312A Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6795",
+   "terms": {
+    "2027rs": {
+     "d": "20",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "20",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "frank"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Education and Public Works"
+   ],
+   "county": "Greenville County"
+  },
+  {
+   "id": "h0427840858",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0427840858",
+   "name": "Bobby J. Cox",
+   "last": "Cox",
+   "d": "21",
+   "party": "",
+   "current": false,
+   "left": "2026-01-05",
+   "leader": null,
+   "role": "",
+   "url": "https://www.scstatehouse.gov/member.php?code=0427840858&session=126",
+   "terms": {
+    "2025rs": {
+     "d": "21",
+     "from": "2024-11-11",
+     "to": "2026-01-05"
+    }
+   },
+   "short": {
+    "2025rs": [
+     "bjcox"
+    ]
+   }
+  },
+  {
+   "id": "h1344175976",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1344175976",
+   "name": "Dianne Mitchell",
+   "last": "Mitchell",
+   "d": "21",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1344175976",
+   "office": [
+    "312D Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6883",
+   "terms": {
+    "2027rs": {
+     "d": "21",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "21",
+     "from": "2026-01-13",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "dmitchell"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Education and Public Works"
+   ],
+   "county": "Greenville County"
+  },
+  {
+   "id": "h1914630453",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1914630453",
+   "name": "Paul B. Wickensimer",
+   "last": "Wickensimer",
+   "d": "22",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1914630453",
+   "office": [
+    "312B Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6877",
+   "terms": {
+    "2027rs": {
+     "d": "22",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "22",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "wickensimer"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Judiciary",
+    "Government Efficiency and Legislative Oversight"
+   ],
+   "county": "Greenville County"
+  },
+  {
+   "id": "h0479545397",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0479545397",
+   "name": "Chandra E. Dillard",
+   "last": "Dillard",
+   "d": "23",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0479545397",
+   "office": [
+    "414B Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6791",
+   "terms": {
+    "2027rs": {
+     "d": "23",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "23",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "dillard"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Ways and Means"
+   ],
+   "county": "Greenville County"
+  },
+  {
+   "id": "h0103409079",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0103409079",
+   "name": "Bruce W. Bannister",
+   "last": "Bannister",
+   "d": "24",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0103409079",
+   "office": [
+    "525 Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 734-3144",
+   "terms": {
+    "2027rs": {
+     "d": "24",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "24",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "bannister"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Ways and Means (Chair)"
+   ],
+   "county": "Greenville County"
+  },
+  {
+   "id": "h0953408977",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0953408977",
+   "name": "Wendell K. Jones",
+   "last": "Jones",
+   "d": "25",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0953408977",
+   "office": [
+    "414C Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6941",
+   "terms": {
+    "2027rs": {
+     "d": "25",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "25",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "jones"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Government Efficiency and Legislative Oversight",
+    "Medical, Military, Public and Municipal Affairs"
+   ],
+   "county": "Greenville County"
+  },
+  {
+   "id": "h1157954407",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1157954407",
+   "name": "David Martin",
+   "last": "Martin",
+   "d": "26",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1157954407",
+   "office": [
+    "306D Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6892",
+   "terms": {
+    "2027rs": {
+     "d": "26",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "26",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "martin"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Judiciary",
+    "Regulations, Admin. Procedures, Artificial Intelligence and Cybersecurity"
+   ],
+   "county": "York County"
+  },
+  {
+   "id": "h1865908867",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1865908867",
+   "name": "David Vaughan",
+   "last": "Vaughan",
+   "d": "27",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1865908867",
+   "office": [
+    "326B Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6779",
+   "terms": {
+    "2027rs": {
+     "d": "27",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "27",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "vaughan"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Education and Public Works",
+    "Operations and Management"
+   ],
+   "county": "Greenville County"
+  },
+  {
+   "id": "h0893181711",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0893181711",
+   "name": "William C. \"Chris\" Huff",
+   "last": "Huff",
+   "d": "28",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0893181711",
+   "office": [
+    "414D Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6966",
+   "terms": {
+    "2027rs": {
+     "d": "28",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "28",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "huff"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Education and Public Works"
+   ],
+   "county": "Greenville County"
+  },
+  {
+   "id": "h1379545289",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1379545289",
+   "name": "Dennis C. Moss",
+   "last": "Moss",
+   "d": "29",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1379545289",
+   "office": [
+    "503A Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 734-3073",
+   "terms": {
+    "2027rs": {
+     "d": "29",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "29",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "moss"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Invitations and Memorial Resolutions (Chair)",
+    "Ways and Means"
+   ],
+   "county": "Cherokee, Spartanburg and York counties"
+  },
+  {
+   "id": "h1067613508",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1067613508",
+   "name": "M. Brian Lawson",
+   "last": "Lawson",
+   "d": "30",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1067613508",
+   "office": [
+    "402D Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6885",
+   "terms": {
+    "2027rs": {
+     "d": "30",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "30",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "lawson"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Invitations and Memorial Resolutions (Second Vice Chair)",
+    "Labor, Commerce and Industry"
+   ],
+   "county": "Cherokee and Spartanburg counties"
+  },
+  {
+   "id": "h0824999901",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0824999901",
+   "name": "Rosalyn D. Henderson-Myers Ph.D.",
+   "last": "Henderson-Myers",
+   "d": "31",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0824999901",
+   "office": [
+    "530C Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6965",
+   "terms": {
+    "2027rs": {
+     "d": "31",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "31",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "henderson-myers"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Judiciary",
+    "Regulations, Admin. Procedures, Artificial Intelligence and Cybersecurity"
+   ],
+   "county": "Spartanburg County"
+  },
+  {
+   "id": "h1351704384",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1351704384",
+   "name": "W. Scott Montgomery IV",
+   "last": "Montgomery",
+   "d": "32",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1351704384",
+   "office": [
+    "402A Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6790",
+   "terms": {
+    "2027rs": {
+     "d": "32",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "32",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "montgomery"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Government Efficiency and Legislative Oversight",
+    "Medical, Military, Public and Municipal Affairs"
+   ],
+   "county": "Spartanburg County"
+  },
+  {
+   "id": "h1365908927",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1365908927",
+   "name": "Travis A. Moore",
+   "last": "Moore",
+   "d": "33",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1365908927",
+   "office": [
+    "402C Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6893",
+   "terms": {
+    "2027rs": {
+     "d": "33",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "33",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "tmoore"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Judiciary",
+    "Government Efficiency and Legislative Oversight"
+   ],
+   "county": "Spartanburg County"
+  },
+  {
+   "id": "h0522159029",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0522159029",
+   "name": "Sarita L. Edgerton",
+   "last": "Edgerton",
+   "d": "34",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0522159029",
+   "office": [
+    "420D Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6792",
+   "terms": {
+    "2027rs": {
+     "d": "34",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "34",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "edgerton"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Medical, Military, Public and Municipal Affairs"
+   ],
+   "county": "Spartanburg County"
+  },
+  {
+   "id": "h0351704504",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0351704504",
+   "name": "William M. \"Bill\" Chumley",
+   "last": "Chumley",
+   "d": "35",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0351704504",
+   "office": [
+    "326A Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6894",
+   "terms": {
+    "2027rs": {
+     "d": "35",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "35",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "chumley"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Agriculture, Natural Resources & Environmental Affairs"
+   ],
+   "county": "Greenville and Spartanburg counties"
+  },
+  {
+   "id": "h0764772636",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0764772636",
+   "name": "Robert J. \"Rob\" Harris",
+   "last": "Harris",
+   "d": "36",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0764772636",
+   "office": [
+    "434D Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6788",
+   "terms": {
+    "2027rs": {
+     "d": "36",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "36",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "harris"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Agriculture, Natural Resources & Environmental Affairs"
+   ],
+   "county": "Spartanburg County"
+  },
+  {
+   "id": "h1120454411",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1120454411",
+   "name": "Steven Wayne Long",
+   "last": "Long",
+   "d": "37",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1120454411",
+   "office": [
+    "402B Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6878",
+   "terms": {
+    "2027rs": {
+     "d": "37",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "37",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "long"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Regulations, Admin. Procedures, Artificial Intelligence and Cybersecurity",
+    "Ways and Means"
+   ],
+   "county": "Spartanburg County"
+  },
+  {
+   "id": "h1130965774",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1130965774",
+   "name": "Josiah Magnuson",
+   "last": "Magnuson",
+   "d": "38",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1130965774",
+   "office": [
+    "434C Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6876",
+   "terms": {
+    "2027rs": {
+     "d": "38",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "38",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "magnuson"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Medical, Military, Public and Municipal Affairs"
+   ],
+   "county": "Spartanburg County"
+  },
+  {
+   "id": "h0608238564",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0608238564",
+   "name": "Cally R. \"Cal\" Forrest, Jr.",
+   "last": "Forrest",
+   "d": "39",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0608238564",
+   "office": [
+    "323C Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6938",
+   "terms": {
+    "2027rs": {
+     "d": "39",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "39",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "forrest"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Agriculture, Natural Resources & Environmental Affairs (Second Vice Chair)",
+    "Rules (Vice Chair)"
+   ],
+   "county": "Lexington and Saluda counties"
+  },
+  {
+   "id": "h1912499771",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1912499771",
+   "name": "Joseph S. \"Joe\" White",
+   "last": "White",
+   "d": "40",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1912499771",
+   "office": [
+    "320D Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6951",
+   "terms": {
+    "2027rs": {
+     "d": "40",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "40",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "white"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Medical, Military, Public and Municipal Affairs"
+   ],
+   "county": "Lexington and Newberry counties"
+  },
+  {
+   "id": "h1221590763",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1221590763",
+   "name": "Annie E. McDaniel",
+   "last": "McDaniel",
+   "d": "41",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1221590763",
+   "office": [
+    "330C Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6789",
+   "terms": {
+    "2027rs": {
+     "d": "41",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "41",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "mcdaniel"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Agriculture, Natural Resources & Environmental Affairs",
+    "Government Efficiency and Legislative Oversight"
+   ],
+   "county": "Chester, Fairfield and Richland counties"
+  },
+  {
+   "id": "h0675426055",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0675426055",
+   "name": "Leon D. \"Doug\" Gilliam",
+   "last": "Gilliam",
+   "d": "42",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0675426055",
+   "office": [
+    "420C Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6968",
+   "terms": {
+    "2027rs": {
+     "d": "42",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "42",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "gilliam"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Agriculture, Natural Resources & Environmental Affairs",
+    "Government Efficiency and Legislative Oversight"
+   ],
+   "county": "Laurens and Union counties"
+  },
+  {
+   "id": "h1087499870",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1087499870",
+   "name": "Thomas R. \"Randy\" Ligon",
+   "last": "Ligon",
+   "d": "43",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1087499870",
+   "office": [
+    "306C Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6972",
+   "terms": {
+    "2027rs": {
+     "d": "43",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "43",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "ligon"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Labor, Commerce and Industry"
+   ],
+   "county": "Chester and York counties"
+  },
+  {
+   "id": "h1403977105",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1403977105",
+   "name": "Mike M. Neese",
+   "last": "Neese",
+   "d": "44",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1403977105",
+   "office": [
+    "404A Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6937",
+   "terms": {
+    "2027rs": {
+     "d": "44",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "44",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "neese"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Agriculture, Natural Resources & Environmental Affairs",
+    "Regulations, Admin. Procedures, Artificial Intelligence and Cybersecurity"
+   ],
+   "county": "Lancaster County"
+  },
+  {
+   "id": "h1418607785",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1418607785",
+   "name": "Brandon Newton",
+   "last": "Newton",
+   "d": "45",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1418607785",
+   "office": [
+    "518B Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6874",
+   "terms": {
+    "2027rs": {
+     "d": "45",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "45",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "bnewton"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Rules",
+    "Ways and Means"
+   ],
+   "county": "Kershaw and Lancaster counties"
+  },
+  {
+   "id": "h1649715712",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1649715712",
+   "name": "Heath Sessions",
+   "last": "Sessions",
+   "d": "46",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1649715712",
+   "office": [
+    "306B Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6780",
+   "terms": {
+    "2027rs": {
+     "d": "46",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "46",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "sessions"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Medical, Military, Public and Municipal Affairs"
+   ],
+   "county": "York County"
+  },
+  {
+   "id": "h1484090731",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1484090731",
+   "name": "Thomas E. \"Tommy\" Pope",
+   "last": "Pope",
+   "d": "47",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1484090731",
+   "office": [
+    "505 Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 734-2701",
+   "terms": {
+    "2027rs": {
+     "d": "47",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "47",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "pope"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Operations and Management (Ex Officio)"
+   ],
+   "county": "York County"
+  },
+  {
+   "id": "h0730681731",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0730681731",
+   "name": "Brandon E. Guffey",
+   "last": "Guffey",
+   "d": "48",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0730681731",
+   "office": [
+    "306A Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6888",
+   "terms": {
+    "2027rs": {
+     "d": "48",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "48",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "guffey"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Labor, Commerce and Industry",
+    "Regulations, Admin. Procedures, Artificial Intelligence and Cybersecurity"
+   ],
+   "county": "York County"
+  },
+  {
+   "id": "h1002272607",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1002272607",
+   "name": "John C. King",
+   "last": "King",
+   "d": "49",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1002272607",
+   "office": [
+    "309B Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6873",
+   "terms": {
+    "2027rs": {
+     "d": "49",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "49",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "king"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Ethics",
+    "Judiciary"
+   ],
+   "county": "York County"
+  },
+  {
+   "id": "h1645738439",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1645738439",
+   "name": "Keishan M. Scott",
+   "last": "Scott",
+   "d": "50",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1645738439",
+   "office": [
+    "422D Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6958",
+   "terms": {
+    "2027rs": {
+     "d": "50",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "50",
+     "from": "2026-01-13",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "scott"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Medical, Military, Public and Municipal Affairs"
+   ],
+   "county": "Kershaw, Lee and Sumter counties"
+  },
+  {
+   "id": "h1907386135",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1907386135",
+   "name": "William W. \"Will\" Wheeler III",
+   "last": "Wheeler",
+   "d": "50",
+   "party": "",
+   "current": false,
+   "left": "2025-01-17",
+   "leader": null,
+   "role": "",
+   "url": "https://www.scstatehouse.gov/member.php?code=1907386135&session=126",
+   "terms": {
+    "2025rs": {
+     "d": "50",
+     "from": "2024-11-11",
+     "to": "2025-01-17"
+    }
+   }
+  },
+  {
+   "id": "h1898863409",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1898863409",
+   "name": "J. David Weeks",
+   "last": "Weeks",
+   "d": "51",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1898863409",
+   "office": [
+    "308C Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 734-3102",
+   "terms": {
+    "2027rs": {
+     "d": "51",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "51",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "weeks"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Ethics (Vice Chair)",
+    "Ways and Means"
+   ],
+   "county": "Sumter County"
+  },
+  {
+   "id": "h0943181705",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0943181705",
+   "name": "Jermaine L. Johnson, Sr.",
+   "last": "Johnson",
+   "d": "52",
+   "party": "",
+   "current": false,
+   "left": "2026-11-09",
+   "leader": null,
+   "role": "",
+   "url": "https://www.scstatehouse.gov/member.php?code=0943181705&session=126",
+   "terms": {
+    "2025rs": {
+     "d": "52",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": [
+     "jljohnson"
+    ]
+   }
+  },
+  {
+   "id": "h1811647510",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1811647510",
+   "name": "Malcolm Taylor",
+   "last": "Taylor",
+   "d": "52",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1811647510",
+   "office": [
+    "P.O. Box 11867",
+    "Columbia, SC 29211"
+   ],
+   "terms": {
+    "2027rs": {
+     "d": "52",
+     "from": "2026-11-09",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "details_checked": "2026-12-08",
+   "committees": [],
+   "county": "Kershaw and Richland counties"
+  },
+  {
+   "id": "h1998863577",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1998863577",
+   "name": "Richard L. \"Richie\" Yow",
+   "last": "Yow",
+   "d": "53",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1998863577",
+   "office": [
+    "327C Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6949",
+   "terms": {
+    "2027rs": {
+     "d": "53",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "53",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "yow"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Invitations and Memorial Resolutions (First Vice Chair)",
+    "Ways and Means"
+   ],
+   "county": "Chesterfield, Darlington and Lancaster counties"
+  },
+  {
+   "id": "h1126420320",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1126420320",
+   "name": "Jason Luck",
+   "last": "Luck",
+   "d": "54",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1126420320",
+   "office": [
+    "333D Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6896",
+   "terms": {
+    "2027rs": {
+     "d": "54",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "54",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "luck"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Invitations and Memorial Resolutions (Secretary)",
+    "Judiciary"
+   ],
+   "county": "Chesterfield, Darlington, Dillon and Marlboro counties"
+  },
+  {
+   "id": "h0802272631",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0802272631",
+   "name": "Jackie E. \"Coach\" Hayes",
+   "last": "Hayes",
+   "d": "55",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0802272631",
+   "office": [
+    "333C Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 734-3099",
+   "terms": {
+    "2027rs": {
+     "d": "55",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "55",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "hayes"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Rules",
+    "Ways and Means"
+   ],
+   "county": "Dillon, Florence, Horry and Marlboro counties"
+  },
+  {
+   "id": "h1256818031",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1256818031",
+   "name": "Timothy A. \"Tim\" McGinnis",
+   "last": "McGinnis",
+   "d": "56",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1256818031",
+   "office": [
+    "522C Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6935",
+   "terms": {
+    "2027rs": {
+     "d": "56",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "56",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "mcginnis"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Education and Public Works",
+    "Government Efficiency and Legislative Oversight"
+   ],
+   "county": "Horry County"
+  },
+  {
+   "id": "h0066477265",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0066477265",
+   "name": "Lucas Atkinson",
+   "last": "Atkinson",
+   "d": "57",
+   "party": "",
+   "current": false,
+   "left": "2026-11-09",
+   "leader": null,
+   "role": "",
+   "url": "https://www.scstatehouse.gov/member.php?code=0066477265&session=126",
+   "terms": {
+    "2025rs": {
+     "d": "57",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": [
+     "atkinson"
+    ]
+   }
+  },
+  {
+   "id": "h0590340838",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0590340838",
+   "name": "Cynthia O. Ford",
+   "last": "Ford",
+   "d": "57",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0590340838",
+   "office": [
+    "P.O. Box 11867",
+    "Columbia, SC 29211"
+   ],
+   "terms": {
+    "2027rs": {
+     "d": "57",
+     "from": "2026-11-09",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "details_checked": "2026-12-08",
+   "committees": [],
+   "county": "Horry, Marion and Williamsburg counties"
+  },
+  {
+   "id": "h0938636251",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0938636251",
+   "name": "Jeffrey E. \"Jeff\" Johnson",
+   "last": "Johnson",
+   "d": "58",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0938636251",
+   "office": [
+    "228 Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6810",
+   "terms": {
+    "2027rs": {
+     "d": "58",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "58",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "jejohnson"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Judiciary",
+    "Government Efficiency and Legislative Oversight (Chair)"
+   ],
+   "county": "Horry County"
+  },
+  {
+   "id": "h0011363635",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0011363635",
+   "name": "Terry Alexander",
+   "last": "Alexander",
+   "d": "59",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0011363635",
+   "office": [
+    "314C Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 734-3004",
+   "terms": {
+    "2027rs": {
+     "d": "59",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "59",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "alexander"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Education and Public Works (Second Vice Chair)",
+    "Regulations, Admin. Procedures, Artificial Intelligence and Cybersecurity (Second Vice Chair)"
+   ],
+   "county": "Florence and Marion counties"
+  },
+  {
+   "id": "h1125568047",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1125568047",
+   "name": "Phillip D. Lowe",
+   "last": "Lowe",
+   "d": "60",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1125568047",
+   "office": [
+    "327B Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 734-2975",
+   "terms": {
+    "2027rs": {
+     "d": "60",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "60",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "lowe"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Rules",
+    "Ways and Means"
+   ],
+   "county": "Florence County"
+  },
+  {
+   "id": "h1635227077",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1635227077",
+   "name": "Carla M. Schuessler",
+   "last": "Schuessler",
+   "d": "61",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1635227077",
+   "office": [
+    "422A Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6926",
+   "terms": {
+    "2027rs": {
+     "d": "61",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "61",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "schuessler"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Labor, Commerce and Industry"
+   ],
+   "county": "Horry County"
+  },
+  {
+   "id": "h1942045222",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1942045222",
+   "name": "Robert Q. Williams",
+   "last": "Williams",
+   "d": "62",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1942045222",
+   "office": [
+    "328C Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 734-3142",
+   "terms": {
+    "2027rs": {
+     "d": "62",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "62",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "williams"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Labor, Commerce and Industry",
+    "Government Efficiency and Legislative Oversight"
+   ],
+   "county": "Darlington and Florence counties"
+  },
+  {
+   "id": "h0957954431",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0957954431",
+   "name": "Wallace H. \"Jay\" Jordan, Jr.",
+   "last": "Jordan",
+   "d": "63",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0957954431",
+   "office": [
+    "519B Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 734-3114",
+   "terms": {
+    "2027rs": {
+     "d": "63",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "63",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "jordan"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Ethics (Chair)",
+    "Judiciary (First Vice Chair)"
+   ],
+   "county": "Florence County"
+  },
+  {
+   "id": "h0472585170",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0472585170",
+   "name": "Michele Demery",
+   "last": "Demery",
+   "d": "64",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0472585170",
+   "office": [
+    "P.O. Box 11867",
+    "Columbia, SC 29211"
+   ],
+   "terms": {
+    "2027rs": {
+     "d": "64",
+     "from": "2026-11-09",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "details_checked": "2026-12-08",
+   "committees": [],
+   "county": "Clarendon and Sumter counties"
+  },
+  {
+   "id": "h1453408917",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1453408917",
+   "name": "Fawn M. Pedalino",
+   "last": "Pedalino",
+   "d": "64",
+   "party": "",
+   "current": false,
+   "left": "2026-11-09",
+   "leader": null,
+   "role": "",
+   "url": "https://www.scstatehouse.gov/member.php?code=1453408917&session=126",
+   "terms": {
+    "2025rs": {
+     "d": "64",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": [
+     "pedalino"
+    ]
+   }
+  },
+  {
+   "id": "h1344033930",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1344033930",
+   "name": "Cody T. Mitchell",
+   "last": "Mitchell",
+   "d": "65",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1344033930",
+   "office": [
+    "422B Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6964",
+   "terms": {
+    "2027rs": {
+     "d": "65",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "65",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "cmitchell"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Judiciary",
+    "Rules"
+   ],
+   "county": "Chesterfield, Darlington, Kershaw and Lancaster counties"
+  },
+  {
+   "id": "h0772727181",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0772727181",
+   "name": "Heather Hart",
+   "last": "Hart",
+   "d": "66",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0772727181",
+   "office": [
+    "P.O. Box 11867",
+    "Columbia, SC 29211"
+   ],
+   "terms": {
+    "2027rs": {
+     "d": "66",
+     "from": "2026-11-09",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "details_checked": "2026-12-08",
+   "committees": [],
+   "county": "York County"
+  },
+  {
+   "id": "h1812357738",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1812357738",
+   "name": "Jackie R. Terribile",
+   "last": "Terribile",
+   "d": "66",
+   "party": "",
+   "current": false,
+   "left": "2026-11-09",
+   "leader": null,
+   "role": "",
+   "url": "https://www.scstatehouse.gov/member.php?code=1812357738&session=126",
+   "terms": {
+    "2025rs": {
+     "d": "66",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": [
+     "terribile"
+    ]
+   }
+  },
+  {
+   "id": "h1703408887",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1703408887",
+   "name": "G. Murrell Smith, Jr.",
+   "last": "Smith",
+   "d": "67",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1703408887",
+   "office": [
+    "506 Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 734-3125",
+   "terms": {
+    "2027rs": {
+     "d": "67",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "67",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": "h",
+   "role": "Speaker of the House",
+   "short": {
+    "2025rs": [
+     "gmsmith"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Operations and Management (Ex Officio)"
+   ],
+   "county": "Sumter County"
+  },
+  {
+   "id": "h0428977222",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0428977222",
+   "name": "Heather Ammons Crawford",
+   "last": "Crawford",
+   "d": "68",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0428977222",
+   "office": [
+    "522B Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6933",
+   "terms": {
+    "2027rs": {
+     "d": "68",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "68",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "crawford"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Ways and Means"
+   ],
+   "county": "Horry County"
+  },
+  {
+   "id": "h1978408854",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1978408854",
+   "name": "Chris Wooten",
+   "last": "Wooten",
+   "d": "69",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1978408854",
+   "office": [
+    "323B Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6897",
+   "terms": {
+    "2027rs": {
+     "d": "69",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "69",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "wooten"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Labor, Commerce and Industry",
+    "Government Efficiency and Legislative Oversight (Vice Chair)"
+   ],
+   "county": "Lexington County"
+  },
+  {
+   "id": "h1527840726",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1527840726",
+   "name": "Robert T. Reese",
+   "last": "Reese",
+   "d": "70",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1527840726",
+   "office": [
+    "314A Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-4473",
+   "terms": {
+    "2027rs": {
+     "d": "70",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "70",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "reese"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Agriculture, Natural Resources & Environmental Affairs",
+    "Operations and Management"
+   ],
+   "county": "Kershaw and Richland counties"
+  },
+  {
+   "id": "h0102272715",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0102272715",
+   "name": "Nathan Ballentine",
+   "last": "Ballentine",
+   "d": "71",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0102272715",
+   "office": [
+    "320B Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 734-2969",
+   "terms": {
+    "2027rs": {
+     "d": "71",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "71",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "ballentine"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Ways and Means"
+   ],
+   "county": "Lexington and Richland counties"
+  },
+  {
+   "id": "h1584090719",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1584090719",
+   "name": "Seth Rose",
+   "last": "Rose",
+   "d": "72",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1584090719",
+   "office": [
+    "532D Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6971",
+   "terms": {
+    "2027rs": {
+     "d": "72",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "72",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "rose"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Judiciary"
+   ],
+   "county": "Richland County"
+  },
+  {
+   "id": "h0770454453",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0770454453",
+   "name": "Christopher R. \"Chris\" Hart",
+   "last": "Hart",
+   "d": "73",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0770454453",
+   "office": [
+    "432B Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 734-3061",
+   "terms": {
+    "2027rs": {
+     "d": "73",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "73",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "hart"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Judiciary"
+   ],
+   "county": "Richland County"
+  },
+  {
+   "id": "h1614772534",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1614772534",
+   "name": "J. Todd Rutherford",
+   "last": "Rutherford",
+   "d": "74",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1614772534",
+   "office": [
+    "335B Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 734-9441",
+   "terms": {
+    "2027rs": {
+     "d": "74",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "74",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "rutherford"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Ethics",
+    "Ways and Means"
+   ],
+   "county": "Richland County"
+  },
+  {
+   "id": "h0125568167",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0125568167",
+   "name": "Heather Bauer",
+   "last": "Bauer",
+   "d": "75",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0125568167",
+   "office": [
+    "330A Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6943",
+   "terms": {
+    "2027rs": {
+     "d": "75",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "75",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "bauer"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Agriculture, Natural Resources & Environmental Affairs",
+    "Operations and Management (First Vice Chair)"
+   ],
+   "county": "Richland County"
+  },
+  {
+   "id": "h0879545349",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0879545349",
+   "name": "Leon Howard",
+   "last": "Howard",
+   "d": "76",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0879545349",
+   "office": [
+    "530B Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 734-3049",
+   "terms": {
+    "2027rs": {
+     "d": "76",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "76",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "howard"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Ways and Means"
+   ],
+   "county": "Richland County"
+  },
+  {
+   "id": "h0657954467",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0657954467",
+   "name": "Kambrell H. Garvin",
+   "last": "Garvin",
+   "d": "77",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0657954467",
+   "office": [
+    "335D Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6875",
+   "terms": {
+    "2027rs": {
+     "d": "77",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "77",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "garvin"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Education and Public Works",
+    "Government Efficiency and Legislative Oversight"
+   ],
+   "county": "Richland County"
+  },
+  {
+   "id": "h0141477256",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0141477256",
+   "name": "Beth E. Bernstein",
+   "last": "Bernstein",
+   "d": "78",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0141477256",
+   "office": [
+    "532C Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6940",
+   "terms": {
+    "2027rs": {
+     "d": "78",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "78",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "bernstein"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Ethics (Secretary)",
+    "Judiciary"
+   ],
+   "county": "Richland County"
+  },
+  {
+   "id": "h0705681734",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0705681734",
+   "name": "Hamilton R. Grant",
+   "last": "Grant",
+   "d": "79",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0705681734",
+   "office": [
+    "333A Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6794",
+   "terms": {
+    "2027rs": {
+     "d": "79",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "79",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "grant"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Education and Public Works",
+    "Operations and Management (Secretary-Treasurer)"
+   ],
+   "county": "Richland County"
+  },
+  {
+   "id": "h1066477145",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1066477145",
+   "name": "Kathy D. Landing",
+   "last": "Landing",
+   "d": "80",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1066477145",
+   "office": [
+    "418A Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6975",
+   "terms": {
+    "2027rs": {
+     "d": "80",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "80",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "landing"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Judiciary",
+    "Government Efficiency and Legislative Oversight"
+   ],
+   "county": "Charleston County"
+  },
+  {
+   "id": "h0776136271",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0776136271",
+   "name": "Charles V. Hartz",
+   "last": "Hartz",
+   "d": "81",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0776136271",
+   "office": [
+    "416D Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6884",
+   "terms": {
+    "2027rs": {
+     "d": "81",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "81",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "hartz"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Agriculture, Natural Resources & Environmental Affairs",
+    "Regulations, Admin. Procedures, Artificial Intelligence and Cybersecurity"
+   ],
+   "county": "Aiken County"
+  },
+  {
+   "id": "h0363636320",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0363636320",
+   "name": "William \"Bill\" Clyburn",
+   "last": "Clyburn",
+   "d": "82",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0363636320",
+   "office": [
+    "416C Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 734-3033",
+   "terms": {
+    "2027rs": {
+     "d": "82",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "82",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "clyburn"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Rules",
+    "Ways and Means"
+   ],
+   "county": "Aiken, Edgefield and Saluda counties"
+  },
+  {
+   "id": "h0849715808",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0849715808",
+   "name": "William M. \"Bill\" Hixon",
+   "last": "Hixon",
+   "d": "83",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0849715808",
+   "office": [
+    "411 Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 734-3022",
+   "terms": {
+    "2027rs": {
+     "d": "83",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "83",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "hixon"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Agriculture, Natural Resources & Environmental Affairs (Chair)"
+   ],
+   "county": "Aiken and Edgefield counties"
+  },
+  {
+   "id": "h1432386192",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1432386192",
+   "name": "Melissa Lackey Oremus",
+   "last": "Oremus",
+   "d": "84",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1432386192",
+   "office": [
+    "418B Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6917",
+   "terms": {
+    "2027rs": {
+     "d": "84",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "84",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "oremus"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Labor, Commerce and Industry"
+   ],
+   "county": "Aiken County"
+  },
+  {
+   "id": "h0993323745",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0993323745",
+   "name": "John Gregory \"Jay\" Kilmartin",
+   "last": "Kilmartin",
+   "d": "85",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0993323745",
+   "office": [
+    "320A Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6963",
+   "terms": {
+    "2027rs": {
+     "d": "85",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "85",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "kilmartin"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Education and Public Works"
+   ],
+   "county": "Lexington County"
+  },
+  {
+   "id": "h1443696560",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1443696560",
+   "name": "Tommy Paradise",
+   "last": "Paradise",
+   "d": "86",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1443696560",
+   "office": [
+    "P.O. Box 11867",
+    "Columbia, SC 29211"
+   ],
+   "terms": {
+    "2027rs": {
+     "d": "86",
+     "from": "2026-11-09",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "details_checked": "2026-12-08",
+   "committees": [],
+   "county": "Aiken and Lexington counties"
+  },
+  {
+   "id": "h1811363419",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1811363419",
+   "name": "Bill Taylor",
+   "last": "Taylor",
+   "d": "86",
+   "party": "",
+   "current": false,
+   "left": "2026-11-09",
+   "leader": null,
+   "role": "",
+   "url": "https://www.scstatehouse.gov/member.php?code=1811363419&session=126",
+   "terms": {
+    "2025rs": {
+     "d": "86",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": [
+     "taylor"
+    ]
+   }
+  },
+  {
+   "id": "h0293181783",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0293181783",
+   "name": "Paula Rawl Calhoon",
+   "last": "Calhoon",
+   "d": "87",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0293181783",
+   "office": [
+    "308B Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6924",
+   "terms": {
+    "2027rs": {
+     "d": "87",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "87",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "calhoon"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Ethics",
+    "Judiciary"
+   ],
+   "county": "Lexington County"
+  },
+  {
+   "id": "h1066761236",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1066761236",
+   "name": "John T. Lastinger, Jr.",
+   "last": "Lastinger",
+   "d": "88",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1066761236",
+   "office": [
+    "323A Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6726",
+   "terms": {
+    "2027rs": {
+     "d": "88",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "88",
+     "from": "2026-01-13",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "lastinger"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Medical, Military, Public and Municipal Affairs"
+   ],
+   "county": "Lexington County"
+  },
+  {
+   "id": "h1195454402",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1195454402",
+   "name": "Robert J. \"RJ\" May III",
+   "last": "May",
+   "d": "88",
+   "party": "",
+   "current": false,
+   "left": "2025-08-07",
+   "leader": null,
+   "role": "",
+   "url": "https://www.scstatehouse.gov/member.php?code=1195454402&session=126",
+   "terms": {
+    "2025rs": {
+     "d": "88",
+     "from": "2024-11-11",
+     "to": "2025-08-07"
+    }
+   },
+   "short": {
+    "2025rs": [
+     "may"
+    ]
+   }
+  },
+  {
+   "id": "h0329545415",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0329545415",
+   "name": "Micajah P. \"Micah\" Caskey IV",
+   "last": "Caskey",
+   "d": "89",
+   "party": "",
+   "current": false,
+   "left": "2026-11-09",
+   "leader": null,
+   "role": "",
+   "url": "https://www.scstatehouse.gov/member.php?code=0329545415&session=126",
+   "terms": {
+    "2025rs": {
+     "d": "89",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": [
+     "caskey"
+    ]
+   }
+  },
+  {
+   "id": "h1128693047",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1128693047",
+   "name": "Joseph \"Joe\" Madge",
+   "last": "Madge",
+   "d": "89",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1128693047",
+   "office": [
+    "P.O. Box 11867",
+    "Columbia, SC 29211"
+   ],
+   "terms": {
+    "2027rs": {
+     "d": "89",
+     "from": "2026-11-09",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "details_checked": "2026-12-08",
+   "committees": [],
+   "county": "Lexington County"
+  },
+  {
+   "id": "h0102840897",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0102840897",
+   "name": "Justin T. Bamberg",
+   "last": "Bamberg",
+   "d": "90",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0102840897",
+   "office": [
+    "335C Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6907",
+   "terms": {
+    "2027rs": {
+     "d": "90",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "90",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "bamberg"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Judiciary"
+   ],
+   "county": "Bamberg, Colleton, Dorchester and Orangeburg counties"
+  },
+  {
+   "id": "h0874999895",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0874999895",
+   "name": "Lonnie Hosey",
+   "last": "Hosey",
+   "d": "91",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0874999895",
+   "office": [
+    "404B Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 734-2829",
+   "terms": {
+    "2027rs": {
+     "d": "91",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "91",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "hosey"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Ways and Means"
+   ],
+   "county": "Allendale, Barnwell and Orangeburg counties"
+  },
+  {
+   "id": "h0428124949",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0428124949",
+   "name": "Brandon L. Cox",
+   "last": "Cox",
+   "d": "92",
+   "party": "",
+   "current": false,
+   "left": "2026-11-09",
+   "leader": null,
+   "role": "",
+   "url": "https://www.scstatehouse.gov/member.php?code=0428124949&session=126",
+   "terms": {
+    "2025rs": {
+     "d": "92",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": [
+     "blcox",
+     "cox"
+    ]
+   }
+  },
+  {
+   "id": "h1893181592",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1893181592",
+   "name": "Byron D. Walters",
+   "last": "Walters",
+   "d": "92",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1893181592",
+   "office": [
+    "P.O. Box 11867",
+    "Columbia, SC 29211"
+   ],
+   "terms": {
+    "2027rs": {
+     "d": "92",
+     "from": "2026-11-09",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "details_checked": "2026-12-08",
+   "committees": [],
+   "county": "Berkeley County"
+  },
+  {
+   "id": "h0702272643",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0702272643",
+   "name": "Jerry N. Govan, Jr.",
+   "last": "Govan",
+   "d": "93",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0702272643",
+   "office": [
+    "304D Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6945",
+   "terms": {
+    "2027rs": {
+     "d": "93",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "93",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "govan"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Interstate Cooperation (Second Vice Chair)",
+    "Judiciary"
+   ],
+   "county": "Calhoun, Lexington and Orangeburg counties"
+  },
+  {
+   "id": "h0658522648",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0658522648",
+   "name": "Gil Gatch",
+   "last": "Gatch",
+   "d": "94",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0658522648",
+   "office": [
+    "310C Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6871",
+   "terms": {
+    "2027rs": {
+     "d": "94",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "94",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "gatch"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Labor, Commerce and Industry (First Vice Chair)"
+   ],
+   "county": "Charleston and Dorchester counties"
+  },
+  {
+   "id": "h0372727228",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0372727228",
+   "name": "Gilda Cobb-Hunter",
+   "last": "Cobb-Hunter",
+   "d": "95",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0372727228",
+   "office": [
+    "309C Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 734-2809",
+   "terms": {
+    "2027rs": {
+     "d": "95",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "95",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "cobb-hunter"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Ways and Means (First Vice Chair)"
+   ],
+   "county": "Dorchester and Orangeburg counties"
+  },
+  {
+   "id": "h0733735708",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0733735708",
+   "name": "Hunter N. Hackett",
+   "last": "Hackett",
+   "d": "96",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0733735708",
+   "office": [
+    "P.O. Box 11867",
+    "Columbia, SC 29211"
+   ],
+   "terms": {
+    "2027rs": {
+     "d": "96",
+     "from": "2026-11-09",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "details_checked": "2026-12-08",
+   "committees": [],
+   "county": "Lexington County"
+  },
+  {
+   "id": "h1206818037",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1206818037",
+   "name": "Donald Ryan McCabe, Jr.",
+   "last": "McCabe",
+   "d": "96",
+   "party": "",
+   "current": false,
+   "left": "2026-11-09",
+   "leader": null,
+   "role": "",
+   "url": "https://www.scstatehouse.gov/member.php?code=1206818037&session=126",
+   "terms": {
+    "2025rs": {
+     "d": "96",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": [
+     "mccabe"
+    ]
+   }
+  },
+  {
+   "id": "h1565340722",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1565340722",
+   "name": "Robby Robbins",
+   "last": "Robbins",
+   "d": "97",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1565340722",
+   "office": [
+    "310B Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6973",
+   "terms": {
+    "2027rs": {
+     "d": "97",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "97",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "robbins"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Ethics",
+    "Judiciary"
+   ],
+   "county": "Colleton and Dorchester counties"
+  },
+  {
+   "id": "h0605681746",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0605681746",
+   "name": "Greg Ford",
+   "last": "Ford",
+   "d": "98",
+   "party": "",
+   "current": false,
+   "left": "2026-11-09",
+   "leader": null,
+   "role": "",
+   "url": "https://www.scstatehouse.gov/member.php?code=0605681746&session=126",
+   "terms": {
+    "2025rs": {
+     "d": "98",
+     "from": "2026-01-13",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": [
+     "ford"
+    ]
+   }
+  },
+  {
+   "id": "h1394318015",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1394318015",
+   "name": "Chris Murphy",
+   "last": "Murphy",
+   "d": "98",
+   "party": "",
+   "current": false,
+   "left": "2026-01-05",
+   "leader": null,
+   "role": "",
+   "url": "https://www.scstatehouse.gov/member.php?code=1394318015&session=126",
+   "terms": {
+    "2025rs": {
+     "d": "98",
+     "from": "2024-11-11",
+     "to": "2026-01-05"
+    }
+   },
+   "short": {
+    "2025rs": [
+     "murphy"
+    ]
+   }
+  },
+  {
+   "id": "h1427272557",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1427272557",
+   "name": "Sonja Ogletree-Satani",
+   "last": "Ogletree-Satani",
+   "d": "98",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1427272557",
+   "office": [
+    "P.O. Box 11867",
+    "Columbia, SC 29211"
+   ],
+   "terms": {
+    "2027rs": {
+     "d": "98",
+     "from": "2026-11-09",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "details_checked": "2026-12-08",
+   "committees": [],
+   "county": "Dorchester County"
+  },
+  {
+   "id": "h0230113609",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0230113609",
+   "name": "Jarrod K. Brooks",
+   "last": "Brooks",
+   "d": "99",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0230113609",
+   "office": [
+    "P.O. Box 11867",
+    "Columbia, SC 29211"
+   ],
+   "terms": {
+    "2027rs": {
+     "d": "99",
+     "from": "2026-11-09",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "details_checked": "2026-12-08",
+   "committees": [],
+   "county": "Berkeley County"
+  },
+  {
+   "id": "h1724999793",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1724999793",
+   "name": "Marvin \"Mark\" Smith",
+   "last": "Smith",
+   "d": "99",
+   "party": "",
+   "current": false,
+   "left": "2026-11-09",
+   "leader": null,
+   "role": "",
+   "url": "https://www.scstatehouse.gov/member.php?code=1724999793&session=126",
+   "terms": {
+    "2025rs": {
+     "d": "99",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": [
+     "mmsmith"
+    ]
+   }
+  },
+  {
+   "id": "h0456249946",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0456249946",
+   "name": "Sylleste H. Davis",
+   "last": "Davis",
+   "d": "100",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0456249946",
+   "office": [
+    "425 Blatt Building",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 734-3046",
+   "terms": {
+    "2027rs": {
+     "d": "100",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "100",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "davis"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Medical, Military, Public and Municipal Affairs (Chair)"
+   ],
+   "county": "Berkeley County"
+  },
+  {
+   "id": "h1006818061",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1006818061",
+   "name": "Roger K. Kirby",
+   "last": "Kirby",
+   "d": "101",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1006818061",
+   "office": [
+    "314B Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6947",
+   "terms": {
+    "2027rs": {
+     "d": "101",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "101",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "kirby"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Labor, Commerce and Industry"
+   ],
+   "county": "Berkeley, Florence and Williamsburg counties"
+  },
+  {
+   "id": "h0006818182",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0006818182",
+   "name": "Sidney M. \"Montez\" Aiken",
+   "last": "Aiken",
+   "d": "102",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0006818182",
+   "office": [
+    "P.O. Box 11867",
+    "Columbia, SC 29211"
+   ],
+   "terms": {
+    "2027rs": {
+     "d": "102",
+     "from": "2026-11-09",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "details_checked": "2026-12-08",
+   "committees": [],
+   "county": "Berkeley and Dorchester counties"
+  },
+  {
+   "id": "h0867045351",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0867045351",
+   "name": "Harriet A. Holman",
+   "last": "Holman",
+   "d": "102",
+   "party": "",
+   "current": false,
+   "left": "2026-11-09",
+   "leader": null,
+   "role": "",
+   "url": "https://www.scstatehouse.gov/member.php?code=0867045351&session=126",
+   "terms": {
+    "2025rs": {
+     "d": "102",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": [
+     "holman"
+    ]
+   }
+  },
+  {
+   "id": "h0021590907",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0021590907",
+   "name": "Carl L. Anderson",
+   "last": "Anderson",
+   "d": "103",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0021590907",
+   "office": [
+    "304C Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 734-2933",
+   "terms": {
+    "2027rs": {
+     "d": "103",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "103",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "anderson"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Labor, Commerce and Industry (Second Vice Chair)",
+    "Regulations, Admin. Procedures, Artificial Intelligence and Cybersecurity (First Vice Chair)"
+   ],
+   "county": "Berkeley, Georgetown and Horry counties"
+  },
+  {
+   "id": "h0088636353",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0088636353",
+   "name": "William H. Bailey",
+   "last": "Bailey",
+   "d": "104",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0088636353",
+   "office": [
+    "530D Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6918",
+   "terms": {
+    "2027rs": {
+     "d": "104",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "104",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "bailey"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Judiciary",
+    "Government Efficiency and Legislative Oversight"
+   ],
+   "county": "Horry County"
+  },
+  {
+   "id": "h0743749911",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0743749911",
+   "name": "Kevin Hardee",
+   "last": "Hardee",
+   "d": "105",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0743749911",
+   "office": [
+    "404C Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6796",
+   "terms": {
+    "2027rs": {
+     "d": "105",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "105",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "hardee"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Rules",
+    "Ways and Means"
+   ],
+   "county": "Horry County"
+  },
+  {
+   "id": "h0730113549",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0730113549",
+   "name": "Thomas Duval \"Val\" Guest, Jr.",
+   "last": "Guest",
+   "d": "106",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0730113549",
+   "office": [
+    "522A Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6781",
+   "terms": {
+    "2027rs": {
+     "d": "106",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "106",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "guest"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Ethics",
+    "Judiciary"
+   ],
+   "county": "Horry County"
+  },
+  {
+   "id": "h0202272703",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0202272703",
+   "name": "T. Case Brittain, Jr.",
+   "last": "Brittain",
+   "d": "107",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0202272703",
+   "office": [
+    "522D Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6727",
+   "terms": {
+    "2027rs": {
+     "d": "107",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "107",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "brittain"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Judiciary",
+    "Rules"
+   ],
+   "county": "Horry County"
+  },
+  {
+   "id": "h0834658991",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0834658991",
+   "name": "Lee Hewitt",
+   "last": "Hewitt",
+   "d": "108",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0834658991",
+   "office": [
+    "327D Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6927",
+   "terms": {
+    "2027rs": {
+     "d": "108",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "108",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "hewitt"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Rules",
+    "Ways and Means"
+   ],
+   "county": "Charleston and Georgetown counties"
+  },
+  {
+   "id": "h1742897519",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1742897519",
+   "name": "Tiffany R. Spann-Wilder",
+   "last": "Spann-Wilder",
+   "d": "109",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1742897519",
+   "office": [
+    "328B Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6721",
+   "terms": {
+    "2027rs": {
+     "d": "109",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "109",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "spann-wilder"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Judiciary",
+    "Operations and Management"
+   ],
+   "county": "Charleston and Dorchester counties"
+  },
+  {
+   "id": "h0774999907",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0774999907",
+   "name": "Thomas F. \"Tom\" Hartnett, Jr.",
+   "last": "Hartnett",
+   "d": "110",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0774999907",
+   "office": [
+    "416A Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6950",
+   "terms": {
+    "2027rs": {
+     "d": "110",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "110",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "hartnett"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Education and Public Works",
+    "Invitations and Memorial Resolutions"
+   ],
+   "county": "Charleston County"
+  },
+  {
+   "id": "h0675568101",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0675568101",
+   "name": "Wendell G. Gilliard",
+   "last": "Gilliard",
+   "d": "111",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0675568101",
+   "office": [
+    "328D Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6793",
+   "terms": {
+    "2027rs": {
+     "d": "111",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "111",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "gilliard"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Medical, Military, Public and Municipal Affairs",
+    "Regulations, Admin. Procedures, Artificial Intelligence and Cybersecurity"
+   ],
+   "county": "Charleston County"
+  },
+  {
+   "id": "h0278409057",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0278409057",
+   "name": "Joseph M. \"Joe\" Bustos",
+   "last": "Bustos",
+   "d": "112",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0278409057",
+   "office": [
+    "308D Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6880",
+   "terms": {
+    "2027rs": {
+     "d": "112",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "112",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "bustos"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Medical, Military, Public and Municipal Affairs",
+    "Rules"
+   ],
+   "county": "Charleston County"
+  },
+  {
+   "id": "h1896590682",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1896590682",
+   "name": "Courtney S. Waters",
+   "last": "Waters",
+   "d": "113",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1896590682",
+   "office": [
+    "328A Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6716",
+   "terms": {
+    "2027rs": {
+     "d": "113",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "113",
+     "from": "2025-04-01",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "waters"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Medical, Military, Public and Municipal Affairs"
+   ],
+   "county": "Charleston County"
+  },
+  {
+   "id": "h0192045432",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0192045432",
+   "name": "Gary S. Brewer, Jr.",
+   "last": "Brewer",
+   "d": "114",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0192045432",
+   "office": [
+    "310D Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6948",
+   "terms": {
+    "2027rs": {
+     "d": "114",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "114",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "brewer"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Labor, Commerce and Industry",
+    "Government Efficiency and Legislative Oversight"
+   ],
+   "county": "Charleston and Dorchester counties"
+  },
+  {
+   "id": "h1856817960",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1856817960",
+   "name": "Nick Uricchio",
+   "last": "Uricchio",
+   "d": "115",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1856817960",
+   "office": [
+    "P.O. Box 11867",
+    "Columbia, SC 29211"
+   ],
+   "terms": {
+    "2027rs": {
+     "d": "115",
+     "from": "2026-11-09",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "details_checked": "2026-12-08",
+   "committees": [],
+   "county": "Charleston County"
+  },
+  {
+   "id": "h1905681590",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1905681590",
+   "name": "Elizabeth \"Spencer\" Wetmore",
+   "last": "Wetmore",
+   "d": "115",
+   "party": "",
+   "current": false,
+   "left": "2026-11-09",
+   "leader": null,
+   "role": "",
+   "url": "https://www.scstatehouse.gov/member.php?code=1905681590&session=126",
+   "terms": {
+    "2025rs": {
+     "d": "115",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": [
+     "wetmore"
+    ]
+   }
+  },
+  {
+   "id": "h0811789675",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0811789675",
+   "name": "Clay Middleton",
+   "last": "Middleton",
+   "d": "116",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0811789675",
+   "office": [
+    "P.O. Box 11867",
+    "Columbia, SC 29211"
+   ],
+   "terms": {
+    "2027rs": {
+     "d": "116",
+     "from": "2026-11-09",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "details_checked": "2026-12-08",
+   "committees": [],
+   "county": "Charleston and Colleton counties"
+  },
+  {
+   "id": "h1812215692",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1812215692",
+   "name": "James E. Teeple",
+   "last": "Teeple",
+   "d": "116",
+   "party": "",
+   "current": false,
+   "left": "2026-11-09",
+   "leader": null,
+   "role": "",
+   "url": "https://www.scstatehouse.gov/member.php?code=1812215692&session=126",
+   "terms": {
+    "2025rs": {
+     "d": "116",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": [
+     "teeple"
+    ]
+   }
+  },
+  {
+   "id": "h1433984204",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1433984204",
+   "name": "Jordan S. Pace",
+   "last": "Pace",
+   "d": "117",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1433984204",
+   "office": [
+    "434A Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6879",
+   "terms": {
+    "2027rs": {
+     "d": "117",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "117",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "pace"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Medical, Military, Public and Municipal Affairs"
+   ],
+   "county": "Berkeley County"
+  },
+  {
+   "id": "h0832954446",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0832954446",
+   "name": "William G. \"Bill\" Herbkersman",
+   "last": "Herbkersman",
+   "d": "118",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0832954446",
+   "office": [
+    "407 Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 734-3015",
+   "terms": {
+    "2027rs": {
+     "d": "118",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "118",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "herbkersman"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Labor, Commerce and Industry (Chair)"
+   ],
+   "county": "Beaufort County"
+  },
+  {
+   "id": "h1747727063",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1747727063",
+   "name": "Leonidas E. \"Leon\" Stavrinakis",
+   "last": "Stavrinakis",
+   "d": "119",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1747727063",
+   "office": [
+    "532A Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 734-3039",
+   "terms": {
+    "2027rs": {
+     "d": "119",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "119",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "stavrinakis"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Ethics",
+    "Ways and Means"
+   ],
+   "county": "Charleston County"
+  },
+  {
+   "id": "h1418749830",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1418749830",
+   "name": "Wm. J. Newton",
+   "last": "Newton",
+   "d": "120",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1418749830",
+   "office": [
+    "512 Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 734-3120",
+   "terms": {
+    "2027rs": {
+     "d": "120",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "120",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "wnewton"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Judiciary (Chair)"
+   ],
+   "county": "Beaufort and Jasper counties"
+  },
+  {
+   "id": "h0467329489",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0467329489",
+   "name": "Shannon N. DeLoach",
+   "last": "DeLoach",
+   "d": "121",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0467329489",
+   "office": [
+    "P.O. Box 11867",
+    "Columbia, SC 29211"
+   ],
+   "terms": {
+    "2027rs": {
+     "d": "121",
+     "from": "2026-11-09",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "details_checked": "2026-12-08",
+   "committees": [],
+   "county": "Beaufort and Colleton counties"
+  },
+  {
+   "id": "h1564346404",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1564346404",
+   "name": "Michael F. Rivers, Sr.",
+   "last": "Rivers",
+   "d": "121",
+   "party": "",
+   "current": false,
+   "left": "2026-11-09",
+   "leader": null,
+   "role": "",
+   "url": "https://www.scstatehouse.gov/member.php?code=1564346404&session=126",
+   "terms": {
+    "2025rs": {
+     "d": "121",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": [
+     "rivers"
+    ]
+   }
+  },
+  {
+   "id": "h0733948776",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0733948776",
+   "name": "William \"Bill\" Hager",
+   "last": "Hager",
+   "d": "122",
+   "party": "",
+   "current": false,
+   "left": "2026-11-09",
+   "leader": null,
+   "role": "",
+   "url": "https://www.scstatehouse.gov/member.php?code=0733948776&session=126",
+   "terms": {
+    "2025rs": {
+     "d": "122",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": [
+     "hager"
+    ]
+   }
+  },
+  {
+   "id": "h1940340676",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1940340676",
+   "name": "Korey L. Williams",
+   "last": "Williams",
+   "d": "122",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1940340676",
+   "office": [
+    "P.O. Box 11867",
+    "Columbia, SC 29211"
+   ],
+   "terms": {
+    "2027rs": {
+     "d": "122",
+     "from": "2026-11-09",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "details_checked": "2026-12-08",
+   "committees": [],
+   "county": "Beaufort, Colleton, Hampton and Jasper counties"
+  },
+  {
+   "id": "h0171590889",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0171590889",
+   "name": "Jeff Bradley",
+   "last": "Bradley",
+   "d": "123",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0171590889",
+   "office": [
+    "202 Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6815",
+   "terms": {
+    "2027rs": {
+     "d": "123",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "123",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "bradley"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Education and Public Works (First Vice Chair)",
+    "Regulations, Admin. Procedures, Artificial Intelligence and Cybersecurity (Chair)"
+   ],
+   "county": "Beaufort and Jasper counties"
+  },
+  {
+   "id": "h0539772663",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "0539772663",
+   "name": "Shannon S. Erickson",
+   "last": "Erickson",
+   "d": "124",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0539772663",
+   "office": [
+    "429 Blatt Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 734-3053",
+   "terms": {
+    "2027rs": {
+     "d": "124",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "124",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "erickson"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Education and Public Works (Chair)"
+   ],
+   "county": "Beaufort County"
+  },
+  {
+   "id": "s0013636362",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "0013636362",
+   "name": "Thomas C. Alexander",
+   "last": "Alexander",
+   "d": "1",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0013636362",
+   "office": [
+    "213 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6220",
+   "terms": {
+    "2027rs": {
+     "d": "1",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "1",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": "s",
+   "role": "President of the Senate",
+   "short": {
+    "2025rs": [
+     "alexander"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Banking and Insurance",
+    "Ethics",
+    "Finance",
+    "Interstate Cooperation (Chair)",
+    "Labor, Commerce and Industry",
+    "Legislative Oversight (Chair)",
+    "Medical Affairs"
+   ],
+   "county": "Oconee and Pickens counties"
+  },
+  {
+   "id": "s1547727087",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "1547727087",
+   "name": "Rex F. Rice",
+   "last": "Rice",
+   "d": "2",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1547727087",
+   "office": [
+    "601 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6116",
+   "terms": {
+    "2027rs": {
+     "d": "2",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "2",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "rice"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Corrections and Penology",
+    "Education",
+    "Finance",
+    "Labor, Commerce and Industry",
+    "Transportation"
+   ],
+   "county": "Greenville and Pickens counties"
+  },
+  {
+   "id": "s0328409052",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "0328409052",
+   "name": "Richard J. Cash",
+   "last": "Cash",
+   "d": "3",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0328409052",
+   "office": [
+    "506 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6124",
+   "terms": {
+    "2027rs": {
+     "d": "3",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "3",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "cash"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Education",
+    "Family and Veterans' Services",
+    "Judiciary",
+    "Medical Affairs",
+    "Rules"
+   ],
+   "county": "Anderson County"
+  },
+  {
+   "id": "s0635227197",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "0635227197",
+   "name": "Michael W. Gambrell",
+   "last": "Gambrell",
+   "d": "4",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0635227197",
+   "office": [
+    "504 Gressette",
+    "Columbia, SC 29202"
+   ],
+   "phone": "(803) 212-6032",
+   "terms": {
+    "2027rs": {
+     "d": "4",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "4",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "gambrell"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Agriculture and Natural Resources",
+    "Banking and Insurance",
+    "Family and Veterans' Services",
+    "Finance",
+    "Medical Affairs"
+   ],
+   "county": "Abbeville and Anderson counties"
+  },
+  {
+   "id": "s0402272679",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "0402272679",
+   "name": "Thomas D. \"Tom\" Corbin",
+   "last": "Corbin",
+   "d": "5",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0402272679",
+   "office": [
+    "501 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6100",
+   "terms": {
+    "2027rs": {
+     "d": "5",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "5",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "corbin"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Agriculture and Natural Resources",
+    "Finance",
+    "Labor, Commerce and Industry",
+    "Medical Affairs",
+    "Rules"
+   ],
+   "county": "Greenville and Spartanburg counties"
+  },
+  {
+   "id": "s0529545391",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "0529545391",
+   "name": "Jason Elliott",
+   "last": "Elliott",
+   "d": "6",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0529545391",
+   "office": [
+    "502 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6108",
+   "terms": {
+    "2027rs": {
+     "d": "6",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "6",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "elliott"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Agriculture and Natural Resources",
+    "Education",
+    "Family and Veterans' Services",
+    "Judiciary",
+    "Rules"
+   ],
+   "county": "Greenville County"
+  },
+  {
+   "id": "s0015340908",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "0015340908",
+   "name": "Karl B. Allen",
+   "last": "Allen",
+   "d": "7",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0015340908",
+   "office": [
+    "610 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6040",
+   "terms": {
+    "2027rs": {
+     "d": "7",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "7",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "allen"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Banking and Insurance",
+    "Corrections and Penology",
+    "Education",
+    "Finance",
+    "Labor, Commerce and Industry",
+    "Legislative Oversight",
+    "Rules"
+   ],
+   "county": "Greenville County"
+  },
+  {
+   "id": "s1847727051",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "1847727051",
+   "name": "Ross Turner",
+   "last": "Turner",
+   "d": "8",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1847727051",
+   "office": [
+    "512 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6148",
+   "terms": {
+    "2027rs": {
+     "d": "8",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "8",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "turner"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Banking and Insurance",
+    "Corrections and Penology",
+    "Education",
+    "Finance",
+    "Fish, Game and Forestry"
+   ],
+   "county": "Greenville County"
+  },
+  {
+   "id": "s1874999775",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "1874999775",
+   "name": "Daniel B. \"Danny\" Verdin III",
+   "last": "Verdin",
+   "d": "9",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1874999775",
+   "office": [
+    "412 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6250",
+   "terms": {
+    "2027rs": {
+     "d": "9",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "9",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "verdin"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Agriculture and Natural Resources",
+    "Finance",
+    "Medical Affairs (Chair)",
+    "Transportation"
+   ],
+   "county": "Greenville, Laurens and Union counties"
+  },
+  {
+   "id": "s0638636287",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "0638636287",
+   "name": "Billy Garrett",
+   "last": "Garrett",
+   "d": "10",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0638636287",
+   "office": [
+    "604 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6016",
+   "terms": {
+    "2027rs": {
+     "d": "10",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "10",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "garrett"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Banking and Insurance",
+    "Finance",
+    "Fish, Game and Forestry",
+    "Labor, Commerce and Industry",
+    "Medical Affairs"
+   ],
+   "county": "Greenwood, Lexington and Saluda counties"
+  },
+  {
+   "id": "s0993465790",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "0993465790",
+   "name": "Josh Kimbrell",
+   "last": "Kimbrell",
+   "d": "11",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0993465790",
+   "office": [
+    "502 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6108",
+   "terms": {
+    "2027rs": {
+     "d": "11",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "11",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "kimbrell"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Agriculture and Natural Resources",
+    "Family and Veterans' Services",
+    "Judiciary",
+    "Labor, Commerce and Industry",
+    "Medical Affairs"
+   ],
+   "county": "Spartanburg County"
+  },
+  {
+   "id": "s0193181795",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "0193181795",
+   "name": "Lee Bright",
+   "last": "Bright",
+   "d": "12",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0193181795",
+   "office": [
+    "608 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6000",
+   "terms": {
+    "2027rs": {
+     "d": "12",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "12",
+     "from": "2026-01-13",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "bright"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Agriculture and Natural Resources",
+    "Banking and Insurance",
+    "Family and Veterans' Services",
+    "Fish, Game and Forestry",
+    "Judiciary"
+   ],
+   "county": "Greenville and Spartanburg counties"
+  },
+  {
+   "id": "s1424999829",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "1424999829",
+   "name": "Roger A. Nutt",
+   "last": "Nutt",
+   "d": "12",
+   "party": "",
+   "current": false,
+   "left": "2026-01-12",
+   "leader": null,
+   "role": "",
+   "url": "https://www.scstatehouse.gov/member.php?code=1424999829&session=126",
+   "terms": {
+    "2025rs": {
+     "d": "12",
+     "from": "2024-11-11",
+     "to": "2026-01-12"
+    }
+   },
+   "short": {
+    "2025rs": [
+     "nutt"
+    ]
+   }
+  },
+  {
+   "id": "s1179545313",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "1179545313",
+   "name": "Shane R. Martin",
+   "last": "Martin",
+   "d": "13",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1179545313",
+   "office": [
+    "211 Gressette Bldg.",
+    "Columbia, SC 29202"
+   ],
+   "phone": "(803) 212-6420",
+   "terms": {
+    "2027rs": {
+     "d": "13",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "13",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "martin"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Corrections and Penology (Chair)",
+    "Finance",
+    "Medical Affairs",
+    "Rules"
+   ],
+   "county": "Greenville, Spartanburg and Union counties"
+  },
+  {
+   "id": "s1454545280",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "1454545280",
+   "name": "Harvey S. Peeler, Jr.",
+   "last": "Peeler",
+   "d": "14",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1454545280",
+   "office": [
+    "111 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6430",
+   "terms": {
+    "2027rs": {
+     "d": "14",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "14",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "peeler"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Education",
+    "Ethics",
+    "Finance (Chair)",
+    "Interstate Cooperation",
+    "Legislative Oversight",
+    "Medical Affairs",
+    "Transportation"
+   ],
+   "county": "Cherokee, Spartanburg, Union and York counties"
+  },
+  {
+   "id": "s0230113610",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "0230113610",
+   "name": "James Burns",
+   "last": "Burns",
+   "d": "15",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0230113610",
+   "office": [
+    "508 Gressette Bldg.",
+    "Columbia, SC 29202"
+   ],
+   "phone": "(803) 212-6132",
+   "terms": {
+    "2027rs": {
+     "d": "15",
+     "from": "2026-11-09",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "details_checked": "2026-12-08",
+   "committees": [],
+   "county": "York County"
+  },
+  {
+   "id": "s0356818139",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "0356818139",
+   "name": "Wes Climer",
+   "last": "Climer",
+   "d": "15",
+   "party": "",
+   "current": false,
+   "left": "2026-11-09",
+   "leader": null,
+   "role": "",
+   "url": "https://www.scstatehouse.gov/member.php?code=0356818139&session=126",
+   "terms": {
+    "2025rs": {
+     "d": "15",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": [
+     "climer"
+    ]
+   }
+  },
+  {
+   "id": "s0949431704",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "0949431704",
+   "name": "Michael Johnson",
+   "last": "Johnson",
+   "d": "16",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0949431704",
+   "office": [
+    "510 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6172",
+   "terms": {
+    "2027rs": {
+     "d": "16",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "16",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "johnson"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Agriculture and Natural Resources",
+    "Education",
+    "Judiciary",
+    "Labor, Commerce and Industry",
+    "Rules"
+   ],
+   "county": "Lancaster and York counties"
+  },
+  {
+   "id": "s1780681605",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "1780681605",
+   "name": "Everett Stubbs",
+   "last": "Stubbs",
+   "d": "17",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1780681605",
+   "office": [
+    "506 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6124",
+   "terms": {
+    "2027rs": {
+     "d": "17",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "17",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "stubbs"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Agriculture and Natural Resources",
+    "Education",
+    "Family and Veterans' Services",
+    "Fish, Game and Forestry",
+    "Judiciary"
+   ],
+   "county": "Chester, Fairfield, Lancaster and York counties"
+  },
+  {
+   "id": "s0438636311",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "0438636311",
+   "name": "Ronnie W. Cromer",
+   "last": "Cromer",
+   "d": "18",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0438636311",
+   "office": [
+    "410 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6240",
+   "terms": {
+    "2027rs": {
+     "d": "18",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "18",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "cromer"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Banking and Insurance (Chair)",
+    "Finance",
+    "Fish, Game and Forestry",
+    "Rules"
+   ],
+   "county": "Lexington, Newberry and Richland counties"
+  },
+  {
+   "id": "s0477840852",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "0477840852",
+   "name": "Tameika Isaac Devine",
+   "last": "Devine",
+   "d": "19",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0477840852",
+   "office": [
+    "612 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6048",
+   "terms": {
+    "2027rs": {
+     "d": "19",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "19",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "devine"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Corrections and Penology",
+    "Family and Veterans' Services",
+    "Judiciary",
+    "Transportation"
+   ],
+   "county": "Richland County"
+  },
+  {
+   "id": "s1782954332",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "1782954332",
+   "name": "Ed Sutton",
+   "last": "Sutton",
+   "d": "20",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1782954332",
+   "office": [
+    "613 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6056",
+   "terms": {
+    "2027rs": {
+     "d": "20",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "20",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "sutton"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Agriculture and Natural Resources",
+    "Corrections and Penology",
+    "Fish, Game and Forestry",
+    "Judiciary",
+    "Transportation"
+   ],
+   "county": "Charleston County"
+  },
+  {
+   "id": "s0920454435",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "0920454435",
+   "name": "Darrell Jackson",
+   "last": "Jackson",
+   "d": "21",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0920454435",
+   "office": [
+    "612 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6048",
+   "terms": {
+    "2027rs": {
+     "d": "21",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "21",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "jackson"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Banking and Insurance",
+    "Education",
+    "Ethics",
+    "Finance",
+    "Interstate Cooperation",
+    "Legislative Oversight"
+   ],
+   "county": "Richland County"
+  },
+  {
+   "id": "s1889772501",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "1889772501",
+   "name": "Overture Walker",
+   "last": "Walker",
+   "d": "22",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1889772501",
+   "office": [
+    "501 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6100",
+   "terms": {
+    "2027rs": {
+     "d": "22",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "22",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "walker"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Corrections and Penology",
+    "Judiciary",
+    "Rules",
+    "Transportation"
+   ],
+   "county": "Richland County"
+  },
+  {
+   "id": "s0984090791",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "0984090791",
+   "name": "Carlisle Kennedy",
+   "last": "Kennedy",
+   "d": "23",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0984090791",
+   "office": [
+    "601 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6116",
+   "terms": {
+    "2027rs": {
+     "d": "23",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "23",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "kennedy"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Banking and Insurance",
+    "Fish, Game and Forestry",
+    "Judiciary",
+    "Labor, Commerce and Industry",
+    "Rules"
+   ],
+   "county": "Lexington County"
+  },
+  {
+   "id": "s1996590730",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "1996590730",
+   "name": "Tom R. Young, Jr.",
+   "last": "Young",
+   "d": "24",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1996590730",
+   "office": [
+    "303 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6320",
+   "terms": {
+    "2027rs": {
+     "d": "24",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "24",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "young"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Agriculture and Natural Resources",
+    "Education",
+    "Family and Veterans' Services (Chair)",
+    "Finance",
+    "Fish, Game and Forestry",
+    "Legislative Oversight"
+   ],
+   "county": "Aiken County"
+  },
+  {
+   "id": "s1185227131",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "1185227131",
+   "name": "A. Shane Massey",
+   "last": "Massey",
+   "d": "25",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1185227131",
+   "office": [
+    "311 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6330",
+   "terms": {
+    "2027rs": {
+     "d": "25",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "25",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "massey"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Corrections and Penology",
+    "Education",
+    "Judiciary",
+    "Labor, Commerce and Industry",
+    "Legislative Oversight",
+    "Rules (Chair)"
+   ],
+   "county": "Aiken, Edgefield, Lexington, McCormick and Saluda counties"
+  },
+  {
+   "id": "s1433096420",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "1433096420",
+   "name": "Russell L. Ott",
+   "last": "Ott",
+   "d": "26",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1433096420",
+   "office": [
+    "513 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6140",
+   "terms": {
+    "2027rs": {
+     "d": "26",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "26",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "ott"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Agriculture and Natural Resources",
+    "Family and Veterans' Services",
+    "Fish, Game and Forestry",
+    "Judiciary",
+    "Rules"
+   ],
+   "county": "Calhoun, Lexington and Richland counties"
+  },
+  {
+   "id": "s0143749983",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "0143749983",
+   "name": "Allen Blackmon",
+   "last": "Blackmon",
+   "d": "27",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0143749983",
+   "office": [
+    "510 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6172",
+   "terms": {
+    "2027rs": {
+     "d": "27",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "27",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "blackmon"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Banking and Insurance",
+    "Fish, Game and Forestry",
+    "Judiciary",
+    "Rules",
+    "Transportation"
+   ],
+   "county": "Chesterfield, Kershaw and Lancaster counties"
+  },
+  {
+   "id": "s0819318084",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "0819318084",
+   "name": "Greg Hembree",
+   "last": "Hembree",
+   "d": "28",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0819318084",
+   "office": [
+    "402 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6350",
+   "terms": {
+    "2027rs": {
+     "d": "28",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "28",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "hembree"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Corrections and Penology",
+    "Education (Chair)",
+    "Finance",
+    "Rules",
+    "Transportation"
+   ],
+   "county": "Horry County"
+  },
+  {
+   "id": "s0346590868",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "0346590868",
+   "name": "JD Chaplin",
+   "last": "Chaplin",
+   "d": "29",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0346590868",
+   "office": [
+    "512 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6148",
+   "terms": {
+    "2027rs": {
+     "d": "29",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "29",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "chaplin"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Agriculture and Natural Resources",
+    "Family and Veterans' Services",
+    "Fish, Game and Forestry",
+    "Judiciary",
+    "Transportation"
+   ],
+   "county": "Chesterfield, Darlington, Lee, Marlboro and Sumter counties"
+  },
+  {
+   "id": "s1938636131",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "1938636131",
+   "name": "Kent M. Williams",
+   "last": "Williams",
+   "d": "30",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1938636131",
+   "office": [
+    "608 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6000",
+   "terms": {
+    "2027rs": {
+     "d": "30",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "30",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "williams"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Agriculture and Natural Resources",
+    "Banking and Insurance",
+    "Ethics",
+    "Finance",
+    "Fish, Game and Forestry",
+    "Labor, Commerce and Industry",
+    "Legislative Oversight"
+   ],
+   "county": "Darlington, Dillon, Florence, Horry and Marion counties"
+  },
+  {
+   "id": "s1528408908",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "1528408908",
+   "name": "Mike Reichenbach",
+   "last": "Reichenbach",
+   "d": "31",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1528408908",
+   "office": [
+    "604 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6016",
+   "terms": {
+    "2027rs": {
+     "d": "31",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "31",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "reichenbach"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Banking and Insurance",
+    "Family and Veterans' Services",
+    "Judiciary",
+    "Labor, Commerce and Industry",
+    "Transportation"
+   ],
+   "county": "Florence County"
+  },
+  {
+   "id": "s1617045261",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "1617045261",
+   "name": "Ronnie A. Sabb",
+   "last": "Sabb",
+   "d": "32",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1617045261",
+   "office": [
+    "613 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6056",
+   "terms": {
+    "2027rs": {
+     "d": "32",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "32",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "sabb"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Education",
+    "Ethics",
+    "Finance",
+    "Legislative Oversight",
+    "Medical Affairs",
+    "Rules"
+   ],
+   "county": "Berkeley, Charleston, Florence, Georgetown, Horry and Williamsburg counties"
+  },
+  {
+   "id": "s1511363455",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "1511363455",
+   "name": "Luke A. Rankin",
+   "last": "Rankin",
+   "d": "33",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1511363455",
+   "office": [
+    "101 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6610",
+   "terms": {
+    "2027rs": {
+     "d": "33",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "33",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "rankin"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Banking and Insurance",
+    "Education",
+    "Ethics",
+    "Interstate Cooperation",
+    "Judiciary (Chair)",
+    "Transportation"
+   ],
+   "county": "Horry County"
+  },
+  {
+   "id": "s0682386282",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "0682386282",
+   "name": "Stephen L. Goldfinch",
+   "last": "Goldfinch",
+   "d": "34",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0682386282",
+   "office": [
+    "602 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6008",
+   "terms": {
+    "2027rs": {
+     "d": "34",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "34",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "goldfinch"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Agriculture and Natural Resources (Chair)",
+    "Finance",
+    "Fish, Game and Forestry",
+    "Rules"
+   ],
+   "county": "Georgetown and Horry counties"
+  },
+  {
+   "id": "s0703124916",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "0703124916",
+   "name": "Jeffrey R. Graham",
+   "last": "Graham",
+   "d": "35",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0703124916",
+   "office": [
+    "602 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6008",
+   "terms": {
+    "2027rs": {
+     "d": "35",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "35",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "graham"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Agriculture and Natural Resources",
+    "Family and Veterans' Services",
+    "Fish, Game and Forestry",
+    "Judiciary"
+   ],
+   "county": "Kershaw, Lee, Richland and Sumter counties"
+  },
+  {
+   "id": "s1999431789",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "1999431789",
+   "name": "Jeff Zell",
+   "last": "Zell",
+   "d": "36",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1999431789",
+   "office": [
+    "610 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6040",
+   "terms": {
+    "2027rs": {
+     "d": "36",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "36",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "zell"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Agriculture and Natural Resources",
+    "Family and Veterans' Services",
+    "Fish, Game and Forestry",
+    "Judiciary",
+    "Medical Affairs"
+   ],
+   "county": "Calhoun, Clarendon, Orangeburg and Sumter counties"
+  },
+  {
+   "id": "s0729545367",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "0729545367",
+   "name": "Lawrence K. \"Larry\" Grooms",
+   "last": "Grooms",
+   "d": "37",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0729545367",
+   "office": [
+    "313 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6400",
+   "terms": {
+    "2027rs": {
+     "d": "37",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "37",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "grooms"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Education",
+    "Ethics",
+    "Finance",
+    "Rules",
+    "Transportation (Chair)"
+   ],
+   "county": "Berkeley and Charleston counties"
+  },
+  {
+   "id": "s0141193165",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "0141193165",
+   "name": "Sean M. Bennett",
+   "last": "Bennett",
+   "d": "38",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0141193165",
+   "office": [
+    "205 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6410",
+   "terms": {
+    "2027rs": {
+     "d": "38",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "38",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "bennett"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Banking and Insurance",
+    "Corrections and Penology",
+    "Ethics (Chair)",
+    "Finance",
+    "Labor, Commerce and Industry",
+    "Transportation"
+   ],
+   "county": "Charleston and Dorchester counties"
+  },
+  {
+   "id": "s0574999931",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "0574999931",
+   "name": "Tom Fernandez",
+   "last": "Fernandez",
+   "d": "39",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0574999931",
+   "office": [
+    "606 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6024",
+   "terms": {
+    "2027rs": {
+     "d": "39",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "39",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "fernandez"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Corrections and Penology",
+    "Education",
+    "Family and Veterans' Services",
+    "Judiciary",
+    "Medical Affairs"
+   ],
+   "county": "Berkeley, Dorchester and Orangeburg counties"
+  },
+  {
+   "id": "s0912499891",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "0912499891",
+   "name": "Brad Hutto",
+   "last": "Hutto",
+   "d": "40",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0912499891",
+   "office": [
+    "513 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6140",
+   "terms": {
+    "2027rs": {
+     "d": "40",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "40",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "hutto"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Banking and Insurance",
+    "Education",
+    "Ethics",
+    "Finance",
+    "Interstate Cooperation",
+    "Legislative Oversight",
+    "Medical Affairs"
+   ],
+   "county": "Aiken, Allendale, Bamberg, Barnwell, Colleton and Orangeburg counties"
+  },
+  {
+   "id": "s1074431690",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "1074431690",
+   "name": "Matthew W. \"Matt\" Leber",
+   "last": "Leber",
+   "d": "41",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1074431690",
+   "office": [
+    "504 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6032",
+   "terms": {
+    "2027rs": {
+     "d": "41",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "41",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "leber"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Banking and Insurance",
+    "Corrections and Penology",
+    "Judiciary",
+    "Labor, Commerce and Industry",
+    "Medical Affairs"
+   ],
+   "county": "Charleston, Colleton and Dorchester counties"
+  },
+  {
+   "id": "s1811931601",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "1811931601",
+   "name": "Deon T. Tedder",
+   "last": "Tedder",
+   "d": "42",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=1811931601",
+   "office": [
+    "508 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6132",
+   "terms": {
+    "2027rs": {
+     "d": "42",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "42",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "tedder"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Family and Veterans' Services",
+    "Judiciary",
+    "Labor, Commerce and Industry",
+    "Medical Affairs"
+   ],
+   "county": "Charleston and Dorchester counties"
+  },
+  {
+   "id": "s0302272691",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "0302272691",
+   "name": "George E. \"Chip\" Campsen III",
+   "last": "Campsen",
+   "d": "43",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0302272691",
+   "office": [
+    "305 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6340",
+   "terms": {
+    "2027rs": {
+     "d": "43",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "43",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "campsen"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Corrections and Penology",
+    "Fish, Game and Forestry (Chair)",
+    "Judiciary",
+    "Legislative Oversight",
+    "Rules",
+    "Transportation"
+   ],
+   "county": "Beaufort, Charleston and Colleton counties"
+  },
+  {
+   "id": "s0002272727",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "0002272727",
+   "name": "Brian Adams",
+   "last": "Adams",
+   "d": "44",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0002272727",
+   "office": [
+    "606 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6024",
+   "terms": {
+    "2027rs": {
+     "d": "44",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "44",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "adams"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Corrections and Penology",
+    "Family and Veterans' Services",
+    "Fish, Game and Forestry",
+    "Judiciary",
+    "Transportation"
+   ],
+   "county": "Berkeley and Charleston counties"
+  },
+  {
+   "id": "s0194318159",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "0194318159",
+   "name": "Margie Bright Matthews",
+   "last": "Matthews",
+   "d": "45",
+   "party": "D",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0194318159",
+   "office": [
+    "508 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6132",
+   "terms": {
+    "2027rs": {
+     "d": "45",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "45",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "matthews"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Ethics",
+    "Finance",
+    "Labor, Commerce and Industry",
+    "Legislative Oversight",
+    "Medical Affairs",
+    "Transportation"
+   ],
+   "county": "Beaufort, Charleston, Colleton, Hampton and Jasper counties"
+  },
+  {
+   "id": "s0456818127",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "0456818127",
+   "name": "Tom C. \"Tom\" Davis",
+   "last": "Davis",
+   "d": "46",
+   "party": "R",
+   "current": true,
+   "last_seen": "2026-12-08",
+   "url": "https://www.scstatehouse.gov/member.php?code=0456818127",
+   "office": [
+    "203 Gressette Bldg.",
+    "Columbia, SC 29201"
+   ],
+   "phone": "(803) 212-6080",
+   "terms": {
+    "2027rs": {
+     "d": "46",
+     "from": "2026-11-09",
+     "to": ""
+    },
+    "2025rs": {
+     "d": "46",
+     "from": "2024-11-11",
+     "to": ""
+    }
+   },
+   "leader": null,
+   "role": "",
+   "short": {
+    "2025rs": [
+     "davis"
+    ]
+   },
+   "details_checked": "2026-12-08",
+   "committees": [
+    "Banking and Insurance",
+    "Corrections and Penology",
+    "Finance",
+    "Labor, Commerce and Industry (Chair)",
+    "Legislative Oversight",
+    "Medical Affairs"
+   ],
+   "county": "Beaufort and Jasper counties"
+  }
+ ]
+}

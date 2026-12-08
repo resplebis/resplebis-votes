@@ -1,0 +1,21 @@
+{
+ "reader": 1,
+ "finished": [],
+ "held": {},
+ "unread": {},
+ "sessions": {
+  "2027rs": {
+   "checked": "2026-12-08",
+   "votes": 0,
+   "left": 0
+  },
+  "2025rs": {
+   "checked": "2026-12-08",
+   "votes": 2040,
+   "left": 0
+  }
+ },
+ "notice": "This page shows the representatives elected Nov. 3, 2026, whose terms began Nov. 9, 2026. The 2025-2026 votes were cast by the members serving then, so new members show as “Not in office” on them. The 2027-2028 session opens Jan. 12, 2027.",
+ "last_checked": "2026-12-08T17:53:24+00:00",
+ "problems": []
+}
