@@ -292,7 +292,7 @@
     else if (['VA', 'NC'].includes(CFG.st) && v.ch === 's' && v.tot[0] === v.tot[1] && /Passed|Agreed|Adopted|Concurred/.test(v.res || '')) notes.push('The senators’ votes are tied. In ' + esc(CFG.name) + ' the Lieutenant Governor, who presides over the Senate, may break a tie; the official record of this vote does not list that vote.');
     // North Carolina: a bill can be rewritten and retitled after a chamber votes on it.
     if (v.swap) notes.push('Before this vote, the ' + esc(chName(v.swap)) + ' adopted an amendment that replaced the bill’s whole text. The bill’s official name, shown here, may not describe that text.');
-    if (v.now && CFG.st === 'GA') notes.push('“' + esc(v.title) + '” is from the text voted on, which is on a different subject from the bill’s official name, “' + esc(v.now) + (/[.?!…]$/.test(v.now) ? '' : '.') + '” A chamber can replace a bill’s whole text and keep its number.');
+    if (v.now && CFG.st === 'GA') notes.push('The title above is from the text voted on. The bill’s official name is “' + esc(v.now) + (/[.?!…]$/.test(v.now) ? '' : '.') + '” A chamber can change or replace a bill’s text while its number and official name stay the same.');
     else if (v.now) notes.push('“' + esc(v.title) + '” is ' + (CFG.st === 'SC' ? 'from the title printed with this vote.' : 'the title printed on this roll call.') + ' The bill’s title today is “' + esc(v.now) + (/[.?!…]$/.test(v.now) ? '' : '.') + '” A bill’s contents can change along with its title.');
     if (v.note) notes.push(esc(v.note));
     if (v.printed) notes.push('The bill’s official history lists this vote as ' + v.printed[0] + '–' + v.printed[1] + (v.printed[2] ? ' with ' + v.printed[2] + ' abstaining' : '') +

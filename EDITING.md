@@ -314,8 +314,9 @@ Differences worth knowing:
 
 **Georgia** (https://votes.resplebis.com/states/georgia) has its own
 https://github.com/resplebis/resplebis-votes/blob/main/states/ga/highlights.yml and
-https://github.com/resplebis/resplebis-votes/blob/main/states/ga/topics.yml (same topic ids), and two
-more files: `members.yml` (who holds each seat) and `journals.yml` (where the votes come from).
+https://github.com/resplebis/resplebis-votes/blob/main/states/ga/topics.yml (same topic ids), and three
+more files: `members.yml` (who holds each seat), `journals.yml` (where the votes come from) and
+`titles.yml` (titles of rewritten bills).
 Differences worth knowing:
 
 - **Votes arrive late.** Georgia's website shows votes through a data service that needs a key, which
@@ -329,16 +330,18 @@ Differences worth knowing:
   official names and outcomes.
 - **Members are kept by hand.** When someone resigns or wins a special election, update
   https://github.com/resplebis/resplebis-votes/blob/main/states/ga/members.yml (the steps are at the
-  top). The update compares it with the House's own list and the Senate's seating chart and flags
-  differences. It already has the members elected in November 2026, who take office Jan. 11, 2027.
+  top). Every seat needs a line in every term. The update compares the file with the House's own list
+  and the Senate's seating chart and flags differences. It already has the members elected in November 2026, who take office Jan. 11, 2027.
 - The 180 House and 56 Senate districts are drawn separately.
 - Bill numbers are written like `track: [HB 111]` or `track: [SB 68]`; a bill keeps its number in both
   chambers. `session:` is a year of the two-year session (`session: 2025` or `session: 2027`), or
   `2026s1` for the special session of June 2026, whose bills end in EX (`track: [SB 3EX]`).
 - **A bill can become something else.** A chamber sometimes replaces a bill's whole text while its
   number and official name stay. HB 14 is still officially about a state bread; the votes were on a
-  state music office. Such votes show a title from the text voted on, and say so. Before writing a
-  highlight, check what each vote was on.
+  state music office. Such votes show a title from the text voted on, and say so. If a vote's title
+  does not fit its text, add one to
+  https://github.com/resplebis/resplebis-votes/blob/main/states/ga/titles.yml (the steps are at the
+  top). Before writing a highlight, check what each vote was on.
 - Bills that affect one county or city are usually passed many at a time, with one roll call. They show
   as "Block vote on N bills".
 - A bill needs a majority of all the seats (91 in the House, 29 in the Senate), and some need

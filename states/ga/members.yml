@@ -18,6 +18,9 @@
 #   near       true if the first day is known only to within a few days (it is then not shown)
 #   also       another last name the Journals use for the same person
 #   suspended  suspended from office from this day on, and left out of roll calls since
+#   vacant     true for a seat no one held from the start of a term, with the district only: {d: 151, vacant: true}
+#
+# Every seat needs a line in every term. Dates are written YYYY-MM-DD.
 #
 # If a line here cannot be read, the Georgia update stops with a message and the page keeps showing the
 # last good version. Changing a term's list makes the update read that term's Journals again.
@@ -334,7 +337,7 @@
     - {d: 54, name: Chuck Payne, party: R, page: 4909}
     - {d: 55, name: Randal Mangham, party: D, page: 161}
     - {d: 56, name: John Albers, party: R, page: 754}
-  house:          # District 151 was decided in the Dec. 1, 2026, runoff; until it is added here, the House's own list is used
+  house:
     - {d: 1, name: Mike Cameron, party: R, page: 4986}
     - {d: 2, name: Steve Tarvin, party: R, page: 849}
     - {d: 3, name: Mitchell Horner, party: R, page: 5018}
@@ -485,6 +488,7 @@
     - {d: 148, name: Noel Williams Jr., party: R, page: 4960}
     - {d: 149, name: Floyd Griffin, party: D, page: 5083}
     - {d: 150, name: Patty Marie Stinson, party: D, page: 811}
+    - {d: 151, name: Mike Cheokas, party: R, page: 81}          # decided in the runoff of Dec. 1, 2026
     - {d: 152, name: Bill Yearta, party: R, page: 4969}
     - {d: 153, name: David Sampson, party: D, page: 5052}
     - {d: 154, name: Gerald Greene, party: R, page: 115}

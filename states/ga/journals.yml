@@ -11,7 +11,8 @@
 #   chamber   house or senate
 #   session   2025rs for the 2025-2026 regular session, 2027rs for the next; 2026s1 for a special session
 #   year      the year printed on the Journal
-#   file      the address, whole or from the part after /docs/default-source/
+#   file      the address, whole or from the part after /docs/default-source/. Put a whole address in quotation
+#             marks: file: "https://www.legis.ga.gov/api/document/docs/default-source/…"
 
 journals:
   - {chamber: house, session: 2025rs, year: 2025, file: house-journal-document-library/2025-house-journal.pdf}
