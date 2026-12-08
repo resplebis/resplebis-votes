@@ -287,6 +287,31 @@ Differences worth knowing:
   member's office and phone, and links to their official page. Members elected in November take
   office on Jan. 1; the page switches when the official member list does.
 
+**South Carolina** (https://votes.resplebis.com/states/south-carolina) has its own
+https://github.com/resplebis/resplebis-votes/blob/main/states/sc/highlights.yml and
+https://github.com/resplebis/resplebis-votes/blob/main/states/sc/topics.yml (same topic ids).
+Differences worth knowing:
+
+- Like North Carolina, the 124 House and 46 Senate districts are drawn separately.
+- Bill numbers are written like `track: [H. 3309]` or `track: [S. 62]`; a bill keeps its number in
+  both chambers. `session:` is a year of the two-year session: `session: 2025` (2025-2026) or
+  `session: 2027` (2027-2028).
+- Votes come from the official daily House and Senate Journals, which print the name of every member
+  who voted. A roll call is shown only when every name matches one member serving that day and the
+  names add up to the printed totals; otherwise it is listed under "Votes not shown yet". Journals
+  are corrected after they are posted, so each one is read again after 7, 45 and 100 days.
+- A member the Journal does not name on a vote shows as "No vote recorded". That can mean absent, on
+  leave, presiding or abstaining.
+- State law requires a roll call on each section of the yearly budget bill, so that bill has hundreds
+  of votes (H. 4025 has more than 380). A highlight on it makes a very long card.
+- "Motion to table" an amendment means a Yea was a vote to set the amendment aside.
+- **No photos.** The General Assembly's website asks automated readers to stay out of its photo folder
+  and its vote history pages, so this page shows initials and reads the Journals instead.
+- Party is as the General Assembly lists it today. Its list of last session's members gives no party,
+  so none is shown for members who have left.
+- Representatives take office the Monday after the November election, so new members show as "Not in
+  office" on votes from before then.
+
 ## 4. Run an update right now
 
 Go to https://github.com/resplebis/resplebis-votes/actions/workflows/update.yml, click

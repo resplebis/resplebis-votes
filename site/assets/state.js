@@ -190,10 +190,10 @@
     const label = '<b>' + (SEP ? esc(distName(S.layer + sd)) : WARDS ? esc(seatName(sd)) : 'District ' + esc(CUR && CUR.ch === 's' ? num(sd) : sd)) + '</b>';
     if (!shading()) {
       const ms = CUR_MEM.filter(m => SEP ? m.ch === S.layer && m.d === sd : WARDS ? m.d === sd : m.ch === 'h' ? m.d === sd : num(m.d) === num(sd));
-      return label + ms.map(m => esc(m.name) + ' (' + esc(m.party) + ')').join('<br>');
+      return label + ms.map(m => esc(m.name) + (m.party ? ' (' + esc(m.party) + ')' : '')).join('<br>');
     }
     const ids = unitVoters(sd);
-    return label + (ids.length ? ids.map(id => esc(nameOf(id)) + (BY_MID[id] ? ' (' + esc(BY_MID[id].party) + ')' : '') + ': ' + WORD[CUR.pos[id]]).join('<br>') : '<span class="muted">No record</span>');
+    return label + (ids.length ? ids.map(id => esc(nameOf(id)) + (BY_MID[id] && BY_MID[id].party ? ' (' + esc(BY_MID[id].party) + ')' : '') + ': ' + WORD[CUR.pos[id]]).join('<br>') : '<span class="muted">No record</span>');
   }
   function paintMap() {
     const svg = $('#map'); if (!GEO) return;

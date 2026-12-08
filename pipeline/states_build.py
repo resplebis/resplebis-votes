@@ -282,7 +282,7 @@ def build_state(st: str, mod, data: Path, out: Path, site: Path, today: dt.date,
         chambers = {index[i]["ch"] for i in steps}
         passed_one = any(index[i]["sig"] and index[i]["res"] == "Passed" for i in steps)
         bicameral = len(cfg["chambers"]) == 2
-        waiting = ("s" if chambers == {"h"} else "h") if bicameral and len(chambers) == 1 and passed_one and not b.get("passed") else None
+        waiting = ("s" if chambers == {"h"} else "h") if bicameral and len(chambers) == 1 and passed_one and not b.get("passed") and not b.get("over") else None
         editor.append({"kind": "editor", "id": h["id"], "headline": h["headline"], "short": h["short"], "topic": h["topic"],
                        "summary": h["summary"], "note": h["note"], "steps": steps, "added": h["added"], "waiting": waiting,
                        "bill": label_of(key) if key else "", "status": b.get("status", ""),

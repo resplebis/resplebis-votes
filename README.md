@@ -139,6 +139,16 @@ North Carolina sources (www.ncleg.gov; no key; robots.txt asks for 2 seconds bet
 | Members | `/Members/MemberTable/{H|S}` (party, district, counties, and "(Resigned 6/16/26)", "(Appointed 6/23/26)" notes), `/Members/MemberList/{H|S}` (room, phone), `/House` and `/Senate` (leaders), `/Members/Biography/…` and `/Members/Committees/…` (office address, committees; about weekly), `/Members/MemberImage/{H|S}/{id}/Low` (portrait) |
 | Map, lookup | Census TIGERweb 500K House and Senate layers (2023 plans), `make_state_map.py NC --separate`; Census geocoder |
 
+South Carolina sources (www.scstatehouse.gov; no key; `state_sc.py` waits 2 seconds between requests and never opens the paths its robots.txt disallows, among them `/images/` (portraits) and `/votehistory`):
+
+| What | Source |
+|---|---|
+| Roll calls | The daily Journals, `/sess126_2025-2026/{hj25|sj25|hj26|sj26}/{YYYYMMDD}.htm`, listed at `/sessphp/{h|s}journal.php` (this year) and `/sess126_2025-2026/hj25/hjour25.php` (a past year). Each roll call has its totals and the names in each group; the bill, question and outcome come from the text around it. `journals.json` records when each was read; they are read again after 7, 45 and 100 days because they are corrected. Vote ids are the nth vote on a bill that day (`2025rs-h-20250226-s62-9`). |
+| Names in Journals | Surnames, with initials when two members share one. Matched to the members serving that day by surname, then by the short names on the bill lookup's sponsor links, then by initials. `KNOWN` holds the 2025-2026 changes of membership, each with the Journal it comes from. |
+| Bills | `/billsearch.php?billnumbers=3309,28,…&session=126&summary=B`, 20 at a time: short summary, full title, Act number, history. The history repeats the totals of the main roll calls; where they differ from the Journal's, the vote gets `printed`. |
+| Members | `/member.php?chamber={H|S}` (district, party, office; `&session=126` for a past session, without party or dates), `&order=O` (officers), `/member.php?code=…` (counties, committees, Columbia office and business phone; home details are not used) |
+| Map, lookup | Census TIGERweb 500K House and Senate layers, `make_state_map.py SC --separate`; Census geocoder |
+
 Adding a state: write `pipeline/state_<st>.py` with a `CONFIG` and `update()` like Maryland's
 or Virginia's (plus `parse_bill`, `bill_label`, and optionally `bill_url`, `area_key`,
 `public_config`, `KEY_STEP`, `AMEND`), add it to `pipeline/state_connectors.py`, run

@@ -10,7 +10,8 @@
 #   note    one short line shown under the state's name in the Rollout list
 #
 # A state can be "open" only once Res Plebis has built its data connection (Maryland,
-# Virginia, D.C., Delaware, New Jersey, Pennsylvania, New York and North Carolina today).
+# Virginia, D.C., Delaware, New Jersey, Pennsylvania, New York, North Carolina and
+# South Carolina today).
 # If a state is set to open too early, the update stops with a message and the site keeps
 # showing the previous version.
 #
@@ -48,3 +49,7 @@
 - state: NC
   status: open
   note: General Assembly · 170 lawmakers · 2025-26 votes · 2027 session from Jan. 13
+
+- state: SC
+  status: open
+  note: General Assembly · 170 lawmakers · 2025-26 votes · 2027 session from Jan. 12

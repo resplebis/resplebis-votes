@@ -1,0 +1,35 @@
+# SOUTH CAROLINA EDITOR'S HIGHLIGHTS (votes.resplebis.com/states/south-carolina)
+#
+# Works like the Congress highlights.yml. These lead the South Carolina page, newest first. Each
+# highlight follows a bill through every floor vote on it, in both chambers. When a new vote
+# happens on a tracked bill, it is added automatically the next morning.
+#
+# How to edit on GitHub.com: open this file, click the pencil icon, make the change, then
+# click "Commit changes". The site updates within a few minutes. Full instructions: EDITING.md
+#
+# Fields:
+#   headline   (required) what readers see as the card title
+#   short      (optional) a short name used in vote lists
+#   topic      (optional) one topic id from states/sc/topics.yml, e.g. ice, budget, energy
+#   track      (required) the bill number(s), e.g. H. 3309 or S. 62. A bill keeps its number in
+#              both chambers. Senate numbers start at 1 and House numbers at 3001.
+#   session    (optional) the two-year session the numbers belong to: 2025 (the 2025-2026
+#              session) or 2027 (2027-2028); either year of a session works. Defaults to the
+#              session sitting on the date in "added". Bill numbers restart each session.
+#   summary    (optional) your plain-English summary. Shown as "Res Plebis summary".
+#   note       (optional) a short factual note shown under the summary
+#   added      (required) the date you added it, YYYY-MM-DD
+#   hide       (optional) set to true to take a highlight off the page without deleting it
+#
+# The yearly budget bill has a roll call on almost every section (H. 4025 has more than 380),
+# so a highlight on it makes a very long card.
+#
+# Example (delete the # signs to use it):
+#
+# - headline: The 2025 energy bill
+#   short: Energy bill
+#   topic: energy
+#   track: [H. 3309]
+#   session: 2025
+#   added: 2026-12-08
+#   summary: One to three plain-English sentences in Res Plebis's voice.
