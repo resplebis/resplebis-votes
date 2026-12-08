@@ -1,0 +1,8254 @@
+{
+ "checked": "2026-12-08",
+ "members": [
+  {
+   "id": "h-cameron-mike",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "1",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Mike Cameron",
+   "last": "Cameron",
+   "d": "1",
+   "party": "R",
+   "page": 4986,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4986",
+   "office": [
+    "504-B Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0188",
+   "email": "mike.cameron@house.ga.gov",
+   "county": "Dade and Walker counties",
+   "committees": [
+    "Agriculture and Consumer Affairs",
+    "Appropriations - Human Resources",
+    "Human Relations and Aging",
+    "Industry and Labor",
+    "Interstate Cooperation",
+    "Rural Development"
+   ],
+   "role": "",
+   "since": "2021-01-11",
+   "since_exact": true
+  },
+  {
+   "id": "h-tarvin-steve",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "2",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Steve Tarvin",
+   "last": "Tarvin",
+   "d": "2",
+   "party": "R",
+   "page": 849,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/849",
+   "office": [
+    "613-A Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 463-3793",
+   "email": "steve.tarvin@house.ga.gov",
+   "county": "Catoosa, Walker and Whitfield counties",
+   "committees": [
+    "Budget and Fiscal Affairs Oversight (Chair)",
+    "Appropriations - General Government",
+    "Defense and Veterans Affairs",
+    "Game, Fish and Parks",
+    "Insurance",
+    "Retirement",
+    "Small Business Development"
+   ],
+   "role": "",
+   "since": "2014-02-11",
+   "since_exact": true
+  },
+  {
+   "id": "h-horner-mitchell",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "3",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Mitchell Horner",
+   "last": "Horner",
+   "d": "3",
+   "party": "R",
+   "page": 5018,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5018",
+   "office": [
+    "612-B Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0325",
+   "email": "mitchell.horner@house.ga.gov",
+   "county": "Catoosa County",
+   "committees": [
+    "Budget and Fiscal Affairs Oversight",
+    "Retirement",
+    "Small Business Development",
+    "Transportation"
+   ],
+   "role": "",
+   "since": "2023-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-carpenter-kasey",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "4",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Kasey Carpenter",
+   "last": "Carpenter",
+   "d": "4",
+   "party": "R",
+   "page": 4911,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4911",
+   "office": [
+    "401-I State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-7857",
+   "email": "kasey.carpenter@house.ga.gov",
+   "county": "Whitfield County",
+   "committees": [
+    "Appropriations - Economic Development",
+    "Creative Arts and Entertainment",
+    "Higher Education",
+    "Industry and Labor",
+    "Regulated Industries",
+    "Transportation",
+    "Ways and Means"
+   ],
+   "role": "",
+   "since": "2017-11-20",
+   "since_exact": true
+  },
+  {
+   "id": "h-barton-matt",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "5",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Matt Barton",
+   "last": "Barton",
+   "d": "5",
+   "party": "R",
+   "page": 4966,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4966",
+   "office": [
+    "614-A Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-3947",
+   "email": "matt.barton@house.ga.gov",
+   "county": "Floyd and Gordon counties",
+   "committees": [
+    "Appropriations",
+    "Energy, Utilities and Telecommunications",
+    "Health",
+    "Industry and Labor",
+    "Motor Vehicles",
+    "Small Business Development",
+    "Transportation",
+    "Ways and Means"
+   ],
+   "role": "",
+   "since": "2019-02-12",
+   "since_exact": true
+  },
+  {
+   "id": "h-ridley-jason",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "6",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Jason Ridley",
+   "last": "Ridley",
+   "d": "6",
+   "party": "R",
+   "page": 4883,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4883",
+   "office": [
+    "614-B Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-3947",
+   "email": "jason.ridley@house.ga.gov",
+   "county": "Gordon, Murray and Whitfield counties",
+   "committees": [
+    "Appropriations - General Government",
+    "Banks and Banking",
+    "Budget and Fiscal Affairs Oversight",
+    "Game, Fish and Parks",
+    "Motor Vehicles",
+    "Regulated Industries",
+    "Ways and Means"
+   ],
+   "role": "",
+   "since": "2017-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-chastain-johnny",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "7",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Johnny Chastain",
+   "last": "Chastain",
+   "d": "7",
+   "party": "R",
+   "page": 5057,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5057",
+   "office": [
+    "612-E Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0325",
+   "email": "johnny.chastain@house.ga.gov",
+   "county": "Dawson, Fannin and Gilmer counties",
+   "committees": [
+    "Banks and Banking",
+    "Natural Resources and Environment",
+    "Rural Development",
+    "Small Business Development"
+   ],
+   "role": "",
+   "since": "2023-02-06",
+   "since_exact": true
+  },
+  {
+   "id": "h-gunter-stan",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "8",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Stan Gunter",
+   "last": "Gunter",
+   "d": "8",
+   "party": "R",
+   "page": 4987,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4987",
+   "office": [
+    "132 State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-5125",
+   "email": "stan.gunter@house.ga.gov",
+   "county": "Towns, Union and White counties",
+   "committees": [
+    "Judiciary (Chair)",
+    "Agriculture and Consumer Affairs",
+    "Appropriations - Judicial",
+    "Economic Development and Tourism",
+    "Ethics",
+    "Health",
+    "Judiciary Non-Civil",
+    "Rules"
+   ],
+   "role": "",
+   "since": "2021-01-11",
+   "since_exact": true
+  },
+  {
+   "id": "h-wade-will",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "9",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Will Wade",
+   "last": "Wade",
+   "d": "9",
+   "party": "R",
+   "page": 4988,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4988",
+   "office": [
+    "109 State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 651-7737",
+   "email": "will.wade@house.ga.gov",
+   "county": "Dawson, Lumpkin and White counties",
+   "committees": [
+    "Appropriations - Education",
+    "Banks and Banking",
+    "Judiciary Juvenile",
+    "State Planning and Community Affairs",
+    "Transportation"
+   ],
+   "role": "Governor's Floor Leader",
+   "since": "2021-01-11",
+   "since_exact": true
+  },
+  {
+   "id": "h-anderson-victor",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "10",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Victor Anderson",
+   "last": "Anderson",
+   "d": "10",
+   "party": "R",
+   "page": 4989,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4989",
+   "office": [
+    "612-H Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0325",
+   "email": "victor.anderson@house.ga.gov",
+   "county": "Habersham and Rabun counties",
+   "committees": [
+    "Governmental Affairs (Chair)",
+    "Appropriations - Human Resources",
+    "Energy, Utilities and Telecommunications",
+    "Industry and Labor",
+    "Intragovernmental Coordination",
+    "Public Safety and Homeland Security",
+    "Special Committee on Resource Management"
+   ],
+   "role": "",
+   "since": "2021-01-11",
+   "since_exact": true
+  },
+  {
+   "id": "h-jasperse-rick",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "11",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Rick Jasperse",
+   "last": "Jasperse",
+   "d": "11",
+   "party": "R",
+   "page": 755,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/755",
+   "office": [
+    "218-C State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-7153",
+   "email": "rick.jasperse@house.ga.gov",
+   "county": "Cherokee, Forsyth and Pickens counties",
+   "committees": [
+    "Transportation (Chair)",
+    "Agriculture and Consumer Affairs",
+    "Appropriations - Higher Education",
+    "Education",
+    "Health",
+    "Public Safety and Homeland Security",
+    "Regulated Industries",
+    "Rules"
+   ],
+   "role": "",
+   "since": "2010-05-25",
+   "since_exact": true
+  },
+  {
+   "id": "h-lumsden-eddie",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "12",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Eddie Lumsden",
+   "last": "Lumsden",
+   "d": "12",
+   "party": "R",
+   "page": 826,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/826",
+   "office": [
+    "220-A State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-7850",
+   "email": "eddie.lumsden@house.ga.gov",
+   "county": "Chattooga and Floyd counties",
+   "committees": [
+    "Insurance (Chair)",
+    "Appropriations - Economic Development",
+    "Defense and Veterans Affairs",
+    "Governmental Affairs",
+    "Human Relations and Aging",
+    "Public Safety and Homeland Security",
+    "Rules"
+   ],
+   "role": "",
+   "since": "2013-01-14",
+   "since_exact": true
+  },
+  {
+   "id": "h-dempsey-katie",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "13",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Katie Dempsey",
+   "last": "Dempsey",
+   "d": "13",
+   "party": "R",
+   "page": 92,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/92",
+   "office": [
+    "245-C State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 463-2248",
+   "email": "katie.dempsey@house.ga.gov",
+   "county": "Floyd County",
+   "committees": [
+    "Appropriations - Human Resources (Chair)",
+    "Economic Development and Tourism",
+    "Energy, Utilities and Telecommunications",
+    "Higher Education",
+    "Public and Community Health",
+    "Rules",
+    "Special Committee on Healthcare",
+    "Transportation"
+   ],
+   "role": "",
+   "since": "2007-01-08",
+   "since_exact": true
+  },
+  {
+   "id": "h-scoggins-mitchell",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "14",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Mitchell Scoggins",
+   "last": "Scoggins",
+   "d": "14",
+   "party": "R",
+   "page": 4964,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4964",
+   "office": [
+    "601-A Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0254",
+   "email": "mitchell.scoggins@house.ga.gov",
+   "county": "Bartow and Cherokee counties",
+   "committees": [
+    "Special Rules (Chair)",
+    "Budget and Fiscal Affairs Oversight",
+    "Code Revision",
+    "Higher Education",
+    "Judiciary",
+    "Reapportionment and Redistricting",
+    "Transportation"
+   ],
+   "role": "",
+   "since": "2019-01-14",
+   "since_exact": true
+  },
+  {
+   "id": "h-gambill-matthew",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "15",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Matthew Gambill",
+   "last": "Gambill",
+   "d": "15",
+   "party": "R",
+   "page": 4934,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4934",
+   "office": [
+    "109 State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 651-7737",
+   "email": "matthew.gambill@house.ga.gov",
+   "county": "Bartow County",
+   "committees": [
+    "Appropriations - Economic Development",
+    "Budget and Fiscal Affairs Oversight",
+    "Economic Development and Tourism",
+    "Higher Education",
+    "Human Relations and Aging",
+    "Insurance",
+    "Natural Resources and Environment"
+   ],
+   "role": "Governor's Floor Leader",
+   "since": "2019-01-14",
+   "since_exact": true
+  },
+  {
+   "id": "h-kelley-trey",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "16",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Trey Kelley",
+   "last": "Kelley",
+   "d": "16",
+   "party": "R",
+   "page": 825,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/825",
+   "office": [
+    "504-G Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0188",
+   "email": "trey.kelley@house.ga.gov",
+   "county": "Paulding and Polk counties",
+   "committees": [
+    "Appropriations - Judicial",
+    "Code Revision",
+    "Energy, Utilities and Telecommunications",
+    "Health",
+    "Higher Education",
+    "Judiciary",
+    "Ways and Means"
+   ],
+   "role": "",
+   "since": "2013-01-14",
+   "since_exact": true
+  },
+  {
+   "id": "h-momtahan-martin",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "17",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Martin Momtahan",
+   "last": "Momtahan",
+   "d": "17",
+   "party": "R",
+   "page": 4935,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4935",
+   "office": [
+    "501-A Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0178",
+   "email": "martin.momtahan@house.ga.gov",
+   "county": "Paulding County",
+   "committees": [
+    "Code Revision (Chair)",
+    "Appropriations - Transportation",
+    "Creative Arts and Entertainment",
+    "Governmental Affairs",
+    "Interstate Cooperation",
+    "Judiciary",
+    "MARTOC",
+    "Motor Vehicles",
+    "Special Rules"
+   ],
+   "role": "",
+   "since": "2019-01-14",
+   "since_exact": true
+  },
+  {
+   "id": "h-smith-tyler-paul",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "18",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Tyler Paul Smith",
+   "last": "Smith",
+   "d": "18",
+   "party": "R",
+   "page": 4990,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4990",
+   "office": [
+    "401-K State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 463-7853",
+   "email": "tyler.smith@house.ga.gov",
+   "county": "Carroll, Haralson and Paulding counties",
+   "committees": [
+    "Judiciary Non-Civil (Chair)",
+    "Agriculture and Consumer Affairs",
+    "Insurance",
+    "Judiciary",
+    "Judiciary Juvenile",
+    "Small Business Development"
+   ],
+   "role": "",
+   "since": "2020-01-11",
+   "since_exact": true
+  },
+  {
+   "id": "h-gullett-joseph",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "19",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Joseph Gullett",
+   "last": "Gullett",
+   "d": "19",
+   "party": "R",
+   "page": 4936,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4936",
+   "office": [
+    "245-A State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 463-2248",
+   "email": "joseph.gullett@house.ga.gov",
+   "county": "Paulding County",
+   "committees": [
+    "Appropriations - Judicial (Chair)",
+    "Banks and Banking",
+    "Governmental Affairs",
+    "Insurance",
+    "Judiciary Juvenile",
+    "Judiciary Non-Civil",
+    "Technology and Infrastructure Innovation"
+   ],
+   "role": "",
+   "since": "2019-01-14",
+   "since_exact": true
+  },
+  {
+   "id": "h-byrd-charlice",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "20",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Charlice Byrd",
+   "last": "Byrd",
+   "d": "20",
+   "party": "R",
+   "page": 75,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/75",
+   "office": [
+    "508-B Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0213",
+   "email": "charlice.byrd@house.ga.gov",
+   "county": "Cherokee County",
+   "committees": [
+    "Budget and Fiscal Affairs Oversight",
+    "Economic Development and Tourism",
+    "Game, Fish and Parks",
+    "Human Relations and Aging",
+    "Judiciary Non-Civil",
+    "State Planning and Community Affairs",
+    "Transportation"
+   ],
+   "role": "",
+   "since": "2021-01-11",
+   "since_exact": true
+  },
+  {
+   "id": "h-thomas-brad",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "21",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Brad Thomas",
+   "last": "Thomas",
+   "d": "21",
+   "party": "R",
+   "page": 4991,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4991",
+   "office": [
+    "401-F Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0152",
+   "email": "brad.thomas@house.ga.gov",
+   "county": "Cherokee County",
+   "committees": [
+    "Special Committee on Resource Management (Chair)",
+    "Defense and Veterans Affairs",
+    "Energy, Utilities and Telecommunications",
+    "Governmental Affairs",
+    "Intragovernmental Coordination",
+    "Retirement",
+    "Technology and Infrastructure Innovation",
+    "Transportation"
+   ],
+   "role": "",
+   "since": "2021-01-11",
+   "since_exact": true
+  },
+  {
+   "id": "h-ridley-jordan",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "22",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Jordan Ridley",
+   "last": "Ridley",
+   "d": "22",
+   "party": "R",
+   "page": 5019,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5019",
+   "office": [
+    "601-D Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0254",
+   "email": "jordan.ridley@house.ga.gov",
+   "county": "Cherokee and Cobb counties",
+   "committees": [
+    "Code Revision",
+    "Energy, Utilities and Telecommunications",
+    "Game, Fish and Parks",
+    "Public Safety and Homeland Security"
+   ],
+   "role": "",
+   "since": "2023-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-ballinger-mandi",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "23",
+     "from": "2025-01-13",
+     "to": "2025-10-12"
+    }
+   ],
+   "name": "Mandi Ballinger",
+   "last": "Ballinger",
+   "d": "23",
+   "party": "R",
+   "page": 808,
+   "current": false,
+   "left": "2025-10-12",
+   "url": "https://www.legis.ga.gov/members/house/808"
+  },
+  {
+   "id": "h-fincher-bill",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "23",
+     "from": "2026-01-10",
+     "to": ""
+    }
+   ],
+   "name": "Bill Fincher",
+   "last": "Fincher",
+   "d": "23",
+   "party": "R",
+   "page": 5092,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5092",
+   "office": [
+    "601-B Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0254",
+   "email": "bill.fincher@house.ga.gov",
+   "county": "Cherokee County",
+   "committees": [
+    "Judiciary Juvenile",
+    "Judiciary Non-Civil",
+    "Transportation"
+   ],
+   "role": "",
+   "since": "2026-01-10",
+   "since_exact": true
+  },
+  {
+   "id": "h-barrett-carter",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "24",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Carter Barrett",
+   "last": "Barrett",
+   "d": "24",
+   "party": "R",
+   "page": 5020,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5020",
+   "office": [
+    "401-B Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0152",
+   "email": "carter.barrett@house.ga.gov",
+   "county": "Forsyth County",
+   "committees": [
+    "Appropriations - Higher Education",
+    "Banks and Banking",
+    "Code Revision",
+    "Higher Education",
+    "Ways and Means"
+   ],
+   "role": "",
+   "since": "2023-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-jones-todd",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "25",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Todd Jones",
+   "last": "Jones",
+   "d": "25",
+   "party": "R",
+   "page": 4885,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4885",
+   "office": [
+    "416-B State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-9210",
+   "email": "todd.jones@house.ga.gov",
+   "county": "Forsyth and Fulton counties",
+   "committees": [
+    "Technology and Infrastructure Innovation (Chair)",
+    "Appropriations - Education",
+    "Education",
+    "Energy, Utilities and Telecommunications",
+    "Health",
+    "Judiciary",
+    "Special Committee on Resource Management",
+    "Ways and Means"
+   ],
+   "role": "",
+   "since": "2017-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-mcdonald-lauren",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "26",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Lauren McDonald III",
+   "last": "McDonald",
+   "d": "26",
+   "party": "R",
+   "page": 4992,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4992",
+   "office": [
+    "401-B State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-7855",
+   "email": "lauren.mcdonald@house.ga.gov",
+   "county": "Forsyth County",
+   "committees": [
+    "Intragovernmental Coordination (Chair)",
+    "Appropriations - Public Safety",
+    "Game, Fish and Parks",
+    "Natural Resources and Environment",
+    "Public Safety and Homeland Security",
+    "Regulated Industries",
+    "Transportation"
+   ],
+   "role": "",
+   "since": "2021-01-11",
+   "since_exact": true
+  },
+  {
+   "id": "h-hawkins-lee",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "27",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Lee Hawkins",
+   "last": "Hawkins",
+   "d": "27",
+   "party": "R",
+   "page": 19,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/19",
+   "office": [
+    "401-C State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-7855",
+   "email": "lee.hawkins@house.ga.gov",
+   "county": "Hall and Lumpkin counties",
+   "committees": [
+    "Health (Chair)",
+    "Appropriations - Health",
+    "Banks and Banking",
+    "Human Relations and Aging",
+    "Insurance",
+    "Public and Community Health",
+    "Regulated Industries",
+    "Rules",
+    "Special Committee on Healthcare"
+   ],
+   "role": "",
+   "since": "2013-01-14",
+   "since_exact": true
+  },
+  {
+   "id": "h-cox-brent",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "28",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Brent Cox",
+   "last": "Cox",
+   "d": "28",
+   "party": "R",
+   "page": 5021,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5021",
+   "office": [
+    "401-C Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0152",
+   "email": "brent.cox@house.ga.gov",
+   "county": "Forsyth and Hall counties",
+   "committees": [
+    "Agriculture and Consumer Affairs",
+    "Education",
+    "Technology and Infrastructure Innovation",
+    "Transportation"
+   ],
+   "role": "",
+   "since": "2023-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-dubnik-matt",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "29",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Matt Dubnik",
+   "last": "Dubnik",
+   "d": "29",
+   "party": "R",
+   "page": 4886,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4886",
+   "office": [
+    "245-D State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 463-2246",
+   "email": "matt.dubnik@house.ga.gov",
+   "county": "Hall County",
+   "committees": [
+    "Appropriations - Education (Chair)",
+    "Agriculture and Consumer Affairs",
+    "Education",
+    "Game, Fish and Parks",
+    "Higher Education",
+    "Judiciary Juvenile",
+    "Regulated Industries"
+   ],
+   "role": "",
+   "since": "2017-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-mccollum-derrick",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "30",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Derrick McCollum",
+   "last": "McCollum",
+   "d": "30",
+   "party": "R",
+   "page": 5022,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5022",
+   "office": [
+    "401-D Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0152",
+   "email": "derrick.mccollum@house.ga.gov",
+   "county": "Gwinnett and Hall counties",
+   "committees": [
+    "Defense and Veterans Affairs",
+    "Natural Resources and Environment",
+    "Public Safety and Homeland Security",
+    "Regulated Industries",
+    "Transportation"
+   ],
+   "role": "",
+   "since": "2023-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-dunahoo-emory",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "31",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Emory Dunahoo Jr.",
+   "last": "Dunahoo",
+   "d": "31",
+   "party": "R",
+   "page": 797,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/797",
+   "office": [
+    "401-J State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-7857",
+   "email": "emory.dunahoo@house.ga.gov",
+   "county": "Hall and Jackson counties",
+   "committees": [
+    "Agriculture and Consumer Affairs",
+    "Appropriations - Human Resources",
+    "Banks and Banking",
+    "Energy, Utilities and Telecommunications",
+    "Game, Fish and Parks",
+    "Human Relations and Aging",
+    "State Properties"
+   ],
+   "role": "",
+   "since": "2011-12-14",
+   "since_exact": true
+  },
+  {
+   "id": "h-erwin-chris",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "32",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Chris Erwin",
+   "last": "Erwin",
+   "d": "32",
+   "party": "R",
+   "page": 4965,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4965",
+   "office": [
+    "220-B State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-7850",
+   "email": "chris.erwin@house.ga.gov",
+   "county": "Banks, Habersham, Jackson and Stephens counties",
+   "committees": [
+    "Education (Chair)",
+    "Appropriations - Education",
+    "Insurance",
+    "Intragovernmental Coordination",
+    "Retirement",
+    "Rules",
+    "State Planning and Community Affairs"
+   ],
+   "role": "",
+   "since": "2019-04-26",
+   "since_exact": true
+  },
+  {
+   "id": "h-powell-alan",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "33",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Alan Powell",
+   "last": "Powell",
+   "d": "33",
+   "party": "R",
+   "page": 187,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/187",
+   "office": [
+    "613-B Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 463-3793",
+   "email": "alan.powell@house.ga.gov",
+   "county": "Franklin, Hart and Madison counties",
+   "committees": [
+    "Regulated Industries (Chair)",
+    "Appropriations - Public Safety",
+    "Governmental Affairs",
+    "Motor Vehicles",
+    "Public Safety and Homeland Security",
+    "Rules",
+    "Transportation"
+   ],
+   "role": "",
+   "since": "1991-01-14",
+   "since_exact": true
+  },
+  {
+   "id": "h-seabaugh-devan",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "34",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Devan Seabaugh",
+   "last": "Seabaugh",
+   "d": "34",
+   "party": "R",
+   "page": 5009,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5009",
+   "office": [
+    "109 State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 651-7737",
+   "email": "devan.seabaugh@house.ga.gov",
+   "county": "Cobb County",
+   "committees": [
+    "Appropriations - Health",
+    "Creative Arts and Entertainment",
+    "Energy, Utilities and Telecommunications",
+    "Industry and Labor",
+    "Public and Community Health",
+    "Transportation"
+   ],
+   "role": "Governor's Floor Leader",
+   "since": "2021-07-21",
+   "since_exact": true
+  },
+  {
+   "id": "h-campbell-lisa",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "35",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Lisa Campbell",
+   "last": "Campbell",
+   "d": "35",
+   "party": "D",
+   "page": 5023,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5023",
+   "office": [
+    "507-F Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0202",
+   "email": "lisa.campbell@house.ga.gov",
+   "county": "Cobb County",
+   "committees": [
+    "Budget and Fiscal Affairs Oversight",
+    "Human Relations and Aging",
+    "Interstate Cooperation"
+   ],
+   "role": "",
+   "since": "2023-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-ehrhart-ginny",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "36",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Ginny Ehrhart",
+   "last": "Ehrhart",
+   "d": "36",
+   "party": "R",
+   "page": 4937,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4937",
+   "office": [
+    "415 State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-5024",
+   "email": "ginny.ehrhart@house.ga.gov",
+   "county": "Cobb County",
+   "committees": [
+    "Higher Education",
+    "Information and Audits",
+    "Interstate Cooperation",
+    "Intragovernmental Coordination",
+    "Regulated Industries",
+    "Technology and Infrastructure Innovation",
+    "Transportation"
+   ],
+   "role": "Majority Caucus Secretary/Treasurer",
+   "since": "2019-01-14",
+   "since_exact": true
+  },
+  {
+   "id": "h-williams-mary-frances",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "37",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Mary Frances Williams",
+   "last": "Williams",
+   "d": "37",
+   "party": "D",
+   "page": 4938,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4938",
+   "office": [
+    "607-C Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0287",
+   "email": "maryfrances.williams@house.ga.gov",
+   "county": "Cobb County",
+   "committees": [
+    "Energy, Utilities and Telecommunications",
+    "Governmental Affairs",
+    "Natural Resources and Environment",
+    "Retirement"
+   ],
+   "role": "",
+   "since": "2019-01-14",
+   "since_exact": true
+  },
+  {
+   "id": "h-wilkerson-david",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "38",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "David Wilkerson",
+   "last": "Wilkerson",
+   "d": "38",
+   "party": "D",
+   "page": 760,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/760",
+   "office": [
+    "611-E Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0314",
+   "email": "david.wilkerson@house.ga.gov",
+   "county": "Cobb County",
+   "committees": [
+    "Budget and Fiscal Affairs Oversight",
+    "Education",
+    "Judiciary Juvenile",
+    "Retirement"
+   ],
+   "role": "",
+   "since": "2011-01-10",
+   "since_exact": true
+  },
+  {
+   "id": "h-cummings-terry",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "39",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Terry Cummings",
+   "last": "Cummings",
+   "d": "39",
+   "party": "D",
+   "page": 5024,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5024",
+   "office": [
+    "507-E Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0202",
+   "email": "terry.cummings@house.ga.gov",
+   "county": "Cobb County",
+   "committees": [
+    "Banks and Banking",
+    "Public Safety and Homeland Security",
+    "State Properties"
+   ],
+   "role": "",
+   "since": "2023-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-new-kimberly",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "40",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Kimberly New",
+   "last": "New",
+   "d": "40",
+   "party": "R",
+   "page": 5030,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5030",
+   "office": [
+    "612-F Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0102",
+   "email": "kimberly.new@house.ga.gov",
+   "county": "Douglas and Paulding counties",
+   "committees": [
+    "Appropriations - Transportation",
+    "Intragovernmental Coordination",
+    "Motor Vehicles",
+    "Natural Resources and Environment",
+    "Public Safety and Homeland Security"
+   ],
+   "role": "",
+   "since": "2023-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-smith-michael",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "41",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Michael Smith",
+   "last": "Smith",
+   "d": "41",
+   "party": "D",
+   "page": 832,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/832",
+   "office": [
+    "604-F Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0265",
+   "email": "michael.smith@house.ga.gov",
+   "county": "Cobb County",
+   "committees": [
+    "Economic Development and Tourism",
+    "Interstate Cooperation",
+    "Regulated Industries",
+    "State Properties",
+    "Transportation"
+   ],
+   "role": "",
+   "since": "2013-01-14",
+   "since_exact": true
+  },
+  {
+   "id": "h-sanchez-gabriel",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "42",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Gabriel Sanchez",
+   "last": "Sanchez",
+   "d": "42",
+   "party": "D",
+   "page": 5068,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5068",
+   "office": [
+    "411-G Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0126",
+   "email": "gabriel.sanchez@house.ga.gov",
+   "county": "Cobb County",
+   "committees": [
+    "Budget and Fiscal Affairs Oversight",
+    "Governmental Affairs",
+    "Interstate Cooperation"
+   ],
+   "role": "",
+   "since": "2025-01-13",
+   "since_exact": true
+  },
+  {
+   "id": "h-adesanya-solomon",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "43",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Solomon Adesanya",
+   "last": "Adesanya",
+   "d": "43",
+   "party": "D",
+   "page": 5025,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5025",
+   "office": [
+    "509-E Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0220",
+   "email": "solomon.adesanya@house.ga.gov",
+   "county": "Cobb County",
+   "committees": [
+    "Economic Development and Tourism",
+    "Governmental Affairs",
+    "Small Business Development"
+   ],
+   "role": "Minority Caucus Treasurer",
+   "since": "2023-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-parsons-don",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "44",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Don Parsons",
+   "last": "Parsons",
+   "d": "44",
+   "party": "R",
+   "page": 184,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/184",
+   "office": [
+    "402 State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-5143",
+   "email": "don.parsons@house.ga.gov",
+   "county": "Cherokee and Cobb counties",
+   "committees": [
+    "Energy, Utilities and Telecommunications (Chair)",
+    "Appropriations - General Government",
+    "Code Revision",
+    "Health",
+    "Intragovernmental Coordination",
+    "Special Committee on Resource Management",
+    "Technology and Infrastructure Innovation",
+    "Ways and Means"
+   ],
+   "role": "",
+   "since": "1995-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-cooper-sharon",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "45",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Sharon Cooper",
+   "last": "Cooper",
+   "d": "45",
+   "party": "R",
+   "page": 86,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/86",
+   "office": [
+    "436 State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-5069",
+   "email": "sharon.cooper@house.ga.gov",
+   "county": "Cobb County",
+   "committees": [
+    "Public and Community Health (Chair)",
+    "Health",
+    "Human Relations and Aging",
+    "Intragovernmental Coordination",
+    "Judiciary Non-Civil",
+    "Regulated Industries",
+    "Rules",
+    "Special Committee on Healthcare"
+   ],
+   "role": "",
+   "since": "1997-01-13",
+   "since_exact": true
+  },
+  {
+   "id": "h-carson-john",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "46",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "John Carson",
+   "last": "Carson",
+   "d": "46",
+   "party": "R",
+   "page": 795,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/795",
+   "office": [
+    "401-E State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-7855",
+   "email": "john.carson@house.ga.gov",
+   "county": "Cherokee and Cobb counties",
+   "committees": [
+    "Retirement (Chair)",
+    "Appropriations - Transportation",
+    "Energy, Utilities and Telecommunications",
+    "Insurance",
+    "Rules",
+    "Transportation",
+    "Ways and Means"
+   ],
+   "role": "",
+   "since": "2011-11-01",
+   "since_exact": true
+  },
+  {
+   "id": "h-jones-jan",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "47",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Jan Jones",
+   "last": "Jones",
+   "d": "47",
+   "party": "R",
+   "page": 142,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/142",
+   "office": [
+    "340 State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-5072",
+   "email": "jan.jones@house.ga.gov",
+   "county": "Cherokee and Fulton counties",
+   "committees": [
+    "Appropriations - Education",
+    "Education",
+    "Ethics",
+    "Reapportionment and Redistricting",
+    "Regulated Industries",
+    "Rules",
+    "Technology and Infrastructure Innovation"
+   ],
+   "role": "Speaker Pro Tempore",
+   "since": "2003-01-13",
+   "since_exact": true
+  },
+  {
+   "id": "h-hilton-scott",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "48",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Scott Hilton",
+   "last": "Hilton",
+   "d": "48",
+   "party": "R",
+   "page": 4899,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4899",
+   "office": [
+    "504-A Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0188",
+   "email": "scott.hilton@house.ga.gov",
+   "county": "Fulton and Gwinnett counties",
+   "committees": [
+    "Information and Audits (Chair)",
+    "Creative Arts and Entertainment",
+    "Education",
+    "MARTOC",
+    "Public and Community Health",
+    "Special Rules",
+    "State Properties",
+    "Ways and Means"
+   ],
+   "role": "",
+   "since": "2023-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-martin-chuck",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "49",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Chuck Martin",
+   "last": "Martin",
+   "d": "49",
+   "party": "R",
+   "page": 164,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/164",
+   "office": [
+    "417-A State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-5146",
+   "email": "chuck.martin@house.ga.gov",
+   "county": "Fulton County",
+   "committees": [
+    "Higher Education (Chair)",
+    "Appropriations - Higher Education",
+    "Energy, Utilities and Telecommunications",
+    "Regulated Industries",
+    "Retirement",
+    "Rules",
+    "Ways and Means"
+   ],
+   "role": "",
+   "since": "2003-01-13",
+   "since_exact": true
+  },
+  {
+   "id": "h-au-michelle",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "50",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Michelle Au",
+   "last": "Au",
+   "d": "50",
+   "party": "D",
+   "page": 4983,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4983",
+   "office": [
+    "611-G Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0314",
+   "email": "michelle.au@house.ga.gov",
+   "county": "Fulton County",
+   "committees": [
+    "Appropriations - Health",
+    "Budget and Fiscal Affairs Oversight",
+    "Public and Community Health",
+    "Special Rules"
+   ],
+   "role": "",
+   "since": "2023-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-panitch-esther",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "51",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Esther Panitch",
+   "last": "Panitch",
+   "d": "51",
+   "party": "D",
+   "page": 5026,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5026",
+   "office": [
+    "607-B Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0287",
+   "email": "esther.panitch@house.ga.gov",
+   "county": "Fulton County",
+   "committees": [
+    "Judiciary Juvenile",
+    "Judiciary Non-Civil",
+    "State Planning and Community Affairs"
+   ],
+   "role": "",
+   "since": "2023-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-roberts-shea",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "52",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Shea Roberts",
+   "last": "Roberts",
+   "d": "52",
+   "party": "D",
+   "page": 4994,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4994",
+   "office": [
+    "608-B Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0298",
+   "email": "shea.roberts@house.ga.gov",
+   "county": "DeKalb and Fulton counties",
+   "committees": [
+    "Creative Arts and Entertainment",
+    "Governmental Affairs",
+    "Judiciary Non-Civil",
+    "State Planning and Community Affairs"
+   ],
+   "role": "",
+   "since": "2021-01-11",
+   "since_exact": true
+  },
+  {
+   "id": "h-silcox-deborah",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "53",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Deborah Silcox",
+   "last": "Silcox",
+   "d": "53",
+   "party": "R",
+   "page": 4887,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4887",
+   "office": [
+    "408-A Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 657-1803",
+   "email": "deborah.silcox@house.ga.gov",
+   "county": "Fulton County",
+   "committees": [
+    "MARTOC (Chair)",
+    "Code Revision",
+    "Health",
+    "Judiciary",
+    "Judiciary Non-Civil",
+    "Urban Affairs"
+   ],
+   "role": "",
+   "since": "2023-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-holland-betsy",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "54",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Betsy Holland",
+   "last": "Holland",
+   "d": "54",
+   "party": "D",
+   "page": 4943,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4943",
+   "office": [
+    "409-B Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0116",
+   "email": "betsy.holland@house.ga.gov",
+   "county": "Fulton County",
+   "committees": [
+    "Creative Arts and Entertainment",
+    "Higher Education",
+    "Intragovernmental Coordination",
+    "Small Business Development"
+   ],
+   "role": "",
+   "since": "2019-01-14",
+   "since_exact": true
+  },
+  {
+   "id": "h-willis-inga",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "55",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Inga Willis",
+   "last": "Willis",
+   "d": "55",
+   "party": "D",
+   "page": 5027,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5027",
+   "office": [
+    "511-E Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-6372",
+   "email": "inga.willis@house.ga.gov",
+   "county": "Fulton County",
+   "committees": [
+    "Agriculture and Consumer Affairs",
+    "Economic Development and Tourism",
+    "Small Business Development"
+   ],
+   "role": "",
+   "since": "2023-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-berry-bryce",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "56",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Bryce Berry",
+   "last": "Berry",
+   "d": "56",
+   "party": "D",
+   "page": 5069,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5069",
+   "office": [
+    "509-B Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0220",
+   "email": "bryce.berry@house.ga.gov",
+   "county": "Fulton County",
+   "committees": [
+    "Economic Development and Tourism",
+    "Information and Audits",
+    "Small Business Development"
+   ],
+   "role": "",
+   "since": "2025-01-13",
+   "since_exact": true
+  },
+  {
+   "id": "h-evans-stacey",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "57",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Stacey Evans",
+   "last": "Evans",
+   "d": "57",
+   "party": "D",
+   "page": 762,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/762",
+   "office": [
+    "409-D Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0116",
+   "email": "stacey.evans@house.ga.gov",
+   "county": "Fulton County",
+   "committees": [
+    "Appropriations - Judicial",
+    "Judiciary",
+    "Retirement",
+    "Rules",
+    "Technology and Infrastructure Innovation"
+   ],
+   "role": "",
+   "since": "2021-01-11",
+   "since_exact": true
+  },
+  {
+   "id": "h-cannon-park",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "58",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Park Cannon",
+   "last": "Cannon",
+   "d": "58",
+   "party": "D",
+   "page": 4880,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4880",
+   "office": [
+    "607-H Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0287",
+   "email": "park.cannon@house.ga.gov",
+   "county": "Fulton County",
+   "committees": [
+    "Creative Arts and Entertainment",
+    "Ethics",
+    "Human Relations and Aging",
+    "Insurance",
+    "Public and Community Health",
+    "Urban Affairs"
+   ],
+   "role": "Minority Caucus Secretary",
+   "since": "2016-02-22",
+   "since_exact": true
+  },
+  {
+   "id": "h-olaleye-phil",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "59",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Phil Olaleye",
+   "last": "Olaleye",
+   "d": "59",
+   "party": "D",
+   "page": 5028,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5028",
+   "office": [
+    "509-F Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0220",
+   "email": "phil.olaleye@house.ga.gov",
+   "county": "Fulton County",
+   "committees": [
+    "Education",
+    "Governmental Affairs",
+    "Information and Audits"
+   ],
+   "role": "",
+   "since": "2023-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-jones-sheila",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "60",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Sheila Jones",
+   "last": "Jones",
+   "d": "60",
+   "party": "D",
+   "page": 143,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/143",
+   "office": [
+    "404-A Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0308",
+   "email": "sheila.jones@house.ga.gov",
+   "county": "Cobb and Fulton counties",
+   "committees": [
+    "Appropriations - Higher Education",
+    "Health",
+    "Judiciary Juvenile",
+    "Transportation",
+    "Ways and Means"
+   ],
+   "role": "",
+   "since": "2005-01-10",
+   "since_exact": true
+  },
+  {
+   "id": "h-mcqueen-mekyah",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "61",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Mekyah McQueen",
+   "last": "McQueen",
+   "d": "61",
+   "party": "D",
+   "page": 5070,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5070",
+   "office": [
+    "404-B Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0109",
+   "email": "mekyah.mcqueen@house.ga.gov",
+   "county": "Cobb and Fulton counties",
+   "committees": [
+    "Code Revision",
+    "Creative Arts and Entertainment",
+    "Special Rules"
+   ],
+   "role": "",
+   "since": "2025-01-13",
+   "since_exact": true
+  },
+  {
+   "id": "h-miller-tanya-f",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "62",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Tanya F. Miller",
+   "last": "Miller",
+   "d": "62",
+   "party": "D",
+   "page": 5029,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5029",
+   "office": [
+    "608-A Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0298",
+   "email": "tanya.miller@house.ga.gov",
+   "county": "Fulton County",
+   "committees": [
+    "Code Revision",
+    "Ethics",
+    "Information and Audits",
+    "Rules"
+   ],
+   "role": "Minority Caucus Chairman",
+   "since": "2023-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-schofield-kim",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "63",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Kim Schofield",
+   "last": "Schofield",
+   "d": "63",
+   "party": "D",
+   "page": 4916,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4916",
+   "office": [
+    "608-C Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0298",
+   "email": "kim.schofield@house.ga.gov",
+   "county": "Fulton County",
+   "committees": [
+    "Creative Arts and Entertainment",
+    "Health",
+    "Industry and Labor",
+    "Small Business Development",
+    "Urban Affairs"
+   ],
+   "role": "",
+   "since": "2017-12-15",
+   "since_exact": true
+  },
+  {
+   "id": "h-baker-sylvia-wayfer",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "64",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Sylvia Wayfer Baker",
+   "last": "Baker",
+   "d": "64",
+   "party": "D",
+   "page": 5071,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5071",
+   "office": [
+    "511-D Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-7859",
+   "email": "sylvia.wayfer@house.ga.gov",
+   "county": "Douglas County",
+   "committees": [
+    "Code Revision",
+    "Defense and Veterans Affairs",
+    "Special Rules"
+   ],
+   "role": "",
+   "since": "2025-01-13",
+   "since_exact": true
+  },
+  {
+   "id": "h-dawson-robert",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "65",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Robert Dawson",
+   "last": "Dawson",
+   "d": "65",
+   "party": "D",
+   "page": 5072,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5072",
+   "office": [
+    "511-C Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-7859",
+   "email": "robert.dawson@house.ga.gov",
+   "county": "Coweta and Fulton counties",
+   "committees": [
+    "Agriculture and Consumer Affairs",
+    "Energy, Utilities and Telecommunications",
+    "Information and Audits",
+    "Intragovernmental Coordination"
+   ],
+   "role": "",
+   "since": "2025-01-13",
+   "since_exact": true
+  },
+  {
+   "id": "h-alexander-kimberly",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "66",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Kimberly Alexander",
+   "last": "Alexander",
+   "d": "66",
+   "party": "D",
+   "page": 806,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/806",
+   "office": [
+    "512-A Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-7859",
+   "email": "kimberly.alexander@house.ga.gov",
+   "county": "Douglas County",
+   "committees": [
+    "Appropriations - Education",
+    "Banks and Banking",
+    "Economic Development and Tourism",
+    "Motor Vehicles",
+    "Reapportionment and Redistricting"
+   ],
+   "role": "",
+   "since": "2013-01-14",
+   "since_exact": true
+  },
+  {
+   "id": "h-glaize-lydia",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "67",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Lydia Glaize",
+   "last": "Glaize",
+   "d": "67",
+   "party": "D",
+   "page": 5031,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5031",
+   "office": [
+    "409-C Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0116",
+   "email": "lydia.glaize@house.ga.gov",
+   "county": "Coweta and Fulton counties",
+   "committees": [
+    "Appropriations - Human Resources",
+    "Education",
+    "Higher Education"
+   ],
+   "role": "",
+   "since": "2023-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-jackson-derrick",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "68",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Derrick Jackson",
+   "last": "Jackson",
+   "d": "68",
+   "party": "D",
+   "page": 4891,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4891",
+   "office": [
+    "512-C Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-7859",
+   "email": "derrick.jackson@house.ga.gov",
+   "county": "Fayette and Fulton counties",
+   "committees": [
+    "Budget and Fiscal Affairs Oversight",
+    "Defense and Veterans Affairs",
+    "Regulated Industries",
+    "State Planning and Community Affairs"
+   ],
+   "role": "",
+   "since": "2023-06-29",
+   "since_exact": true
+  },
+  {
+   "id": "h-bazemore-debra",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "69",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Debra Bazemore",
+   "last": "Bazemore",
+   "d": "69",
+   "party": "D",
+   "page": 4890,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4890",
+   "office": [
+    "507-D Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0202",
+   "email": "debra.bazemore@house.ga.gov",
+   "county": "Fayette and Fulton counties",
+   "committees": [
+    "Economic Development and Tourism",
+    "Governmental Affairs",
+    "Human Relations and Aging",
+    "Natural Resources and Environment",
+    "Small Business Development"
+   ],
+   "role": "",
+   "since": "2017-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-smith-lynn",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "70",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Lynn Smith",
+   "last": "Smith",
+   "d": "70",
+   "party": "R",
+   "page": 212,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/212",
+   "office": [
+    "228-C State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-7149",
+   "email": "lynn.smith@house.ga.gov",
+   "county": "Carroll and Coweta counties",
+   "committees": [
+    "Natural Resources and Environment (Chair)",
+    "Appropriations - General Government",
+    "Creative Arts and Entertainment",
+    "Economic Development and Tourism",
+    "Reapportionment and Redistricting",
+    "Rules",
+    "Small Business Development",
+    "Special Committee on Resource Management"
+   ],
+   "role": "",
+   "since": "1997-01-13",
+   "since_exact": true
+  },
+  {
+   "id": "h-howard-jutt",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "71",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Jutt Howard",
+   "last": "Howard",
+   "d": "71",
+   "party": "R",
+   "page": 5073,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5073",
+   "office": [
+    "501-D Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0177",
+   "email": "justin.howard@house.ga.gov",
+   "county": "Carroll County",
+   "committees": [
+    "Agriculture and Consumer Affairs",
+    "Interstate Cooperation",
+    "Natural Resources and Environment"
+   ],
+   "role": "",
+   "since": "2025-01-13",
+   "since_exact": true
+  },
+  {
+   "id": "h-huddleston-david",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "72",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "David Huddleston",
+   "last": "Huddleston",
+   "d": "72",
+   "party": "R",
+   "page": 5033,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5033",
+   "office": [
+    "612-G Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0325",
+   "email": "david.huddleston@house.ga.gov",
+   "county": "Carroll, Heard and Troup counties",
+   "committees": [
+    "Agriculture and Consumer Affairs",
+    "Energy, Utilities and Telecommunications",
+    "Interstate Cooperation",
+    "Natural Resources and Environment",
+    "Special Committee on Resource Management"
+   ],
+   "role": "",
+   "since": "2023-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-bonner-josh",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "73",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Josh Bonner",
+   "last": "Bonner",
+   "d": "73",
+   "party": "R",
+   "page": 4893,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4893",
+   "office": [
+    "401-F State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 463-7853",
+   "email": "josh.bonner@house.ga.gov",
+   "county": "Coweta and Fayette counties",
+   "committees": [
+    "Defense and Veterans Affairs (Chair)",
+    "Appropriations - Economic Development",
+    "Creative Arts and Entertainment",
+    "Economic Development and Tourism",
+    "Human Relations and Aging",
+    "Industry and Labor",
+    "Interstate Cooperation"
+   ],
+   "role": "",
+   "since": "2017-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-flournoy-robert",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "74",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Robert Flournoy Jr.",
+   "last": "Flournoy",
+   "d": "74",
+   "party": "D",
+   "page": 5074,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5074",
+   "office": [
+    "512-D Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-7859",
+   "email": "robert.flournoy@house.ga.gov",
+   "county": "Clayton and Henry counties",
+   "committees": [
+    "Energy, Utilities and Telecommunications",
+    "State Planning and Community Affairs",
+    "State Properties"
+   ],
+   "role": "",
+   "since": "2025-01-13",
+   "since_exact": true
+  },
+  {
+   "id": "h-bell-eric",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "75",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Eric Bell",
+   "last": "Bell",
+   "d": "75",
+   "party": "D",
+   "page": 5061,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5061",
+   "office": [
+    "411-D Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0126",
+   "email": "eric.bell@house.ga.gov",
+   "county": "Clayton County",
+   "committees": [
+    "Defense and Veterans Affairs",
+    "Human Relations and Aging",
+    "Small Business Development"
+   ],
+   "role": "",
+   "since": "2023-03-27",
+   "since_exact": true
+  },
+  {
+   "id": "h-scott-sandra",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "76",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Sandra Scott",
+   "last": "Scott",
+   "d": "76",
+   "party": "D",
+   "page": 766,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/766",
+   "office": [
+    "611-A Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0314",
+   "email": "sandra.scott@house.ga.gov",
+   "county": "Clayton County",
+   "committees": [
+    "Banks and Banking",
+    "Defense and Veterans Affairs",
+    "Human Relations and Aging",
+    "Insurance",
+    "Reapportionment and Redistricting"
+   ],
+   "role": "",
+   "since": "2011-01-10",
+   "since_exact": true
+  },
+  {
+   "id": "h-burnough-rhonda",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "77",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Rhonda Burnough",
+   "last": "Burnough",
+   "d": "77",
+   "party": "D",
+   "page": 4895,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4895",
+   "office": [
+    "409-G Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0116",
+   "email": "rhonda.burnough@house.ga.gov",
+   "county": "Clayton County",
+   "committees": [
+    "Economic Development and Tourism",
+    "Governmental Affairs",
+    "Higher Education",
+    "Small Business Development"
+   ],
+   "role": "",
+   "since": "2017-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-douglas-demetrius",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "78",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Demetrius Douglas",
+   "last": "Douglas",
+   "d": "78",
+   "party": "D",
+   "page": 817,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/817",
+   "office": [
+    "512-I Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-7859",
+   "email": "demetrius.douglas@house.ga.gov",
+   "county": "Clayton and Henry counties",
+   "committees": [
+    "Banks and Banking",
+    "Health",
+    "Insurance",
+    "Intragovernmental Coordination",
+    "MARTOC",
+    "Motor Vehicles"
+   ],
+   "role": "",
+   "since": "2013-01-14",
+   "since_exact": true
+  },
+  {
+   "id": "h-neal-yasmin",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "79",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Yasmin Neal",
+   "last": "Neal",
+   "d": "79",
+   "party": "D",
+   "page": 765,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/765",
+   "office": [
+    "511-F Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-6372",
+   "email": "yasmin.neal@house.ga.gov",
+   "county": "Clayton County",
+   "committees": [
+    "Economic Development and Tourism",
+    "Judiciary Non-Civil",
+    "Public Safety and Homeland Security",
+    "Ways and Means"
+   ],
+   "role": "",
+   "since": "2021-01-11",
+   "since_exact": true
+  },
+  {
+   "id": "h-tran-long",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "80",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Long Tran",
+   "last": "Tran",
+   "d": "80",
+   "party": "D",
+   "page": 5034,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5034",
+   "office": [
+    "512-F Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-7859",
+   "email": "long.tran@house.ga.gov",
+   "county": "DeKalb County",
+   "committees": [
+    "Creative Arts and Entertainment",
+    "Natural Resources and Environment",
+    "Technology and Infrastructure Innovation"
+   ],
+   "role": "",
+   "since": "2023-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-kahaian-noelle",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "81",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Noelle Kahaian",
+   "last": "Kahaian",
+   "d": "81",
+   "party": "R",
+   "page": 5075,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5075",
+   "office": [
+    "501-E Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0177",
+   "email": "noelle.kahaian@house.ga.gov",
+   "county": "Henry County",
+   "committees": [
+    "Defense and Veterans Affairs",
+    "Energy, Utilities and Telecommunications",
+    "State Planning and Community Affairs"
+   ],
+   "role": "",
+   "since": "2025-01-13",
+   "since_exact": true
+  },
+  {
+   "id": "h-mathiak-karen",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "82",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Karen Mathiak",
+   "last": "Mathiak",
+   "d": "82",
+   "party": "R",
+   "page": 4894,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4894",
+   "office": [
+    "508-D Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0213",
+   "email": "karen.mathiak@house.ga.gov",
+   "county": "Fayette and Spalding counties",
+   "committees": [
+    "State Planning and Community Affairs (Chair)",
+    "Appropriations - Human Resources",
+    "Health",
+    "Higher Education",
+    "Insurance",
+    "Interstate Cooperation",
+    "Intragovernmental Coordination"
+   ],
+   "role": "",
+   "since": "2017-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-lupton-karen",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "83",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Karen Lupton",
+   "last": "Lupton",
+   "d": "83",
+   "party": "D",
+   "page": 5035,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5035",
+   "office": [
+    "611-C Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0314",
+   "email": "karen.lupton@house.ga.gov",
+   "county": "DeKalb County",
+   "committees": [
+    "Education",
+    "Energy, Utilities and Telecommunications",
+    "Human Relations and Aging"
+   ],
+   "role": "",
+   "since": "2023-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-oliver-mary-margaret",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "84",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Mary Margaret Oliver",
+   "last": "Oliver",
+   "d": "84",
+   "party": "D",
+   "page": 181,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/181",
+   "office": [
+    "604-G Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0265",
+   "email": "mary.oliver@house.ga.gov",
+   "county": "DeKalb County",
+   "committees": [
+    "Appropriations - Human Resources",
+    "Governmental Affairs",
+    "Judiciary",
+    "Judiciary Juvenile",
+    "Public and Community Health",
+    "Technology and Infrastructure Innovation"
+   ],
+   "role": "",
+   "since": "2003-01-13",
+   "since_exact": true
+  },
+  {
+   "id": "h-drenner-karla",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "85",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Karla Drenner",
+   "last": "Drenner",
+   "d": "85",
+   "party": "D",
+   "page": 95,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/95",
+   "office": [
+    "507-H Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0202",
+   "email": "karla.drenner@house.ga.gov",
+   "county": "DeKalb County",
+   "committees": [
+    "Energy, Utilities and Telecommunications",
+    "Natural Resources and Environment",
+    "Public and Community Health",
+    "Rules",
+    "Small Business Development",
+    "Special Committee on Resource Management",
+    "Urban Affairs"
+   ],
+   "role": "",
+   "since": "2001-01-08",
+   "since_exact": true
+  },
+  {
+   "id": "h-barnes-imani",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "86",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Imani Barnes",
+   "last": "Barnes",
+   "d": "86",
+   "party": "D",
+   "page": 5037,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5037",
+   "office": [
+    "507-B Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0202",
+   "email": "imari.barnes@house.ga.gov",
+   "county": "DeKalb County",
+   "committees": [
+    "Higher Education",
+    "Public and Community Health",
+    "Technology and Infrastructure Innovation"
+   ],
+   "role": "",
+   "since": "2023-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-davis-viola",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "87",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Viola Davis",
+   "last": "Davis",
+   "d": "87",
+   "party": "D",
+   "page": 4947,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4947",
+   "office": [
+    "404-D Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0109",
+   "email": "viola.davis@house.ga.gov",
+   "county": "DeKalb County",
+   "committees": [
+    "Defense and Veterans Affairs",
+    "Health",
+    "Insurance",
+    "Natural Resources and Environment",
+    "Urban Affairs"
+   ],
+   "role": "",
+   "since": "2019-01-14",
+   "since_exact": true
+  },
+  {
+   "id": "h-mitchell-billy",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "88",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Billy Mitchell",
+   "last": "Mitchell",
+   "d": "88",
+   "party": "D",
+   "page": 172,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/172",
+   "office": [
+    "607-D Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0287",
+   "email": "billy.mitchell@house.ga.gov",
+   "county": "DeKalb and Gwinnett counties",
+   "committees": [
+    "Appropriations - General Government",
+    "Banks and Banking",
+    "Health",
+    "Regulated Industries",
+    "Urban Affairs"
+   ],
+   "role": "",
+   "since": "2003-01-13",
+   "since_exact": true
+  },
+  {
+   "id": "h-crawford-omari",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "89",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Omari Crawford",
+   "last": "Crawford",
+   "d": "89",
+   "party": "D",
+   "page": 5036,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5036",
+   "office": [
+    "611-F Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0314",
+   "email": "omari.crawford@house.ga.gov",
+   "county": "DeKalb County",
+   "committees": [
+    "Insurance",
+    "Intragovernmental Coordination",
+    "Judiciary"
+   ],
+   "role": "",
+   "since": "2023-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-draper-saira",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "90",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Saira Draper",
+   "last": "Draper",
+   "d": "90",
+   "party": "D",
+   "page": 5038,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5038",
+   "office": [
+    "604-D Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0265",
+   "email": "saira.draper@house.ga.gov",
+   "county": "DeKalb County",
+   "committees": [
+    "Budget and Fiscal Affairs Oversight",
+    "Judiciary Juvenile",
+    "Urban Affairs"
+   ],
+   "role": "Minority Caucus Chief Deputy Whip",
+   "since": "2023-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-moore-angela",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "91",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Angela Moore",
+   "last": "Moore",
+   "d": "91",
+   "party": "D",
+   "page": 5008,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5008",
+   "office": [
+    "411-H Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0126",
+   "email": "angela.moore@house.ga.gov",
+   "county": "DeKalb and Rockdale counties",
+   "committees": [
+    "Creative Arts and Entertainment",
+    "Energy, Utilities and Telecommunications",
+    "Higher Education"
+   ],
+   "role": "",
+   "since": "2021-03-16",
+   "since_exact": true
+  },
+  {
+   "id": "h-taylor-rhonda",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "92",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Rhonda Taylor",
+   "last": "Taylor",
+   "d": "92",
+   "party": "D",
+   "page": 4998,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4998",
+   "office": [
+    "604-E Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0265",
+   "email": "rhonda.taylor@house.ga.gov",
+   "county": "Rockdale County",
+   "committees": [
+    "Agriculture and Consumer Affairs",
+    "Judiciary Juvenile",
+    "Motor Vehicles",
+    "Special Rules"
+   ],
+   "role": "",
+   "since": "2021-01-11",
+   "since_exact": true
+  },
+  {
+   "id": "h-carter-doreen",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "93",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Doreen Carter",
+   "last": "Carter",
+   "d": "93",
+   "party": "D",
+   "page": 3877,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/3877",
+   "office": [
+    "509-G Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0220",
+   "email": "doreen.carter@house.ga.gov",
+   "county": "DeKalb, Gwinnett and Rockdale counties",
+   "committees": [
+    "Agriculture and Consumer Affairs",
+    "Code Revision",
+    "Economic Development and Tourism",
+    "Education",
+    "Small Business Development"
+   ],
+   "role": "",
+   "since": "2015-11-12",
+   "since_exact": true
+  },
+  {
+   "id": "h-bennett-karen",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "94",
+     "from": "2025-01-13",
+     "to": "2026-01-01"
+    }
+   ],
+   "name": "Karen Bennett",
+   "last": "Bennett",
+   "d": "94",
+   "party": "D",
+   "page": 810,
+   "current": false,
+   "left": "2026-01-01",
+   "url": "https://www.legis.ga.gov/members/house/810"
+  },
+  {
+   "id": "h-mason-venola",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "94",
+     "from": "2026-04-18",
+     "to": ""
+    }
+   ],
+   "name": "Venola Mason",
+   "last": "Mason",
+   "d": "94",
+   "party": "D",
+   "page": 5095,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5095",
+   "office": [
+    "411-B Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0126",
+   "email": "venola.mason@house.ga.gov",
+   "county": "DeKalb and Gwinnett counties",
+   "committees": [],
+   "role": "",
+   "since": "2026-04-18",
+   "since_exact": true
+  },
+  {
+   "id": "h-kendrick-dar-shun",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "95",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Dar'shun Kendrick",
+   "last": "Kendrick",
+   "d": "95",
+   "party": "D",
+   "page": 770,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/770",
+   "office": [
+    "507-A Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0202",
+   "email": "darshun.kendrick@house.ga.gov",
+   "county": "DeKalb and Gwinnett counties",
+   "committees": [
+    "Economic Development and Tourism",
+    "Judiciary Juvenile",
+    "Judiciary Non-Civil",
+    "Small Business Development"
+   ],
+   "role": "",
+   "since": "2011-01-10",
+   "since_exact": true
+  },
+  {
+   "id": "h-beckles-arlene",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "96",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Arlene Beckles",
+   "last": "Beckles",
+   "d": "96",
+   "party": "D",
+   "page": 5076,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5076",
+   "office": [
+    "404-C Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0109",
+   "email": "arlene.beckles@house.ga.gov",
+   "county": "Gwinnett County",
+   "committees": [
+    "Special Rules",
+    "State Properties",
+    "Technology and Infrastructure Innovation"
+   ],
+   "role": "",
+   "since": "2025-01-13",
+   "since_exact": true
+  },
+  {
+   "id": "h-romman-ruwa",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "97",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Ruwa Romman",
+   "last": "Romman",
+   "d": "97",
+   "party": "D",
+   "page": 5039,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5039",
+   "office": [
+    "509-C Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0220",
+   "email": "ruwa.romman@house.ga.gov",
+   "county": "Gwinnett County",
+   "committees": [
+    "Energy, Utilities and Telecommunications",
+    "Information and Audits",
+    "Interstate Cooperation"
+   ],
+   "role": "",
+   "since": "2023-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-lim-marvin",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "98",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Marvin Lim",
+   "last": "Lim",
+   "d": "98",
+   "party": "D",
+   "page": 4999,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4999",
+   "office": [
+    "611-B Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0314",
+   "email": "marvin.lim@house.ga.gov",
+   "county": "Gwinnett County",
+   "committees": [
+    "Agriculture and Consumer Affairs",
+    "Appropriations - Public Safety",
+    "Health",
+    "Retirement"
+   ],
+   "role": "",
+   "since": "2021-01-11",
+   "since_exact": true
+  },
+  {
+   "id": "h-reeves-matt",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "99",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Matt Reeves",
+   "last": "Reeves",
+   "d": "99",
+   "party": "R",
+   "page": 5040,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5040",
+   "office": [
+    "401-G Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0152",
+   "email": "matt.reeves@house.ga.gov",
+   "county": "Gwinnett County",
+   "committees": [
+    "Appropriations - General Government",
+    "Insurance",
+    "Judiciary",
+    "Reapportionment and Redistricting"
+   ],
+   "role": "",
+   "since": "2023-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-clark-david",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "100",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "David Clark",
+   "last": "Clark",
+   "d": "100",
+   "party": "R",
+   "page": 867,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/867",
+   "office": [
+    "504-E Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0188",
+   "email": "david.clark@house.ga.gov",
+   "county": "Forsyth, Gwinnett and Hall counties",
+   "committees": [
+    "Defense and Veterans Affairs",
+    "Economic Development and Tourism",
+    "Education",
+    "Health",
+    "Interstate Cooperation",
+    "Intragovernmental Coordination",
+    "Transportation"
+   ],
+   "role": "",
+   "since": "2014-01-12",
+   "since_exact": true
+  },
+  {
+   "id": "h-holcomb-scott",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "101",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Scott Holcomb",
+   "last": "Holcomb",
+   "d": "101",
+   "party": "D",
+   "page": 769,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/769",
+   "office": [
+    "511-I Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-6372",
+   "email": "scott.holcomb@house.ga.gov",
+   "county": "DeKalb County",
+   "committees": [
+    "Appropriations - Judicial",
+    "Defense and Veterans Affairs",
+    "Higher Education",
+    "Judiciary",
+    "Public Safety and Homeland Security",
+    "Rules",
+    "Technology and Infrastructure Innovation",
+    "Ways and Means"
+   ],
+   "role": "",
+   "since": "2011-01-10",
+   "since_exact": true
+  },
+  {
+   "id": "h-okoye-gabe",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "102",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Gabe Okoye",
+   "last": "Okoye",
+   "d": "102",
+   "party": "D",
+   "page": 5041,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5041",
+   "office": [
+    "509-D Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0220",
+   "email": "gabe.okoye@house.ga.gov",
+   "county": "Gwinnett County",
+   "committees": [
+    "Energy, Utilities and Telecommunications",
+    "Human Relations and Aging",
+    "Small Business Development"
+   ],
+   "role": "",
+   "since": "2023-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-hong-soo",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "103",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Soo Hong",
+   "last": "Hong",
+   "d": "103",
+   "party": "R",
+   "page": 5042,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5042",
+   "office": [
+    "415 State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-5025",
+   "email": "soo.hong@house.ga.gov",
+   "county": "Gwinnett and Hall counties",
+   "committees": [
+    "Judiciary",
+    "Judiciary Non-Civil",
+    "Reapportionment and Redistricting",
+    "Ways and Means"
+   ],
+   "role": "Majority Caucus Vice-Chairman",
+   "since": "2023-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-efstration-chuck",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "104",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Chuck Efstration",
+   "last": "Efstration",
+   "d": "104",
+   "party": "R",
+   "page": 846,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/846",
+   "office": [
+    "338 State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-5052",
+   "email": "chuck.efstration@house.ga.gov",
+   "county": "Barrow and Gwinnett counties",
+   "committees": [
+    "Appropriations - Judicial",
+    "Ethics",
+    "Insurance",
+    "Judiciary",
+    "Judiciary Juvenile",
+    "Judiciary Non-Civil",
+    "Reapportionment and Redistricting",
+    "Rules",
+    "Ways and Means"
+   ],
+   "role": "Majority Leader",
+   "since": "2013-12-13",
+   "since_exact": true
+  },
+  {
+   "id": "h-donatucci-sandy",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "105",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Sandy Donatucci",
+   "last": "Donatucci",
+   "d": "105",
+   "party": "R",
+   "page": 5077,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5077",
+   "office": [
+    "501-B Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0177",
+   "email": "sandy.donatucci@house.ga.gov",
+   "county": "Gwinnett County",
+   "committees": [
+    "Education",
+    "Intragovernmental Coordination",
+    "Transportation"
+   ],
+   "role": "",
+   "since": "2025-01-13",
+   "since_exact": true
+  },
+  {
+   "id": "h-ali-akbar",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "106",
+     "from": "2025-12-18",
+     "to": ""
+    }
+   ],
+   "name": "Akbar Ali",
+   "last": "Ali",
+   "d": "106",
+   "party": "D",
+   "page": 5089,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5089",
+   "office": [
+    "409-E Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0116",
+   "email": "akbar.ali@house.ga.gov",
+   "county": "Gwinnett County",
+   "committees": [
+    "Creative Arts and Entertainment",
+    "Economic Development and Tourism",
+    "Urban Affairs"
+   ],
+   "role": "",
+   "since": "2025-12-18",
+   "since_exact": true
+  },
+  {
+   "id": "h-hutchinson-shelly",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "106",
+     "from": "2025-01-13",
+     "to": "2025-09-05"
+    }
+   ],
+   "name": "Shelly Hutchinson",
+   "last": "Hutchinson",
+   "d": "106",
+   "party": "D",
+   "page": 4952,
+   "current": false,
+   "left": "2025-09-05",
+   "url": "https://www.legis.ga.gov/members/house/4952"
+  },
+  {
+   "id": "h-park-sam",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "107",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Sam Park",
+   "last": "Park",
+   "d": "107",
+   "party": "D",
+   "page": 4901,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4901",
+   "office": [
+    "609 Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-5059",
+   "email": "samuel.park@house.ga.gov",
+   "county": "Gwinnett County",
+   "committees": [
+    "Appropriations - Judicial",
+    "Ethics",
+    "Higher Education",
+    "Industry and Labor",
+    "Intragovernmental Coordination",
+    "Rules",
+    "Technology and Infrastructure Innovation"
+   ],
+   "role": "Minority Caucus Whip",
+   "since": "2017-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-clark-jasmine",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "108",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Jasmine Clark",
+   "last": "Clark",
+   "d": "108",
+   "party": "D",
+   "page": 4953,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4953",
+   "office": [
+    "607-E Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0287",
+   "email": "jasmine.clark@house.ga.gov",
+   "county": "Gwinnett County",
+   "committees": [
+    "Banks and Banking",
+    "Budget and Fiscal Affairs Oversight",
+    "Health",
+    "Higher Education",
+    "Interstate Cooperation"
+   ],
+   "role": "",
+   "since": "2019-01-14",
+   "since_exact": true
+  },
+  {
+   "id": "h-mcclain-dewey",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "109",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Dewey McClain",
+   "last": "McClain",
+   "d": "109",
+   "party": "D",
+   "page": 845,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/845",
+   "office": [
+    "509-A Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0220",
+   "email": "dewey.mcclain@house.ga.gov",
+   "county": "Gwinnett County",
+   "committees": [
+    "Game, Fish and Parks",
+    "Industry and Labor",
+    "Motor Vehicles",
+    "State Planning and Community Affairs"
+   ],
+   "role": "",
+   "since": "2013-12-05",
+   "since_exact": true
+  },
+  {
+   "id": "h-adeyina-segun",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "110",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Segun Adeyina",
+   "last": "Adeyina",
+   "d": "110",
+   "party": "D",
+   "page": 5044,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5044",
+   "office": [
+    "511-B Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-6372",
+   "email": "segun.adeyina@house.ga.gov",
+   "county": "Gwinnett County",
+   "committees": [
+    "Creative Arts and Entertainment",
+    "Education",
+    "Technology and Infrastructure Innovation"
+   ],
+   "role": "",
+   "since": "2023-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-martinez-reynaldo",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "111",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Reynaldo \"Rey\" Martinez",
+   "last": "Martinez",
+   "d": "111",
+   "party": "R",
+   "page": 5045,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5045",
+   "office": [
+    "601-A Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0254",
+   "email": "reynaldo.martinez@house.ga.gov",
+   "county": "Gwinnett and Walton counties",
+   "committees": [
+    "Agriculture and Consumer Affairs",
+    "Defense and Veterans Affairs",
+    "Intragovernmental Coordination",
+    "Small Business Development"
+   ],
+   "role": "",
+   "since": "2023-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-williamson-bruce",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "112",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Bruce Williamson",
+   "last": "Williamson",
+   "d": "112",
+   "party": "R",
+   "page": 778,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/778",
+   "office": [
+    "415 State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-5025",
+   "email": "bruce.williamson@house.ga.gov",
+   "county": "Gwinnett and Walton counties",
+   "committees": [
+    "Banks and Banking",
+    "Energy, Utilities and Telecommunications",
+    "Ethics",
+    "Insurance",
+    "Regulated Industries",
+    "Rules",
+    "Transportation",
+    "Ways and Means"
+   ],
+   "role": "Majority Caucus Chairman",
+   "since": "2011-01-10",
+   "since_exact": true
+  },
+  {
+   "id": "h-henderson-sharon",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "113",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Sharon Henderson",
+   "last": "Henderson",
+   "d": "113",
+   "party": "D",
+   "page": 5003,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5003",
+   "office": [
+    "512-E Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-7859",
+   "email": "sharon.henderson@house.ga.gov",
+   "county": "Newton County",
+   "committees": [
+    "Banks and Banking",
+    "Budget and Fiscal Affairs Oversight",
+    "Game, Fish and Parks",
+    "Retirement"
+   ],
+   "role": "Suspended from office by executive order, Jan. 22, 2026",
+   "since": "2021-01-11",
+   "since_exact": true
+  },
+  {
+   "id": "h-fleming-tim",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "114",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Tim Fleming",
+   "last": "Fleming",
+   "d": "114",
+   "party": "R",
+   "page": 5046,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5046",
+   "office": [
+    "504-D Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0188",
+   "email": "tim.fleming@house.ga.gov",
+   "county": "Morgan, Newton and Walton counties",
+   "committees": [
+    "Budget and Fiscal Affairs Oversight",
+    "Governmental Affairs",
+    "Higher Education",
+    "Information and Audits"
+   ],
+   "role": "",
+   "since": "2023-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-lewis-ward-regina",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "115",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Regina Lewis-Ward",
+   "last": "Lewis-Ward",
+   "d": "115",
+   "party": "D",
+   "page": 5001,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5001",
+   "office": [
+    "607-A Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0287",
+   "email": "regina.lewis-ward@house.ga.gov",
+   "county": "DeKalb and Henry counties",
+   "committees": [
+    "Agriculture and Consumer Affairs",
+    "Banks and Banking",
+    "Energy, Utilities and Telecommunications",
+    "Interstate Cooperation"
+   ],
+   "role": "",
+   "since": "2021-01-11",
+   "since_exact": true
+  },
+  {
+   "id": "h-holly-el-mahdi",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "116",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "El-Mahdi Holly",
+   "last": "Holly",
+   "d": "116",
+   "party": "D",
+   "page": 4954,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4954",
+   "office": [
+    "607-F Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0287",
+   "email": "el-mahdi.holly@house.ga.gov",
+   "county": "DeKalb and Henry counties",
+   "committees": [
+    "Code Revision",
+    "Industry and Labor",
+    "Judiciary Non-Civil",
+    "Small Business Development",
+    "Transportation"
+   ],
+   "role": "",
+   "since": "2019-01-14",
+   "since_exact": true
+  },
+  {
+   "id": "h-santos-mary-ann",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "117",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Mary Ann Santos",
+   "last": "Santos",
+   "d": "117",
+   "party": "D",
+   "page": 5078,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5078",
+   "office": [
+    "507-C Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0202",
+   "email": "maryann.santos@house.ga.gov",
+   "county": "Henry County",
+   "committees": [
+    "Code Revision",
+    "Judiciary Juvenile",
+    "State Properties"
+   ],
+   "role": "",
+   "since": "2025-01-13",
+   "since_exact": true
+  },
+  {
+   "id": "h-crowe-clint",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "118",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Clint Crowe",
+   "last": "Crowe",
+   "d": "118",
+   "party": "R",
+   "page": 5002,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5002",
+   "office": [
+    "612-A Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0325",
+   "email": "clint.crowe@house.ga.gov",
+   "county": "Butts, Monroe and Newton counties",
+   "committees": [
+    "Public Safety and Homeland Security (Chair)",
+    "Banks and Banking",
+    "Judiciary Non-Civil",
+    "State Planning and Community Affairs",
+    "Technology and Infrastructure Innovation",
+    "Ways and Means"
+   ],
+   "role": "",
+   "since": "2021-01-11",
+   "since_exact": true
+  },
+  {
+   "id": "h-persinger-holt",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "119",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Holt Persinger",
+   "last": "Persinger",
+   "d": "119",
+   "party": "R",
+   "page": 5060,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5060",
+   "office": [
+    "508-C Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0213",
+   "email": "holt.persinger@house.ga.gov",
+   "county": "Barrow and Jackson counties",
+   "committees": [
+    "Budget and Fiscal Affairs Oversight",
+    "Economic Development and Tourism",
+    "Natural Resources and Environment",
+    "Transportation"
+   ],
+   "role": "",
+   "since": "2023-03-06",
+   "since_exact": true
+  },
+  {
+   "id": "h-gaines-houston",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "120",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Houston Gaines",
+   "last": "Gaines",
+   "d": "120",
+   "party": "R",
+   "page": 4955,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4955",
+   "office": [
+    "401-A Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0152",
+   "email": "houston.gaines@house.ga.gov",
+   "county": "Barrow, Clarke, Jackson and Oconee counties",
+   "committees": [
+    "Appropriations",
+    "Creative Arts and Entertainment",
+    "Ethics",
+    "Governmental Affairs",
+    "Insurance",
+    "Public and Community Health",
+    "Urban Affairs",
+    "Ways and Means"
+   ],
+   "role": "",
+   "since": "2019-01-14",
+   "since_exact": true
+  },
+  {
+   "id": "h-gisler-eric",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "121",
+     "from": "2026-01-08",
+     "to": ""
+    }
+   ],
+   "name": "Eric Gisler",
+   "last": "Gisler",
+   "d": "121",
+   "party": "D",
+   "page": 5091,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5091",
+   "office": [
+    "607-G Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0287",
+   "email": "eric.gisler@house.ga.gov",
+   "county": "Clarke and Oconee counties",
+   "committees": [
+    "Defense and Veterans Affairs",
+    "Health",
+    "Intragovernmental Coordination"
+   ],
+   "role": "",
+   "since": "2026-01-08",
+   "since_exact": true
+  },
+  {
+   "id": "h-wiedower-marcus",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "121",
+     "from": "2025-01-13",
+     "to": "2025-10-28"
+    }
+   ],
+   "name": "Marcus Wiedower",
+   "last": "Wiedower",
+   "d": "121",
+   "party": "R",
+   "page": 4956,
+   "current": false,
+   "left": "2025-10-28",
+   "url": "https://www.legis.ga.gov/members/house/4956"
+  },
+  {
+   "id": "h-frye-spencer",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "122",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Spencer Frye",
+   "last": "Frye",
+   "d": "122",
+   "party": "D",
+   "page": 819,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/819",
+   "office": [
+    "604-A Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0265",
+   "email": "spencer.frye@house.ga.gov",
+   "county": "Clarke County",
+   "committees": [
+    "Appropriations - Transportation",
+    "Creative Arts and Entertainment",
+    "Game, Fish and Parks",
+    "Human Relations and Aging",
+    "Public and Community Health",
+    "Transportation",
+    "Ways and Means"
+   ],
+   "role": "Minority Caucus Vice-Chairman",
+   "since": "2013-01-14",
+   "since_exact": true
+  },
+  {
+   "id": "h-leverett-rob",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "123",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Rob Leverett",
+   "last": "Leverett",
+   "d": "123",
+   "party": "R",
+   "page": 4993,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4993",
+   "office": [
+    "218-B State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-5132",
+   "email": "robert.leverett@house.ga.gov",
+   "county": "Columbia, Elbert, Lincoln, Madison and Wilkes counties",
+   "committees": [
+    "Reapportionment and Redistricting (Chair)",
+    "Agriculture and Consumer Affairs",
+    "Governmental Affairs",
+    "Judiciary",
+    "Judiciary Non-Civil",
+    "Rules"
+   ],
+   "role": "Majority Caucus Chief Deputy Whip",
+   "since": "2021-01-11",
+   "since_exact": true
+  },
+  {
+   "id": "h-rhodes-trey",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "124",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Trey Rhodes",
+   "last": "Rhodes",
+   "d": "124",
+   "party": "R",
+   "page": 876,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/876",
+   "office": [
+    "228-A State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-5099",
+   "email": "trey.rhodes@house.ga.gov",
+   "county": "Clarke, Greene, Oglethorpe, Putnam and Taliaferro counties",
+   "committees": [
+    "Game, Fish and Parks (Chair)",
+    "Banks and Banking",
+    "Economic Development and Tourism",
+    "Special Rules",
+    "State Planning and Community Affairs",
+    "Ways and Means"
+   ],
+   "role": "",
+   "since": "2015-01-10",
+   "since_exact": true
+  },
+  {
+   "id": "h-richardson-gary",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "125",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Gary Richardson",
+   "last": "Richardson",
+   "d": "125",
+   "party": "R",
+   "page": 5063,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5063",
+   "office": [
+    "601-F Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0254",
+   "email": "gary.richardson@house.ga.gov",
+   "county": "Columbia and McDuffie counties",
+   "committees": [
+    "Public and Community Health",
+    "Public Safety and Homeland Security",
+    "Transportation"
+   ],
+   "role": "",
+   "since": "2024-03-20",
+   "since_exact": true
+  },
+  {
+   "id": "h-myles-l-c",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "126",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "L.C. Myles Jr.",
+   "last": "Myles",
+   "d": "126",
+   "party": "D",
+   "page": 5079,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5079",
+   "office": [
+    "604-B Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0265",
+   "email": "lc.myles@house.ga.gov",
+   "county": "Burke, Jenkins and Richmond counties",
+   "committees": [
+    "Interstate Cooperation",
+    "Intragovernmental Coordination",
+    "Public Safety and Homeland Security"
+   ],
+   "role": "",
+   "since": "2025-01-13",
+   "since_exact": true
+  },
+  {
+   "id": "h-newton-mark",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "127",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Mark Newton",
+   "last": "Newton",
+   "d": "127",
+   "party": "R",
+   "page": 4902,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4902",
+   "office": [
+    "401-D State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-7853",
+   "email": "mark.newton@house.ga.gov",
+   "county": "Columbia and Richmond counties",
+   "committees": [
+    "Appropriations - Higher Education (Chair)",
+    "Defense and Veterans Affairs",
+    "Health",
+    "Rules",
+    "Small Business Development",
+    "Transportation",
+    "Urban Affairs",
+    "Ways and Means"
+   ],
+   "role": "",
+   "since": "2017-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-jackson-mack",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "128",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Mack Jackson",
+   "last": "Jackson",
+   "d": "128",
+   "party": "D",
+   "page": 738,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/738",
+   "office": [
+    "611-H Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-7153",
+   "email": "mack.jackson@house.ga.gov",
+   "county": "Baldwin, Glascock, Hancock, McDuffie, Warren and Washington counties",
+   "committees": [
+    "Appropriations - Economic Development",
+    "Health",
+    "Public Safety and Homeland Security",
+    "Reapportionment and Redistricting",
+    "Rules",
+    "Rural Development",
+    "Transportation"
+   ],
+   "role": "",
+   "since": "2009-01-12",
+   "since_exact": true
+  },
+  {
+   "id": "h-howard-karlton",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "129",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Karlton Howard",
+   "last": "Howard",
+   "d": "129",
+   "party": "D",
+   "page": 5056,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5056",
+   "office": [
+    "511-G Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-6372",
+   "email": "karlton.howard@house.ga.gov",
+   "county": "Richmond County",
+   "committees": [
+    "Education",
+    "Interstate Cooperation",
+    "Public and Community Health"
+   ],
+   "role": "",
+   "since": "2023-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-heffner-lynn",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "130",
+     "from": "2025-01-13",
+     "to": "2026-01-05"
+    }
+   ],
+   "name": "Lynn Heffner",
+   "last": "Heffner",
+   "d": "130",
+   "party": "D",
+   "page": 5048,
+   "current": false,
+   "left": "2026-01-05",
+   "url": "https://www.legis.ga.gov/members/house/5048"
+  },
+  {
+   "id": "h-nelson-sheila-clark",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "130",
+     "from": "2026-04-15",
+     "to": ""
+    }
+   ],
+   "name": "Sheila Clark Nelson",
+   "last": "Nelson",
+   "d": "130",
+   "party": "D",
+   "page": 4903,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4903",
+   "office": [
+    "411-A Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0126",
+   "email": "",
+   "county": "Richmond County",
+   "committees": [],
+   "role": "",
+   "since": "2026-04-15",
+   "since_exact": true
+  },
+  {
+   "id": "h-clifton-rob",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "131",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Rob Clifton",
+   "last": "Clifton",
+   "d": "131",
+   "party": "R",
+   "page": 5080,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5080",
+   "office": [
+    "408-B Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 657-1803",
+   "email": "rob.clifton@house.ga.gov",
+   "county": "Columbia County",
+   "committees": [
+    "Budget and Fiscal Affairs Oversight",
+    "Economic Development and Tourism",
+    "Interstate Cooperation",
+    "Transportation"
+   ],
+   "role": "",
+   "since": "2025-01-13",
+   "since_exact": true
+  },
+  {
+   "id": "h-prince-brian",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "132",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Brian Prince",
+   "last": "Prince",
+   "d": "132",
+   "party": "D",
+   "page": 847,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/847",
+   "office": [
+    "608-D Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0298",
+   "email": "brian.prince@house.ga.gov",
+   "county": "Jefferson and Richmond counties",
+   "committees": [
+    "Urban Affairs (Chair)",
+    "Appropriations - General Government",
+    "Defense and Veterans Affairs",
+    "Motor Vehicles",
+    "Reapportionment and Redistricting",
+    "Technology and Infrastructure Innovation",
+    "Ways and Means"
+   ],
+   "role": "",
+   "since": "2013-12-16",
+   "since_exact": true
+  },
+  {
+   "id": "h-mathis-danny",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "133",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Danny Mathis",
+   "last": "Mathis",
+   "d": "133",
+   "party": "R",
+   "page": 4959,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4959",
+   "office": [
+    "401-E Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0152",
+   "email": "danny.mathis@house.ga.gov",
+   "county": "Bleckley, Dodge, Telfair, Twiggs and Wilkinson counties",
+   "committees": [
+    "Agriculture and Consumer Affairs",
+    "Appropriations - Public Safety",
+    "Human Relations and Aging",
+    "Motor Vehicles",
+    "Public Safety and Homeland Security",
+    "Small Business Development",
+    "Transportation"
+   ],
+   "role": "",
+   "since": "2019-01-14",
+   "since_exact": true
+  },
+  {
+   "id": "h-dickey-robert",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "134",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Robert Dickey",
+   "last": "Dickey",
+   "d": "134",
+   "party": "R",
+   "page": 791,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/791",
+   "office": [
+    "228-B State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-5099",
+   "email": "robert.dickey@house.ga.gov",
+   "county": "Crawford, Lamar, Peach and Upson counties",
+   "committees": [
+    "Agriculture and Consumer Affairs (Chair)",
+    "Appropriations - Education",
+    "Banks and Banking",
+    "Energy, Utilities and Telecommunications",
+    "Higher Education",
+    "Natural Resources and Environment",
+    "Special Committee on Resource Management",
+    "Ways and Means"
+   ],
+   "role": "",
+   "since": "2011-02-23",
+   "since_exact": true
+  },
+  {
+   "id": "h-camp-beth",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "135",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Beth Camp",
+   "last": "Camp",
+   "d": "135",
+   "party": "R",
+   "page": 5004,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5004",
+   "office": [
+    "218-D State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-7153",
+   "email": "beth.camp@house.ga.gov",
+   "county": "Lamar, Pike and Spalding counties",
+   "committees": [
+    "Judiciary Juvenile (Chair)",
+    "Agriculture and Consumer Affairs",
+    "Energy, Utilities and Telecommunications",
+    "State Planning and Community Affairs",
+    "Ways and Means"
+   ],
+   "role": "",
+   "since": "2021-01-11",
+   "since_exact": true
+  },
+  {
+   "id": "h-jenkins-david",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "136",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "David Jenkins",
+   "last": "Jenkins",
+   "d": "136",
+   "party": "R",
+   "page": 5005,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5005",
+   "office": [
+    "504-F Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0188",
+   "email": "david.jenkins@house.ga.gov",
+   "county": "Coweta, Meriwether and Troup counties",
+   "committees": [
+    "Agriculture and Consumer Affairs",
+    "Defense and Veterans Affairs",
+    "Judiciary Juvenile",
+    "Public Safety and Homeland Security",
+    "Regulated Industries",
+    "Retirement",
+    "Transportation"
+   ],
+   "role": "",
+   "since": "2021-01-11",
+   "since_exact": true
+  },
+  {
+   "id": "h-buckner-debbie",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "137",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Debbie Buckner",
+   "last": "Buckner",
+   "d": "137",
+   "party": "D",
+   "page": 71,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/71",
+   "office": [
+    "409-A Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0116",
+   "email": "debbie.buckner@house.ga.gov",
+   "county": "Meriwether, Muscogee, Talbot and Troup counties",
+   "committees": [
+    "Appropriations - Health",
+    "Natural Resources and Environment",
+    "Retirement",
+    "Rural Development",
+    "State Properties",
+    "Ways and Means"
+   ],
+   "role": "",
+   "since": "2003-01-13",
+   "since_exact": true
+  },
+  {
+   "id": "h-smith-vance",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "138",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Vance Smith",
+   "last": "Smith",
+   "d": "138",
+   "party": "R",
+   "page": 215,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/215",
+   "office": [
+    "601-G Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0254",
+   "email": "vance.smith@house.ga.gov",
+   "county": "Harris, Muscogee and Troup counties",
+   "committees": [
+    "Appropriations - Transportation",
+    "Budget and Fiscal Affairs Oversight",
+    "Economic Development and Tourism",
+    "Motor Vehicles",
+    "Natural Resources and Environment",
+    "Transportation",
+    "Ways and Means"
+   ],
+   "role": "",
+   "since": "2019-01-14",
+   "since_exact": true
+  },
+  {
+   "id": "h-rice-carmen",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "139",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Carmen Rice",
+   "last": "Rice",
+   "d": "139",
+   "party": "R",
+   "page": 5064,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5064",
+   "office": [
+    "504-C Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0188",
+   "email": "carmen.rice@house.ga.gov",
+   "county": "Harris and Muscogee counties",
+   "committees": [
+    "Education",
+    "Judiciary Juvenile",
+    "Special Committee on Resource Management",
+    "Transportation"
+   ],
+   "role": "",
+   "since": "2024-05-15",
+   "since_exact": true
+  },
+  {
+   "id": "h-reese-tremaine-teddy",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "140",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Tremaine Teddy Reese",
+   "last": "Reese",
+   "d": "140",
+   "party": "D",
+   "page": 5050,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5050",
+   "office": [
+    "404-E Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0109",
+   "email": "tremaine.reese@house.ga.gov",
+   "county": "Muscogee County",
+   "committees": [
+    "Agriculture and Consumer Affairs",
+    "Economic Development and Tourism",
+    "Public and Community Health",
+    "Special Committee on Resource Management"
+   ],
+   "role": "",
+   "since": "2023-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-hugley-carolyn",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "141",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Carolyn Hugley",
+   "last": "Hugley",
+   "d": "141",
+   "party": "D",
+   "page": 133,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/133",
+   "office": [
+    "609 Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-5058",
+   "email": "carolyn.hugley@house.ga.gov",
+   "county": "Muscogee County",
+   "committees": [
+    "Appropriations - Health",
+    "Banks and Banking",
+    "Ethics",
+    "Insurance",
+    "Rules",
+    "Urban Affairs"
+   ],
+   "role": "Minority Leader",
+   "since": "1993-01-11",
+   "since_exact": true
+  },
+  {
+   "id": "h-paris-miriam",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "142",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Miriam Paris",
+   "last": "Paris",
+   "d": "142",
+   "party": "D",
+   "page": 794,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/794",
+   "office": [
+    "404-G Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0109",
+   "email": "miriam.paris@house.ga.gov",
+   "county": "Bibb County",
+   "committees": [
+    "Appropriations - Transportation",
+    "Economic Development and Tourism",
+    "Education",
+    "Energy, Utilities and Telecommunications",
+    "Urban Affairs"
+   ],
+   "role": "",
+   "since": "2017-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-jones-anissa",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "143",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Anissa Jones",
+   "last": "Jones",
+   "d": "143",
+   "party": "D",
+   "page": 5081,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5081",
+   "office": [
+    "611-D Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0314",
+   "email": "anissa.jones@house.ga.gov",
+   "county": "Bibb County",
+   "committees": [
+    "Economic Development and Tourism",
+    "Interstate Cooperation",
+    "State Planning and Community Affairs"
+   ],
+   "role": "",
+   "since": "2025-01-13",
+   "since_exact": true
+  },
+  {
+   "id": "h-washburn-dale",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "144",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Dale Washburn",
+   "last": "Washburn",
+   "d": "144",
+   "party": "R",
+   "page": 4958,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4958",
+   "office": [
+    "401-H Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0152",
+   "email": "dale.washburn@house.ga.gov",
+   "county": "Bibb, Jasper, Jones, Monroe and Putnam counties",
+   "committees": [
+    "Appropriations - Health",
+    "Banks and Banking",
+    "Creative Arts and Entertainment",
+    "Higher Education",
+    "Public and Community Health",
+    "Regulated Industries",
+    "Ways and Means"
+   ],
+   "role": "",
+   "since": "2019-01-14",
+   "since_exact": true
+  },
+  {
+   "id": "h-herring-tangie",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "145",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Tangie Herring",
+   "last": "Herring",
+   "d": "145",
+   "party": "D",
+   "page": 5082,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5082",
+   "office": [
+    "507-G Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0202",
+   "email": "tangie.herring@house.ga.gov",
+   "county": "Bibb and Monroe counties",
+   "committees": [
+    "Agriculture and Consumer Affairs",
+    "Code Revision",
+    "Economic Development and Tourism",
+    "Urban Affairs"
+   ],
+   "role": "",
+   "since": "2025-01-13",
+   "since_exact": true
+  },
+  {
+   "id": "h-blackmon-shaw",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "146",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Shaw Blackmon",
+   "last": "Blackmon",
+   "d": "146",
+   "party": "R",
+   "page": 1878,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/1878",
+   "office": [
+    "133 State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-5103",
+   "email": "shaw.blackmon@house.ga.gov",
+   "county": "Houston County",
+   "committees": [
+    "Ways and Means (Chair)",
+    "Appropriations",
+    "Governmental Affairs",
+    "Insurance",
+    "MARTOC",
+    "Rules",
+    "Rural Development",
+    "Small Business Development",
+    "Special Committee on Resource Management",
+    "Technology and Infrastructure Innovation"
+   ],
+   "role": "",
+   "since": "2015-08-20",
+   "since_exact": true
+  },
+  {
+   "id": "h-ballard-bethany",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "147",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Bethany Ballard",
+   "last": "Ballard",
+   "d": "147",
+   "party": "R",
+   "page": 5051,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5051",
+   "office": [
+    "612-C Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0325",
+   "email": "bethany.ballard@house.ga.gov",
+   "county": "Houston County",
+   "committees": [
+    "Appropriations - Judicial",
+    "Defense and Veterans Affairs",
+    "Education",
+    "Special Rules"
+   ],
+   "role": "",
+   "since": "2023-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-williams-noel",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "148",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Noel Williams Jr.",
+   "last": "Williams",
+   "d": "148",
+   "party": "R",
+   "page": 4960,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4960",
+   "office": [
+    "417-B State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-5146",
+   "email": "noel.williams@house.ga.gov",
+   "county": "Ben Hill, Crisp, Houston, Pulaski and Wilcox counties",
+   "committees": [
+    "Banks and Banking (Chair)",
+    "Appropriations",
+    "Game, Fish and Parks",
+    "Insurance",
+    "Natural Resources and Environment",
+    "Retirement",
+    "Small Business Development",
+    "Ways and Means"
+   ],
+   "role": "",
+   "since": "2019-01-14",
+   "since_exact": true
+  },
+  {
+   "id": "h-griffin-floyd",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "149",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Floyd Griffin",
+   "last": "Griffin",
+   "d": "149",
+   "party": "D",
+   "page": 5083,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5083",
+   "office": [
+    "512-B Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-7859",
+   "email": "floyd.griffin@house.ga.gov",
+   "county": "Baldwin, Bibb and Jones counties",
+   "committees": [
+    "Defense and Veterans Affairs",
+    "Special Rules",
+    "State Planning and Community Affairs"
+   ],
+   "role": "",
+   "since": "2025-01-13",
+   "since_exact": true
+  },
+  {
+   "id": "h-stinson-patty-marie",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "150",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Patty Marie Stinson",
+   "last": "Stinson",
+   "d": "150",
+   "party": "D",
+   "page": 811,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/811",
+   "office": [
+    "508-A Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0213",
+   "email": "patty.stinson@house.ga.gov",
+   "county": "Dooly, Macon, Peach, Sumter and Taylor counties",
+   "committees": [
+    "Agriculture and Consumer Affairs",
+    "Appropriations - Higher Education",
+    "Health",
+    "Higher Education",
+    "Rural Development",
+    "Special Committee on Resource Management",
+    "State Planning and Community Affairs",
+    "Ways and Means"
+   ],
+   "role": "",
+   "since": "2013-01-14",
+   "since_exact": true
+  },
+  {
+   "id": "h-cheokas-mike",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "151",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Mike Cheokas",
+   "last": "Cheokas",
+   "d": "151",
+   "party": "R",
+   "page": 81,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/81",
+   "office": [
+    "401-G State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 463-7853",
+   "email": "mike.cheokas@house.ga.gov",
+   "county": "Chattahoochee, Dougherty, Marion, Schley, Stewart, Sumter, Terrell and Webster counties",
+   "committees": [
+    "Small Business Development (Chair)",
+    "Appropriations - Higher Education",
+    "Code Revision",
+    "Creative Arts and Entertainment",
+    "Education",
+    "Public and Community Health",
+    "Special Rules"
+   ],
+   "role": "",
+   "since": "2019-01-14",
+   "since_exact": true
+  },
+  {
+   "id": "h-yearta-bill",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "152",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Bill Yearta",
+   "last": "Yearta",
+   "d": "152",
+   "party": "R",
+   "page": 4969,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4969",
+   "office": [
+    "245-E State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 463-2248",
+   "email": "bill.yearta@house.ga.gov",
+   "county": "Dougherty, Lee and Worth counties",
+   "committees": [
+    "Appropriations - General Government (Chair)",
+    "Agriculture and Consumer Affairs",
+    "Banks and Banking",
+    "Economic Development and Tourism",
+    "Energy, Utilities and Telecommunications",
+    "Small Business Development"
+   ],
+   "role": "",
+   "since": "2019-12-24",
+   "since_exact": true
+  },
+  {
+   "id": "h-sampson-david",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "153",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "David Sampson",
+   "last": "Sampson",
+   "d": "153",
+   "party": "D",
+   "page": 5052,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5052",
+   "office": [
+    "404-F Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0109",
+   "email": "david.sampson@house.ga.gov",
+   "county": "Dougherty County",
+   "committees": [
+    "Agriculture and Consumer Affairs",
+    "Human Relations and Aging",
+    "Insurance"
+   ],
+   "role": "",
+   "since": "2023-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-greene-gerald",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "154",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Gerald Greene",
+   "last": "Greene",
+   "d": "154",
+   "party": "R",
+   "page": 115,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/115",
+   "office": [
+    "416-A State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-9210",
+   "email": "gerald.greene@house.ga.gov",
+   "county": "Baker, Calhoun, Clay, Dougherty, Early, Miller, Quitman, Randolph and Seminole counties",
+   "committees": [
+    "State Properties (Chair)",
+    "Appropriations - Economic Development",
+    "Economic Development and Tourism",
+    "Public Safety and Homeland Security",
+    "Retirement",
+    "Rules",
+    "Rural Development"
+   ],
+   "role": "",
+   "since": "1983-01-10",
+   "since_exact": true
+  },
+  {
+   "id": "h-hatchett-matt",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "155",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Matt Hatchett",
+   "last": "Hatchett",
+   "d": "155",
+   "party": "R",
+   "page": 781,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/781",
+   "office": [
+    "243 State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 463-2245",
+   "email": "matt.hatchett@house.ga.gov",
+   "county": "Johnson and Laurens counties",
+   "committees": [
+    "Appropriations (Chair)",
+    "Economic Development and Tourism",
+    "Energy, Utilities and Telecommunications",
+    "Health",
+    "Rules",
+    "Rural Development",
+    "Special Committee on Resource Management",
+    "Ways and Means"
+   ],
+   "role": "",
+   "since": "2011-01-10",
+   "since_exact": true
+  },
+  {
+   "id": "h-hagan-leesa",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "156",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Leesa Hagan",
+   "last": "Hagan",
+   "d": "156",
+   "party": "R",
+   "page": 5010,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5010",
+   "office": [
+    "501-H Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0177",
+   "email": "leesa.hagan@house.ga.gov",
+   "county": "Ben Hill, Montgomery, Tattnall, Telfair, Toombs and Wheeler counties",
+   "committees": [
+    "Rural Development (Chair)",
+    "Agriculture and Consumer Affairs",
+    "Appropriations - Education",
+    "Industry and Labor",
+    "Natural Resources and Environment",
+    "Transportation"
+   ],
+   "role": "",
+   "since": "2021-07-22",
+   "since_exact": true
+  },
+  {
+   "id": "h-werkheiser-bill",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "157",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Bill Werkheiser",
+   "last": "Werkheiser",
+   "d": "157",
+   "party": "R",
+   "page": 863,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/863",
+   "office": [
+    "218-A State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-5132",
+   "email": "william.werkheiser@house.ga.gov",
+   "county": "Appling, Evans, Jeff Davis and Tattnall counties",
+   "committees": [
+    "Industry and Labor (Chair)",
+    "Appropriations - Public Safety",
+    "Energy, Utilities and Telecommunications",
+    "Judiciary Juvenile",
+    "Public Safety and Homeland Security",
+    "Special Committee on Resource Management",
+    "State Properties"
+   ],
+   "role": "",
+   "since": "2014-01-12",
+   "since_exact": true
+  },
+  {
+   "id": "h-parrish-butch",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "158",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Butch Parrish",
+   "last": "Parrish",
+   "d": "158",
+   "party": "R",
+   "page": 183,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/183",
+   "office": [
+    "HM-1 State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-5141",
+   "email": "larry.parrish@house.ga.gov",
+   "county": "Bulloch, Candler, Emanuel and Treutlen counties",
+   "committees": [
+    "Rules (Chair)",
+    "Special Committee on Healthcare (Chair)",
+    "Appropriations - Health",
+    "Banks and Banking",
+    "Economic Development and Tourism",
+    "Health",
+    "Human Relations and Aging",
+    "Public and Community Health"
+   ],
+   "role": "",
+   "since": "1985-01-14",
+   "since_exact": true
+  },
+  {
+   "id": "h-burns-jon",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "159",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Jon Burns",
+   "last": "Burns",
+   "d": "159",
+   "party": "R",
+   "page": 73,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/73",
+   "office": [
+    "332 State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-5020",
+   "email": "jon.burns@house.ga.gov",
+   "county": "Bulloch, Effingham and Screven counties",
+   "committees": [],
+   "role": "Speaker of the House",
+   "since": "2005-01-10",
+   "since_exact": true
+  },
+  {
+   "id": "h-franklin-lehman",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "160",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Lehman Franklin",
+   "last": "Franklin",
+   "d": "160",
+   "party": "R",
+   "page": 5053,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5053",
+   "office": [
+    "501-F Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0178",
+   "email": "lehman.franklin@house.ga.gov",
+   "county": "Bryan and Bulloch counties",
+   "committees": [
+    "Appropriations - Higher Education",
+    "Economic Development and Tourism",
+    "Interstate Cooperation",
+    "Retirement"
+   ],
+   "role": "",
+   "since": "2023-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-hitchens-bill",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "161",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Bill Hitchens",
+   "last": "Hitchens",
+   "d": "161",
+   "party": "R",
+   "page": 823,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/823",
+   "office": [
+    "217 State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-5126",
+   "email": "bill.hitchens@house.ga.gov",
+   "county": "Chatham and Effingham counties",
+   "committees": [
+    "Appropriations - Public Safety (Chair)",
+    "Defense and Veterans Affairs",
+    "Economic Development and Tourism",
+    "Governmental Affairs",
+    "Public Safety and Homeland Security",
+    "Rules",
+    "Transportation"
+   ],
+   "role": "",
+   "since": "2013-01-14",
+   "since_exact": true
+  },
+  {
+   "id": "h-gilliard-carl",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "162",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Carl Gilliard",
+   "last": "Gilliard",
+   "d": "162",
+   "party": "D",
+   "page": 4881,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4881",
+   "office": [
+    "512-G Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-7859",
+   "email": "carl.gilliard@house.ga.gov",
+   "county": "Chatham County",
+   "committees": [
+    "Appropriations - Economic Development",
+    "Creative Arts and Entertainment",
+    "Insurance",
+    "Natural Resources and Environment",
+    "Reapportionment and Redistricting",
+    "Transportation"
+   ],
+   "role": "",
+   "since": "2016-05-05",
+   "since_exact": true
+  },
+  {
+   "id": "h-westbrook-anne-allen",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "163",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Anne Allen Westbrook",
+   "last": "Westbrook",
+   "d": "163",
+   "party": "D",
+   "page": 5054,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5054",
+   "office": [
+    "409-F Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0116",
+   "email": "anneallen.westbrook@house.ga.gov",
+   "county": "Chatham County",
+   "committees": [
+    "Economic Development and Tourism",
+    "Judiciary",
+    "State Planning and Community Affairs"
+   ],
+   "role": "",
+   "since": "2023-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-stephens-ron",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "164",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Ron Stephens",
+   "last": "Stephens",
+   "d": "164",
+   "party": "R",
+   "page": 219,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/219",
+   "office": [
+    "226-A State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-5115",
+   "email": "ron.stephens@house.ga.gov",
+   "county": "Bryan and Chatham counties",
+   "committees": [
+    "Economic Development and Tourism (Chair)",
+    "Appropriations - Health",
+    "Creative Arts and Entertainment",
+    "Rules",
+    "Special Committee on Resource Management",
+    "Urban Affairs",
+    "Ways and Means"
+   ],
+   "role": "",
+   "since": "1997-07-20",
+   "since_exact": true
+  },
+  {
+   "id": "h-jackson-edna",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "165",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Edna Jackson",
+   "last": "Jackson",
+   "d": "165",
+   "party": "D",
+   "page": 5011,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5011",
+   "office": [
+    "604-C Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0265",
+   "email": "edna.jackson@house.ga.gov",
+   "county": "Chatham County",
+   "committees": [
+    "Appropriations - Education",
+    "Economic Development and Tourism",
+    "Higher Education",
+    "Human Relations and Aging",
+    "Urban Affairs"
+   ],
+   "role": "",
+   "since": "2021-11-10",
+   "since_exact": true
+  },
+  {
+   "id": "h-petrea-jesse",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "166",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Jesse Petrea",
+   "last": "Petrea",
+   "d": "166",
+   "party": "R",
+   "page": 862,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/862",
+   "office": [
+    "226-B State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-5115",
+   "email": "jesse.petrea@house.ga.gov",
+   "county": "Bryan and Chatham counties",
+   "committees": [
+    "Human Relations and Aging (Chair)",
+    "Appropriations - Health",
+    "Game, Fish and Parks",
+    "Health",
+    "Industry and Labor",
+    "Natural Resources and Environment",
+    "Public Safety and Homeland Security",
+    "Special Committee on Healthcare"
+   ],
+   "role": "",
+   "since": "2014-01-12",
+   "since_exact": true
+  },
+  {
+   "id": "h-deloach-buddy",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "167",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Buddy DeLoach",
+   "last": "DeLoach",
+   "d": "167",
+   "party": "R",
+   "page": 303,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/303",
+   "office": [
+    "401-H State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-7857",
+   "email": "buddy.deloach@house.ga.gov",
+   "county": "Glynn, Liberty, Long, McIntosh and Wayne counties",
+   "committees": [
+    "Ethics (Chair)",
+    "Defense and Veterans Affairs",
+    "Insurance",
+    "Judiciary",
+    "Judiciary Juvenile",
+    "Natural Resources and Environment",
+    "Reapportionment and Redistricting",
+    "Regulated Industries",
+    "Retirement"
+   ],
+   "role": "",
+   "since": "2021-01-11",
+   "since_exact": true
+  },
+  {
+   "id": "h-williams-al",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "168",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Al Williams",
+   "last": "Williams",
+   "d": "168",
+   "party": "D",
+   "page": 230,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/230",
+   "office": [
+    "511-A Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-6372",
+   "email": "al.williams@house.ga.gov",
+   "county": "Liberty County",
+   "committees": [
+    "Appropriations - Public Safety",
+    "Defense and Veterans Affairs",
+    "Economic Development and Tourism",
+    "Game, Fish and Parks",
+    "Regulated Industries",
+    "Rules",
+    "Rural Development"
+   ],
+   "role": "",
+   "since": "2003-01-13",
+   "since_exact": true
+  },
+  {
+   "id": "h-o-steen-angie",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "169",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Angie O'Steen",
+   "last": "O'Steen",
+   "d": "169",
+   "party": "R",
+   "page": 5084,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5084",
+   "office": [
+    "601-E Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0254",
+   "email": "angie.osteen@house.ga.gov",
+   "county": "Coffee, Irwin, Tift and Turner counties",
+   "committees": [
+    "Agriculture and Consumer Affairs",
+    "Public and Community Health",
+    "Rural Development"
+   ],
+   "role": "",
+   "since": "2025-01-13",
+   "since_exact": true
+  },
+  {
+   "id": "h-ford-jaclyn",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "170",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Jaclyn Ford",
+   "last": "Ford",
+   "d": "170",
+   "party": "R",
+   "page": 5085,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5085",
+   "office": [
+    "612-D Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0325",
+   "email": "jaclyn.ford@house.ga.gov",
+   "county": "Berrien, Cook and Tift counties",
+   "committees": [
+    "Agriculture and Consumer Affairs",
+    "Natural Resources and Environment",
+    "Rural Development"
+   ],
+   "role": "",
+   "since": "2025-01-13",
+   "since_exact": true
+  },
+  {
+   "id": "h-campbell-joe",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "171",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Joe Campbell",
+   "last": "Campbell",
+   "d": "171",
+   "party": "R",
+   "page": 4970,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4970",
+   "office": [
+    "601-C Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0254",
+   "email": "joe.campbell@house.ga.gov",
+   "county": "Decatur, Grady and Mitchell counties",
+   "committees": [
+    "Agriculture and Consumer Affairs",
+    "Appropriations - Transportation",
+    "Natural Resources and Environment",
+    "Rural Development",
+    "Special Rules",
+    "State Planning and Community Affairs",
+    "Transportation"
+   ],
+   "role": "",
+   "since": "2020-02-06",
+   "since_exact": true
+  },
+  {
+   "id": "h-cannon-chas",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "172",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Chas Cannon",
+   "last": "Cannon",
+   "d": "172",
+   "party": "R",
+   "page": 5058,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5058",
+   "office": [
+    "501-C Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0178",
+   "email": "chas.cannon@house.ga.gov",
+   "county": "Colquitt, Cook and Thomas counties",
+   "committees": [
+    "Agriculture and Consumer Affairs",
+    "Appropriations",
+    "Defense and Veterans Affairs",
+    "Information and Audits",
+    "Natural Resources and Environment",
+    "Special Committee on Resource Management",
+    "Ways and Means"
+   ],
+   "role": "",
+   "since": "2023-02-06",
+   "since_exact": true
+  },
+  {
+   "id": "h-taylor-darlene",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "173",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Darlene Taylor",
+   "last": "Taylor",
+   "d": "173",
+   "party": "R",
+   "page": 786,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/786",
+   "office": [
+    "245-B State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 463-2246",
+   "email": "darlene.taylor@house.ga.gov",
+   "county": "Grady and Thomas counties",
+   "committees": [
+    "Appropriations - Health (Chair)",
+    "Agriculture and Consumer Affairs",
+    "Insurance",
+    "Public and Community Health",
+    "Reapportionment and Redistricting",
+    "Rules",
+    "Special Committee on Healthcare",
+    "Transportation"
+   ],
+   "role": "",
+   "since": "2011-01-10",
+   "since_exact": true
+  },
+  {
+   "id": "h-corbett-john",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "174",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "John Corbett",
+   "last": "Corbett",
+   "d": "174",
+   "party": "R",
+   "page": 859,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/859",
+   "office": [
+    "131-B State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-5105",
+   "email": "john.corbett@house.ga.gov",
+   "county": "Brantley, Charlton, Clinch, Echols, Lowndes and Ware counties",
+   "committees": [
+    "Motor Vehicles (Chair)",
+    "Agriculture and Consumer Affairs",
+    "Game, Fish and Parks",
+    "Natural Resources and Environment",
+    "Rural Development",
+    "Transportation",
+    "Ways and Means"
+   ],
+   "role": "",
+   "since": "2014-01-12",
+   "since_exact": true
+  },
+  {
+   "id": "h-lahood-john",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "175",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "John LaHood",
+   "last": "LaHood",
+   "d": "175",
+   "party": "R",
+   "page": 4923,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4923",
+   "office": [
+    "131-A State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-5105",
+   "email": "john.lahood@house.ga.gov",
+   "county": "Brooks and Lowndes counties",
+   "committees": [
+    "Appropriations - Transportation (Chair)",
+    "Game, Fish and Parks",
+    "Governmental Affairs",
+    "Human Relations and Aging",
+    "Information and Audits",
+    "Public and Community Health",
+    "Technology and Infrastructure Innovation"
+   ],
+   "role": "",
+   "since": "2018-02-20",
+   "since_exact": true
+  },
+  {
+   "id": "h-burchett-james",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "176",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "James Burchett",
+   "last": "Burchett",
+   "d": "176",
+   "party": "R",
+   "page": 4967,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4967",
+   "office": [
+    "415 State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-5025",
+   "email": "james.burchett@house.ga.gov",
+   "county": "Atkinson, Coffee, Lanier, Lowndes and Ware counties",
+   "committees": [
+    "Appropriations - Judicial",
+    "Energy, Utilities and Telecommunications",
+    "Ethics",
+    "Judiciary Non-Civil",
+    "Public and Community Health",
+    "Rules",
+    "Rural Development",
+    "State Properties",
+    "Transportation"
+   ],
+   "role": "Majority Caucus Whip",
+   "since": "2019-03-18",
+   "since_exact": true
+  },
+  {
+   "id": "h-payton-alvin",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "177",
+     "from": "2026-06-16",
+     "to": ""
+    }
+   ],
+   "name": "Alvin Payton",
+   "last": "Payton",
+   "d": "177",
+   "party": "D",
+   "page": 5096,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5096",
+   "office": [
+    "512-E Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-7859",
+   "email": "alvin.payton@house.ga.gov",
+   "county": "Lowndes County",
+   "committees": [],
+   "role": "",
+   "since": "2026-06-16",
+   "since_exact": true
+  },
+  {
+   "id": "h-sharper-dexter",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "177",
+     "from": "2025-01-13",
+     "to": "2026-03-09"
+    }
+   ],
+   "name": "Dexter Sharper",
+   "last": "Sharper",
+   "d": "177",
+   "party": "D",
+   "page": 831,
+   "current": false,
+   "left": "2026-03-09",
+   "url": "https://www.legis.ga.gov/members/house/831"
+  },
+  {
+   "id": "h-meeks-steven",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "178",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Steven Meeks",
+   "last": "Meeks",
+   "d": "178",
+   "party": "R",
+   "page": 4961,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4961",
+   "office": [
+    "245-F State Capitol",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 463-2246",
+   "email": "steven.meeks@house.ga.gov",
+   "county": "Appling, Bacon, Pierce and Wayne counties",
+   "committees": [
+    "Appropriations - Economic Development (Chair)",
+    "Agriculture and Consumer Affairs",
+    "Budget and Fiscal Affairs Oversight",
+    "Creative Arts and Entertainment",
+    "Energy, Utilities and Telecommunications",
+    "Game, Fish and Parks",
+    "Small Business Development"
+   ],
+   "role": "",
+   "since": "2019-01-14",
+   "since_exact": true
+  },
+  {
+   "id": "h-townsend-rick",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "179",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Rick Townsend",
+   "last": "Townsend",
+   "d": "179",
+   "party": "R",
+   "page": 5055,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/5055",
+   "office": [
+    "501-G Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 656-0178",
+   "email": "rick.townsend@house.ga.gov",
+   "county": "Glynn County",
+   "committees": [
+    "Economic Development and Tourism",
+    "Education",
+    "Judiciary Juvenile",
+    "Natural Resources and Environment"
+   ],
+   "role": "",
+   "since": "2023-01-09",
+   "since_exact": true
+  },
+  {
+   "id": "h-sainz-steven",
+   "ch": "h",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "180",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Steven Sainz",
+   "last": "Sainz",
+   "d": "180",
+   "party": "R",
+   "page": 4962,
+   "current": true,
+   "left": "",
+   "url": "https://www.legis.ga.gov/members/house/4962",
+   "office": [
+    "408-D Coverdell Legislative Office Building",
+    "18 Capitol Square",
+    "Atlanta, GA 30334"
+   ],
+   "phone": "(404) 657-1803",
+   "email": "steven.sainz@house.ga.gov",
+   "county": "Camden and Glynn counties",
+   "committees": [
+    "Interstate Cooperation (Chair)",
+    "Appropriations - Human Resources",
+    "Defense and Veterans Affairs",
+    "Economic Development and Tourism",
+    "Governmental Affairs",
+    "Public Safety and Homeland Security",
+    "State Properties"
+   ],
+   "role": "",
+   "since": "2019-01-14",
+   "since_exact": true
+  },
+  {
+   "id": "s-watson-ben",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "1",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Ben Watson",
+   "last": "Watson",
+   "d": "1",
+   "party": "R",
+   "page": 784,
+   "current": true,
+   "left": "",
+   "county": "Bryan, Chatham and Liberty counties",
+   "url": "https://www.legis.ga.gov/members/senate/784"
+  },
+  {
+   "id": "s-mallow-derek",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "2",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Derek Mallow",
+   "last": "Mallow",
+   "d": "2",
+   "party": "D",
+   "page": 5007,
+   "current": true,
+   "left": "",
+   "county": "Chatham County",
+   "url": "https://www.legis.ga.gov/members/senate/5007"
+  },
+  {
+   "id": "s-hodges-mike",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "3",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Mike Hodges",
+   "last": "Hodges",
+   "d": "3",
+   "party": "R",
+   "page": 5013,
+   "current": true,
+   "left": "",
+   "county": "Brantley, Camden, Charlton, Glynn, McIntosh and Ware counties",
+   "url": "https://www.legis.ga.gov/members/senate/5013"
+  },
+  {
+   "id": "s-hickman-billy",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "4",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Billy Hickman",
+   "last": "Hickman",
+   "d": "4",
+   "party": "R",
+   "page": 4972,
+   "current": true,
+   "left": "",
+   "county": "Bulloch, Candler, Chatham, Effingham and Evans counties",
+   "url": "https://www.legis.ga.gov/members/senate/4972"
+  },
+  {
+   "id": "s-rahman-sheikh",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "5",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Sheikh Rahman",
+   "last": "Rahman",
+   "d": "5",
+   "party": "D",
+   "page": 4924,
+   "current": true,
+   "left": "",
+   "county": "Gwinnett County",
+   "url": "https://www.legis.ga.gov/members/senate/4924"
+  },
+  {
+   "id": "s-brass-matt",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "6",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Matt Brass",
+   "last": "Brass",
+   "d": "6",
+   "party": "R",
+   "page": 4907,
+   "current": true,
+   "left": "",
+   "county": "Carroll, Coweta and Heard counties",
+   "url": "https://www.legis.ga.gov/members/senate/4907"
+  },
+  {
+   "id": "s-carden-adrienne-white",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "7",
+     "from": "2026-06-24",
+     "to": ""
+    }
+   ],
+   "name": "Adrienne White Carden",
+   "last": "Carden",
+   "d": "7",
+   "party": "D",
+   "page": 5097,
+   "current": true,
+   "left": "",
+   "county": "Gwinnett County",
+   "url": "https://www.legis.ga.gov/members/senate/5097"
+  },
+  {
+   "id": "s-parkes-nabilah",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "7",
+     "from": "2025-01-13",
+     "to": "2026-03-13"
+    }
+   ],
+   "name": "Nabilah Parkes",
+   "last": "Parkes",
+   "d": "7",
+   "party": "D",
+   "page": 5015,
+   "current": false,
+   "left": "2026-03-13",
+   "url": "https://www.legis.ga.gov/members/senate/5015"
+  },
+  {
+   "id": "s-goodman-russ",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "8",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Russ Goodman",
+   "last": "Goodman",
+   "d": "8",
+   "party": "R",
+   "page": 4977,
+   "current": true,
+   "left": "",
+   "county": "Atkinson, Clinch, Echols, Lanier, Lowndes, Pierce and Ware counties",
+   "url": "https://www.legis.ga.gov/members/senate/4977"
+  },
+  {
+   "id": "s-merritt-nikki",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "9",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Nikki Merritt",
+   "last": "Merritt",
+   "d": "9",
+   "party": "D",
+   "page": 4978,
+   "current": true,
+   "left": "",
+   "county": "Gwinnett County",
+   "url": "https://www.legis.ga.gov/members/senate/4978"
+  },
+  {
+   "id": "s-jones-emanuel",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "10",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Emanuel Jones",
+   "last": "Jones",
+   "d": "10",
+   "party": "D",
+   "page": 28,
+   "current": true,
+   "left": "",
+   "county": "DeKalb and Henry counties",
+   "url": "https://www.legis.ga.gov/members/senate/28"
+  },
+  {
+   "id": "s-watson-sam",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "11",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Sam Watson",
+   "last": "Watson",
+   "d": "11",
+   "party": "R",
+   "page": 837,
+   "current": true,
+   "left": "",
+   "county": "Brooks, Colquitt, Cook, Decatur, Grady, Seminole and Thomas counties",
+   "url": "https://www.legis.ga.gov/members/senate/837"
+  },
+  {
+   "id": "s-sims-freddie-powell",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "12",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Freddie Powell Sims",
+   "last": "Sims",
+   "d": "12",
+   "party": "D",
+   "page": 209,
+   "current": true,
+   "left": "",
+   "county": "Baker, Calhoun, Clay, Dougherty, Early, Miller, Mitchell, Quitman, Randolph, Stewart, Sumter, Terrell and Webster counties",
+   "url": "https://www.legis.ga.gov/members/senate/209"
+  },
+  {
+   "id": "s-summers-carden",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "13",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Carden Summers",
+   "last": "Summers",
+   "d": "13",
+   "party": "R",
+   "page": 4971,
+   "current": true,
+   "left": "",
+   "county": "Ben Hill, Berrien, Coffee, Crisp, Irwin, Lee, Tift, Turner and Worth counties",
+   "url": "https://www.legis.ga.gov/members/senate/4971"
+  },
+  {
+   "id": "s-mclaurin-josh",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "14",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Josh McLaurin",
+   "last": "McLaurin",
+   "d": "14",
+   "party": "D",
+   "page": 4942,
+   "current": true,
+   "left": "",
+   "county": "Fulton County",
+   "url": "https://www.legis.ga.gov/members/senate/4942"
+  },
+  {
+   "id": "s-harbison-ed",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "15",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Ed Harbison",
+   "last": "Harbison",
+   "d": "15",
+   "party": "D",
+   "page": 17,
+   "current": true,
+   "left": "",
+   "county": "Chattahoochee, Macon, Marion, Muscogee, Schley, Talbot and Taylor counties",
+   "url": "https://www.legis.ga.gov/members/senate/17"
+  },
+  {
+   "id": "s-harbin-marty",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "16",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Marty Harbin",
+   "last": "Harbin",
+   "d": "16",
+   "party": "R",
+   "page": 850,
+   "current": true,
+   "left": "",
+   "county": "Fayette, Lamar, Pike and Spalding counties",
+   "url": "https://www.legis.ga.gov/members/senate/850"
+  },
+  {
+   "id": "s-davenport-gail",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "17",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Gail Davenport",
+   "last": "Davenport",
+   "d": "17",
+   "party": "D",
+   "page": 10,
+   "current": true,
+   "left": "",
+   "county": "Clayton and Henry counties",
+   "url": "https://www.legis.ga.gov/members/senate/10"
+  },
+  {
+   "id": "s-kennedy-john-f",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "18",
+     "from": "2025-01-13",
+     "to": "2025-12-09"
+    }
+   ],
+   "name": "John F. Kennedy",
+   "last": "Kennedy",
+   "d": "18",
+   "party": "R",
+   "page": 852,
+   "current": false,
+   "left": "2025-12-09",
+   "url": "https://www.legis.ga.gov/members/senate/852"
+  },
+  {
+   "id": "s-mcneel-steven",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "18",
+     "from": "2026-02-24",
+     "to": ""
+    }
+   ],
+   "name": "Steven McNeel",
+   "last": "McNeel",
+   "d": "18",
+   "party": "R",
+   "page": 5093,
+   "current": true,
+   "left": "",
+   "county": "Bibb, Crawford, Houston, Monroe, Peach and Upson counties",
+   "url": "https://www.legis.ga.gov/members/senate/5093",
+   "since": "2026-02-24",
+   "since_exact": true
+  },
+  {
+   "id": "s-tillery-blake",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "19",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Blake Tillery",
+   "last": "Tillery",
+   "d": "19",
+   "party": "R",
+   "page": 4908,
+   "current": true,
+   "left": "",
+   "county": "Appling, Bacon, Coffee, Jeff Davis, Long, Montgomery, Tattnall, Telfair, Toombs, Wayne and Wheeler counties",
+   "url": "https://www.legis.ga.gov/members/senate/4908"
+  },
+  {
+   "id": "s-walker-larry",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "20",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Larry Walker III",
+   "last": "Walker",
+   "d": "20",
+   "party": "R",
+   "page": 4878,
+   "current": true,
+   "left": "",
+   "county": "Bleckley, Dodge, Dooly, Houston, Laurens, Pulaski, Treutlen and Wilcox counties",
+   "url": "https://www.legis.ga.gov/members/senate/4878"
+  },
+  {
+   "id": "s-beach-brandon",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "21",
+     "from": "2025-01-13",
+     "to": "2025-05-05"
+    }
+   ],
+   "name": "Brandon Beach",
+   "last": "Beach",
+   "d": "21",
+   "party": "R",
+   "page": 840,
+   "current": false,
+   "left": "2025-05-05",
+   "url": "https://www.legis.ga.gov/members/senate/840"
+  },
+  {
+   "id": "s-dickerson-jason-t",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "21",
+     "from": "2025-10-14",
+     "to": ""
+    }
+   ],
+   "name": "Jason T. Dickerson",
+   "last": "Dickerson",
+   "d": "21",
+   "party": "R",
+   "page": 5088,
+   "current": true,
+   "left": "",
+   "county": "Cherokee and Fulton counties",
+   "url": "https://www.legis.ga.gov/members/senate/5088",
+   "since": "2025-10-14",
+   "since_exact": true
+  },
+  {
+   "id": "s-jones-harold",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "22",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Harold Jones II",
+   "last": "Jones",
+   "d": "22",
+   "party": "D",
+   "page": 851,
+   "current": true,
+   "left": "",
+   "county": "Richmond County",
+   "url": "https://www.legis.ga.gov/members/senate/851"
+  },
+  {
+   "id": "s-burns-max",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "23",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Max Burns",
+   "last": "Burns",
+   "d": "23",
+   "party": "R",
+   "page": 4979,
+   "current": true,
+   "left": "",
+   "county": "Burke, Columbia, Emanuel, Glascock, Jefferson, Jenkins, McDuffie, Richmond, Screven, Taliaferro and Warren counties",
+   "url": "https://www.legis.ga.gov/members/senate/4979"
+  },
+  {
+   "id": "s-anderson-lee",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "24",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Lee Anderson",
+   "last": "Anderson",
+   "d": "24",
+   "party": "R",
+   "page": 723,
+   "current": true,
+   "left": "",
+   "county": "Columbia, Elbert, Greene, Hart, Lincoln, Oglethorpe and Wilkes counties",
+   "url": "https://www.legis.ga.gov/members/senate/723"
+  },
+  {
+   "id": "s-williams-rick",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "25",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Rick Williams",
+   "last": "Williams",
+   "d": "25",
+   "party": "R",
+   "page": 4905,
+   "current": true,
+   "left": "",
+   "county": "Baldwin, Bibb, Butts, Henry, Jasper, Jones and Putnam counties",
+   "url": "https://www.legis.ga.gov/members/senate/4905"
+  },
+  {
+   "id": "s-lucas-david",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "26",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "David Lucas",
+   "last": "Lucas",
+   "d": "26",
+   "party": "D",
+   "page": 157,
+   "current": true,
+   "left": "",
+   "county": "Bibb, Hancock, Houston, Johnson, Twiggs, Washington and Wilkinson counties",
+   "url": "https://www.legis.ga.gov/members/senate/157"
+  },
+  {
+   "id": "s-dolezal-greg",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "27",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Greg Dolezal",
+   "last": "Dolezal",
+   "d": "27",
+   "party": "R",
+   "page": 4925,
+   "current": true,
+   "left": "",
+   "county": "Forsyth County",
+   "url": "https://www.legis.ga.gov/members/senate/4925"
+  },
+  {
+   "id": "s-james-donzella",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "28",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Donzella James",
+   "last": "James",
+   "d": "28",
+   "party": "D",
+   "page": 372,
+   "current": true,
+   "left": "",
+   "county": "Cobb, Douglas and Fulton counties",
+   "url": "https://www.legis.ga.gov/members/senate/372"
+  },
+  {
+   "id": "s-robertson-randy",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "29",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Randy Robertson",
+   "last": "Robertson",
+   "d": "29",
+   "party": "R",
+   "page": 4926,
+   "current": true,
+   "left": "",
+   "county": "Harris, Meriwether, Muscogee and Troup counties",
+   "url": "https://www.legis.ga.gov/members/senate/4926"
+  },
+  {
+   "id": "s-bearden-timothy",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "30",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Timothy Bearden",
+   "last": "Bearden",
+   "d": "30",
+   "party": "R",
+   "page": 62,
+   "current": true,
+   "left": "",
+   "county": "Carroll, Douglas, Haralson and Paulding counties",
+   "url": "https://www.legis.ga.gov/members/senate/62"
+  },
+  {
+   "id": "s-anavitarte-jason",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "31",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Jason Anavitarte",
+   "last": "Anavitarte",
+   "d": "31",
+   "party": "R",
+   "page": 4980,
+   "current": true,
+   "left": "",
+   "county": "Paulding and Polk counties",
+   "url": "https://www.legis.ga.gov/members/senate/4980"
+  },
+  {
+   "id": "s-kirkpatrick-kay",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "32",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Kay Kirkpatrick",
+   "last": "Kirkpatrick",
+   "d": "32",
+   "party": "R",
+   "page": 4910,
+   "current": true,
+   "left": "",
+   "county": "Cherokee and Cobb counties",
+   "url": "https://www.legis.ga.gov/members/senate/4910"
+  },
+  {
+   "id": "s-rhett-michael",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "33",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Michael \"Doc\" Rhett",
+   "last": "Rhett",
+   "d": "33",
+   "party": "D",
+   "page": 855,
+   "current": true,
+   "left": "",
+   "county": "Cobb County",
+   "url": "https://www.legis.ga.gov/members/senate/855"
+  },
+  {
+   "id": "s-wicks-kenya",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "34",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Kenya Wicks",
+   "last": "Wicks",
+   "d": "34",
+   "party": "D",
+   "page": 5065,
+   "current": true,
+   "left": "",
+   "county": "Clayton and Fayette counties",
+   "url": "https://www.legis.ga.gov/members/senate/5065"
+  },
+  {
+   "id": "s-esteves-jason",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "35",
+     "from": "2025-01-13",
+     "to": "2025-09-10"
+    }
+   ],
+   "name": "Jason Esteves",
+   "last": "Esteves",
+   "d": "35",
+   "party": "D",
+   "page": 5014,
+   "current": false,
+   "left": "2025-09-10",
+   "url": "https://www.legis.ga.gov/members/senate/5014"
+  },
+  {
+   "id": "s-howard-jaha",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "35",
+     "from": "2025-12-31",
+     "to": ""
+    }
+   ],
+   "name": "Jaha Howard",
+   "last": "Howard",
+   "d": "35",
+   "party": "D",
+   "page": 5090,
+   "current": true,
+   "left": "",
+   "county": "Cobb and Fulton counties",
+   "url": "https://www.legis.ga.gov/members/senate/5090",
+   "since": "2025-12-31",
+   "since_exact": true
+  },
+  {
+   "id": "s-orrock-nan",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "36",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Nan Orrock",
+   "last": "Orrock",
+   "d": "36",
+   "party": "D",
+   "page": 33,
+   "current": true,
+   "left": "",
+   "county": "Fulton County",
+   "url": "https://www.legis.ga.gov/members/senate/33"
+  },
+  {
+   "id": "s-setzler-ed",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "37",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Ed Setzler",
+   "last": "Setzler",
+   "d": "37",
+   "party": "R",
+   "page": 203,
+   "current": true,
+   "left": "",
+   "county": "Bartow and Cobb counties",
+   "url": "https://www.legis.ga.gov/members/senate/203"
+  },
+  {
+   "id": "s-kemp-rashaun",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "38",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "RaShaun Kemp",
+   "last": "Kemp",
+   "d": "38",
+   "party": "D",
+   "page": 5066,
+   "current": true,
+   "left": "",
+   "county": "Fulton County",
+   "url": "https://www.legis.ga.gov/members/senate/5066"
+  },
+  {
+   "id": "s-halpern-sonya",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "39",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Sonya Halpern",
+   "last": "Halpern",
+   "d": "39",
+   "party": "D",
+   "page": 4985,
+   "current": true,
+   "left": "",
+   "county": "Fulton County",
+   "url": "https://www.legis.ga.gov/members/senate/4985"
+  },
+  {
+   "id": "s-harrell-sally",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "40",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Sally Harrell",
+   "last": "Harrell",
+   "d": "40",
+   "party": "D",
+   "page": 311,
+   "current": true,
+   "left": "",
+   "county": "DeKalb and Gwinnett counties",
+   "url": "https://www.legis.ga.gov/members/senate/311"
+  },
+  {
+   "id": "s-jackson-kim",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "41",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Kim Jackson",
+   "last": "Jackson",
+   "d": "41",
+   "party": "D",
+   "page": 4981,
+   "current": true,
+   "left": "",
+   "county": "DeKalb County",
+   "url": "https://www.legis.ga.gov/members/senate/4981"
+  },
+  {
+   "id": "s-strickland-brian",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "42",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Brian Strickland",
+   "last": "Strickland",
+   "d": "42",
+   "party": "R",
+   "page": 835,
+   "current": true,
+   "left": "",
+   "county": "Henry, Morgan, Newton and Walton counties",
+   "url": "https://www.legis.ga.gov/members/senate/835"
+  },
+  {
+   "id": "s-anderson-tonya",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "43",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Tonya Anderson",
+   "last": "Anderson",
+   "d": "43",
+   "party": "D",
+   "page": 807,
+   "current": true,
+   "left": "",
+   "county": "DeKalb, Gwinnett, Newton and Rockdale counties",
+   "url": "https://www.legis.ga.gov/members/senate/807"
+  },
+  {
+   "id": "s-parent-elena",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "44",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Elena Parent",
+   "last": "Parent",
+   "d": "44",
+   "party": "D",
+   "page": 768,
+   "current": true,
+   "left": "",
+   "county": "Clayton and DeKalb counties",
+   "url": "https://www.legis.ga.gov/members/senate/768"
+  },
+  {
+   "id": "s-dixon-clint",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "45",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Clint Dixon",
+   "last": "Dixon",
+   "d": "45",
+   "party": "R",
+   "page": 4982,
+   "current": true,
+   "left": "",
+   "county": "Barrow and Gwinnett counties",
+   "url": "https://www.legis.ga.gov/members/senate/4982"
+  },
+  {
+   "id": "s-cowsert-bill",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "46",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Bill Cowsert",
+   "last": "Cowsert",
+   "d": "46",
+   "party": "R",
+   "page": 9,
+   "current": true,
+   "left": "",
+   "county": "Barrow, Clarke, Gwinnett, Oconee and Walton counties",
+   "url": "https://www.legis.ga.gov/members/senate/9"
+  },
+  {
+   "id": "s-ginn-frank",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "47",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Frank Ginn",
+   "last": "Ginn",
+   "d": "47",
+   "party": "R",
+   "page": 751,
+   "current": true,
+   "left": "",
+   "county": "Barrow, Clarke, Jackson and Madison counties",
+   "url": "https://www.legis.ga.gov/members/senate/751"
+  },
+  {
+   "id": "s-still-shawn",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "48",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Shawn Still",
+   "last": "Still",
+   "d": "48",
+   "party": "R",
+   "page": 5016,
+   "current": true,
+   "left": "",
+   "county": "Forsyth, Fulton and Gwinnett counties",
+   "url": "https://www.legis.ga.gov/members/senate/5016"
+  },
+  {
+   "id": "s-echols-drew",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "49",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Drew Echols",
+   "last": "Echols",
+   "d": "49",
+   "party": "R",
+   "page": 5067,
+   "current": true,
+   "left": "",
+   "county": "Hall County",
+   "url": "https://www.legis.ga.gov/members/senate/5067"
+  },
+  {
+   "id": "s-hatchett-bo",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "50",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Bo Hatchett",
+   "last": "Hatchett",
+   "d": "50",
+   "party": "R",
+   "page": 4984,
+   "current": true,
+   "left": "",
+   "county": "Banks, Franklin, Habersham, Hall, Jackson, Rabun, Stephens, Towns and White counties",
+   "url": "https://www.legis.ga.gov/members/senate/4984"
+  },
+  {
+   "id": "s-gooch-steve",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "51",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Steve Gooch",
+   "last": "Gooch",
+   "d": "51",
+   "party": "R",
+   "page": 752,
+   "current": true,
+   "left": "",
+   "county": "Dawson, Fannin, Gilmer, Lumpkin, Pickens, Union and White counties",
+   "url": "https://www.legis.ga.gov/members/senate/752"
+  },
+  {
+   "id": "s-hufstetler-chuck",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "52",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Chuck Hufstetler",
+   "last": "Hufstetler",
+   "d": "52",
+   "party": "R",
+   "page": 838,
+   "current": true,
+   "left": "",
+   "county": "Bartow, Floyd and Gordon counties",
+   "url": "https://www.legis.ga.gov/members/senate/838"
+  },
+  {
+   "id": "s-moore-colton",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "53",
+     "from": "2025-01-13",
+     "to": "2026-01-13"
+    }
+   ],
+   "name": "Colton Moore",
+   "last": "Moore",
+   "d": "53",
+   "party": "R",
+   "page": 4933,
+   "current": false,
+   "left": "2026-01-13",
+   "url": "https://www.legis.ga.gov/members/senate/4933"
+  },
+  {
+   "id": "s-thomas-lanny",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "53",
+     "from": "2026-04-23",
+     "to": ""
+    }
+   ],
+   "name": "Lanny Thomas",
+   "last": "Thomas",
+   "d": "53",
+   "party": "R",
+   "page": 5094,
+   "current": true,
+   "left": "",
+   "county": "Catoosa, Chattooga, Dade, Floyd and Walker counties",
+   "url": "https://www.legis.ga.gov/members/senate/5094",
+   "since": "2026-04-23",
+   "since_exact": true
+  },
+  {
+   "id": "s-payne-chuck",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "54",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Chuck Payne",
+   "last": "Payne",
+   "d": "54",
+   "party": "R",
+   "page": 4909,
+   "current": true,
+   "left": "",
+   "county": "Gordon, Murray and Whitfield counties",
+   "url": "https://www.legis.ga.gov/members/senate/4909"
+  },
+  {
+   "id": "s-mangham-randal",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "55",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "Randal Mangham",
+   "last": "Mangham",
+   "d": "55",
+   "party": "D",
+   "page": 161,
+   "current": true,
+   "left": "",
+   "county": "DeKalb and Gwinnett counties",
+   "url": "https://www.legis.ga.gov/members/senate/161"
+  },
+  {
+   "id": "s-albers-john",
+   "ch": "s",
+   "terms": [
+    {
+     "term": 2025,
+     "d": "56",
+     "from": "2025-01-13",
+     "to": ""
+    }
+   ],
+   "name": "John Albers",
+   "last": "Albers",
+   "d": "56",
+   "party": "R",
+   "page": 754,
+   "current": true,
+   "left": "",
+   "county": "Cherokee, Cobb and Fulton counties",
+   "url": "https://www.legis.ga.gov/members/senate/754"
+  }
+ ]
+}

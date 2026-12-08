@@ -1,12 +1,14 @@
 {
- "last_checked": "2026-12-08T17:32:30+00:00",
+ "last_checked": "2026-12-08T20:28:13+00:00",
  "sessions": [
   "119-1",
   "119-2"
  ],
- "vote_files": 1654,
- "new_or_updated": 0,
- "congress_api_calls": 10,
- "problems": [],
- "latest_vote": "2026-12-07"
+ "vote_files": 1655,
+ "new_or_updated": 1,
+ "congress_api_calls": 4,
+ "problems": [
+  "Senate roll call 296 (119-2): mismatched tag: line 33, column 2 (will retry tomorrow)"
+ ],
+ "latest_vote": "2026-12-08"
 }
