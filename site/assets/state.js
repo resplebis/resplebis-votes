@@ -298,7 +298,7 @@
     if (v.printed) notes.push('The bill’s official history lists this vote as ' + v.printed[0] + '–' + v.printed[1] + (v.printed[2] ? ' with ' + v.printed[2] + ' abstaining' : '') +
       '. The member-by-member record, shown here, has ' + v.tot[0] + '–' + v.tot[1] + (v.tot[4] ? ' with ' + v.tot[4] + ' abstaining' : '') + '.');
     $('#map-shows').innerHTML = '<div class="shows-top"><div class="kicker">Map shows · ' + esc(chName(v.ch)) + ' · ' + apDate(v.date) + '</div>' +
-      '<button type="button" class="linkish" data-jump>Pick another vote ↓</button></div><h2>' + esc(label(v)) + '</h2>' +
+      '<button type="button" class="linkish" data-jump>Pick another vote ↓</button></div><h2' + (v.now && CFG.st === 'GA' ? ' style="display:block"' : '') + '>' + esc(label(v)) + '</h2>' +          // phones cut titles; these are written to name the main parts
       '<p>' + esc(stepLabel(v)) + ' · <b>' + resultLine(v) + '</b>' + others(v) +
       ' · <a href="' + esc(safeUrl(v.src)) + '" target="_blank" rel="noopener">Official tally ↗</a>' + (v.url && v.url !== v.src ? ' · <a href="' + esc(safeUrl(v.url)) + '" target="_blank" rel="noopener">Bill page ↗</a>' : '') + '</p>' +
       notes.map(n => '<p class="note">' + n + '</p>').join('');
@@ -639,7 +639,7 @@
     const held = CFG.held.length ? '<dt>' + (labelled ? 'Votes not shown yet' : 'Tallies not shown yet') + '</dt><dd>' +
       (labelled ? 'These official records could not be shown member by member and are left out until they can be checked: '
         : 'These official tallies could not be read automatically (for example, scanned copies) and are left out until they can be checked: ') +
-      CFG.held.map(h => '<a href="' + esc(safeUrl(h.url)) + '" target="_blank" rel="noopener">' + esc(h.label || chName(h.ch) + ' tally ' + h.seq) + '</a>' + (h.label && h.why ? ': ' + esc(h.why.split(': ').pop()) : '')).join(labelled ? '; ' : ', ') + '.</dd>' : '';
+      CFG.held.slice(0, 60).map(h => '<a href="' + esc(safeUrl(h.url)) + '" target="_blank" rel="noopener">' + esc(h.label || chName(h.ch) + ' tally ' + h.seq) + '</a>' + (h.label && h.why ? ': ' + esc(h.why.split(': ').pop()) : '')).join(labelled ? '; ' : ', ') + (CFG.held.length > 60 ? ', and ' + (CFG.held.length - 60) + ' more' : '') + '.</dd>' : '';
     $('#about').innerHTML = '<dl><dt>Sources</dt><dd>' + (A.sources || '') + '</dd>' +
       '<dt>' + esc(A.districts_title || 'Districts') + '</dt><dd>' + (A.districts || '') + '</dd>' +
       '<dt>How highlights work</dt><dd>Editor’s highlights are chosen by Res Plebis editors and may include a summary by our staff. Watchlist items are added automatically when a bill’s official subjects or title match a topic we follow, and carry no commentary.</dd></dl>' +

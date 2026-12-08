@@ -329,10 +329,12 @@ class Journal:
         """Every roll call with its description. A motion to reconsider a whole local calendar names no bills: they are
         the ones voted on again next, or else the last calendar that failed."""
         out = [r | self.describe(r) for r in self.rolls]
-        for v in out:          # "C" has no key in the Journal; on some days it says that the senator was excused
-            if any(c == "C" for c, _ in v["names"]):
-                said = " ".join(t for k, t in self.P[:self.para(v["at"])] if self.L[k][2] == v["day"])
-                v["names"] = [("E" if c == "C" and re.search(rf"\bSenator {re.escape(x.split(',')[0])} was excused\b", said) else c, x) for c, x in v["names"]]
+        for i, v in enumerate(out):          # "C" has no key in the Journal; it counts as excused if the Journal says so and the senator has not voted since
+            for x in [x for c, x in v["names"] if c == "C"]:
+                voted = max((r["at"] for r in out[:i] if r["day"] == v["day"] and any(y == x and c in ("Y", "N") for c, y in r["names"])), default=-1)
+                said = " ".join(t for k, t in self.P[:self.para(v["at"])] if self.L[k][2] == v["day"] and k > voted)
+                if re.search(rf"\bSenator {re.escape(x.split(',')[0])} was excused\b", said):
+                    v["names"] = [("E" if (c, y) == ("C", x) else c, y) for c, y in v["names"]]
         for i, v in enumerate(out):
             if v.get("local"):
                 failed = [x["bills"] for x in out[:i] if x.get("res") == "Failed" and len(x.get("bills", [])) > 1]
@@ -466,7 +468,7 @@ class Journal:
             num = g.group(2) or ""
             to = re.search(r"\bto (?:the )?amendment(?: #\s?(\w+))?", g.group(3), re.I)
             act = f"Amendment{' ' + num if num else ''} ({g.group(1)})" + (" to " + (f"amendment {to.group(1)}" if to.group(1) else "another amendment") if to else "")
-            if re.search(r"\b(?:adopted|lost) as amended\b", res) or re.search(r"\bas amended\b", q):
+            if re.search(r"\b(?:adopted|lost) as amended\b|\bas amended was (?:adopted|lost)\b", res) or re.search(r"\bas amended\b", q):
                 act += ", as amended"
             return self.about(key, n, r) | {"act": act, "res": "Adopted" if re.search(r"\bwas adopted\b", g.group(3)) else "Rejected"}
         if re.search(r"\b(?:passage|adoption)\b", q):

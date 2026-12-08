@@ -258,7 +258,7 @@ def build_state(st: str, mod, data: Path, out: Path, site: Path, today: dt.date,
                     rec[k] = v[k]
             votes.append(rec)
     for k, h in (meta.get("held") or {}).items():
-        if h.get("session") in sessions:
+        if h.get("session") in sessions or not sessions_override and term["first_year"] <= int((h.get("session") or "0")[:4] or 0) <= term["last_year"]:
             held.append({"ch": h["ch"], "seq": h["seq"], "url": h["url"], "why": h["why"], "label": h.get("label", "")})
     votes.sort(key=lambda v: (v["date"], v["seq"]), reverse=True)
     index = {v["id"]: v for v in votes}

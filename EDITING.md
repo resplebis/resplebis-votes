@@ -339,7 +339,7 @@ Differences worth knowing:
 - **A bill can become something else.** A chamber sometimes replaces a bill's whole text while its
   number and official name stay. HB 14 is still officially about a state bread; the votes were on a
   state music office. Such votes show a title from the text voted on, and say so. If a vote's title
-  does not fit its text, add one to
+  does not fit its text, or leaves out a main part of it, add one to
   https://github.com/resplebis/resplebis-votes/blob/main/states/ga/titles.yml (the steps are at the
   top). Before writing a highlight, check what each vote was on.
 - Bills that affect one county or city are usually passed many at a time, with one roll call. They show
@@ -362,6 +362,9 @@ Go to https://github.com/resplebis/resplebis-votes/actions/workflows/update.yml,
   "Some sources had problems" usually means Congress.gov, Senate.gov or the General Assembly's
   site was briefly down, or a Maryland tally was held back (see above); the next run catches
   up on its own.
+- If a message starting with "Georgia" asks you to add, correct or check something in a file in
+  states/ga/, please do it (or ask Claude), even if the next run is green: some of these
+  messages are sent only once or once a week.
 - If it fails two days in a row, ask Claude to look at it.
 
 ## 6. Keep in mind

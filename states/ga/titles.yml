@@ -10,19 +10,22 @@
 #   bill      (required) the bill number, e.g. HB 134
 #   session   (required) 2025 for the 2025-2026 session, 2027 for 2027-2028, 2026s1 for the special
 #             session of June 2026
-#   words     (required) a few words copied exactly from the caption of the text voted on, and found
-#             in no other version of the bill. Capitals do not matter. The first entry that fits is used.
+#   words     a few words copied exactly from the caption of the text voted on, and found in no other
+#             version of the bill. Capitals do not matter. The first entry that fits is used.
+#   votes     instead of words: the votes the title is for. Use it when an amendment changed the bill
+#             but the Journal printed no new caption. Copy the end of each vote's web address:
+#             votes: [h-20250331-hb266-1, s-20250402-hb266-1]
 #   title     (required) what readers see. Keep to the caption's own words, shortened; no opinion.
 #             Write official to show the bill's official name.
 #
 # The caption is in the Journal, just above the vote: on the vote's page, click the link to the
-# official tally. If an entry's words are found in no vote, the daily update reports it.
+# official tally. If an entry fits no vote, the daily update reports it.
 
 # ---- the official name describes another text
 
 - {bill: HB 66, session: 2025, words: "for certain modified rental vehicles", title: "Provide for an alternative method for payment of ad valorem tax for certain modified rental vehicles"}
 - {bill: HB 117, session: 2025, words: "foreign imported shrimp", title: "Food service; require notification of foreign imported shrimp"}
-- {bill: HB 134, session: 2025, words: "reduce the personal income tax rate", title: "Reduce the personal income tax rate; reduce the rates of taxation on corporate and partnership income; increase the standard deduction"}
+- {bill: HB 134, session: 2025, words: "reduce the personal income tax rate", title: "Reduce personal, corporate, and partnership income tax rates; increase the standard deduction; provide a sunset date for all income tax credits; repeal certain tax credits and sales tax exemptions"}
 - {bill: HB 165, session: 2025, words: "provide for a standard deduction from income taxes", title: "Provide for a standard deduction from income taxes"}
 - {bill: HB 165, session: 2025, words: "sales tax exemption for manufactured homes", title: "Revise and expand a sales tax exemption for manufactured homes"}
 - {bill: HB 217, session: 2025, words: "for an additional five years", title: "Extend the Dual Achievement Program for an additional five years"}
@@ -31,7 +34,7 @@
 - {bill: HB 288, session: 2025, words: "candidate for sheriff", title: "Require candidates for sheriff to be peace officers not under revocation; require notice before a peace officer is placed on a Giglio list"}
 - {bill: HB 288, session: 2025, words: "Giglio list", title: "Require notice by prosecuting attorneys that intend to question the credibility of a peace officer and place the officer's name on a Giglio list"}
 - {bill: HB 297, session: 2025, words: "abolish the Georgia Regional Transportation Authority", title: "Abolish the Georgia Regional Transportation Authority; change the name, jurisdiction, governance, and powers of the Atlanta-region Transit Link \"ATL\" Authority"}
-- {bill: HB 327, session: 2025, words: "appointment of a trust director", title: "Provide for the appointment of a trust director regarding certain estates; update certain fiduciary provisions"}
+- {bill: HB 327, session: 2025, words: "appointment of a trust director", title: "Revise provisions on trusts, powers of attorney, guardianship, probate, and estates, and on children born from methods of assisted reproduction"}
 - {bill: HB 445, session: 2025, words: "hearing officer review for tax reassessment", title: "Add hearing officer review for tax reassessment of certain business personal property"}
 - {bill: HB 641, session: 2025, words: "written policy regarding discontinuation", title: "Require certain electric suppliers to have a written policy on discontinuing service to residential consumers with serious, life-threatening conditions"}
 - {bill: SB 10, session: 2025, words: "superior court judicial officers in certain judicial circuits", title: "Provide for superior court judicial officers in certain judicial circuits"}
@@ -55,14 +58,50 @@
 # ---- the automatic title was cut off, or left out the main part
 
 - {bill: HB 61, session: 2025, words: "unlawful squatting", title: "Revise provisions on unlawful squatting and the removal of squatters; provide for guest removal procedures for innkeepers"}
-- {bill: HB 127, session: 2025, words: "diversity, equity, and inclusion", title: "Provide that local education agencies and postsecondary institutions shall not promote, support, or maintain programs or activities that advocate for diversity, equity, and inclusion"}
+- {bill: HB 127, session: 2025, words: "diversity, equity, and inclusion", title: "Programs or activities that advocate for diversity, equity, and inclusion; prohibit in local education agencies and postsecondary institutions"}
 - {bill: HB 413, session: 2025, words: "transfer-on-death deeds", title: "Modify certain provisions regarding transfer-on-death deeds; prohibit certain local government entities from regulating certain livestock or owners"}
 - {bill: HB 451, session: 2025, words: "religious moral instruction", title: "Permit public school students to attend courses in religious moral instruction provided independently of a public school, subject to certain conditions"}
 - {bill: HB 531, session: 2025, words: "sovereign immunity of the other participating local government", title: "Revise provisions on the liability of municipal corporations: immunity in joint undertakings, notice of claims, and limits on damages"}
 - {bill: HB 960, session: 2025, words: "list of eligible voters is posted", title: "Revise provisions on elections: public lists of eligible voters, election equipment to be used after July 1, 2026, and ballot design"}
-- {bill: HB 1396, session: 2025, words: "cursive handwriting", title: "Require instruction in cursive handwriting by no later than third grade in schools that receive state funding"}
+- {bill: HB 1396, session: 2025, words: "cursive handwriting", title: "Education; require instruction in cursive handwriting, digital literacy, and financial literacy; revise provisions on college and career academies, school safety, and charter school facilities"}
 - {bill: SB 17, session: 2025, words: "distressed municipalities", title: "Provide for a review commission for distressed municipalities and for petitions to appoint a receiver"}
 - {bill: SB 170, session: 2025, words: "backup generators", title: "Provide for a grant program for certain rural hospitals to acquire or install backup generators"}
 - {bill: SB 411, session: 2025, words: "certification of community health workers", title: "Provide for the certification of community health workers; revise the definition of \"rural hospital organization\""}
 - {bill: SB 503, session: 2025, words: "orthotic devices and prosthetic devices", title: "Require health benefit plans executed by the state to cover medically necessary orthotic devices and prosthetic devices"}
 - {bill: SB 586, session: 2025, words: "financial interest in certain state contracts", title: "Prohibit state public officials from having financial interest in certain state contracts or from transacting business with the state"}
+- {bill: HB 463, session: 2025, words: "exclude a portion of overtime compensation and cash tips", title: "Reduce personal, corporate, and partnership income tax rates; increase certain deductions; exclude a portion of overtime and tips from taxation; repeal certain tax credits and sales tax exemptions"}
+- {bill: HB 463, session: 2025, words: "reduce the personal income tax rate", title: "Reduce the rates of personal, corporate, and partnership income taxes; increase the standard deduction"}
+- {bill: HB 792, session: 2025, words: "from $15,000.00 to $25,000.00", title: "Magistrate courts; increase amount of claims from $15,000.00 to $25,000.00"}
+- {bill: HB 1263, session: 2025, words: "exclusively to the treatment of cancer", title: "Certificate of need; exempt health care facilities, services, and equipment dedicated primarily or exclusively to the treatment of cancer"}
+- {bill: SB 52, session: 2025, words: "crossing state borders by common carriers", title: "Sales tax exemptions; provide a definition relative to crossing state borders by common carriers"}
+- {bill: SB 403, session: 2025, words: "so as to authorize delay of publication of notice", title: "Unclaimed property; authorize delay of publication of the Georgia Unclaimed Property List; provide for payment of claims and claims of heirs"}
+- {bill: SB 566, session: 2025, words: "so as to revise required information for bills", title: "Property taxes; revise required information for bills and notices of assessment; revise a state-wide base year homestead exemption"}
+
+# ---- the official name covers only a small part of the text
+
+- {bill: HB 155, session: 2025, votes: [s-20250404-hb155-1, h-20250404-hb155-1], title: "Revise procedures for arbitrators in annexation disputes; provide for appeals of zoning decisions; county development authorities for certain counties shall not operate within certain municipalities"}
+- {bill: HB 155, session: 2025, words: "appeal of superior court decisions on zoning decisions", title: "Revise procedures for arbitrators in annexation disputes; provide for the appeal of superior court decisions on zoning decisions"}
+- {bill: HB 309, session: 2025, words: "private professional providers", title: "Revise provisions on building permits and inspections; require voter approval prior to abolishment of certain police forces"}
+- {bill: HB 397, session: 2025, words: "multistate voter list maintenance organizations", title: "Revise provisions on elections: the State Election Board, voter list organizations, absentee ballots, advance voting, drop boxes, and poll watchers"}
+- {bill: HB 1020, session: 2025, words: "compensation received by district attorneys", title: "Modify the compensation of district attorneys; provide for certain retirement benefits for district attorneys"}
+- {bill: HB 1199, session: 2025, words: "exemption of income taxes on overtime and tips", title: "Revise the term \"Internal Revenue Code\"; exempt overtime and tips from income taxes; cap certain tax credits; temporarily suspend collection of taxes on motor fuels"}
+- {bill: HR 1114, session: 2025, words: "gradual reduction in the assessed value of homestead properties", title: "Constitutional amendment: gradual reduction in the assessed value of homesteads; cap on taxes levied by local boards of education; new local homestead option sales tax"}
+- {bill: SB 125, session: 2025, words: "continuing education tracking solution", title: "Revise provisions on professional licenses: continuing education, construction industry contractors, and the order of experience and exam for professional engineers"}
+- {bill: SB 204, session: 2025, words: "relating to regulation of weapons", title: "Revise standards for actions against the government over regulation of weapons; allow certain offenses to be charged by accusation of the district attorney"}
+- {bill: SB 244, session: 2025, words: "wrongful conviction and incarceration compensation claims", title: "Provide for attorney's fees for certain defendants when a prosecuting attorney is disqualified; allow wrongful conviction and incarceration compensation claims"}
+- {bill: SB 440, session: 2025, words: "classification of ivermectin as a dangerous drug", title: "Department of Public Health; revise duties and functions; provide for dispensing of ivermectin under an exception to its classification as a dangerous drug"}
+- {bill: SB 485, session: 2025, words: "nail technician", title: "Nail technicians; require copies of identification and display of photographs; allow certain social work students to take the licensing examination in their final semester"}
+- {bill: SB 556, session: 2025, words: "establish the DREAMS scholarship", title: "Higher education; establish the DREAMS scholarship and a medical school scholarship; revise HOPE eligibility; require opioid antagonists at public colleges"}
+- {bill: SB 568, session: 2025, words: "revise provisions related to risk-limiting audits", title: "Revise provisions on elections: public lists of eligible voters, election equipment to be used after July 1, 2026, ballot design, recounts, and audits"}
+
+# ---- an amendment changed the bill, but the Journal printed no new caption
+
+- {bill: HB 54, session: 2025, votes: [s-20260210-hb54-1, s-20260210-hb54-2], title: "Prohibit certain medications for treatment of gender dysphoria in minors; prohibit state funds for gender-affirming care; certain nurses and physician assistants to order home healthcare"}
+- {bill: HB 165, session: 2025, votes: [s-20260319-hb165-1], title: "Revise and expand a sales tax exemption for manufactured homes"}
+- {bill: HB 217, session: 2025, votes: [s-20250328-hb217-1, h-20250404-hb217-1], title: "Extend the Dual Achievement Program for an additional five years; revise ineligibility for local boards of education; verify income for promise scholarships"}
+- {bill: HB 266, session: 2025, votes: [h-20250331-hb266-1, s-20250402-hb266-1, h-20250404-hb266-1], title: "Exempt from income taxes certain retirement benefits derived from service in the armed forces; revise a tax credit for contributions to law enforcement foundations"}
+- {bill: HB 295, session: 2025, votes: [s-20260402-hb295-3, s-20260402-hb295-4, s-20260402-hb295-5], title: "Property owners' claims for compensation from local governments; waive immunity of local governments for violations on immigration sanctuary policies and detainers"}
+- {bill: HB 295, session: 2025, votes: [h-20260402-hb295-1, s-20260402-hb295-6], title: "Property owners' claims for compensation from local governments; authorize mandamus actions for violations on immigration sanctuary policies and detainers"}
+- {bill: HB 297, session: 2025, votes: [h-20260402-hb297-1, s-20260402-hb297-1, s-20260402-hb297-2], title: "Abolish the Georgia Regional Transportation Authority; revise the Atlanta-region Transit Link \"ATL\" Authority; extend the MARTA sales and use tax to June 30, 2067"}
+- {bill: SB 40, session: 2025, votes: [s-20250402-sb40-1, h-20250402-sb40-1], title: "Secondary metals recyclers; \"used, detached catalytic converters\"; registration requirements; revise surcharges on certain waste"}
+- {bill: SB 179, session: 2025, votes: [s-20260309-sb179-1, h-20260323-sb179-1], title: "Require a computer science course for high school graduation beginning in 2031-2032; allow patriotic societies to speak with students during school hours"}

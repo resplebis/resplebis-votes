@@ -89,8 +89,8 @@ CONFIG = {
                      "href=\"https://mvp.sos.ga.gov/s/\" rel=\"noopener\">My Voter Page</a>.",
         "terms": "<b>Yea / Nay:</b> the Journal records the member as voting yes or no. <b>Not voting:</b> the Journal shows no vote for the member. "
                  "The Speaker and whoever is presiding rarely vote. <b>Excused:</b> the chamber excused the member. A few Senate lists have a “C” "
-                 "beside a name, which the Journal does not explain. It is shown as Excused if the Journal says that senator was excused that day, and "
-                 "otherwise as Not voting. <b>Suspended:</b> the member was "
+                 "beside a name, which the Journal does not explain. It is shown as Excused if the Journal says that senator was excused that day and "
+                 "shows no vote by the senator since then, and otherwise as Not voting. <b>Suspended:</b> the member was "
                  "suspended from office by executive order and is not on the roll call. <b>Not in office:</b> the member was not serving when the vote "
                  "happened. <b>By substitute:</b> the chamber voted on a rewritten version of the bill. <b>Engross:</b> in the Senate, a bill that is "
                  "engrossed cannot be amended on the floor. <b>Table:</b> to set a bill aside; it can be taken up again later. <b>Local bills</b> affect "
@@ -98,8 +98,9 @@ CONFIG = {
                  "bill needs a majority of all the seats to pass, 91 in the House and 29 in the Senate, not just more Yeas than Nays. Some measures, "
                  "such as local homestead exemptions from property tax, need two-thirds of all the seats. Members sometimes state in the Journal that they meant to "
                  "vote or to vote differently. This page shows the recorded vote. <b>Bill names</b> are the General Assembly’s own, as they read in its "
-                 "final status report. A chamber can change or replace a bill’s text while its number and official name stay the same. Where the "
-                 "official name does not fit the text voted on, the vote shows a title taken from that text’s caption, shortened.",
+                 "final status report or, where there is none, shortened from the captions in the Journals. A chamber can change or replace a bill’s "
+                 "text while its number and official name stay the same. Where we found that the official name does not fit the text voted on, or leaves "
+                 "out a main part of it, the vote shows a title taken from that text’s caption or amendments, shortened.",
         "listed": "Every floor roll call on a bill or resolution printed in the House and Senate Journals since January 2025, the June 2026 special "
                   "session included: passage, amendments, agreement to the other chamber’s changes, conference reports and motions about a bill. Not "
                   "listed: votes taken by voice or by unanimous consent, which have no member-by-member record; confirmations of appointments; elections of officers; "
@@ -226,11 +227,24 @@ class Run:
 
 # ---------------------------------------------------------------- members
 
+class Once(yaml.SafeLoader):
+    """Refuses a field or a term that is written twice; YAML itself silently keeps the last one."""
+
+    def construct_mapping(self, node, deep=False):
+        seen = set()
+        for k, _ in node.value:
+            key = self.construct_object(k, deep=True)
+            if key in seen:
+                raise yaml.constructor.ConstructorError(None, None, f"“{key}” is written twice", k.start_mark)
+            seen.add(key)
+        return super().construct_mapping(node, deep)
+
+
 def read_yaml(name: str, kind: type):
     """A file of states/ga, with a message an editor can act on if it can't be read."""
     path = ROOT / "states" / "ga" / name
     try:
-        doc = yaml.safe_load(path.read_text(encoding="utf-8"))
+        doc = yaml.load(path.read_text(encoding="utf-8"), Loader=Once)
     except yaml.YAMLError as e:
         mark = getattr(e, "problem_mark", None)
         raise ValueError(f"states/ga/{name}" + (f", line {mark.line + 1}" if mark else "") + f": this line can't be read ({getattr(e, 'problem', None) or 'check its punctuation'}). "
@@ -271,6 +285,9 @@ def load_terms() -> dict:
         if set(term) != {"begins", "house", "senate"}:
             raise ValueError(f"{where}: the {yr} term needs begins, senate and house, and nothing else")
         t = {"begins": a_day(term["begins"], where, f"begins, {yr}")}
+        if not t["begins"].startswith(f"{yr}-01-"):
+            raise ValueError(f"{where}: begins: is the day the {yr} term starts, in January {yr}, not “{term['begins'] or ''}”")
+        ends = f"{yr + 2}-01-31"
         for ch, word in CHAMBER.items():
             t[ch], empty = [], set()
             for x in term[word] or []:
@@ -286,6 +303,8 @@ def load_terms() -> dict:
                 name = str(x["name"])
                 last = str(x.get("last") or ga_journal.SUFFIX.sub("", name).split()[-1])
                 day = {k: a_day(x.get(k), where, x) for k in ("from", "to", "suspended")}
+                if any(v and not t["begins"] <= v <= ends for v in day.values()):
+                    raise ValueError(f"{where}: a date is outside the {yr} term: {x}")
                 if day["from"] and day["to"] and day["from"] > day["to"]:
                     raise ValueError(f"{where}: the last day (to:) is before the first (from:): {x}")
                 t[ch].append({"id": member_id(ch, name, last), "ch": ch, "d": str(int(x["d"])), "name": name, "last": last, "party": str(x.get("party") or ""),
@@ -396,8 +415,8 @@ def update_members(run: Run, terms: dict, meta: dict) -> dict:
             if any(same_person(m, x) for m in mine):
                 continue
             before = [m for y, t in terms.items() if y < now for m in t["h"] if m["d"] == d and same_person(m, x)]
-            if before and mine:          # the list still has last term's member
-                old_term.append(f"District {d} ({x['name']}; {mine[-1]['name']} in members.yml)")
+            if before and (mine or x["sworn"] <= terms[now]["begins"]):          # the list still has last term's member
+                old_term.append(f"District {d} ({x['name']}; {mine[-1]['name'] if mine else 'vacant'} in members.yml)")
                 continue
             start = x["sworn"] if terms[now]["begins"] < x["sworn"] <= today else ""
             for m in mine:
@@ -461,7 +480,7 @@ def update_members(run: Run, terms: dict, meta: dict) -> dict:
                     run.problem(f"House District {r['d']}: the House’s list has {r['name']} as {x['party']}, states/ga/members.yml as {r['party']}. The page follows the House’s list")
                 r["party"] = x["party"]
         elif r["current"] and not sheet:
-            r.update({k: old[r["id"]][k] for k in keep if k in old.get(r["id"], {})})
+            r.update({k: old[r["id"]][k] for k in keep + ("party",) if old.get(r["id"], {}).get(k)})          # the party as last seen on the list
         out_since = r.pop("suspended")
         if out_since:
             r["role"] = f"Suspended from office by executive order, {ap(out_since)}"
@@ -487,13 +506,43 @@ def check_seating(run: Run, terms: dict) -> None:
         if run.today.day <= 7 and run.today >= dt.date(session_start(run.today.year), 3, 1):
             run.problem("the Senate’s seating chart for this term was not found, so a change of senators would not be noticed. Please check states/ga/members.yml against the Senate’s list of members")
         return
-    text = fold(" ".join(ga_journal.pdf_pages(raw)))
-    gone = [m for m in serving(terms, "s", run.today.isoformat()) if not any(re.search(rf"\b{re.escape(fold(n))}\b", text) for n in (m["last"], m["also"]) if n)]
-    if len(gone) > 20:          # not the chart this was written for
+    chart = read_chart("\n".join(ga_journal.pdf_pages(raw)))
+    if len(chart) < 45:          # not the chart this was written for
         run.problem("the Senate’s seating chart looks different, so a change of senators would not be noticed")
         return
-    for m in gone:
-        run.problem(f"Senate District {m['d']}: {m['name']} is in states/ga/members.yml but not on the Senate’s seating chart. If the senator has left, add the last day (to:) and the new senator")
+    here = {m["d"]: m for m in serving(terms, "s", run.today.isoformat())}
+    for d in sorted(set(chart) | set(here), key=int):
+        m, seen = here.get(d), chart.get(d, [])
+        if m and not seen:
+            run.problem(f"Senate District {d}: {m['name']} is in states/ga/members.yml, but the Senate’s seating chart shows no one there. If the senator has left, add the last day (to:)")
+        elif not m and (new := [x for x in seen if len(seen) == 1 or not any(on_chart(h, x) for h in here.values())]):
+            run.problem(f"Senate District {d}: the Senate’s seating chart has {' '.join(new)}, but states/ga/members.yml has no one there now. Please add the new senator, with the first day (from:)")
+        elif m and not any(on_chart(m, x) for x in seen):
+            run.problem(f"Senate District {d}: {m['name']} is in states/ga/members.yml, but the Senate’s seating chart has {seen[0] if len(seen) == 1 else 'another name'} there. "
+                        "If the senator has left, add the last day (to:) and the new senator")
+
+
+def read_chart(text: str) -> dict:
+    """{district: the names it can be} from the seating chart: a line of names ('H. Jones Jackson Parent 6 Mangham') over a line of districts
+    ('22nd 41st …'). With a name of two words ('White Carden') in a row, each district has the two or three names it can be."""
+    out = {}
+    lines = [x.strip() for x in text.splitlines()]
+    for a, b in zip(lines, lines[1:]):
+        if not re.fullmatch(r"(?:\d{1,2}(?:st|nd|rd|th)\s*)+", b):
+            continue
+        people = re.findall(r"(?:[A-Z]\.\s?)?[^\W\d][\w'’-]+", a)
+        seats = re.findall(r"\d+", b)
+        more = len(people) - len(seats)
+        if 0 <= more <= 2:
+            out |= {d: [x for x in people[i:i + more + 1] if not re.match("vacant", x, re.I)] for i, d in enumerate(seats)}
+    return {d: x for d, x in out.items() if x}
+
+
+def on_chart(m: dict, seen: str) -> bool:
+    """Is this senator the one printed as 'H. Jones' or 'Jackson'? Of a last name of two words, either will do."""
+    g = re.fullmatch(r"(?:([A-Z])\.\s?)?(.+)", seen)
+    last = {w for n in (m["last"], m["also"]) if n for w in (fold(n), *fold(n).split())}
+    return fold(g.group(2)) in last and (not g.group(1) or any(w.startswith(g.group(1).lower()) for w in given(m["name"], m["last"])))
 
 
 # ---------------------------------------------------------------- names on roll calls
@@ -596,23 +645,30 @@ def texts_of(votes: dict) -> dict:
 
 
 def load_titles() -> dict:
-    """states/ga/titles.yml: {(session, bill): [{'words', 'title', 'shown'}, …]}"""
+    """states/ga/titles.yml: {(session, bill): [{'words', 'votes', 'title', 'shown'}, …]}, the entries for named votes first."""
     where, out = "states/ga/titles.yml", {}
     for x in read_yaml("titles.yml", list) or []:
-        if not isinstance(x, dict) or set(x) != {"bill", "session", "words", "title"} or not all(str(v or "").strip() for v in x.values()):
-            raise ValueError(f"{where}: an entry needs bill, session, words and title, and nothing else: {x}")
+        if not isinstance(x, dict) or set(x) not in ({"bill", "session", "words", "title"}, {"bill", "session", "votes", "title"}) or not all(str(v or "").strip() for v in x.values()):
+            raise ValueError(f"{where}: an entry needs bill, session, title and either words or votes, and nothing else: {x}")
         key, session = parse_bill(x["bill"]), highlight_session(x["session"], dt.date(2025, 1, 1))
         if not key or not session:
             raise ValueError(f"{where}: the bill number or the session can't be read: {x}")
-        title = str(x["title"]).strip()
-        out.setdefault((session, key), []).append({"words": fold(str(x["words"])), "title": "" if title.lower() == "official" else title, "shown": str(x["bill"]), "used": False})
+        votes = [str(v).strip().lower().removeprefix(f"{session}-") for v in (x["votes"] if isinstance(x.get("votes"), list) else [x["votes"]] if "votes" in x else [])]
+        wrong = next((v for v in votes if not re.fullmatch(rf"[hs]-20\d{{6}}-{key.lower()}-\d+", v)), None)
+        if wrong is not None:
+            raise ValueError(f"{where}: “{wrong}” is not a vote on {x['bill']}. Copy the end of the vote’s address, e.g. s-20250402-hb266-1: {x}")
+        title = "" if str(x["title"]).strip().lower() == "official" else str(x["title"]).strip()
+        entries = out.setdefault((session, key), [])
+        entries += [{"words": "", "votes": v, "title": title, "shown": str(x["bill"]), "used": False} for v in votes] or [
+            {"words": fold(str(x["words"])), "votes": "", "title": title, "shown": str(x["bill"]), "used": False}]
+        entries.sort(key=lambda e: not e["votes"])
     return out
 
 
-def title_of(key: str, session: str, cap: str, b: dict, first: str, titles: dict) -> str:
+def title_of(key: str, session: str, stem: str, cap: str, b: dict, first: str, titles: dict) -> str:
     """A title for a vote on a text that differs from the bill's official name; '' if the official name fits."""
     for x in titles.get((session, key), []):
-        if x["words"] in fold(re.sub(r"- (?=[a-z])", "-", cap)):
+        if x["votes"] == stem if x["votes"] else x["words"] in fold(re.sub(r"- (?=[a-z])", "-", cap)):
             x["used"] = True
             return x["title"]
     return caption_title(cap) if b.get("named") != "caption" and another_text(b.get("title", ""), first, cap) else ""
@@ -639,8 +695,14 @@ def caption_title(cap: str) -> str:
     return (("Constitutional amendment: " + t) if const else t[:1].upper() + t[1:]) if t else ""
 
 
-# Official names and outcomes of a special session's bills, which no status report covers (from the official bill pages, Dec. 8, 2026).
-SPECIAL = {"2026s1": {
+# What no status report says: the voters' decision on constitutional amendments (the Secretary of State's official results of Nov. 3, 2026), and
+# the official names and outcomes of a special session's bills (from the official bill pages, Dec. 8, 2026).
+SPECIAL = {"2025rs": {
+    "HR32": {"status": "Adopted by both chambers (Act 363, signed May 14, 2025). Approved by the voters, Nov. 3, 2026"},
+    "HR251": {"status": "Adopted by both chambers (Act 638, signed May 12, 2026). Approved by the voters, Nov. 3, 2026"},
+    "HR1243": {"status": "Adopted by both chambers (Act 484, signed May 11, 2026). Approved by the voters, Nov. 3, 2026"},
+    "SR283": {"passed": True, "over": True},          # the text adopted set up a committee of the Senate alone
+}, "2026s1": {
     "SB3EX": {"title": "Election Equipment Specifications and Standards Committee; establish", "status": "Signed by the Governor, June 25, 2026", "passed": True},
     "SB10EX": {"title": "Sales and Use Taxes; any existing special district option sales and use tax (FLOST) cease; require"},
     "HR3EX": {"title": "General Assembly; motor fuel and diesel fuel taxes; ratify Governor Brian P. Kemp's Executive Order",
@@ -838,7 +900,7 @@ def update_votes(run: Run, terms: dict, sources: dict, meta: dict) -> None:
             run.problem(f"stopped for today before every Journal was read ({run.out_of_time()}); the rest are read tomorrow")
             break
         later = (run.today + dt.timedelta(days=RECHECK)).isoformat()
-        name = f"the {src['year']} {CHAMBER[src['ch']].capitalize()} Journal" + (" of the special session" if src["session"][4] == "s" else "")
+        name = f"the {journal_name(src)}"
         try:
             raw = run.get(src["file"], b"%PDF")
         except FetchError as e:
@@ -895,6 +957,25 @@ def update_votes(run: Run, terms: dict, sources: dict, meta: dict) -> None:
         done[src["file"]] = {"mark": mark, "sha": digest, "read": run.today.isoformat(), "next": later, "votes": len(votes), "held": len(back)}
 
 
+def journal_name(src: dict) -> str:
+    return f"{src['year']} {CHAMBER[src['ch']].capitalize()} Journal" + (" of the special session" if src["session"][4] == "s" else "")
+
+
+def mostly_held(x: dict) -> bool:
+    """Was a large part of this Journal held back? Then members.yml probably differs from it."""
+    return x.get("held", 0) > max(5, 0.05 * (x.get("held", 0) + x.get("votes", 0)))
+
+
+def remind(run: Run, sources: dict, meta: dict) -> None:
+    """Once a week, while a large part of a Journal is held back."""
+    for src in sources["journals"]:
+        x = meta["journals"].get(src["file"]) or {}
+        if run.today.weekday() == 0 and mostly_held(x) and x.get("read") != run.today.isoformat():
+            h = next((h for h in meta["held"].values() if h.get("journal") == src["file"]), {})
+            run.problem(f"{x['held']} of {x['held'] + x['votes']} roll calls of the {journal_name(src)} are still held back. The first: {h.get('label', '')}, "
+                        f"because {h.get('why', '')}. Please correct states/ga/members.yml; the Journal is then read again")
+
+
 def update_bills(run: Run, sources: dict, meta: dict, titles: dict) -> None:
     """Names and outcomes from the status reports, saved for the bills that were voted on, and the titles of votes on another text."""
     reports = meta.setdefault("reports", {})
@@ -930,6 +1011,8 @@ def update_bills(run: Run, sources: dict, meta: dict, titles: dict) -> None:
                 run.problem(f"the {src['year']} bill status report was not found, or looks different; bill names were kept as they were")
                 continue
             for k in keys & set(report):
+                if (bills.get(k) or {}).get("report", 0) > src["year"]:          # a later year's report has already said how it ended
+                    continue
                 own = {}
                 for v in votes.values():          # a date without a year: take it from this bill's own votes
                     if k in (v.get("bills") or [v["bill"]]) and not v.get("bill_session"):
@@ -939,7 +1022,8 @@ def update_bills(run: Run, sources: dict, meta: dict, titles: dict) -> None:
         for k in keys:
             b = bills.setdefault(k, {"title": "", "chapter": "", "kind": "Bill" if k[1] == "B" else "Resolution", "passed": False, "over": False, "status": ""})
             if session[4] == "s":
-                b |= {"over": True} | SPECIAL.get(session, {}).get(k, {})
+                b["over"] = True
+            b |= SPECIAL.get(session, {}).get(k, {})
             intro = (first.get(k) or [0, ""])[1] or next((v["cap"] for _, v in sorted(votes.items(), key=lambda x: (x[1]["date"], x[1]["seq"])) if v["bill"] == k and not v.get("bills") and v.get("cap")), "")
             b["synopsis"] = intro[:500]
             if not b["title"] or b.get("named") == "caption":          # no status report yet
@@ -949,15 +1033,17 @@ def update_bills(run: Run, sources: dict, meta: dict, titles: dict) -> None:
         for stem, v in votes.items():
             b = bills.get(v["bill"]) or {}
             cap = texts.get(stem) or ""
-            want = title_of(v["bill"], session, cap, b, (first.get(v["bill"]) or [0, ""])[1], titles) if cap else ""
+            want = title_of(v["bill"], session, stem, cap, b, (first.get(v["bill"]) or [0, ""])[1], titles) if cap else ""
             new = {k: x for k, x in v.items() if k not in ("title", "heading")} | ({"title": want, "heading": cap[:700]} if want else {})
             if new != v:
                 write_json(run.dir / "votes" / session / f"{stem}.json", new)
         meta.setdefault("sessions", {})[session] = {"votes": len(votes), "bills": len(keys)}
+    unread = {x["session"] for x in sources["journals"] if not (meta["journals"].get(x["file"]) or {}).get("votes")}
     for (session, _), entries in titles.items():
         for x in entries:
-            if not x["used"] and session in saved:
-                run.problem(f"states/ga/titles.yml: no vote on {x['shown']} was on a text with these words: {x['words'][:80]}")
+            if not x["used"] and session in saved and session not in unread:
+                run.problem(f"states/ga/titles.yml: there is no vote {x['votes']} on a text of {x['shown']}" if x["votes"] else
+                            f"states/ga/titles.yml: no vote on {x['shown']} was on a text with these words: {x['words'][:80]}")
 
 
 # ---------------------------------------------------------------- the daily update
@@ -973,12 +1059,13 @@ def update(data, today: dt.date, args) -> Run:
     try:
         look_for_new(run, sources, meta)
         update_votes(run, fixed, sources, meta)
+        remind(run, sources, meta)
         update_bills(run, sources, meta, titles)
         read = [x for x in sources["journals"] if (meta["journals"].get(x["file"]) or {}).get("votes")]
         for year in sorted({x["year"] for x in read if x["session"].endswith("rs")} - {x["year"] for x in sources["reports"]}):
             if today.weekday() == 0 and today.day <= 7:
                 run.problem(f"states/ga/journals.yml has no status report for {year}, so its bills show names from the Journals and no outcomes. Please add the final one")
-        meta["notice"] = notice(today, terms, read)
+        meta["notice"] = notice(today, terms, read, [x for x in sources["journals"] if mostly_held(meta["journals"].get(x["file"]) or {})])
     finally:
         meta.update({"last_checked": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(), "problems": run.problems})
         write_json(run.dir / "meta.json", meta, pretty=True)
@@ -989,11 +1076,11 @@ def update(data, today: dt.date, args) -> Run:
     return run
 
 
-def notice(today: dt.date, terms: dict, read: list) -> str:
+def notice(today: dt.date, terms: dict, read: list, stuck: list) -> str:
     """Why this year's votes are not here yet, and who is shown around a change of term."""
     yr = today.year if today >= dt.date(today.year, 1, 8) else today.year - 1
     have = {y: {x["ch"] for x in read if x["year"] == y and x["session"].endswith("rs")} for y in range(2025, yr + 1)}
-    late = [y for y in have if have[y] != {"h", "s"}]
+    late = [y for y in have if have[y] | {x["ch"] for x in stuck if x["year"] == y and x["session"].endswith("rs")} != {"h", "s"}]
     out = ["Georgia’s votes come from the official House and Senate Journals, which are published after the session."]
     if late:
         out.append(f"Votes from {ga_journal.listed([str(y) for y in late])} will appear here when {'its' if len(late) == 1 else 'their'} Journals come out.")
@@ -1003,6 +1090,9 @@ def notice(today: dt.date, terms: dict, read: list) -> str:
                 out.append(f"The {here}’s votes from {y} are here; the {there}’s are not yet.")
     else:
         out.append(("The 2026 files are dated July (House) and December (Senate), so votes" if yr == 2026 else "Votes") + f" from the {yr + 1} session will not appear here until after it ends.")
+    if stuck:
+        out.append(f"The {ga_journal.listed([journal_name(x) for x in stuck])} {'is' if len(stuck) == 1 else 'are'} out, but many of {'its' if len(stuck) == 1 else 'their'} roll calls "
+                   "do not match this page’s list of members yet. They are held back until that is settled.")
     begun = [t for t in terms.values() if t["begins"] <= today.isoformat()]
     ahead = [(y, t) for y, t in terms.items() if t["begins"] > today.isoformat()]
     if ahead and today > dt.date(ahead[0][0] - 1, 11, 2):

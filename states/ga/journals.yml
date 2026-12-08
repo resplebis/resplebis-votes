@@ -23,7 +23,11 @@ journals:
   - {chamber: senate, session: 2026s1, year: 2026, file: senate-journal-document-library/2026-special-session-senate-journal.pdf}
 
 # The final "composite status" report of each year: every bill's official short name and outcome. Either
-# chamber's will do. Without one, bills show a name taken from the Journals.
+# chamber's will do. Without one, bills show a name taken from the Journals. They are on these two
+# pages (pick the year's last day under "Legislative Day", then copy the link under "Document Name").
+# Wait until June, when the Governor has signed or vetoed the year's bills:
+#   https://www.legis.ga.gov/documents/house/composite
+#   https://www.legis.ga.gov/documents/senate/composite
 status_reports:
   - {year: 2025, file: senate-calendars/20252026/scomposite.pdf}
   - {year: 2026, file: house-calendars/20252026/hcomposite8e0ed763e5394e828987c524d59e9ec6.pdf}
