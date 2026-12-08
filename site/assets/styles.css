@@ -263,6 +263,7 @@ ol.vote-list{list-style:none;margin:0;padding:0}
 .member .initials{width:52px;height:64px;border-radius:3px;background:var(--cream-200);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--muted)}
 .m-name{font-weight:600;line-height:1.25}
 .m-meta{font-size:13px;color:var(--muted);line-height:1.35}
+.m-credit{font-size:11px;color:var(--muted);line-height:1.35;margin-top:2px}
 .m-actions{grid-column:2 / 4;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
 .badge{display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:700;border-radius:999px;padding:3px 10px;white-space:nowrap}
 .badge.Y{background:var(--yea);color:#fff}

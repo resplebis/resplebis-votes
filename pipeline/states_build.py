@@ -245,6 +245,7 @@ def build_state(st: str, mod, data: Path, out: Path, site: Path, today: dt.date,
                 "src": v["src"], "cross": label_of(b["cross"]) if b.get("cross") else "",
                 "url": url_of(v["bill"], bs) if v.get("bill") and not block else "",
                 "_pos": v.get("pos", {}), "_skeys": [f"{bs}:{k}" for k in (block or [v.get("bill")])],
+                "_sum": b.get("sum", "") if kind == "bill" and not block else "",          # Florida: the Legislature's own summary
                 "_d": v.get("d") or {mid: (members.get(mid) or {}).get("d") for mid in v.get("pos", {})},
             }
             if block:
@@ -341,7 +342,7 @@ def build_state(st: str, mod, data: Path, out: Path, site: Path, today: dt.date,
     write_json(d / "topics.json", [{"id": t["id"], "name": t["name"]} for t in topics])
     write_json(d / "highlights.json", {"editor": editor, "watch": watch_cards})
     for v in votes:
-        write_json(d / "votes" / f"{v['id']}.json", public(v) | {"pos": v["_pos"], "d": v["_d"]})
+        write_json(d / "votes" / f"{v['id']}.json", public(v) | {"pos": v["_pos"], "d": v["_d"]} | ({"sum": v["_sum"]} if v["_sum"] else {}))
     by_ch = {c: [v["id"] for v in votes if v["ch"] == c] for c in cfg["chambers"]}
     card_ids = {i for c in editor + watch_cards for i in c["steps"]}
     # Each member's recent votes, filed under the district they represented on the day of each vote.
@@ -367,7 +368,7 @@ def build_state(st: str, mod, data: Path, out: Path, site: Path, today: dt.date,
         "layout": cfg.get("layout", "nested"), "districts": cfg["districts"], "majority": cfg["majority"],
         "zooms": cfg["zooms"], "links": cfg["links"], "words": cfg.get("words", {}), "tally": cfg.get("tally"),
         "about": cfg.get("about", {}), "geocoder": cfg["geocoder"], "districtLayer": cfg["district_layer"], "term": term,
-        "transition": transition, "elected": elected, "sessions": sessions, "held": held,
+        "credit": cfg.get("credit"), "transition": transition, "elected": elected, "sessions": sessions, "held": held,
         "lastChecked": meta.get("last_checked"), "latestVote": latest, "voteCount": len(votes),
         "built": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(),
     } | (mod.public_config(meta) if hasattr(mod, "public_config") else {}))

@@ -1,0 +1,183 @@
+# FLORIDA TOPIC WATCHLIST
+#
+# Works like the Congress topics.yml. Every morning, each new Florida floor vote is checked
+# against these topics. A vote is tagged when any of a topic's words appear in the bill's official
+# title. Tagged passage votes show up as "Watchlist" cards for 45 days and go into the morning
+# watchlist email, in its Florida section.
+#
+# How to edit (on GitHub.com: open this file, click the pencil icon, then "Commit changes"):
+#   words:       matched anywhere, capitals ignored ("deport" also matches "deportation")
+#   exact_case:  matched only with these exact capitals, as whole words (use for ICE, SNAP)
+#   exclude:     a vote is NOT tagged if its text contains one of these
+#   (Florida's titles are short, such as "Property Insurance". A bill that is missed can be added
+#   in states/fl/highlights.yml.)
+#
+# The "id" is used in links and in states/fl/highlights.yml. Keep it short, lowercase, no
+# spaces, and don't change it once in use. Topics appear on the site in this order.
+
+- id: ice
+  name: Immigration & ICE
+  words:
+    - immigra
+    - deport
+    - 287(g)
+    - detainer
+    - sanctuar
+    - asylum
+    - refugee
+    - border protection
+    - illegal alien
+  exact_case: [ICE]
+  exclude: [ice cream]
+
+- id: budget
+  name: Budget & taxes
+  words:
+    - budget
+    - appropriations
+    - revenue laws
+    - income tax
+    - sales tax
+    - property tax
+    - tax relief
+    - tax reduction
+    - tax levy
+    - lower taxes
+    - taxation
+    - reappraisal
+
+- id: energy
+  name: Energy & utilities
+  words:
+    - energy
+    - electric
+    - ratepayer
+    - power bill
+    - nuclear
+    - solar
+    - natural gas
+    - data center
+    - utilities commission
+    - utility commission
+    - util. comm
+
+- id: environment
+  name: Environment
+  words:
+    - environment
+    - farm act
+    - pfas
+    - pollut
+    - stormwater
+    - coastal
+    - climate
+    - wildlife
+    - drinking water
+    - water quality
+    - shrimp trawl
+    - landfill
+  exact_case: [DEQ, CAMA]
+
+- id: health
+  name: Health care
+  words:
+    - medicaid
+    - health
+    - hospital
+    - prescription
+    - pharmac
+    - physician
+    - nurse
+    - nursing
+    - medical
+    - certificate of need
+    - opioid
+    - planned parenthood
+    - abortion
+  exact_case: [DHHS, HHS]
+  exclude: [animal health]
+
+- id: housing
+  name: Housing
+  words:
+    - housing
+    - eviction
+    - tenant
+    - landlord
+    - homeowner
+    - residential
+    - squatter
+  exact_case: [HOA]
+
+- id: education
+  name: Education
+  words:
+    - school
+    - education
+    - teacher
+    - student
+    - bd. of ed
+    - community college
+    - university
+    - universities
+    - higher ed
+    - graduation requirements
+  exact_case: [UNC, DPI, NCCCS]
+
+- id: elections
+  name: Elections
+  words:
+    - election
+    - voter
+    - ballot
+    - campaign finance
+    - redistrict
+    - realign congressional
+    - partisan
+    - unaffiliated candidates
+  exact_case: [SBOE]
+  exclude: [board of governors elections, bog elections]
+
+- id: safety
+  name: Public safety & courts
+  words:
+    - criminal
+    - crime
+    - firearm
+    - gun
+    - handgun
+    - police
+    - law enforcement
+    - sheriff
+    - sentenc
+    - parole
+    - pretrial
+    - prison
+    - court
+    - juvenile
+    - iryna
+    - death penalty
+    - concealed carry
+    - freedom to carry
+    - public safety
+    - law and order
+    - human trafficking
+    - adult correction
+  exact_case: [CCW, LEO]
+  exclude: [begun]
+
+- id: labor
+  name: Labor & jobs
+  words:
+    - minimum wage
+    - unemployment
+    - workforce
+    - workplace
+    - workers
+    - employee
+    - employment
+    - occupational licens
+    - right to work
+    - worker safety
+    - worker protection
+  exact_case: [Labor]

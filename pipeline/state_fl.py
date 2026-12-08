@@ -59,13 +59,14 @@ CONFIG = {
         ["Tallahassee and the Panhandle", [-87.65, 29.55, -83.90, 31.05]],
         ["Southwest Florida", [-82.55, 25.80, -81.25, 27.50]],
     ],
+    "credit": {"h": "Florida House of Representatives", "s": "The Florida Senate"},          # under each official portrait
     "words": {"X": "Not voting", "E": "Excused", "A": "Abstained"},
     "tally": [["X", "not voting"], ["E", "excused"], ["A", "abstained"]],
     "links": {
-        "official": "http://www.leg.state.fl.us/",
+        "official": "https://www.leg.state.fl.us/",
         "member": "{url}",
         "bill": SITE + "/Session/Bill/{session}/{bill}",
-        "voter_lookup": "https://registration.elections.myflorida.com/CheckVoterStatus",
+        "voter_lookup": "https://registration.dos.fl.gov/CheckVoterStatus",
         "boundaries": SITE + "/Session/Redistricting",
         "elections": "https://dos.fl.gov/elections/",
     },
@@ -607,7 +608,7 @@ def parse_bill_page(page: str) -> dict | None:
         out["summary"] = text_of(m.group(2))
         out["title"] = text_of(m.group(1)).rstrip("; ") or out["title"]
     m = re.search(r">Last Action:</span>(.*?)<br", page, re.S)
-    out["last"] = text_of(m.group(1)) if m else ""
+    out["last"] = re.sub(r" (?=\))|(?<=\d) (?=-(?:[A-I]|Org)\b)", "", text_of(m.group(1))) if m else ""          # 'HB 5001 -E (Ch. 2026-232 )'
     i = page.find('id="tabBodyBillHistory"')
     table = page[page.find("<table", i):page.find("</table>", i)] if i >= 0 else ""
     for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", table, re.S):
@@ -635,6 +636,11 @@ def parse_bill_page(page: str) -> dict | None:
             out["unclear"] += 1
             continue
         num = re.search(r"\b(\d{6})\b", text_of(c[0]))
+        # A conference report can be listed twice: as the bill, and as the report's amendment.
+        twin = next((v for v in out["votes"] if (v["ch"], v["date"], v["time"], v["pdf"]) == (ch, us_date(text_of(c[1])), clock(text_of(c[1])), htmlmod.unescape(link.group(1)))), None)
+        if twin:
+            twin["amendment"] = twin["amendment"] or (num.group(1) if num else "")
+            continue
         out["votes"].append({"ch": ch, "date": us_date(text_of(c[1])), "time": clock(text_of(c[1])), "amendment": num.group(1) if num else "",
                              "version": text_of(c[0]), "y": int(link.group(2)), "n": int(link.group(3)), "pdf": htmlmod.unescape(link.group(1))})
     return out
@@ -646,7 +652,7 @@ NAME = re.compile(r"(?:(?<!\S)(Y|N|EX|AV) )?(?<!\S)([^\d\s].*?)-(\d{1,3})(?!\S)"
 def parse_vote(text: str) -> dict | None:
     """One vote record: who voted how, as printed. None if the page is not a vote record."""
     L = [squeeze(x) for x in text.split("\n")]
-    L = [x for x in L if x]
+    L = [x for x in L if x and x != "Y=Yea N=Nay EX=Excused AV=Abstain"]          # the key, printed on every page
     top = " ".join(L[:8])
     seq = re.search(r"Sequence: (\d+) The Florida (House of Representatives|Senate) Date: (\d\d/\d\d/\d{4})", top)
     when = re.search(r"\bTime: (\d\d:\d\d [AP]M)", top)
@@ -689,3 +695,348 @@ def match_votes(rec: dict, members: dict) -> tuple[dict, dict, str]:
     if not pos or (n["Y"], n["N"], n["X"] + n["E"] + n["A"]) != (rec["y"], rec["n"], rec["nv"]):
         return {}, {}, "the members’ votes do not add up to the totals printed on it"
     return pos, d, ""
+
+
+# ---------------------------------------------------------------- what each vote was on, and how it came out
+
+# What the build counts as a bill's main votes, and as votes about amendments.
+KEY_STEP = re.compile(r"^(Passage|Final passage|Conference report|Veto override|Adoption of the)\b")
+AMEND = re.compile(r"^(?:Amendment|Motion\b.* amendment)\b")
+TOTALS = re.compile(r"YEAS (\d+),? NAYS (\d+)", re.I)
+
+
+def on_day(b: dict, v: dict) -> list[str]:
+    """The history lines of that chamber and day."""
+    return [x for d, ch, x in b["history"] if d == v["date"] and ch == v["ch"]]
+
+
+# The letters printed before an amendment's number, where they say more than "amendment".
+AMEND_KIND = {"D": "rewriting the whole bill", "AA": "to another amendment", "SA": "offered in place of another", "T": "to the title"}
+AMEND_WORDS = [(r"(?:strike|delete).?all", "rewriting the whole bill"), (r"amendment to .*amendment", "to another amendment"), (r"substitute", "offered in place of another"),
+               (r"title", "to the title")]
+
+
+def question(v: dict, b: dict) -> tuple[str, str]:
+    """A vote's question in plain words and its official outcome ('' when the record gives none).
+
+    v: the saved vote, with 'raw' (the lines printed on the vote record) and 'amendment' (its number)."""
+    raw, day = " | ".join(v["raw"]), on_day(b, v)
+    y, n = v["tot"]["Y"], v["tot"]["N"]
+    other = CODE["h" if v["ch"] == "s" else "s"]
+    # The line of the bill's history that gives this vote's totals.
+    line = next((x for x in day if any((int(a), int(c)) == (y, n) for a, c in TOTALS.findall(x))), "")
+    res = ("Failed" if re.search(r"\bfail|not (?:passed|adopted)|\blost\b", line, re.I) else "Adopted" if re.search(r"\badopted\b", line.split("YEAS")[0], re.I) and "pass" not in line.lower() else
+           "Passed" if re.search(r"\bpassed\b", line, re.I) else "")
+    m = re.match(r"([A-Z]{1,3}) - (\d{6})\b", raw)
+    if m or re.match(r"(?:Adoption|Amendment)\b", raw) and b["key"][1:2] != "R" and "Second Reading" in raw:
+        num = m.group(2) if m else v["amendment"]
+        a = b["amendments"].get(num) or {}
+        what = AMEND_KIND.get(m.group(1), "") if m else ""
+        what = what or next((w for pat, w in AMEND_WORDS if re.search(pat, a.get("kind", ""), re.I)), "")
+        by = f"offered by {a['by']}" if a.get("by") else ""
+        note = ", ".join(x for x in (what, by) if x)
+        return f"Amendment{f' {num}' if num else ''}" + (f" ({note})" if note else "" if num else " (the vote record does not say which one)"), amendment_result(num, v, b, day)
+    if "Conference Committee Report" in raw:
+        return "Conference report and final passage", res
+    if b["key"][1] in "RC" and re.match(r"(?:Adoption|Passage|Third Reading|Second Reading)", raw):
+        return "Adoption of the resolution", "Adopted" if res == "Passed" else res
+    if raw in ("Passage | Third Reading", "Third Reading"):
+        return ("Passage as amended" if re.search(r"\bas amended\b", line) else "Passage"), res
+    print(f"  new kind of question on {v['id']} ({b['label']}): {raw!r}; history: {line!r}", flush=True)
+    return raw.replace(" | ", ", "), res
+
+
+def amendment_result(num: str, v: dict, b: dict, day: list[str]) -> str:
+    """What the official record says became of an amendment in this chamber that day."""
+    said = [x for x in day if num and num in x and "mendment" in x]
+    said += [x for x in [(b["amendments"].get(num) or {}).get("result", "")] if x.startswith(CODE[v["ch"]]) and us_date(x) == v["date"]]
+    for x in said:
+        if re.search(r"\bfailed\b", x, re.I):
+            return "Failed"
+        if re.search(r"\badopted\b", x, re.I):
+            return "Adopted"
+    return ""
+
+
+# The voters' decisions on constitutional amendments (the Division of Elections' official results of Nov. 3, 2026).
+VOTERS = {("2025rs", "HJR5019"): "Rejected by the voters, Nov. 3, 2026 (40.9% voted yes; 60% was needed)",
+          ("2025rs", "HJR1215"): "Rejected by the voters, Nov. 3, 2026 (58.21% voted yes; 60% was needed)",
+          ("2026s6", "HJR1F"): "Approved by the voters, Nov. 3, 2026 (61.98% voted yes; 60% was needed)"}
+
+
+def companions(text: str) -> str:
+    """'see CS/CS/HB 175 (Ch. 2026-176), SR 12 (Adopted)' -> 'HB 175 (Chapter 2026-176) and SR 12 (adopted)'"""
+    out = []
+    for doc, what in re.findall(r"(?:CS[/ ])*([HS](?:B|JR|CR|R|M) [\d]+-?(?:[A-I]\b|Org\.)?)(?:\s*\(([^)]*)\))?", text):
+        key = parse_bill(doc.strip())
+        if key:
+            what = re.sub(r"^Ch\.\s*", "Chapter ", what)
+            out.append(bill_label(key) + (f" ({what if what.startswith('Chapter') else what.lower()})" if what else ""))
+    return " and ".join([", ".join(out[:-1]), out[-1]]) if len(out) > 1 else "".join(out)
+
+
+def status_words(b: dict, session: str) -> tuple[str, str, bool, bool]:
+    """(status in plain words, chapter of the Laws of Florida, passed by both chambers, finished)"""
+    hist, own = b["history"], "h" if b["key"][0] == "H" else "s"
+    law = [m.group(1) for _, _, x in hist for m in [re.search(r"Chapter No\.?\s*(\d{4}-\d+)", x)] if m]
+    if law:
+        return f"Became law: Chapter {law[-1]}, Laws of Florida", f"Chapter {law[-1]}, Laws of Florida", True, True
+    veto = [d for d, _, x in hist if re.match(r"Vetoed by (the )?Governor", x, re.I)]
+    if veto:
+        return f"Vetoed by the governor, {ap(veto[-1])}", "", True, True
+    when = us_date(b["last"])          # '5/12/2026 Senate - Laid on Table', '7/1/2026 - Chapter No. 2026-230'
+    m = re.match(r"\S+ (House|Senate)? ?- (.*)", b["last"])
+    at = m.group(1)[0].lower() if m and m.group(1) else own
+    act = re.sub(r"\s*-SJ \d+.*$", "", m.group(2) if m else b["last"])
+    main, _, rest = re.sub(r"[,;] companion bill\(?s?\)? passed, see", "\0", act, flags=re.I).partition("\0")
+    also = f" A companion bill passed: {companions(rest)}." if companions(rest) else ""
+    here, there = CODE[at], CODE["s" if at == "h" else "h"]
+    joint = b["key"][1:3] == "JR"
+    if "filed with Secretary of State" in main:
+        if joint:
+            return "Passed by both chambers. " + VOTERS.get((session, b["key"]), "It takes effect only if at least 60% of voters approve it"), "", True, True
+        return f"Adopted by both chambers, {ap(when)}", "", True, True
+    passed = {ch for d, ch, x in hist if ch and re.search(r"\bpassed\b.*YEAS", x, re.I)}
+    if re.match(r"Died in returning messages", main, re.I):
+        return "Passed by both chambers in different versions. Died when the session ended without agreement on one." + also, "", False, True
+    if re.match(r"Died in conference", main, re.I):
+        return "Passed by both chambers in different versions. Died in a conference committee when the session ended." + also, "", False, True
+    if re.match(r"Died in messages", main, re.I) and at != own:
+        return f"Passed by the {there}. Died in the {here}, which did not take it up before the session ended." + also, "", False, True
+    d = re.match(r"Died (?:in|on) (.+)", main) or re.match(r"Died (pending .+)", main)
+    if d and re.search(r"calendar", d.group(1), re.I):
+        return (f"Passed by the {there}. " if at != own and passed else "") + f"Died on the {here}’s calendar when the session ended." + also, "", False, True
+    if d:
+        where = "before it was sent to a committee" if d.group(1).startswith("pending") else f"in committee ({d.group(1)})"
+        return (f"Passed by the {there}. " if at != own and passed else "") + f"Died in the {here} {where} when the session ended." + also, "", False, True
+    if re.match(r"(?:Original bill )?Laid on Table|Substituted\b", main, re.I):
+        other = companions(rest) or companions(main)
+        return (f"Set aside in the {here} for a companion bill that passed: {other}" if companions(rest) else
+                f"Set aside in the {here} for another bill: {other}" if other else f"Set aside in the {here} (laid on the table)"), "", False, True
+    d = re.search(r"failed to pass.*?YEAS (\d+),? NAYS (\d+)", main, re.I)
+    if d:
+        return f"Failed to pass in the {here}, {ap(when)} ({d.group(1)}–{d.group(2)})", "", False, True
+    if re.match(r"Adopted", main) and b["key"][1] == "R":
+        return f"Adopted by the {here}, {ap(when)}", "", True, True
+    return main + (f" ({here})" if m and m.group(1) else "") + f", {ap(when)}", "", False, False
+
+
+def bill_record(b: dict, session: str) -> dict:
+    status, chapter, passed, over = status_words(b, session)
+    return {"title": b["title"], "sum": b["summary"], "status": status.rstrip("."), "chapter": chapter, "passed": passed, "over": over}
+
+
+# ---------------------------------------------------------------- reading bills and votes
+
+def season(session: str) -> tuple[str, str]:
+    """When a session's bill list is read: daily between these dates, then about weekly until the next summer (a later
+    session can override a veto)."""
+    y = int(session[:4])
+    if not session.endswith("rs"):
+        return f"{y}-01-01", f"{y}-12-31"
+    d = dt.date(y, 3, 2) if y % 2 else dt.date(y, 1, 9)          # the Tuesday after the first Monday of March; the second one in January
+    return (d + dt.timedelta(days=(1 - d.weekday()) % 7)).isoformat(), f"{y}-08-31"
+
+
+def sessions_today(run: Run, names: list[str], meta: dict) -> list[str]:
+    """Which sessions to read on this run, the newest first."""
+    today, out = run.today.isoformat(), []
+    for s in sorted({session_id(x) for x in names} - {""}, key=lambda s: (s[:4], s[4] == "s", s), reverse=True):
+        if int(s[:4]) < CONFIG["term"]["first_year"]:
+            continue
+        state = (meta.get("sessions") or {}).get(s) or {}
+        start, end = season(s)
+        unfinished = not state.get("checked") or state.get("left")
+        week = (run.today - dt.timedelta(days=6)).isoformat()
+        if start <= today <= end or unfinished and today >= start or state.get("checked", "") < week and today <= f"{int(s[:4]) + 1}-07-31":
+            out.append(s)
+    return out
+
+
+def read_list(run: Run, session: str, first: str = "") -> list[dict] | None:
+    """Every bill of a session with its latest action; None if the list could not be read in full."""
+    out: dict[str, dict] = {}
+    name = official(session)
+    for p in range(1, 100):
+        page = first if p == 1 and first else run.get(f"/Session/Bills/{name}?chamber=both&PageNumber={p}")
+        rows = [r for r in parse_bill_list(page) if r["session"] == name]
+        new = [r for r in rows if r["num"] not in out]
+        out.update({r["num"]: r for r in new})
+        if len(rows) < 50 or not new:          # past the last page, the last page is shown again
+            return list(out.values())
+    return None
+
+
+def read_vote(run: Run, row: dict) -> dict:
+    """The vote record behind one line of a bill's vote table."""
+    from pypdf import PdfReader
+    logging.getLogger("pypdf").setLevel(logging.ERROR)          # it notes every unusual font
+    raw = run.get(row["pdf"], binary=True)
+    return parse_vote("\n".join(p.extract_text() or "" for p in PdfReader(io.BytesIO(raw)).pages)) or {}
+
+
+def update_bills(run: Run, session: str, rows: list[dict], members: dict, meta: dict) -> None:
+    """Open every bill that has been on the floor and whose latest action is new, and save its votes."""
+    today, name = run.today.isoformat(), official(session)
+    folder, bills_path = run.dir / "votes" / session, run.dir / "bills" / f"{session}.json"
+    doc = read_json(bills_path, {}) or {}
+    bills, seen = doc.get("bills", {}), doc.get("seen", {})
+    held, retry = meta.setdefault("held", {}), meta.setdefault("retry", {})
+    saved = {v["id"]: v for v in (read_json(p, {}) or {} for p in sorted(folder.glob("*.json"))) if v.get("id")}
+
+    def due(r: dict) -> bool:
+        again = retry.get(f"{session}:{r['num']}")
+        return seen.get(r["num"]) != r["act"] if not again else again <= today or seen.get(r["num"]) != r["act"]
+
+    todo = [r for r in rows if (not off_floor(r) or r["num"] in seen) and due(r)]
+    todo.sort(key=lambda r: us_date(r["act"]), reverse=True)          # the latest actions first
+    if run.args.max_new is not None:
+        todo = todo[:run.args.max_new]
+    opened = added = 0
+
+    def save() -> None:
+        write_json(bills_path, {"session": session, "checked": today, "bills": dict(sorted(bills.items())), "seen": dict(sorted(seen.items(), key=lambda kv: (len(kv[0]), kv[0])))})
+
+    for i, r in enumerate(todo):
+        if run.out_of_time():
+            run.problem(f"stopped {'after repeated failed requests' if run.failures[SITE] >= MAX_FAILURES else 'for today'} with {len(todo) - i} bills of the "
+                        f"{name} session still to open; they are read on the next run")
+            break
+        url = f"/Session/Bill/{name}/{r['num']}"
+        try:
+            b = parse_bill_page(run.get(url))
+        except FetchError as e:
+            print(f"  {r['key']} could not be read ({e}); will retry", flush=True)
+            continue
+        if not b or b["key"] != r["key"]:
+            run.problem(f"the page of {bill_label(r['key'])} ({name}) could not be understood; will retry")
+            continue
+        opened += 1
+        ok, mine = True, set()
+        before = [v for v in saved.values() if v["bill"] == b["key"]]
+        for row in b["votes"]:
+            hk = f"{session}:{row['ch']}-{row['date']}-{row['time']}-{r['num']}"
+            was = next((v for v in before if (v["ch"], v["date"], v["time"], v["src"]) == (row["ch"], row["date"], row["time"], SITE + row["pdf"])), None)
+            if was and (was["tot"]["Y"], was["tot"]["N"]) == (row["y"], row["n"]):
+                was["amendment"] = row["amendment"]
+                mine.add(was["id"])
+                held.pop(hk, None)
+                continue
+            why, rec = "", {}
+            try:
+                rec = read_vote(run, row)
+                if not rec:
+                    why = "its official record could not be understood"
+            except Exception as e:          # one unreadable record never stops the rest
+                print(f"  {b['label']} vote of {row['date']} {row['time']} could not be read ({type(e).__name__}: {e})", flush=True)
+                why = "its official record could not be read"
+            pos, d = {}, {}
+            if not why and (rec["ch"], rec["date"], rec["time"], rec["y"], rec["n"]) != (row["ch"], row["date"], row["time"], row["y"], row["n"]):
+                why = "its official record and the bill’s page give a different time or totals"
+            if not why and parse_bill(re.split(r"[ ,]+\(|,", rec["doc"])[0]) != b["key"]:
+                why = f"its official record names another bill ({rec['doc']})"
+            if not why:
+                pos, d, why = match_votes(rec, members)
+            if why:
+                ok = False
+                if hk not in held:
+                    run.problem(f"{CODE[row['ch']]} vote on {bill_label(b['key'])} ({ap(row['date'])}) held back: {why}")
+                held[hk] = {"since": (held.get(hk) or {}).get("since", today), "ch": row["ch"], "seq": rec.get("seq", 0), "session": session, "url": SITE + row["pdf"], "why": why,
+                            "label": f"{CODE[row['ch']]} vote on {bill_label(b['key'])}, {ap(row['date'])} ({row['y']}–{row['n']})", "bill": b["key"]}
+                continue
+            held.pop(hk, None)
+            # House votes are numbered through the term; Senate votes start again at 1 each day, so the date is part of the number.
+            seq = rec["seq"] if rec["ch"] == "h" else int(rec["date"][5:7] + rec["date"][8:10]) * 1000 + rec["seq"]
+            v = {"id": f"{session}-{rec['ch']}-{seq}", "ch": rec["ch"], "session": session, "seq": seq, "date": rec["date"], "time": rec["time"], "bill": b["key"],
+                 "q": "", "act": "", "res": "", "tot": {k: sum(1 for c in pos.values() if c == k) for k in "YNXEA"}, "doc": rec["doc"], "raw": rec["q"],
+                 "amendment": row["amendment"], "version": row["version"], "src": SITE + row["pdf"], "bill_url": bill_url(b["key"], session), "pos": pos, "d": d, "read": today}
+            if v["id"] in saved and saved[v["id"]]["bill"] != b["key"]:
+                run.problem(f"{v['id']} is the number of votes on two bills: {saved[v['id']]['bill']} and {b['key']}")
+                ok = False
+                continue
+            if v["id"] not in saved:
+                added += 1
+                run.changed.append(v["id"])
+            saved[v["id"]] = v
+            mine.add(v["id"])
+        if b.get("unclear"):
+            run.problem(f"{b['unclear']} lines of the vote table of {bill_label(b['key'])} ({name}) could not be understood")
+            ok = False
+        else:
+            for v in [v for v in saved.values() if v["bill"] == b["key"] and v["id"] not in mine]:
+                print(f"  {v['id']} ({v['bill']}) is no longer on the bill's page; removed", flush=True)
+                (folder / f"{v['id']}.json").unlink(missing_ok=True)
+                saved.pop(v["id"])
+        folder.mkdir(parents=True, exist_ok=True)
+        for vid in sorted(mine):
+            v = saved[vid]
+            v["act"], v["res"] = question(v, b)
+            write_json(folder / f"{vid}.json", v)
+        if mine or any(h.get("bill") == b["key"] and h["session"] == session for h in held.values()):
+            bills[b["key"]] = bill_record(b, session)
+        seen[r["num"]] = r["act"]
+        rk = f"{session}:{r['num']}"
+        if ok:
+            retry.pop(rk, None)
+        else:          # tried again the next day, then weekly
+            retry[rk] = (run.today + dt.timedelta(days=7 if rk in retry else 1)).isoformat()
+        if opened % 25 == 0:
+            save()
+    if rows or bills:
+        save()
+    left = sum(1 for r in rows if not off_floor(r) and r["num"] not in seen)
+    meta.setdefault("sessions", {})[session] = {"checked": today, "votes": len(saved), "left": left}
+    print(f"Florida {name}: {len(rows)} bills on the official list, {opened} opened, {added} new votes, {len(saved)} saved, {left} bills still to open, "
+          f"{sum(1 for h in held.values() if h['session'] == session)} votes held back", flush=True)
+
+
+# ---------------------------------------------------------------- entry point
+
+def update(data, today: dt.date, args) -> Run:
+    run = Run(data, today, args)
+    run.dir.mkdir(parents=True, exist_ok=True)
+    meta = read_json(run.dir / "meta.json", {}) or {}
+    members = update_members(run)
+    try:
+        if not any(m.get("current") for m in members.values()):
+            run.problem("no member list yet; votes not read")
+        else:
+            # The newest regular session's list also names every other session.
+            year = today.year + (today.isoformat() >= term_start(today.year) if today.year % 2 == 0 else today.month == 12)
+            first = run.get(f"/Session/Bills/{year}?chamber=both&PageNumber=1")
+            names = re.findall(r'<option[^>]*value="(20\d\d[A-Z]?)"', first)
+            if len(names) < 5:
+                run.problem("the official list of sessions could not be read; only the sessions already known are read")
+            names = [official(s.lower()) for s in args.sessions] if args.sessions else names + [official(s) for s in meta.get("sessions") or {}]
+            for s in sessions_today(run, names, meta) if not args.sessions else [session_id(x) for x in names]:
+                if run.out_of_time():
+                    run.problem(f"the {official(s)} session was not checked today: out of time")
+                    continue
+                try:
+                    rows = read_list(run, s, first if s == f"{year}rs" else "")
+                except FetchError as e:
+                    run.problem(f"the list of {official(s)} bills could not be read ({e}); kept the saved votes")
+                    continue
+                known = len((read_json(run.dir / "bills" / f"{s}.json", {}) or {}).get("seen", {}))
+                if rows is None or len(rows) < known:
+                    run.problem(f"the list of {official(s)} bills could be read only in part; kept the saved votes")
+                    continue
+                update_bills(run, s, rows, members, meta)
+            update_house_committees(run, members, meta)
+            update_details(run, members)
+    except FetchError as e:
+        run.problem(f"the Senate's website could not be read ({e}); kept the saved votes")
+    finally:
+        save_members(run, members)
+        finish(run, meta)
+    return run
+
+
+def finish(run: Run, meta: dict) -> None:
+    """Save what this run learned, even if it stopped part way."""
+    meta.update({"last_checked": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(), "problems": run.problems})
+    write_json(run.dir / "meta.json", meta, pretty=True)
+    prev = read_json(run.dir / "changes.json", {}) or {}
+    carry = [] if prev.get("emailed", True) else prev.get("votes", [])
+    write_json(run.dir / "changes.json", {"run": meta["last_checked"], "votes": sorted(set(carry) | set(run.changed)),
+                                          "emailed": bool(getattr(run.args, "email_run", False))}, pretty=True)

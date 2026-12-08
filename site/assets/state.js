@@ -19,7 +19,7 @@
     idle:{label:'', fill:'#E6E0D4', ink:'#5D554E'}
   };
   const WORD = {Y:'Yea', N:'Nay', X:'Not voting', E:'Excused from voting', A:'Excused (absent)', O:'Not in office'};
-  const PARTY = {D:'Democrat', R:'Republican', I:'Independent', U:'Unaffiliated', G:'Green', L:'Libertarian'};
+  const PARTY = {D:'Democrat', R:'Republican', I:'Independent', U:'Unaffiliated', G:'Green', L:'Libertarian', NPA:'No party affiliation'};
   const PAGE = 40;
 
   // ---------------------------------------------------------------- state
@@ -294,6 +294,7 @@
     if (v.swap) notes.push('Before this vote, the ' + esc(chName(v.swap)) + ' adopted an amendment that replaced the bill’s whole text. The bill’s official name, shown here, may not describe that text.');
     if (v.now && CFG.st === 'GA') notes.push('The title above is from the text voted on. The bill’s official name is “' + esc(v.now) + (/[.?!…]$/.test(v.now) ? '' : '.') + '” A chamber can change or replace a bill’s text while its number and official name stay the same.');
     else if (v.now) notes.push('“' + esc(v.title) + '” is ' + (CFG.st === 'SC' ? 'from the title printed with this vote.' : 'the title printed on this roll call.') + ' The bill’s title today is “' + esc(v.now) + (/[.?!…]$/.test(v.now) ? '' : '.') + '” A bill’s contents can change along with its title.');
+    if (CUR && CUR.id === v.id && CUR.sum) notes.push('<b>Official summary</b> (of the bill’s latest version): ' + esc(CUR.sum));
     if (v.note) notes.push(esc(v.note));
     if (v.printed) notes.push('The bill’s official history lists this vote as ' + v.printed[0] + '–' + v.printed[1] + (v.printed[2] ? ' with ' + v.printed[2] + ' abstaining' : '') +
       '. The member-by-member record, shown here, has ' + v.tot[0] + '–' + v.tot[1] + (v.tot[4] ? ' with ' + v.tot[4] + ' abstaining' : '') + '.');
@@ -340,7 +341,8 @@
     const meta = [PARTY[m.party] || m.party, WARDS ? seatName(m.d) : 'District ' + m.d, role, future ? 'Takes office ' + apDate(m.since) : (m.since_exact && m.since >= CFG.term.start.slice(0, 4) - 4 + '' ? 'In office since ' + apDate(m.since) : '')].filter(Boolean).join(' · ');
     const code = memberCode(m), open = expanded || S.open.has(m.id);
     let h = '<article class="member' + (open ? ' big' : '') + '">' + photo(m) +
-      '<div><div class="m-name">' + esc(m.title || CFG.chambers[m.ch].short) + ' ' + esc(m.name) + '</div><div class="m-meta">' + esc(meta) + '</div></div>' +
+      '<div><div class="m-name">' + esc(m.title || CFG.chambers[m.ch].short) + ' ' + esc(m.name) + '</div><div class="m-meta">' + esc(meta) + '</div>' +
+      (m.photo && CFG.credit ? '<div class="m-credit">Photo: ' + esc(CFG.credit[m.ch]) + '</div>' : '') + '</div>' +
       '<div>' + (code ? badge(code) : '') + '</div>' + heldBy(m);
     if (!expanded) h += '<div class="m-actions"><button type="button" class="linkish" data-toggle="' + esc(m.id) + '" aria-expanded="' + open + '">' + (open ? 'Hide details' : 'Contact and recent votes') + '</button></div>';
     if (open) h += profile(m) + historyHtml(m);

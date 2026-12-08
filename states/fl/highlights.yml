@@ -1,0 +1,34 @@
+# FLORIDA EDITOR'S HIGHLIGHTS (votes.resplebis.com/states/florida)
+#
+# Works like the Congress highlights.yml. These lead the Florida page, newest first. Each
+# highlight follows a bill through every floor vote on it, in both chambers. When a new vote
+# happens on a tracked bill, it is added automatically the next morning.
+#
+# How to edit on GitHub.com: open this file, click the pencil icon, make the change, then
+# click "Commit changes". The site updates within a few minutes. Full instructions: EDITING.md
+#
+# Fields:
+#   headline   (required) what readers see as the card title
+#   short      (optional) a short name used in vote lists
+#   topic      (optional) one topic id from states/fl/topics.yml, e.g. ice, budget, energy
+#   track      (required) the bill number(s), e.g. HB 1205, SB 4, HJR 1F. Leave out "CS/". A bill
+#              keeps its number in both chambers. Often a House bill and a Senate bill on the
+#              same subject (companions) are filed, and only one of them is voted on.
+#   session    (optional) the session the numbers belong to: 2025, 2026 or 2027 for a regular
+#              session, or the official name of a special session, such as 2026F (its bill
+#              numbers end in the same letter). Defaults to the year in "added". Bill numbers
+#              start again in every session.
+#   summary    (optional) your plain-English summary. Shown as "Res Plebis summary".
+#   note       (optional) a short factual note shown under the summary
+#   added      (required) the date you added it, YYYY-MM-DD
+#   hide       (optional) set to true to take a highlight off the page without deleting it
+#
+# Example (delete the # signs to use it):
+#
+# - headline: The 2026 property tax amendment
+#   short: Property tax amendment
+#   topic: budget
+#   track: [HJR 1F]
+#   session: 2026F
+#   added: 2026-12-08
+#   summary: One to three plain-English sentences in Res Plebis's voice.
