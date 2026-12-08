@@ -261,6 +261,31 @@ Differences worth knowing:
 - Party is not shown: neither source lists it, and New York candidates can run on several lines.
 - Members elected in November take office on Jan. 1.
 
+**North Carolina** (https://votes.resplebis.com/states/north-carolina) has its own
+https://github.com/resplebis/resplebis-votes/blob/main/states/nc/highlights.yml and
+https://github.com/resplebis/resplebis-votes/blob/main/states/nc/topics.yml (same topic ids).
+Differences worth knowing:
+
+- Like Virginia and Pennsylvania, the 120 House and 50 Senate districts are drawn separately.
+- Bill numbers are written like `track: [HB 307]` or `track: [SB 266]`; a bill keeps its number in
+  both chambers. `session:` is a year of the two-year session: `session: 2025` (2025-2026) or
+  `session: 2027` (2027-2028).
+- **Titles change.** The General Assembly often replaces a bill's contents, and its title, after one
+  chamber has voted. For example, the House voted on HB 192 as "Salary Adjustments and Budget
+  Offsets"; the bill's title today is "Defund Planned Parenthood & Cost Transparency". Every vote
+  shows the title printed on its own roll call, and says so when the bill's title today is
+  different. Before writing a highlight, check that the earlier votes were on the same content.
+- Most bills have one recorded vote per chamber, on second reading; the third reading is usually by
+  voice. "Motion not to concur" means a Yea was a vote against accepting the other chamber's changes.
+- A roll call is shown only when every name matches one member serving that day and the votes add
+  up to the official totals; otherwise it is listed under "Votes not shown yet". Not listed: voice
+  votes, resolutions honoring someone (when fewer than 10% voted no), and Senate roll calls not tied
+  to a bill.
+- Members may change a vote with the chamber's permission, so each vote is read again a week later.
+- The General Assembly's site hides email addresses from automated readers; the page shows each
+  member's office and phone, and links to their official page. Members elected in November take
+  office on Jan. 1; the page switches when the official member list does.
+
 ## 4. Run an update right now
 
 Go to https://github.com/resplebis/resplebis-votes/actions/workflows/update.yml, click

@@ -85,6 +85,7 @@ ol.steps{list-style:none;margin:0;padding:0}
 .steps button.step:hover{text-decoration:underline}
 .steps .res{font-size:13px;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--ink-2)}
 .steps .res b{color:var(--ink)}
+.steps .then{display:block;font-size:12px;color:var(--muted)}
 .more-steps{display:none;margin-top:6px}
 .pending{font-size:13px;color:var(--muted);border:1px dashed #CFC5B4;border-radius:4px;padding:8px 10px;margin-top:6px}
 @media (max-width:599px){

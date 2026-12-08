@@ -103,7 +103,7 @@
       h += '<div class="ch-label">' + esc(chName(ch)) + '</div><ol class="steps' + (long ? ' long' : '') + '">' + list.map(id => {
         const v = BYID[id];
         return '<li class="' + (id === S.vote ? 'on' : '') + '"><span class="d">' + apDate(v.date, false) + '</span>' +
-          '<button type="button" class="step" data-vote="' + id + '" title="Show on the map">' + esc(stepLabel(v)) + '</button>' +
+          '<button type="button" class="step" data-vote="' + id + '" title="Show on the map">' + esc(stepLabel(v)) + (v.now ? '<span class="then">Then titled “' + esc(v.title) + '”</span>' : '') + '</button>' +
           '<span class="res"><b>' + esc(v.res || '') + '</b> ' + v.tot[0] + '–' + v.tot[1] + '</span></li>';
       }).join('') + '</ol>' + (long ? '<button type="button" class="linkish more-steps" data-more>Show all ' + list.length + ' votes</button>' : '');
     }
@@ -289,7 +289,9 @@
     const notes = [];
     if (v.blk && v.blk.length > 1) notes.push('One roll call took up all of these bills together: ' + esc(v.blk.join(', ')) + '.');
     if (v.chair) notes.push('The Senate tied, and the Lieutenant Governor, who presides, voted ' + esc(WORD[v.chair] || v.chair) + ' to break the tie.');
-    else if (SEP && v.ch === 's' && v.tot[0] === v.tot[1] && /Passed|Agreed|Concurred/.test(v.res || '')) notes.push('The senators’ votes are tied. In Virginia the Lieutenant Governor, who presides over the Senate, may break a tie; the official history line for this vote does not record that vote.');
+    else if (['VA', 'NC'].includes(CFG.st) && v.ch === 's' && v.tot[0] === v.tot[1] && /Passed|Agreed|Adopted|Concurred/.test(v.res || '')) notes.push('The senators’ votes are tied. In ' + esc(CFG.name) + ' the Lieutenant Governor, who presides over the Senate, may break a tie; the official record of this vote does not list that vote.');
+    // North Carolina: a bill can be rewritten and retitled after a chamber votes on it.
+    if (v.now) notes.push('This is the title printed on the roll call. The bill’s title today is “' + esc(v.now) + '”');
     if (v.printed) notes.push('The bill’s official history lists this vote as ' + v.printed[0] + '–' + v.printed[1] + (v.printed[2] ? ' with ' + v.printed[2] + ' abstaining' : '') +
       '. The member-by-member record, shown here, has ' + v.tot[0] + '–' + v.tot[1] + (v.tot[4] ? ' with ' + v.tot[4] + ' abstaining' : '') + '.');
     $('#map-shows').innerHTML = '<div class="shows-top"><div class="kicker">Map shows · ' + esc(chName(v.ch)) + ' · ' + apDate(v.date) + '</div>' +
@@ -460,7 +462,7 @@
   function inTopic(v, k) { return k === 'all' || (k === 'hl' ? !!v.hl : (v.topics || []).includes(k)); }
   function matchesSearch(v) {
     if (!S.q) return true;
-    const hay = (label(v) + ' ' + v.bill + ' ' + v.cross + ' ' + v.q + ' ' + v.act + ' ' + v.title + ' ' + (v.blk || []).join(' ')).toLowerCase().replace(/[.\s]+/g, ' ');
+    const hay = (label(v) + ' ' + v.bill + ' ' + v.cross + ' ' + v.q + ' ' + v.act + ' ' + v.title + ' ' + (v.now || '') + ' ' + (v.blk || []).join(' ')).toLowerCase().replace(/[.\s]+/g, ' ');
     const words = S.q.toLowerCase().replace(/[.\s]+/g, ' ').trim().split(' ');
     return words.every(w => hay.includes(w)) || hay.replace(/ /g, '').includes(S.q.toLowerCase().replace(/[.\s]+/g, ''));
   }

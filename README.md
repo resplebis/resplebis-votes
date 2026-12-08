@@ -129,6 +129,16 @@ New York sources:
 | Assembly contacts | `nyassembly.gov/mem/` (email, LOB office, phone, portrait by district); the Speaker from `/mem/leadership/`; a seat Open Legislation has no current member for is filled from this directory. |
 | Map, lookup | Census TIGERweb 500K Assembly and Senate layers, `make_state_map.py NY --separate`; Census geocoder |
 
+North Carolina sources (www.ncleg.gov; no key; robots.txt asks for 2 seconds between requests, which `state_nc.py` keeps):
+
+| What | Source |
+|---|---|
+| Roll calls | `/Legislation/Votes/RollCallVoteHistory/{2025}/{H|S}` lists every roll call of the session (number, bill, title and question, date, PASS/FAIL, totals). It is read every run; a roll call is read when it is new, when its line changed, and once more a week after the vote. `/Legislation/Votes/RollCallVoteTranscript/{2025}/{H|S}/{N}` has the names by vote and party. An address for a session that has not opened shows the current session, so the session printed on each page is checked. |
+| Names on roll calls | `/Legislation/Votes/MemberVoteHistory/{2025}/{H|S}`: the dropdown pairs each roll call name ("G. Brown") with the member number used in `/Members/Biography/{H|S}/{id}`. Numbers are per chamber, so ids are `h697`, `s64`. Only members serving on the day of the vote are matched. |
+| Bills | `/Legislation/Bills/LastActionByYear/{2025}/All/RSS`: today's title and last action of every bill ("Ch. SL 2025-93" = Session Law). Each vote file keeps the `title` printed on its roll call, because titles change when a bill is rewritten; the build adds `now` when today's title differs. |
+| Members | `/Members/MemberTable/{H|S}` (party, district, counties, and "(Resigned 6/16/26)", "(Appointed 6/23/26)" notes), `/Members/MemberList/{H|S}` (room, phone), `/House` and `/Senate` (leaders), `/Members/Biography/…` and `/Members/Committees/…` (office address, committees; about weekly), `/Members/MemberImage/{H|S}/{id}/Low` (portrait) |
+| Map, lookup | Census TIGERweb 500K House and Senate layers (2023 plans), `make_state_map.py NC --separate`; Census geocoder |
+
 Adding a state: write `pipeline/state_<st>.py` with a `CONFIG` and `update()` like Maryland's
 or Virginia's (plus `parse_bill`, `bill_label`, and optionally `bill_url`, `area_key`,
 `public_config`, `KEY_STEP`, `AMEND`), add it to `pipeline/state_connectors.py`, run

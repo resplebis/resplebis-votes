@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import difflib
 import hashlib
 import json
 import re
@@ -35,6 +36,12 @@ ORG = re.compile(r"^ELECTION OF|ADOPTION OF (THE )?RULES|\bRule \d+\b", re.I)
 AMEND = re.compile(r"^(FLA|Floor Amendment|Amendment)\b|Floor Amendment", re.I)
 KEY_STEP = re.compile(r"third reading|final passage|concur|conference|veto|overrid|adoption of the resolution", re.I)
 VOTE_REF = re.compile(r"^\s*(house|senate)\s+(\d{4}(?:s\d)?)\s*#?\s*(\d+)\s*$", re.I)
+
+
+def same_title(a: str, b: str) -> bool:
+    """The same title, give or take punctuation and small edits."""
+    a, b = (re.sub(r"[^a-z0-9]+", " ", x.lower()).strip() for x in (a, b))
+    return a == b or difflib.SequenceMatcher(None, a, b, autojunk=False).ratio() >= 0.9
 
 
 def stamp(page: Path, out: Path) -> None:
@@ -175,13 +182,15 @@ def build_state(st: str, mod, data: Path, out: Path, site: Path, today: dt.date,
             block = v.get("bills") or []          # one roll call taking up many uncontested bills (Virginia)
             amd = bool(amend.search(v.get("act") or v.get("q", "")))
             sig = kind == "bill" and not block and not amd and bool(key_step.search((v.get("act") or "") + " " + v.get("q", "")))
-            text = " ".join(x for x in (b.get("title"), b.get("synopsis"), v.get("q"), v.get("act")) if x)
+            # North Carolina: the title printed on this roll call, which a later rewrite of the bill can change.
+            title = v.get("title") or b.get("title") or v.get("pdf_title") or ""
+            text = " ".join(x for x in (v.get("title") or b.get("title"), b.get("synopsis"), v.get("q"), v.get("act")) if x)
             subjects = {x.lower() for x in (b.get("broad") or []) + (b.get("narrow") or []) + (b.get("subjects") or [])}
             t = v["tot"]
             rec = {
                 "id": v["id"], "ch": v["ch"], "s": s, "seq": v["seq"], "date": v["date"],
                 "bill": label_of(v["bill"]) if v.get("bill") else "", "key": v.get("bill") or "",
-                "title": b.get("title") or v.get("pdf_title") or "", "q": v.get("q", ""), "act": v.get("act", ""),
+                "title": title, "q": v.get("q", ""), "act": v.get("act", ""),
                 "res": v.get("res", ""), "tot": [t.get("Y", 0), t.get("N", 0), t.get("X", 0), t.get("E", 0), t.get("A", 0)],
                 "topics": tag_topics(text, subjects, topics) if kind == "bill" and not block else [], "sig": sig, "amd": amd,
                 "src": v["src"], "cross": label_of(b["cross"]) if b.get("cross") else "",
@@ -193,6 +202,8 @@ def build_state(st: str, mod, data: Path, out: Path, site: Path, today: dt.date,
                 rec["blk"] = [label_of(k) for k in block]
                 if len(block) > 1:
                     rec["title"] = f"Block vote on {len(block)} bills"
+            if v.get("title") and b.get("title") and not same_title(v["title"], b["title"]):
+                rec["now"] = b["title"]
             for k in ("printed", "chair"):
                 if v.get(k):
                     rec[k] = v[k]
