@@ -291,7 +291,8 @@
     if (v.chair) notes.push('The Senate tied, and the Lieutenant Governor, who presides, voted ' + esc(WORD[v.chair] || v.chair) + ' to break the tie.');
     else if (['VA', 'NC'].includes(CFG.st) && v.ch === 's' && v.tot[0] === v.tot[1] && /Passed|Agreed|Adopted|Concurred/.test(v.res || '')) notes.push('The senators’ votes are tied. In ' + esc(CFG.name) + ' the Lieutenant Governor, who presides over the Senate, may break a tie; the official record of this vote does not list that vote.');
     // North Carolina: a bill can be rewritten and retitled after a chamber votes on it.
-    if (v.now) notes.push('“' + esc(v.title) + '” is the title printed on this roll call. The bill’s title today is “' + esc(v.now) + '” A bill’s contents can change along with its title.');
+    if (v.swap) notes.push('Before this vote, the ' + esc(chName(v.ch)) + ' adopted an amendment that replaced the bill’s whole text. The bill’s official name, shown here, may not describe that text.');
+    if (v.now) notes.push('“' + esc(v.title) + '” is ' + (CFG.st === 'SC' ? 'from the title printed with this vote.' : 'the title printed on this roll call.') + ' The bill’s title today is “' + esc(v.now) + '” A bill’s contents can change along with its title.');
     if (v.printed) notes.push('The bill’s official history lists this vote as ' + v.printed[0] + '–' + v.printed[1] + (v.printed[2] ? ' with ' + v.printed[2] + ' abstaining' : '') +
       '. The member-by-member record, shown here, has ' + v.tot[0] + '–' + v.tot[1] + (v.tot[4] ? ' with ' + v.tot[4] + ' abstaining' : '') + '.');
     $('#map-shows').innerHTML = '<div class="shows-top"><div class="kicker">Map shows · ' + esc(chName(v.ch)) + ' · ' + apDate(v.date) + '</div>' +

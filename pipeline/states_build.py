@@ -251,7 +251,7 @@ def build_state(st: str, mod, data: Path, out: Path, site: Path, today: dt.date,
                     rec["title"] = f"Block vote on {len(block)} bills"
             if v.get("title") and b.get("title") and not same_title(v["title"], b["title"]):
                 rec["now"] = b["title"]
-            for k in ("printed", "chair"):
+            for k in ("printed", "chair", "swap"):
                 if v.get(k):
                     rec[k] = v[k]
             votes.append(rec)
