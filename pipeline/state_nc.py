@@ -834,7 +834,7 @@ def update_votes(run: Run, yr: int, members: dict, meta: dict) -> None:
     for i, (ch, n) in enumerate(todo):
         cname = CONFIG["chambers"][ch]["name"]
         if run.out_of_time():
-            left = sum(1 for x in todo[i:] if x not in saved)
+            left = sum(1 for x in new if x not in saved)
             why = "after repeated failed requests" if run.failures >= MAX_FAILURES else "for today"
             run.problem(f"stopped {why} with {read} roll calls read; {left} new ones are still to read, on the next run")
             break
