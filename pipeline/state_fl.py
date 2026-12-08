@@ -511,10 +511,10 @@ def parse_senator(page: str) -> dict | None:
 
 
 def parse_rep_contact(page: str) -> dict | None:
-    """The Capitol office and phone on a representative's contact page."""
+    """The Capitol office and phone on a representative's contact page (new members' are added weeks after the election)."""
     m = re.search(r">\s*Capitol Office\s*<(.*?)(?:Map/Driving Directions|District Office)", page, re.S)
     if not m:
-        return None
+        return {"office": [], "phone": ""} if re.search(r"<title>[^<]*Representative", page) else None
     L = [x for x in (squeeze(htmlmod.unescape(x)) for x in re.sub(r"<[^>]+>", "\n", "<" + m.group(1)).split("\n")) if x]
     phone = next((x for x in L if re.fullmatch(r"\(\d{3}\) \d{3}-\d{4}", x)), "")
     return {"office": [x for x in L if x != phone][:4], "phone": phone}
