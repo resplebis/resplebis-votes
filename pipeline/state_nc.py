@@ -61,7 +61,7 @@ CONFIG = {
         ["Wilmington area", [-78.15, 33.83, -77.60, 34.42]],
     ],
     "words": {"X": "Not voting", "E": "Excused absence", "A": "Excused from voting"},
-    "tally": [["X", "not voting"], ["E", "excused absence"], ["A", "excused from voting"]],
+    "tally": [["X", "not voting"], ["E", "absent (excused)"], ["A", "excused from voting"]],
     "page": {"VOTE": "roll call"},
     "links": {
         "official": SITE + "/",
