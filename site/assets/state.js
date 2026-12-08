@@ -84,7 +84,7 @@
     return b.length > max ? b.slice(0, max).join(', ') + ' and ' + (b.length - max) + ' more' : b.join(', ');
   }
   function label(v) {
-    const h = v.hl && HL_BY_ID[v.hl];
+    const h = v.hl && !v.now && HL_BY_ID[v.hl];          // before a bill was retitled, a vote keeps its own title
     if (h) return (h.short || h.headline) + ' (' + (v.blk && v.blk.length > 1 ? 'block vote' : v.bill) + '): ' + stepLabel(v);
     if (v.blk && v.blk.length > 1) return v.title + ': ' + blockList(v, 4);
     return v.bill ? v.bill + ': ' + v.title : sentence(v.q);
@@ -103,7 +103,7 @@
       h += '<div class="ch-label">' + esc(chName(ch)) + '</div><ol class="steps' + (long ? ' long' : '') + '">' + list.map(id => {
         const v = BYID[id];
         return '<li class="' + (id === S.vote ? 'on' : '') + '"><span class="d">' + apDate(v.date, false) + '</span>' +
-          '<button type="button" class="step" data-vote="' + id + '" title="Show on the map">' + esc(stepLabel(v)) + (v.now ? '<span class="then">Then titled “' + esc(v.title) + '”</span>' : '') + '</button>' +
+          '<button type="button" class="step" data-vote="' + id + '" title="Show on the map">' + esc(stepLabel(v)) + (v.now ? '<span class="then">Titled “' + esc(v.title) + '” on this roll call</span>' : '') + '</button>' +
           '<span class="res"><b>' + esc(v.res || '') + '</b> ' + v.tot[0] + '–' + v.tot[1] + '</span></li>';
       }).join('') + '</ol>' + (long ? '<button type="button" class="linkish more-steps" data-more>Show all ' + list.length + ' votes</button>' : '');
     }
@@ -291,7 +291,7 @@
     if (v.chair) notes.push('The Senate tied, and the Lieutenant Governor, who presides, voted ' + esc(WORD[v.chair] || v.chair) + ' to break the tie.');
     else if (['VA', 'NC'].includes(CFG.st) && v.ch === 's' && v.tot[0] === v.tot[1] && /Passed|Agreed|Adopted|Concurred/.test(v.res || '')) notes.push('The senators’ votes are tied. In ' + esc(CFG.name) + ' the Lieutenant Governor, who presides over the Senate, may break a tie; the official record of this vote does not list that vote.');
     // North Carolina: a bill can be rewritten and retitled after a chamber votes on it.
-    if (v.now) notes.push('This is the title printed on the roll call. The bill’s title today is “' + esc(v.now) + '”');
+    if (v.now) notes.push('“' + esc(v.title) + '” is the title printed on this roll call. The bill’s title today is “' + esc(v.now) + '” A bill’s contents can change along with its title.');
     if (v.printed) notes.push('The bill’s official history lists this vote as ' + v.printed[0] + '–' + v.printed[1] + (v.printed[2] ? ' with ' + v.printed[2] + ' abstaining' : '') +
       '. The member-by-member record, shown here, has ' + v.tot[0] + '–' + v.tot[1] + (v.tot[4] ? ' with ' + v.tot[4] + ' abstaining' : '') + '.');
     $('#map-shows').innerHTML = '<div class="shows-top"><div class="kicker">Map shows · ' + esc(chName(v.ch)) + ' · ' + apDate(v.date) + '</div>' +
@@ -634,9 +634,9 @@
     const A = CFG.about || {};
     const labelled = CFG.held.some(h => h.label);
     const held = CFG.held.length ? '<dt>' + (labelled ? 'Votes not shown yet' : 'Tallies not shown yet') + '</dt><dd>' +
-      (labelled ? 'In these official records one member is listed twice for the same vote, so it cannot be shown member by member. They are left out until they can be checked: '
+      (labelled ? 'These official records could not be shown member by member and are left out until they can be checked: '
         : 'These official tallies could not be read automatically (for example, scanned copies) and are left out until they can be checked: ') +
-      CFG.held.map(h => '<a href="' + esc(safeUrl(h.url)) + '" target="_blank" rel="noopener">' + esc(h.label || chName(h.ch) + ' tally ' + h.seq) + '</a>').join(', ') + '.</dd>' : '';
+      CFG.held.map(h => '<a href="' + esc(safeUrl(h.url)) + '" target="_blank" rel="noopener">' + esc(h.label || chName(h.ch) + ' tally ' + h.seq) + '</a>' + (h.label && h.why ? ': ' + esc(h.why.split(': ').pop()) : '')).join(labelled ? '; ' : ', ') + '.</dd>' : '';
     $('#about').innerHTML = '<dl><dt>Sources</dt><dd>' + (A.sources || '') + '</dd>' +
       '<dt>' + esc(A.districts_title || 'Districts') + '</dt><dd>' + (A.districts || '') + '</dd>' +
       '<dt>How highlights work</dt><dd>Editor’s highlights are chosen by Res Plebis editors and may include a summary by our staff. Watchlist items are added automatically when a bill’s official subjects or title match a topic we follow, and carry no commentary.</dd></dl>' +
@@ -679,6 +679,7 @@
     if (!INDEX.length) notes += CFG.transition || CFG.term.start > TODAY
       ? '<p class="transition"><b>No floor votes yet this term.</b> The ' + apDate(CFG.term.start).replace(/, \d{4}$/, '') + ' session opening starts the record; each vote appears here the morning after it happens.</p>'
       : '<p class="transition"><b>No recorded votes yet.</b> Each vote appears here the morning after it happens.</p>';
+    if (CFG.notice) notes += '<p class="transition">' + esc(CFG.notice) + '</p>';
     $('#notice').innerHTML = notes;
     const byNum = (a, b) => +a - +b;
     $('#dist-select').innerHTML = '<option value="">Choose a ' + (WARDS ? 'ward' : 'district') + '…</option>' + (SEP

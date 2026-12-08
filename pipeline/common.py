@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import datetime as dt
 import gzip
+import http.client
 import json
 import re
 import threading
@@ -13,6 +14,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+import zlib
 from pathlib import Path
 
 USER_AGENT = "Mozilla/5.0 (compatible; votes-map-bot/1.0)"
@@ -91,7 +93,8 @@ def fetch(url: str, *, headers: dict | None = None, tries: int = 4, timeout: int
             wait = int(retry_after) if retry_after and retry_after.isdigit() else 5 * 2 ** attempt
             print(f"  waiting {min(wait, 120)}s after HTTP {e.code} from {_redact(url).split('?')[0]}", flush=True)
             time.sleep(min(wait, 120))
-        except (urllib.error.URLError, TimeoutError, ConnectionError, OSError) as e:
+        # HTTPException, EOFError and zlib.error: an answer that was cut short.
+        except (urllib.error.URLError, TimeoutError, ConnectionError, OSError, http.client.HTTPException, EOFError, zlib.error) as e:
             last = type(e).__name__
             print(f"  retrying after {last} from {_redact(url).split('?')[0]}", flush=True)
             time.sleep(3 * 2 ** attempt)

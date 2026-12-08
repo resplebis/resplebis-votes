@@ -12,7 +12,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
-import difflib
+import functools
 import hashlib
 import json
 import re
@@ -38,10 +38,50 @@ KEY_STEP = re.compile(r"third reading|final passage|concur|conference|veto|overr
 VOTE_REF = re.compile(r"^\s*(house|senate)\s+(\d{4}(?:s\d)?)\s*#?\s*(\d+)\s*$", re.I)
 
 
-def same_title(a: str, b: str) -> bool:
-    """The same title, give or take punctuation and small edits."""
-    a, b = (re.sub(r"[^a-z0-9]+", " ", x.lower()).strip() for x in (a, b))
-    return a == b or difflib.SequenceMatcher(None, a, b, autojunk=False).ratio() >= 0.9
+SMALL_WORDS = {"a", "an", "and", "for", "from", "in", "of", "on", "or", "the", "to", "with"}
+
+
+def same_title(printed: str, today: str) -> bool:
+    """Is a bill's title today the one printed on the roll call, give or take punctuation and abbreviations?
+    'Constitutional Amendment Property Tax Levy Limit.' and 'Const. Amend. Property Tax Levy Limit.' are the same;
+    '2025 Appropriations Act.' and '2026 Appropriations Act.' are not."""
+    def words(t: str) -> list[str]:
+        t = re.sub(r"-AB\s*$|\([A-Z.]{2,}\)", "", t.strip()).lower().replace("&", " and ")          # "-AB" marks a state agency's bill
+        return re.findall(r"[a-z0-9]+", re.sub(r"\b(\w)\.(?=\w\.)", r"\1", re.sub(r"['’]", "", t)))          # P.A.V.E. is one word
+
+    def short_for(a: str, b: str) -> bool:
+        """Is a the word b or an abbreviation of it (mods, modifications)? Numbers must be equal."""
+        if a == b:
+            return True
+        if not a.isalpha() or not b.isalpha() or a[0] != b[0] or re.fullmatch(r"[ivx]+", a) or len(a) > len(b):
+            return False
+        rest = iter(b)
+        return all(c in rest for c in a)
+
+    cut = printed.endswith("…")          # a long title cut short on the roll call: compared as far as it goes
+    t = words(today)
+
+    @functools.lru_cache(maxsize=None)
+    def match(i: int, j: int, p: tuple) -> bool:          # t[i:] stands for all of p[j:]
+        if cut and i and j == len(p):
+            return True
+        if i == len(t):
+            return all(w in SMALL_WORDS for w in p[j:])
+        if t[i] in SMALL_WORDS and match(i + 1, j, p):
+            return True
+        if j == len(p):
+            return False
+        if p[j] in SMALL_WORDS and match(i, j + 1, p) or short_for(t[i], p[j]) and match(i + 1, j + 1, p):
+            return True
+        # An acronym for the next words: SBOE, State Board of Elections; DHHS, Department of Health and Human Services.
+        def acronym(k: int, jj: int) -> bool:
+            if k == len(t[i]):
+                return match(i + 1, jj, p)
+            return jj < len(p) and (p[jj][0] == t[i][k] and acronym(k + 1, jj + 1) or p[jj] in SMALL_WORDS and acronym(k, jj + 1))
+        return len(t[i]) > 1 and not re.fullmatch(r"[ivx]+", t[i]) and t[i].isalpha() and acronym(0, j)
+
+    whole = tuple(words(printed))
+    return match(0, 0, whole) or cut and match(0, 0, whole[:-1])          # the last word may be cut too
 
 
 def stamp(page: Path, out: Path) -> None:
@@ -226,7 +266,8 @@ def build_state(st: str, mod, data: Path, out: Path, site: Path, today: dt.date,
         steps = sorted(ids, key=lambda i: (index[i]["date"], index[i]["ch"] != "h", index[i]["seq"]))
         for i in steps:
             index[i]["hl"] = h["id"]
-            if h["topic"] and h["topic"] not in index[i]["topics"]:
+            # Not on a vote taken before the bill was retitled: that vote may have been on something else.
+            if h["topic"] and h["topic"] not in index[i]["topics"] and not index[i].get("now"):
                 index[i]["topics"].append(h["topic"])
             in_editor.add(i)
         sess, key = h["keys"][0].split(":") if h["keys"] else (None, None)

@@ -274,7 +274,8 @@ Differences worth knowing:
   chamber has voted. For example, the House voted on HB 192 as "Salary Adjustments and Budget
   Offsets"; the bill's title today is "Defund Planned Parenthood & Cost Transparency". Every vote
   shows the title printed on its own roll call, and says so when the bill's title today is
-  different. Before writing a highlight, check that the earlier votes were on the same content.
+  different. If you highlight such a bill, votes taken under another title keep that title instead of
+  your headline and topic. Before writing a highlight, check what each vote was on.
 - Most bills have one recorded vote per chamber, on second reading; the third reading is usually by
   voice. "Motion not to concur" means a Yea was a vote against accepting the other chamber's changes.
 - A roll call is shown only when every name matches one member serving that day and the votes add

@@ -86,7 +86,7 @@ CONFIG = {
         "terms": "<b>Yea / Nay:</b> a recorded Aye or No. <b>Not voting:</b> the member did not vote and was not excused. <b>Excused absence:</b> the "
                  "member was excused from that day’s session. <b>Excused from voting:</b> the member was excused from voting on that question. "
                  "<b>Not in office:</b> the member was not serving when the vote happened. <b>Second and third reading:</b> a bill must pass both in "
-                 "each chamber. Most bills have a recorded vote on second reading only; tax and debt bills must have one on both. Most questions are decided by a "
+                 "each chamber. Most bills have a recorded vote on second reading only; tax, debt and constitutional amendment bills must have one on both. Most questions are decided by a "
                  "majority of the members voting. Overriding a veto takes three-fifths of the members present and voting in each chamber, and proposing a change "
                  "to the state constitution takes three-fifths of all members (72 in the House, 30 in the Senate). Outcomes are as the official roll call records them. "
                  "<b>Titles:</b> the General Assembly sometimes replaces a bill’s contents and title after a vote, so each vote shows the title "
@@ -327,6 +327,8 @@ class Run:
         self.last_request = time.monotonic()
         try:
             out = fetch(SITE + path, timeout=60, tries=3, **kw)
+            if isinstance(out, str) and not re.search(r"</(html|rss)>\s*$", out[-300:], re.I):
+                raise FetchError(f"the page {path} was cut short")
         except FetchError:
             self.failures += 1
             raise
@@ -417,6 +419,30 @@ def serving(m: dict, session: str, date: str) -> bool:
     return bool(t) and (not t.get("from") or t["from"] <= date) and (not t.get("to") or date <= t["to"])
 
 
+def record_id(r: dict, ch: str, by_pid: dict, members: dict) -> str:
+    """Our record for a line of the official list. Normally the official member number; if a number is given to
+    someone else, or someone is given a new number, the person keeps one record and no one's votes change hands."""
+    def same(m: dict, r: dict) -> bool:
+        last, first, seat = fold(m["last"]) == fold(r["last"]), fold(m["name"]).split()[0] == fold(r["name"]).split()[0], m["d"] == r["d"]
+        return last + first + seat >= 2          # a new surname, a new district or a fuller first name, but not two of them
+    here = [m for m in members.values() if m["ch"] == ch]
+    mine = [m for m in here if m["pid"] == r["pid"]]
+    for m in mine:
+        if same(m, r):
+            return m["id"]
+    for m in here:          # the same name, whose old number is now unused or someone else's
+        if fold(m["name"]) == fold(r["name"]) and not (m["pid"] in by_pid and same(m, by_pid[m["pid"]])):
+            return m["id"]
+    mid = f"{ch}{r['pid']}"
+    if mid in members:
+        print(f"  member number {r['pid']} now belongs to {r['name']}, not {members[mid]['name']}", flush=True)
+        for m in mine:
+            m["url"], m["pid"] = "", ""
+    while mid in members:
+        mid += "b"
+    return mid
+
+
 def update_members(run: Run) -> dict:
     doc = read_json(run.dir / "members.json", {}) or {}
     members = {m["id"]: m for m in doc.get("members", [])}
@@ -429,6 +455,10 @@ def update_members(run: Run) -> dict:
             run.problem(f"the {cname} member list could not be read ({e}); kept the saved list")
             continue
         yr, rows = page_session(page), parse_member_table(page, ch)
+        if yr > session_start(run.today.year):
+            # Members of the next session take office on Jan. 1 (N.C. Const. art. II, sec. 9).
+            print(f"  the official {cname} list already shows the {yr}-{yr + 1} session; kept the members serving now", flush=True)
+            continue
         now = [r for r in rows if (not r["to"] or r["to"] >= today) and (not r["from"] or r["from"] <= today)]
         if not yr or len({r["d"] for r in now}) < seats * 0.85:
             run.problem(f"only {len({r['d'] for r in now})} of {seats} {cname} seats found on the official list; kept the saved list")
@@ -438,8 +468,10 @@ def update_members(run: Run) -> dict:
         short, contacts, leader = {}, {}, ""
         try:
             page = run.get(f"/Legislation/Votes/MemberVoteHistory/{yr}/{CODE[ch]}")
-            short = parse_short_names(page) if page_session(page) in (0, yr) else {}
-            if len(short) < seats * 0.85:
+            short = parse_short_names(page) if page_session(page) == yr else {}
+            if 0 < page_session(page) < yr:
+                print(f"  {cname}: the names used on roll calls in the {yr}-{yr + 1} session are not on the official site yet", flush=True)
+            elif len(short) < seats * 0.85:
                 run.problem(f"the {cname} list of names used on roll calls shows only {len(short)} names; kept the saved names")
         except FetchError as e:
             run.problem(f"the {cname} list of names used on roll calls could not be read ({e}); kept the saved names")
@@ -458,13 +490,15 @@ def update_members(run: Run) -> dict:
         if not leader:
             print(f"  {cname}: no leader found on the official page; kept the saved one", flush=True)
 
-        listed, current = set(), {id(r) for r in now}
+        listed, current, by_pid = set(), {id(r) for r in now}, {r["pid"]: r for r in rows}
         for r in rows:
-            mid = f"{ch}{r['pid']}"
+            mid = record_id(r, ch, by_pid, members)
             listed.add(mid)
             if r["from"] > today and mid not in members:
                 continue          # appointed from a later date: added once they are serving
             m = members.setdefault(mid, {"id": mid, "ch": ch, "first_seen": today})
+            m["pid"] = r["pid"]          # the official member number
+            m.pop("missing", None)
             if r["odd"]:
                 print(f"  note on {r['name']} not understood: {r['odd']}", flush=True)
             m.update({"name": r["name"], "last": r["last"], "d": r["d"], "party": r["party"], "county": r["county"],
@@ -475,8 +509,8 @@ def update_members(run: Run) -> dict:
             c = contacts.get(r["pid"])
             if c and c["phone"]:
                 m["phone"] = c["phone"]
-            if c and c["room"] and not any(c["room"] in x for x in m.get("office") or []):
-                m["office"] = [c["room"], "Raleigh, NC 27601"]          # the street address follows from the member's page
+            if c and c["room"] and c["room"] != m.get("room"):
+                m["room"], m["office"] = c["room"], [c["room"], "Raleigh, NC"]          # the street address follows from the member's page
                 m.pop("details_checked", None)
             if leader:
                 lead = r["pid"] == leader
@@ -492,10 +526,14 @@ def update_members(run: Run) -> dict:
         for m in members.values():
             if m["ch"] == ch and m["id"] not in listed and m.get("current"):
                 old = max((s for s in m.get("terms") or {}), default=session)
+                # Dropped during a session with no date given: confirmed on a second day, in case the list was incomplete.
+                if old == session and m["d"] not in {r["d"] for r in now} and m.setdefault("missing", today) == today:
+                    run.problem(f"{m['name']} ({cname} District {m['d']}) is no longer on the official list; checked again on the next run")
+                    continue
                 m["current"], m["leader"], m["role"] = False, None, ""
-                m["left"] = f"{yr}-01-01" if old < session else today
+                m["left"] = f"{yr}-01-01" if old < session else m.pop("missing", today)
                 if old == session and not m["terms"][session].get("to"):
-                    m["terms"][session]["to"] = today
+                    m["terms"][session]["to"] = m["left"]
         dup = [d for d in {r["d"] for r in now} if sum(r["d"] == d for r in now) > 1]
         if dup:
             run.problem(f"the official {cname} list shows two members serving District {', '.join(sorted(dup, key=int))}")
@@ -520,7 +558,7 @@ def update_photos(run: Run, members: dict) -> None:
         if m.get("photo_for") == newest and (photos / f"{m['id']}.jpg").exists():
             continue
         try:
-            raw = run.get(f"/Members/MemberImage/{CODE[m['ch']]}/{m['id'][1:]}/Low", binary=True)
+            raw = run.get(f"/Members/MemberImage/{CODE[m['ch']]}/{m['pid']}/Low", binary=True)
             img = ImageOps.fit(Image.open(io.BytesIO(raw)).convert("RGB"), PHOTO_SIZE, Image.LANCZOS, centering=(0.5, 0.2))
             out = io.BytesIO()
             img.save(out, "JPEG", quality=82, optimize=True, progressive=True)
@@ -544,7 +582,7 @@ def update_details(run: Run, members: dict) -> None:
     for m in todo:
         if run.out_of_time():
             break
-        who = f"{CODE[m['ch']]}/{m['id'][1:]}"
+        who = f"{CODE[m['ch']]}/{m['pid']}"
         try:
             office = parse_office(run.get(f"/Members/Biography/{who}"))
             com = parse_committees(run.get(f"/Members/Committees/{who}"))
@@ -680,7 +718,7 @@ def read_bill_feed(run: Run, yr: int) -> dict:
         key = parse_bill(label)
         if key:
             status, chapter = status_words(re.sub(r"^Last action:\s*", "", text_of(a.group(1)) if a else ""))
-            out[key] = {"title": htmlmod.unescape(title), "status": status, "chapter": chapter, "passed": bool(chapter)}
+            out[key] = {"title": htmlmod.unescape(title), "status": status, "chapter": chapter, "passed": bool(chapter) or status.startswith("Adopted: ")}
     if len(out) < 5:
         print(f"  the {yr} list of bills shows {len(out)} bills; kept the saved titles and statuses", flush=True)
         return {}
@@ -716,6 +754,8 @@ def update_votes(run: Run, yr: int, members: dict, meta: dict) -> None:
     lists = {}
     for ch in ("h", "s"):
         cname, have = CONFIG["chambers"][ch]["name"], sum(1 for c, _ in saved if c == ch)
+        if yr == session_start(run.today.year) - 2 and not any(m["ch"] == ch and session in (m.get("terms") or {}) for m in members.values()):
+            continue          # no member list from that session: its names cannot be matched
         try:
             page = run.get(f"/Legislation/Votes/RollCallVoteHistory/{yr}/{CODE[ch]}")
         except FetchError as e:
@@ -729,6 +769,9 @@ def update_votes(run: Run, yr: int, members: dict, meta: dict) -> None:
                 print(f"North Carolina {cname}: the {yr}-{yr + 1} session is not on the official site yet", flush=True)
             continue
         rows = parse_list(page)
+        if rows and not any(m["ch"] == ch and session in (m.get("terms") or {}) for m in members.values()):
+            run.problem(f"no {cname} member list for the {yr}-{yr + 1} session yet; its roll calls are read once there is one")
+            continue
         if len(rows) < 0.95 * have:
             run.problem(f"the {cname} roll call list could be read only in part ({len(rows)} roll calls; {have} saved); kept the saved votes")
             continue
@@ -761,13 +804,15 @@ def update_votes(run: Run, yr: int, members: dict, meta: dict) -> None:
                 due = (dt.date.fromisoformat(rec["date"]) + dt.timedelta(days=SECOND_LOOK)).isoformat()
                 if rec.get("read", "") < due <= today:
                     again.append((ch, n))
-        # A saved roll call that left the official list: its own page decides.
-        changed += [(ch, n) for c, n in list(saved) if c == ch and n not in rows]
+        # A roll call that left the official list, whether shown or held back: its own page decides.
+        ours = {n for c, n in saved if c == ch} | {int(k.rsplit("-", 1)[1]) for k in [*held, *unread] if k.startswith(f"{session}:{ch}-")}
+        changed += [(ch, n) for n in sorted(ours - set(rows))]
     newest = lambda x: (lists[x[0]][x[1]]["date"], x[1]) if x[1] in lists[x[0]] else ("", x[1])  # noqa: E731
     new.sort(key=newest, reverse=True)
     if run.args.max_new is not None:
         new = new[:run.args.max_new]
-    todo, read, added = changed + new + again, 0, 0
+    # Pages that failed on an earlier run go last, so a few bad pages never keep the rest from being read.
+    todo, read, added = sorted(changed + new + again, key=lambda x: hk(*x) in unread), 0, 0
 
     for i, (ch, n) in enumerate(todo):
         cname = CONFIG["chambers"][ch]["name"]
@@ -782,22 +827,23 @@ def update_votes(run: Run, yr: int, members: dict, meta: dict) -> None:
             page = run.get(src)
             rc = parse_roll_call(page, n) if page_session(page) == yr else None
             err = "" if rc else "its official page does not show the roll call"
-        except FetchError as e:
+        except Exception as e:          # one unreadable page never stops the rest
             page, rc, err = "", None, "its official page could not be read"
-            print(f"  {cname} roll call {n} could not be read ({e}); will retry", flush=True)
+            print(f"  {cname} roll call {n} could not be read ({type(e).__name__}: {e}); will retry", flush=True)
         if row is None:
             if page and not rc and "No votes found" in page and page_session(page) == yr:
                 print(f"  {cname} roll call {n} was withdrawn from the official record", flush=True)
                 drop(ch, n)
+            elif err:
+                unread.setdefault(hk(ch, n), {"since": today})
             continue
         key = parse_bill(row["doc"])
         entry = {"since": (held.get(hk(ch, n)) or unread.get(hk(ch, n)) or {}).get("since", today), "ch": ch, "seq": n, "session": session, "url": SITE + src,
                  "label": f"{CONFIG['chambers'][ch]['name']} roll call {n} on {row['doc']} ({row['date']})", "bill": key or ""}
         if err:          # tried again on the next run; listed on the page if it still fails on another day
-            if not was:
-                unread[hk(ch, n)] = {"since": entry["since"]}
-                if entry["since"] < today:
-                    held[hk(ch, n)] = entry | {"why": err}
+            unread[hk(ch, n)] = {"since": entry["since"]}
+            if not was and entry["since"] < today:
+                held[hk(ch, n)] = entry | {"why": err}
             continue
         read += 1
         unread.pop(hk(ch, n), None)
@@ -846,6 +892,7 @@ def update(data, today: dt.date, args) -> Run:
     run.dir.mkdir(parents=True, exist_ok=True)
     meta = read_json(run.dir / "meta.json", {}) or {}
     members = update_members(run)
+    meta["members_session"] = max((int(s[:4]) for m in members.values() if m.get("current") for s in m.get("terms") or {}), default=0)
     try:
         if not any(m.get("current") for m in members.values()):
             run.problem("no member list yet; roll calls not read")
@@ -855,16 +902,25 @@ def update(data, today: dt.date, args) -> Run:
             years = sorted({int(s[:4]) for s in args.sessions}) if args.sessions else [now]
             # The session before this one is read until March of the new one, and while any of it is unfinished.
             prev = (meta.get("sessions") or {}).get(f"{now - 2}rs") or {}
-            if not args.sessions and prev and (today < dt.date(now, 3, 1) or prev.get("left")
+            if not args.sessions and (today < dt.date(now, 3, 1) or prev.get("left")
                                                or any(h.get("session") == f"{now - 2}rs" for h in (meta.get("held") or {}).values())):
                 years = [now, now - 2]
             for yr in years:
                 update_votes(run, yr, members, meta)
+            run.failures = 0
             update_details(run, members)
     finally:
         save_members(run, members)
         finish(run, meta)
     return run
+
+
+def public_config(meta: dict) -> dict:
+    """A note on the page while the official list still shows the members elected in 2024."""
+    if (meta.get("members_session") or 2025) >= 2027:
+        return {}
+    return {"notice": "Members elected Nov. 3, 2026 take office Jan. 1, 2027. This page shows the members on the General Assembly’s official "
+                      "list, which is still the 2025-2026 session’s."}
 
 
 def finish(run: Run, meta: dict) -> None:
