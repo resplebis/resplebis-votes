@@ -588,11 +588,11 @@ def parse_member_page(page: str, name: str) -> dict | None:
     p = re.search(r"Business Phone\s*</span>\s*(\([\d]{3}\) ?\d{3}-\d{4})", col)
     out["phone"] = p.group(1) if p else ""
     roles = {"Chairman": "Chair", "Chairwoman": "Chair", "Chair": "Chair", "V.C.": "Vice Chair", "1st V.C.": "First Vice Chair", "2nd V.C.": "Second Vice Chair",
-             "3rd V.C.": "Third Vice Chair"}
+             "3rd V.C.": "Third Vice Chair", "Secy./Treas.": "Secretary-Treasurer", "Secy.": "Secretary", "Treas.": "Treasurer", "Ex.Officio Member": "Ex Officio"}
     out["committees"] = []
     for c in re.findall(r'href="/committee\.php\?chamber=[HSJ]#[^"]*"[^>]*>(.*?)</a>', page, re.S | re.I):
         role = re.search(r"<span[^>]*>(.*?)</span>", c, re.S)
-        cname, r = text_of(re.sub(r"<span.*", "", c, flags=re.S)).rstrip(" ,"), text_of(role.group(1)) if role else ""
+        cname, r = re.sub(r" Com\.$", "", text_of(re.sub(r"<span.*", "", c, flags=re.S)).rstrip(" ,")), text_of(role.group(1)) if role else ""
         out["committees"].append(cname + (f" ({roles.get(r, r)})" if r else ""))
     return out
 

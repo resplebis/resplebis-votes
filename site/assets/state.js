@@ -71,7 +71,7 @@
     return s.replace(/^[A-Z][A-Z ,.'-]+?(?=\s+[A-Z][a-z]|$)/, m => (m.charAt(0) + m.slice(1).toLowerCase())
       .replace(/\b(senate|house|president|speaker|pro tem|rules?)\b/g, w => w.replace(/\b\w/g, c => c.toUpperCase())));
   }
-  function initials(name) { const p = name.replace(/\(.*?\)/g, '').trim().split(/\s+/); return (p[0][0] + p[p.length - 1][0]).toUpperCase(); }
+  function initials(name) { const p = name.replace(/\(.*?\)|["“”].*?["“”]/g, '').replace(/(,?\s+(Jr|Sr|II|III|IV|MD|PhD|DMD|Esq)\b\.?)+\s*$/i, '').trim().split(/\s+/); return (p[0][0] + p[p.length - 1][0]).toUpperCase(); }
 
   // ---------------------------------------------------------------- vote labels
   function amd(q) { const m = (q || '').match(/^FLA\s+(.*?)\s*\/(\d+\/\d+)/); return m ? 'Floor Amendment ' + m[2] + ' (' + m[1] + ')' : q; }
