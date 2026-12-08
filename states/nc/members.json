@@ -1,0 +1,6716 @@
+{
+ "checked": "2026-12-08",
+ "members": [
+  {
+   "id": "h744",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "744",
+   "name": "Edward C. Goodwin",
+   "last": "Goodwin",
+   "d": "1",
+   "party": "R",
+   "county": "Chowan, Currituck, Dare, Perquimans, Tyrrell, Washington counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/744",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "1",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Goodwin"
+   },
+   "phone": "919-733-0010",
+   "room": "Rm. 2217",
+   "office": [
+    "16 West Jones Street, Rm. 2217",
+    "Raleigh, NC 27601-1096"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture and Environment",
+    "Appropriations (Vice Chairman)",
+    "Appropriations, Agriculture and Natural and Economic Resources (Chairman)",
+    "Homeland Security and Military and Veterans Affairs (Chairman)",
+    "Wildlife Resources",
+    "Environmental Review Commission (Ex Officio)"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h805",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "805",
+   "name": "B. Ray Jeffers",
+   "last": "Jeffers",
+   "d": "2",
+   "party": "D",
+   "county": "Durham, Person counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/805",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "2",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Jeffers"
+   },
+   "phone": "919-715-0850",
+   "room": "Rm. 1319",
+   "office": [
+    "Rm. 1319",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h774",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "774",
+   "name": "Steve Tyson",
+   "last": "Tyson",
+   "d": "3",
+   "party": "R",
+   "county": "Craven County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/774",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "3",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Tyson"
+   },
+   "phone": "919-733-5853",
+   "room": "Rm. 634",
+   "office": [
+    "300 N. Salisbury Street, Rm. 634",
+    "Raleigh, NC 27603-5925"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Alcoholic Beverage Control (Vice Chairman)",
+    "Appropriations (Vice Chairman)",
+    "Appropriations, Transportation (Chairman)",
+    "Energy and Public Utilities",
+    "House Select Committee on Helene Recovery",
+    "Rules, Calendar, and Operations of the House",
+    "Transportation (Chairman)",
+    "Joint Legislative Transportation Oversight Committee",
+    "Joint Legislative Economic Development and Global Engagement Oversight Committee"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h613",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "613",
+   "name": "Jimmy Dixon",
+   "last": "Dixon",
+   "d": "4",
+   "party": "R",
+   "county": "Duplin, Wayne counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/613",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "4",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Dixon"
+   },
+   "phone": "919-715-3021",
+   "room": "Rm. 2226",
+   "office": [
+    "16 West Jones Street, Rm. 2226",
+    "Raleigh, NC 27601-1096"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture and Environment (Senior Chairman)",
+    "Appropriations (Vice Chairman)",
+    "Appropriations, Agriculture and Natural and Economic Resources (Senior Chairman)",
+    "Election Law",
+    "Energy and Public Utilities",
+    "House Select Committee on Helene Recovery",
+    "House Select Committee on Redistricting",
+    "Regulatory Reform",
+    "Rules, Calendar, and Operations of the House",
+    "Agriculture and Forestry Awareness Study Commission (Co-Chair)",
+    "Environmental Review Commission (Co-Chair)",
+    "Joint Legislative Commission on Energy Policy (Advisory Member)",
+    "Joint Legislative Oversight Committee on Agriculture and Natural and Economic Resources (Co-Chair)"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h816",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "816",
+   "name": "Bill Ward",
+   "last": "Ward",
+   "d": "5",
+   "party": "R",
+   "county": "Camden, Gates, Hertford, Pasquotank counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/816",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "5",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Ward"
+   },
+   "phone": "919-733-5780",
+   "room": "Rm. 306A2",
+   "office": [
+    "Rm. 306A2",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h808",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "808",
+   "name": "Joseph Pike",
+   "last": "Pike",
+   "d": "6",
+   "party": "R",
+   "county": "Harnett County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/808",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "6",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Pike"
+   },
+   "phone": "919-733-5906",
+   "room": "Rm. 542",
+   "office": [
+    "Rm. 542",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h776",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "776",
+   "name": "Matthew Winslow",
+   "last": "Winslow",
+   "d": "7",
+   "party": "R",
+   "county": "Franklin, Vance counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/776",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "7",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Winslow"
+   },
+   "phone": "919-715-3032",
+   "room": "Rm. 1326",
+   "office": [
+    "16 West Jones Street, Rm. 1326",
+    "Raleigh, NC 27601-1096"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations (Vice Chairman)",
+    "Appropriations, Capital and Information Technology (Chairman)",
+    "Commerce and Economic Development",
+    "Energy and Public Utilities (Chairman)",
+    "House Select Committee on Oversight and Reform",
+    "Housing and Development",
+    "Judiciary 1",
+    "Regulatory Reform",
+    "Transportation",
+    "Joint Legislative Oversight Committee on Information Technology (Co-Chair)",
+    "Joint Legislative Commission on Energy Policy",
+    "Joint Legislative Oversight Committee on Capital Improvements (Vice Chair)"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h794",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "794",
+   "name": "Gloristine Brown",
+   "last": "Brown",
+   "d": "8",
+   "party": "D",
+   "county": "Pitt County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/794",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "8",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "G. Brown"
+   },
+   "phone": "919-715-3023",
+   "room": "Rm. 403",
+   "office": [
+    "Rm. 403",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h811",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "811",
+   "name": "Timothy Reeder, MD",
+   "last": "Reeder",
+   "d": "9",
+   "party": "R",
+   "county": "Pitt County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/811",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "9",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Reeder"
+   },
+   "phone": "919-733-5757",
+   "room": "Rm. 416B",
+   "office": [
+    "Rm. 416B",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h661",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "661",
+   "name": "John R. Bell, IV",
+   "last": "Bell",
+   "d": "10",
+   "party": "R",
+   "county": "Wayne County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/661",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "10",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Bell"
+   },
+   "phone": "919-715-3017",
+   "room": "Rm. 2301",
+   "office": [
+    "16 West Jones Street, Rm. 2301",
+    "Raleigh, NC 27601-1096"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "House Select Committee on Helene Recovery (Chairman)",
+    "Hse Select Comm to Investigate Alleged Misconduct/Other Matters Incl in Charges Against Rep Brockman (Chairman)",
+    "Rules, Calendar, and Operations of the House (Chairman)",
+    "Legislative Services Commission",
+    "Joint Legislative Emergency Management Oversight Committee (Co-Chair)",
+    "Joint Legislative Oversight Committee on the North Carolina State Lottery",
+    "Governmental Operations, Subcommittee on Hurricane Response and Recovery"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h740",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "740",
+   "name": "Allison A. Dahle",
+   "last": "Dahle",
+   "d": "11",
+   "party": "D",
+   "county": "Wake County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/740",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "11",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Dahle"
+   },
+   "phone": "919-733-5755",
+   "room": "Rm. 1217",
+   "office": [
+    "16 West Jones Street, Rm. 1217",
+    "Raleigh, NC 27601-1096"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Alcoholic Beverage Control",
+    "Appropriations",
+    "Appropriations, Agriculture and Natural and Economic Resources",
+    "Election Law (Vice Chairman)",
+    "Ethics",
+    "House Select Committee on Blockchain and Digital Assets",
+    "House Select Committee on Government Efficiency",
+    "House Select Committee on Helene Recovery",
+    "House Select Committee on Oversight and Reform",
+    "Housing and Development",
+    "Oversight",
+    "Regulatory Reform",
+    "Rules, Calendar, and Operations of the House",
+    "Legislative Ethics Committee",
+    "Joint Legislative Administrative Procedure Oversight Committee",
+    "Joint Legislative Elections Oversight Committee"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h747",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "747",
+   "name": "Chris Humphrey",
+   "last": "Humphrey",
+   "d": "12",
+   "party": "R",
+   "county": "Greene, Jones, Lenoir counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/747",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "12",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Humphrey"
+   },
+   "phone": "919-733-5995",
+   "room": "Rm. 638",
+   "office": [
+    "300 N. Salisbury Street, Rm. 638",
+    "Raleigh, NC 27603-5925"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture and Environment",
+    "Appropriations",
+    "Appropriations, Agriculture and Natural and Economic Resources (Vice Chairman)",
+    "Emergency Management and Disaster Recovery",
+    "Health (Vice Chairman)",
+    "House Select Committee on Redistricting",
+    "Insurance (Chairman)",
+    "Revenue Laws Study Committee",
+    "Joint Legislative Oversight Committee on Agriculture and Natural and Economic Resources"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h797",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "797",
+   "name": "Celeste C. Cairns",
+   "last": "Cairns",
+   "d": "13",
+   "party": "R",
+   "county": "Carteret, Craven counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/797",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "13",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Cairns"
+   },
+   "phone": "919-733-6275",
+   "room": "Rm. 530",
+   "office": [
+    "Rm. 530",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h837",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "837",
+   "name": "Wyatt Gable",
+   "last": "Gable",
+   "d": "14",
+   "party": "R",
+   "county": "Onslow County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/837",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "14",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Gable"
+   },
+   "phone": "919-715-6707",
+   "room": "Rm. 609",
+   "office": [
+    "Rm. 609",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h628",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "628",
+   "name": "Phil Shepard",
+   "last": "Shepard",
+   "d": "15",
+   "party": "R",
+   "county": "Onslow County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/628",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "15",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Shepard"
+   },
+   "phone": "919-715-9644",
+   "room": "Rm. 534",
+   "office": [
+    "300 N. Salisbury Street, Rm. 534",
+    "Raleigh, NC 27603-5925"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations (Vice Chairman)",
+    "Appropriations, Transportation (Chairman)",
+    "Commerce and Economic Development",
+    "Education - K-12",
+    "Health",
+    "House Select Committee on Government Efficiency",
+    "House Select Committee on Helene Recovery",
+    "House Select Committee on North Carolina's Transportation Future (Chairman)",
+    "Transportation (Chairman)",
+    "Joint Legislative Commission on Governmental Operations",
+    "Joint Legislative Transportation Oversight Committee (Co-Chair)",
+    "Joint Legislative Oversight Committee on Agriculture and Natural and Economic Resources (Advisory Member)"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h755",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "755",
+   "name": "Carson Smith",
+   "last": "Smith",
+   "d": "16",
+   "party": "R",
+   "county": "Onslow, Pender counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/755",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "16",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Carson Smith"
+   },
+   "phone": "919-715-9664",
+   "room": "Rm. 410",
+   "office": [
+    "300 N. Salisbury Street, Rm. 410",
+    "Raleigh, NC 27603-5925"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations (Vice Chairman)",
+    "Appropriations, Justice and Public Safety (Chairman)",
+    "Election Law",
+    "Federal Relations and American Indian Affairs",
+    "House Select Committee on Involuntary Commitment and Public Safety",
+    "House Select Committee on Redistricting",
+    "Judiciary 2 (Vice Chairman)",
+    "Pensions and Retirement (Chairman)",
+    "Joint Legislative Oversight Committee on Justice and Public Safety (Co-Chair)"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h598",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "598",
+   "name": "Frank Iler",
+   "last": "Iler",
+   "d": "17",
+   "party": "R",
+   "county": "Brunswick County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/598",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "17",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Iler"
+   },
+   "phone": "919-301-1450",
+   "room": "Rm. 639",
+   "office": [
+    "300 N. Salisbury Street, Rm. 639",
+    "Raleigh, NC 27603-5925"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations (Vice Chairman)",
+    "Appropriations, Transportation (Chairman)",
+    "Education - K-12",
+    "House Select Committee on Helene Recovery",
+    "House Select Committee on North Carolina's Transportation Future (Chairman)",
+    "State and Local Government",
+    "Transportation (Chairman)",
+    "Wildlife Resources",
+    "Environmental Review Commission (Ex Officio)",
+    "Joint Legislative Transportation Oversight Committee (Co-Chair)"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h730",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "730",
+   "name": "Deb Butler",
+   "last": "Butler",
+   "d": "18",
+   "party": "D",
+   "county": "New Hanover County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/730",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "18",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Butler"
+   },
+   "phone": "919-733-5754",
+   "room": "Rm. 1010",
+   "office": [
+    "16 West Jones Street, Rm. 1010",
+    "Raleigh, NC 27601-1096"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture and Environment",
+    "Finance",
+    "Judiciary 2",
+    "Transportation",
+    "Wildlife Resources"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h778",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "778",
+   "name": "Charles W. Miller",
+   "last": "Miller",
+   "d": "19",
+   "party": "R",
+   "county": "Brunswick, New Hanover counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/778",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "19",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Miller"
+   },
+   "phone": "919-733-5830",
+   "room": "Rm. 417B",
+   "office": [
+    "Rm. 417B",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h637",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "637",
+   "name": "Ted Davis, Jr.",
+   "last": "Davis",
+   "d": "20",
+   "party": "R",
+   "county": "New Hanover County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/637",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "20",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Davis"
+   },
+   "phone": "919-733-5786",
+   "room": "Rm. 301D",
+   "office": [
+    "300 N. Salisbury Street, Rm. 301D",
+    "Raleigh, NC 27603-5925"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture and Environment",
+    "Appropriations (Vice Chairman)",
+    "Appropriations, Justice and Public Safety (Chairman)",
+    "Election Law (Vice Chairman)",
+    "Emergency Management and Disaster Recovery",
+    "Ethics",
+    "Higher Education",
+    "Judiciary 1 (Chairman)",
+    "Rules, Calendar, and Operations of the House",
+    "Environmental Review Commission",
+    "General Statutes Commission",
+    "Joint Legislative Commission on Governmental Operations",
+    "Legislative Research Commission",
+    "Joint Legislative Oversight Committee on Justice and Public Safety (Co-Chair)",
+    "Joint Legislative Economic Development and Global Engagement Oversight Committee"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h806",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "806",
+   "name": "Ya Liu",
+   "last": "Liu",
+   "d": "21",
+   "party": "D",
+   "county": "Wake County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/806",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "21",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Liu"
+   },
+   "phone": "919-733-5863",
+   "room": "Rm. 404",
+   "office": [
+    "Rm. 404",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h558",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "558",
+   "name": "William D. Brisson",
+   "last": "Brisson",
+   "d": "22",
+   "party": "R",
+   "county": "Bladen, Sampson counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/558",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "22",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Brisson"
+   },
+   "phone": "919-733-5772",
+   "room": "Rm. 405",
+   "office": [
+    "300 N. Salisbury Street, Rm. 405",
+    "Raleigh, NC 27603-5925"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture and Environment (Vice Chairman)",
+    "Appropriations (Chairman)",
+    "Appropriations, Justice and Public Safety (Vice Chairman)",
+    "Energy and Public Utilities",
+    "Health",
+    "Rules, Calendar, and Operations of the House",
+    "Wildlife Resources",
+    "Environmental Review Commission",
+    "Joint Legislative Commission on Governmental Operations",
+    "Joint Legislative Oversight Committee on Health and Human Services",
+    "Joint Legislative Oversight Committee on Medicaid"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h700",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "700",
+   "name": "Shelly Willingham",
+   "last": "Willingham",
+   "d": "23",
+   "party": "D",
+   "county": "Bertie, Edgecombe, Martin counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/700",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "23",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Willingham"
+   },
+   "phone": "919-715-3024",
+   "room": "Rm. 513",
+   "office": [
+    "300 N. Salisbury Street, Rm. 513",
+    "Raleigh, NC 27603-5925"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Alcoholic Beverage Control (Vice Chairman)",
+    "Appropriations",
+    "Appropriations, Transportation",
+    "Election Law",
+    "Energy and Public Utilities",
+    "Ethics (Chairman)",
+    "Federal Relations and American Indian Affairs",
+    "House Select Committee on Government Efficiency",
+    "House Select Committee on Helene Recovery",
+    "House Select Committee on Involuntary Commitment and Public Safety",
+    "House Select Committee on Oversight and Reform",
+    "House Select Committee on Redistricting",
+    "Hse Select Comm to Investigate Alleged Misconduct/Other Matters Incl in Charges Against Rep Brockman",
+    "Insurance",
+    "Oversight",
+    "Rules, Calendar, and Operations of the House",
+    "Joint Legislative Commission on Governmental Operations",
+    "Joint Legislative Economic Development and Global Engagement Oversight Committee",
+    "Joint Legislative Elections Oversight Committee",
+    "Joint Legislative Committee on Local Government",
+    "Governmental Operations, Subcommittee on Hurricane Response and Recovery"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h839",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "839",
+   "name": "Dante Pittman",
+   "last": "Pittman",
+   "d": "24",
+   "party": "D",
+   "county": "Nash, Wilson counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/839",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "24",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Pittman"
+   },
+   "phone": "919-733-5898",
+   "room": "Rm. 1311",
+   "office": [
+    "Rm. 1311",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h799",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "799",
+   "name": "Allen Chesser",
+   "last": "Chesser",
+   "d": "25",
+   "party": "R",
+   "county": "Nash County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/799",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "25",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Chesser"
+   },
+   "phone": "919-733-5802",
+   "room": "Rm. 418B",
+   "office": [
+    "Rm. 418B",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h728",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "728",
+   "name": "Donna McDowell White",
+   "last": "White",
+   "d": "26",
+   "party": "R",
+   "county": "Johnston County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/728",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "26",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "White"
+   },
+   "phone": "919-733-5605",
+   "room": "Rm. 307B",
+   "office": [
+    "300 N. Salisbury Street, Rm. 307B",
+    "Raleigh, NC 27603-5925"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations (Vice Chairman)",
+    "Appropriations, Health and Human Services (Chairman)",
+    "Health (Chairman)",
+    "Higher Education",
+    "House Select Committee on Involuntary Commitment and Public Safety",
+    "Rules, Calendar, and Operations of the House",
+    "State and Local Government",
+    "North Carolina Child Fatality Task Force",
+    "Joint Legislative Oversight Committee on Health and Human Services",
+    "Joint Legislative Oversight Committee on Medicaid (Co-Chair)"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h838",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "838",
+   "name": "Rodney D. Pierce",
+   "last": "Pierce",
+   "d": "27",
+   "party": "D",
+   "county": "Halifax, Northampton, Warren counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/838",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "27",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "R. Pierce"
+   },
+   "phone": "919-733-5662",
+   "room": "Rm. 1421",
+   "office": [
+    "Rm. 1421",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h727",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "727",
+   "name": "Larry C. Strickland",
+   "last": "Strickland",
+   "d": "28",
+   "party": "R",
+   "county": "Johnston County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/727",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "28",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Strickland"
+   },
+   "phone": "919-733-5849",
+   "room": "Rm. 304",
+   "office": [
+    "300 N. Salisbury Street, Rm. 304",
+    "Raleigh, NC 27603-5925"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture and Environment",
+    "Appropriations (Senior Chairman)",
+    "Appropriations, Transportation (Vice Chairman)",
+    "Commerce and Economic Development",
+    "Energy and Public Utilities",
+    "House Select Committee on Helene Recovery",
+    "Transportation",
+    "Joint Legislative Administrative Procedure Oversight Committee"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h765",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "765",
+   "name": "Vernetta Alston",
+   "last": "Alston",
+   "d": "29",
+   "party": "D",
+   "county": "Durham County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/765",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "29",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Alston"
+   },
+   "phone": "919-733-5872",
+   "room": "Rm. 505",
+   "office": [
+    "300 N. Salisbury Street, Rm. 505",
+    "Raleigh, NC 27603-5925"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture and Environment",
+    "Appropriations",
+    "Appropriations, Capital and Information Technology",
+    "Housing and Development",
+    "Hse Select Comm to Investigate Alleged Misconduct/Other Matters Incl in Charges Against Rep Brockman",
+    "Judiciary 1",
+    "State and Local Government",
+    "Transportation",
+    "Legislative Ethics Committee",
+    "Joint Legislative Transportation Oversight Committee"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h732",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "732",
+   "name": "Marcia Morey",
+   "last": "Morey",
+   "d": "30",
+   "party": "D",
+   "county": "Durham County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/732",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "30",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Morey"
+   },
+   "phone": "919-733-7663",
+   "room": "Rm. 1220",
+   "office": [
+    "16 West Jones Street, Rm. 1220",
+    "Raleigh, NC 27601-1096"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "Appropriations, Justice and Public Safety",
+    "Education - K-12",
+    "House Select Committee on Involuntary Commitment and Public Safety",
+    "Insurance",
+    "Judiciary 3"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h742",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "742",
+   "name": "Zack Hawkins",
+   "last": "Hawkins",
+   "d": "31",
+   "party": "D",
+   "county": "Durham County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/742",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "31",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Hawkins"
+   },
+   "phone": "919-715-2528",
+   "room": "Rm. 1307",
+   "office": [
+    "16 West Jones Street, Rm. 1307",
+    "Raleigh, NC 27601-1096"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "Appropriations, Education",
+    "Energy and Public Utilities",
+    "Higher Education",
+    "House Select Committee on Government Efficiency",
+    "House Select Committee on North Carolina's Transportation Future",
+    "House Select Committee on Oversight and Reform",
+    "Oversight",
+    "Transportation",
+    "Wildlife Resources",
+    "Governmental Operations, Subcommittee on Hurricane Response and Recovery"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h827",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "827",
+   "name": "Bryan Cohn",
+   "last": "Cohn",
+   "d": "32",
+   "party": "D",
+   "county": "Granville, Vance counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/827",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "32",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Cohn"
+   },
+   "phone": "919-733-5824",
+   "room": "Rm. 1211",
+   "office": [
+    "Rm. 1211",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h834",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "834",
+   "name": "Monika Johnson-Hostler",
+   "last": "Johnson-Hostler",
+   "d": "33",
+   "party": "D",
+   "county": "Wake County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/834",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "33",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Johnson-Hostler"
+   },
+   "phone": "919-733-5880",
+   "room": "Rm. 2221",
+   "office": [
+    "Rm. 2221",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h818",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "818",
+   "name": "Tim Longest",
+   "last": "Longest",
+   "d": "34",
+   "party": "D",
+   "county": "Wake County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/818",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "34",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Longest"
+   },
+   "phone": "919-733-5773",
+   "room": "Rm. 1315",
+   "office": [
+    "Rm. 1315",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h840",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "840",
+   "name": "Mike Schietzelt",
+   "last": "Schietzelt",
+   "d": "35",
+   "party": "R",
+   "county": "Wake County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/840",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "35",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Schietzelt"
+   },
+   "phone": "919-715-3010",
+   "room": "Rm. 533",
+   "office": [
+    "Rm. 533",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h758",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "758",
+   "name": "Julie von Haefen",
+   "last": "von Haefen",
+   "d": "36",
+   "party": "D",
+   "county": "Wake County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/758",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "36",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "von Haefen"
+   },
+   "phone": "919-715-0795",
+   "room": "Rm. 1002",
+   "office": [
+    "16 West Jones Street, Rm. 1002",
+    "Raleigh, NC 27601-1096"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "Appropriations, Health and Human Services",
+    "Education - K-12",
+    "Ethics",
+    "Homeland Security and Military and Veterans Affairs"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h770",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "770",
+   "name": "Erin Paré",
+   "last": "Paré",
+   "d": "37",
+   "party": "R",
+   "county": "Wake County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/770",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "37",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Paré"
+   },
+   "phone": "919-733-2962",
+   "room": "Rm. 637",
+   "office": [
+    "300 N. Salisbury Street, Rm. 637",
+    "Raleigh, NC 27603-5925"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations (Chairman)",
+    "Appropriations, General Government (Vice Chairman)",
+    "Energy and Public Utilities",
+    "Health",
+    "Homeland Security and Military and Veterans Affairs",
+    "House Select Committee on Helene Recovery",
+    "House Select Committee on Property Tax Reduction and Reform (Chairman)",
+    "Rules, Calendar, and Operations of the House (Vice Chairman)",
+    "Transportation",
+    "Joint Legislative Education Oversight Committee (Advisory Member)",
+    "Joint Legislative Commission on Governmental Operations",
+    "Joint Legislative Transportation Oversight Committee (Advisory Member)",
+    "Joint Legislative Economic Development and Global Engagement Oversight Committee (Co-Chair)"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h780",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "780",
+   "name": "Abe Jones",
+   "last": "Jones",
+   "d": "38",
+   "party": "D",
+   "county": "Wake County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/780",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "38",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "A. Jones"
+   },
+   "phone": "919-733-5758",
+   "room": "Rm. 1219",
+   "office": [
+    "Rm. 1219",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h786",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "786",
+   "name": "James Roberson",
+   "last": "Roberson",
+   "d": "39",
+   "party": "D",
+   "county": "Wake County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/786",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "39",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Roberson"
+   },
+   "phone": "919-733-5974",
+   "room": "Rm. 511",
+   "office": [
+    "Rm. 511",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h722",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "722",
+   "name": "Joe John",
+   "last": "John",
+   "d": "40",
+   "party": "D",
+   "county": "Wake County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/722",
+   "current": false,
+   "terms": {
+    "2025rs": {
+     "d": "40",
+     "from": "",
+     "to": "2025-01-20"
+    }
+   },
+   "short": {
+    "2025rs": "John"
+   },
+   "phone": "919-733-5530",
+   "room": "Rm. 1013",
+   "office": [
+    "Rm. 1013",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "left": "2025-01-20"
+  },
+  {
+   "id": "h844",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "844",
+   "name": "Phil Rubin",
+   "last": "Rubin",
+   "d": "40",
+   "party": "D",
+   "county": "Wake County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/844",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "40",
+     "from": "2025-01-29",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Rubin"
+   },
+   "phone": "919-733-5530",
+   "room": "Rm. 1013",
+   "office": [
+    "Rm. 1013",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h798",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "798",
+   "name": "Maria Cervania",
+   "last": "Cervania",
+   "d": "41",
+   "party": "D",
+   "county": "Wake County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/798",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "41",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Cervania"
+   },
+   "phone": "919-733-5602",
+   "room": "Rm. 1209",
+   "office": [
+    "Rm. 1209",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h831",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "831",
+   "name": "Mike Colvin",
+   "last": "Colvin",
+   "d": "42",
+   "party": "D",
+   "county": "Cumberland County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/831",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "42",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Colvin"
+   },
+   "phone": "919-733-5775",
+   "room": "Rm. 1023",
+   "office": [
+    "Rm. 1023",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h785",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "785",
+   "name": "Diane Wheatley",
+   "last": "Wheatley",
+   "d": "43",
+   "party": "R",
+   "county": "Cumberland County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/785",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "43",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Wheatley"
+   },
+   "phone": "919-733-5959",
+   "room": "Rm. 301N",
+   "office": [
+    "Rm. 301N",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h813",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "813",
+   "name": "Charles Smith",
+   "last": "Smith",
+   "d": "44",
+   "party": "D",
+   "county": "Cumberland County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/813",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "44",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Charles Smith"
+   },
+   "phone": "919-733-5601",
+   "room": "Rm. 2123",
+   "office": [
+    "Rm. 2123",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h803",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "803",
+   "name": "Frances Jackson, PhD",
+   "last": "Jackson",
+   "d": "45",
+   "party": "D",
+   "county": "Cumberland County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/803",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "45",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "F. Jackson"
+   },
+   "phone": "919-733-9892",
+   "room": "Rm. 1017",
+   "office": [
+    "Rm. 1017",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h723",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "723",
+   "name": "Brenden H. Jones",
+   "last": "Jones",
+   "d": "46",
+   "party": "R",
+   "county": "Columbus, Robeson counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/723",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "46",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "B. Jones"
+   },
+   "phone": "919-733-5821",
+   "room": "Rm. 301F",
+   "office": [
+    "300 N. Salisbury Street, Rm. 301F",
+    "Raleigh, NC 27603-5925"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "House Select Committee on Oversight and Reform (Chairman)",
+    "House Select Committee on Redistricting (Chairman)",
+    "Hse Select Comm to Investigate Alleged Misconduct/Other Matters Incl in Charges Against Rep Brockman (Chairman)",
+    "Oversight (Chairman)",
+    "Rules, Calendar, and Operations of the House (Vice Chairman)",
+    "Joint Legislative Commission on Governmental Operations (Ex Officio)",
+    "Joint Legislative Oversight Committee on Justice and Public Safety (Advisory Member)",
+    "Joint Legislative Oversight Committee on Information Technology",
+    "Governmental Operations, Subcommittee on Hurricane Response and Recovery (Co-Chair)",
+    "Governmental Operations, Subcommittee on Prisons (Co-Chair)"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h1001",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1001",
+   "name": "John L. Lowery",
+   "last": "Lowery",
+   "d": "47",
+   "party": "R",
+   "county": "Robeson County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/1001",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "47",
+     "from": "2025-10-13",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "John Lowery"
+   },
+   "phone": "919-715-0875",
+   "room": "306B2",
+   "office": [
+    "306B2",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h807",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "807",
+   "name": "Jarrod Lowery",
+   "last": "Lowery",
+   "d": "47",
+   "party": "R",
+   "county": "Robeson County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/807",
+   "current": false,
+   "terms": {
+    "2025rs": {
+     "d": "47",
+     "from": "",
+     "to": "2025-10-07"
+    }
+   },
+   "short": {
+    "2025rs": "Lowery"
+   },
+   "phone": "919-715-0875",
+   "room": "Rm. 306B2",
+   "office": [
+    "Rm. 306B2",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "left": "2025-10-07"
+  },
+  {
+   "id": "h497",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "497",
+   "name": "Garland E. Pierce",
+   "last": "Pierce",
+   "d": "48",
+   "party": "D",
+   "county": "Hoke, Scotland counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/497",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "48",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "G. Pierce"
+   },
+   "phone": "919-733-5803",
+   "room": "Rm. 1204",
+   "office": [
+    "16 West Jones Street, Rm. 1204",
+    "Raleigh, NC 27601-1096"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "Appropriations, Justice and Public Safety",
+    "Commerce and Economic Development",
+    "Energy and Public Utilities",
+    "Federal Relations and American Indian Affairs",
+    "Health",
+    "Homeland Security and Military and Veterans Affairs",
+    "House Select Committee on Government Efficiency",
+    "House Select Committee on Helene Recovery",
+    "Insurance",
+    "Joint Legislative Oversight Committee on Justice and Public Safety",
+    "Joint Legislative Transportation Oversight Committee",
+    "Joint Legislative Economic Development and Global Engagement Oversight Committee",
+    "Joint Legislative Emergency Management Oversight Committee"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h711",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "711",
+   "name": "Cynthia Ball",
+   "last": "Ball",
+   "d": "49",
+   "party": "D",
+   "county": "Wake County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/711",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "49",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Ball"
+   },
+   "phone": "919-733-5860",
+   "room": "Rm. 1004",
+   "office": [
+    "16 West Jones Street, Rm. 1004",
+    "Raleigh, NC 27601-1096"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "Appropriations, Education",
+    "Education - K-12",
+    "Election Law",
+    "Health",
+    "House Select Committee on Redistricting",
+    "Rules, Calendar, and Operations of the House",
+    "Joint Legislative Education Oversight Committee"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h810",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "810",
+   "name": "Renée A. Price",
+   "last": "Price",
+   "d": "50",
+   "party": "D",
+   "county": "Caswell, Orange counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/810",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "50",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Price"
+   },
+   "phone": "919-715-3019",
+   "room": "Rm. 1321",
+   "office": [
+    "Rm. 1321",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h393",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "393",
+   "name": "John Sauls",
+   "last": "Sauls",
+   "d": "51",
+   "party": "R",
+   "county": "Lee, Moore counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/393",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "51",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Sauls"
+   },
+   "phone": "919-715-3026",
+   "room": "Rm. 408",
+   "office": [
+    "300 N. Salisbury Street, Rm. 408",
+    "Raleigh, NC 27603-5925"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Commerce and Economic Development (Chairman)",
+    "Energy and Public Utilities",
+    "Ethics",
+    "Finance",
+    "Higher Education"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h784",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "784",
+   "name": "Ben T. Moss, Jr.",
+   "last": "Moss",
+   "d": "52",
+   "party": "R",
+   "county": "Moore, Richmond counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/784",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "52",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Moss"
+   },
+   "phone": "919-733-5903",
+   "room": "Rm. 306A3",
+   "office": [
+    "Rm. 306A3",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h768",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "768",
+   "name": "Howard Penny, Jr.",
+   "last": "Penny",
+   "d": "53",
+   "party": "R",
+   "county": "Harnett, Johnston counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/768",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "53",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Penny"
+   },
+   "phone": "919-715-3015",
+   "room": "Rm. 418C",
+   "office": [
+    "300 N. Salisbury Street, Rm. 418C",
+    "Raleigh, NC 27603-5925"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture and Environment (Chairman)",
+    "Appropriations",
+    "Appropriations, Agriculture and Natural and Economic Resources",
+    "Higher Education",
+    "House Select Committee on Helene Recovery",
+    "Housing and Development",
+    "State and Local Government",
+    "Agriculture and Forestry Awareness Study Commission (Co-Chair)",
+    "Municipal Incorporations Subcommittee of the Joint Legislative Committee on Local Government",
+    "Joint Legislative Committee on Local Government (Co-Chair)",
+    "Joint Legislative Oversight Committee on General Government"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h684",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "684",
+   "name": "Robert T. Reives, II",
+   "last": "Reives",
+   "d": "54",
+   "party": "D",
+   "county": "Chatham, Randolph counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/684",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "54",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Reives"
+   },
+   "phone": "919-733-0057",
+   "room": "Rm. 506",
+   "office": [
+    "300 N. Salisbury Street, Rm. 506",
+    "Raleigh, NC 27603-5925"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture and Environment",
+    "Appropriations (Vice Chairman)",
+    "Appropriations, Justice and Public Safety",
+    "House Select Committee on Involuntary Commitment and Public Safety",
+    "House Select Committee on Oversight and Reform",
+    "House Select Committee on Redistricting",
+    "Hse Select Comm to Investigate Alleged Misconduct/Other Matters Incl in Charges Against Rep Brockman (Chairman)",
+    "Rules, Calendar, and Operations of the House",
+    "Joint Legislative Commission on Governmental Operations",
+    "Legislative Services Commission"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h663",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "663",
+   "name": "Mark Brody",
+   "last": "Brody",
+   "d": "55",
+   "party": "R",
+   "county": "Anson, Union counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/663",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "55",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Brody"
+   },
+   "phone": "919-715-3029",
+   "room": "Rm. 419A",
+   "office": [
+    "300 N. Salisbury Street, Rm. 419A",
+    "Raleigh, NC 27603-5925"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture and Environment",
+    "Appropriations",
+    "Appropriations, Agriculture and Natural and Economic Resources",
+    "Higher Education",
+    "House Select Committee on Government Efficiency",
+    "Housing and Development (Chairman)",
+    "Pensions and Retirement",
+    "Regulatory Reform",
+    "Joint Legislative Committee on Local Government",
+    "Joint Legislative Oversight Committee on Unemployment Insurance"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h790",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "790",
+   "name": "Allen Buansi",
+   "last": "Buansi",
+   "d": "56",
+   "party": "D",
+   "county": "Orange County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/790",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "56",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Buansi"
+   },
+   "phone": "919-733-7208",
+   "room": "Rm. 514",
+   "office": [
+    "Rm. 514",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h822",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "822",
+   "name": "Tracy Clark",
+   "last": "Clark",
+   "d": "57",
+   "party": "D",
+   "county": "Guilford County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/822",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "57",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Clark"
+   },
+   "phone": "919-733-5781",
+   "room": "Rm. 1213",
+   "office": [
+    "Rm. 1213",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h725",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "725",
+   "name": "Amos L. Quick, III",
+   "last": "Quick",
+   "d": "58",
+   "party": "D",
+   "county": "Guilford County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/725",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "58",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Quick"
+   },
+   "phone": "919-733-5902",
+   "room": "Rm. 510",
+   "office": [
+    "300 N. Salisbury Street, Rm. 510",
+    "Raleigh, NC 27603-5925"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture and Environment",
+    "Appropriations",
+    "Appropriations, Agriculture and Natural and Economic Resources",
+    "House Select Committee on Oversight and Reform",
+    "Oversight",
+    "Pensions and Retirement",
+    "Rules, Calendar, and Operations of the House",
+    "Joint Legislative Committee on Local Government"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h821",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "821",
+   "name": "Jerry \"Alan\" Branson",
+   "last": "Branson",
+   "d": "59",
+   "party": "R",
+   "county": "Guilford County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/821",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "59",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Branson"
+   },
+   "phone": "919-733-5191",
+   "room": "Rm. 604",
+   "office": [
+    "Rm. 604",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h691",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "691",
+   "name": "Cecil Brockman",
+   "last": "Brockman",
+   "d": "60",
+   "party": "D",
+   "county": "Guilford County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/691",
+   "current": false,
+   "terms": {
+    "2025rs": {
+     "d": "60",
+     "from": "",
+     "to": "2025-10-31"
+    }
+   },
+   "short": {
+    "2025rs": "Brockman"
+   },
+   "phone": "919-733-5825",
+   "room": "Rm. 2223",
+   "office": [
+    "Rm. 2223",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "left": "2025-10-31"
+  },
+  {
+   "id": "h1002",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1002",
+   "name": "Amanda P. Cook",
+   "last": "Cook",
+   "d": "60",
+   "party": "D",
+   "county": "Guilford County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/1002",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "60",
+     "from": "2025-11-18",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Cook"
+   },
+   "phone": "919-733-5825",
+   "room": "Rm. 2223",
+   "office": [
+    "Rm. 2223",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h504",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "504",
+   "name": "Pricey Harrison",
+   "last": "Harrison",
+   "d": "61",
+   "party": "D",
+   "county": "Guilford County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/504",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "61",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Harrison"
+   },
+   "phone": "919-733-5771",
+   "room": "Rm. 1218",
+   "office": [
+    "16 West Jones Street, Rm. 1218",
+    "Raleigh, NC 27601-1096"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture and Environment",
+    "Appropriations",
+    "Appropriations, Agriculture and Natural and Economic Resources",
+    "Election Law",
+    "Energy and Public Utilities",
+    "House Select Committee on North Carolina's Transportation Future",
+    "House Select Committee on Redistricting",
+    "Judiciary 1",
+    "Regulatory Reform",
+    "Environmental Review Commission",
+    "Joint Legislative Elections Oversight Committee",
+    "Joint Legislative Commission on Energy Policy",
+    "Joint Legislative Oversight Committee on Agriculture and Natural and Economic Resources (Advisory Member)"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h234",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "234",
+   "name": "John M. Blust",
+   "last": "Blust",
+   "d": "62",
+   "party": "R",
+   "county": "Guilford County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/234",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "62",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Blust"
+   },
+   "phone": "919-733-5877",
+   "room": "Rm. 613",
+   "office": [
+    "300 N. Salisbury Street, Rm. 613",
+    "Raleigh, NC 27603-5925"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Commerce and Economic Development",
+    "Finance",
+    "House Select Committee on Oversight and Reform",
+    "House Select Committee on Property Tax Reduction and Reform",
+    "Judiciary 3 (Chairman)",
+    "Oversight",
+    "Transportation",
+    "Revenue Laws Study Committee"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h812",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "812",
+   "name": "Stephen M. Ross",
+   "last": "Ross",
+   "d": "63",
+   "party": "R",
+   "county": "Alamance County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/812",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "63",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Ross"
+   },
+   "phone": "919-733-5820",
+   "room": "Rm. 1229",
+   "office": [
+    "Rm. 1229",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h665",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "665",
+   "name": "Dennis Riddell",
+   "last": "Riddell",
+   "d": "64",
+   "party": "R",
+   "county": "Alamance County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/665",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "64",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Riddell"
+   },
+   "phone": "919-733-5905",
+   "room": "Rm. 419B",
+   "office": [
+    "300 N. Salisbury Street, Rm. 419B",
+    "Raleigh, NC 27603-5925"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations (Vice Chairman)",
+    "Appropriations, General Government (Chairman)",
+    "Education - K-12",
+    "Election Law",
+    "Energy and Public Utilities",
+    "Federal Relations and American Indian Affairs",
+    "House Select Committee on Property Tax Reduction and Reform",
+    "Regulatory Reform (Chairman)",
+    "Joint Legislative Administrative Procedure Oversight Committee (Vice Chair)",
+    "Joint Legislative Elections Oversight Committee (Vice Chair)",
+    "Joint Legislative Oversight Committee on General Government (Co-Chair)",
+    "Joint Legislative Oversight Committee on Agriculture and Natural and Economic Resources (Advisory Member)"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h787",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "787",
+   "name": "A. Reece Pyrtle, Jr.",
+   "last": "Pyrtle",
+   "d": "65",
+   "party": "R",
+   "county": "Rockingham County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/787",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "65",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Pyrtle"
+   },
+   "phone": "919-733-5779",
+   "room": "Rm. 417A",
+   "office": [
+    "Rm. 417A",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h800",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "800",
+   "name": "Sarah Crawford",
+   "last": "Crawford",
+   "d": "66",
+   "party": "D",
+   "county": "Wake County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/800",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "66",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Crawford"
+   },
+   "phone": "919-733-5823",
+   "room": "Rm. 1323",
+   "office": [
+    "Rm. 1323",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h833",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "833",
+   "name": "Cody Huneycutt",
+   "last": "Huneycutt",
+   "d": "67",
+   "party": "R",
+   "county": "Montgomery, Stanly counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/833",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "67",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Huneycutt"
+   },
+   "phone": "919-733-5908",
+   "room": "Rm. 537",
+   "office": [
+    "Rm. 537",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h779",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "779",
+   "name": "David Willis",
+   "last": "Willis",
+   "d": "68",
+   "party": "R",
+   "county": "Union County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/779",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "68",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Willis"
+   },
+   "phone": "919-733-2406",
+   "room": "Rm. 420",
+   "office": [
+    "Rm. 420",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h640",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "640",
+   "name": "Dean Arp",
+   "last": "Arp",
+   "d": "69",
+   "party": "R",
+   "county": "Union County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/640",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "69",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Arp"
+   },
+   "phone": "919-715-3007",
+   "room": "Rm. 307A",
+   "office": [
+    "300 N. Salisbury Street, Rm. 307A",
+    "Raleigh, NC 27603-5925"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations (Senior Chairman)",
+    "Appropriations, Capital and Information Technology (Vice Chairman)",
+    "Energy and Public Utilities (Chairman)",
+    "Homeland Security and Military and Veterans Affairs",
+    "House Select Committee on Oversight and Reform",
+    "Judiciary 1",
+    "Oversight",
+    "Joint Legislative Commission on Governmental Operations",
+    "Joint Legislative Transportation Oversight Committee",
+    "Joint Legislative Oversight Committee on Information Technology",
+    "Joint Legislative Commission on Energy Policy (Co-Chair)",
+    "Joint Legislative Oversight Committee on Capital Improvements (Co-Chair)"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h793",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "793",
+   "name": "Brian Biggs",
+   "last": "Biggs",
+   "d": "70",
+   "party": "R",
+   "county": "Randolph County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/793",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "70",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Biggs"
+   },
+   "phone": "919-733-5865",
+   "room": "Rm. 416A",
+   "office": [
+    "Rm. 416A",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h795",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "795",
+   "name": "Kanika Brown",
+   "last": "Brown",
+   "d": "71",
+   "party": "D",
+   "county": "Forsyth County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/795",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "71",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "K. Brown"
+   },
+   "phone": "919-733-5777",
+   "room": "Rm. 1317",
+   "office": [
+    "Rm. 1317",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h782",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "782",
+   "name": "Amber M. Baker",
+   "last": "Baker",
+   "d": "72",
+   "party": "D",
+   "county": "Forsyth County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/782",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "72",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Baker"
+   },
+   "phone": "919-733-5829",
+   "room": "Rm. 1006",
+   "office": [
+    "Rm. 1006",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h843",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "843",
+   "name": "Jonathan L. Almond",
+   "last": "Almond",
+   "d": "73",
+   "party": "R",
+   "county": "Cabarrus County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/843",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "73",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Almond"
+   },
+   "phone": "919-715-8361",
+   "room": "Rm. 602",
+   "office": [
+    "Rm. 602",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h775",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "775",
+   "name": "Jeff Zenger",
+   "last": "Zenger",
+   "d": "74",
+   "party": "R",
+   "county": "Forsyth County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/775",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "74",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Zenger"
+   },
+   "phone": "919-733-5787",
+   "room": "Rm. 532",
+   "office": [
+    "300 N. Salisbury Street, Rm. 532",
+    "Raleigh, NC 27603-5925"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "Appropriations, Transportation",
+    "Election Law",
+    "Energy and Public Utilities",
+    "House Select Committee on Property Tax Reduction and Reform",
+    "Housing and Development (Chairman)",
+    "Regulatory Reform (Chairman)",
+    "Joint Legislative Administrative Procedure Oversight Committee",
+    "Joint Legislative Elections Oversight Committee"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h646",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "646",
+   "name": "Donny Lambeth",
+   "last": "Lambeth",
+   "d": "75",
+   "party": "R",
+   "county": "Forsyth County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/646",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "75",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Lambeth"
+   },
+   "phone": "919-733-5747",
+   "room": "Rm. 303",
+   "office": [
+    "300 N. Salisbury Street, Rm. 303",
+    "Raleigh, NC 27603-5925"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations (Senior Chairman)",
+    "Appropriations, Health and Human Services (Vice Chairman)",
+    "Education - K-12",
+    "Health (Chairman)",
+    "Higher Education",
+    "House Select Committee on Helene Recovery",
+    "House Select Committee on Involuntary Commitment and Public Safety",
+    "Insurance",
+    "Pensions and Retirement",
+    "Joint Legislative Oversight Committee on Health and Human Services (Co-Chair)",
+    "Joint Legislative Oversight Committee on Medicaid (Co-Chair)"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h630",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "630",
+   "name": "Harry Warren",
+   "last": "Warren",
+   "d": "76",
+   "party": "R",
+   "county": "Rowan County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/630",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "76",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Warren"
+   },
+   "phone": "919-733-5784",
+   "room": "Rm. 611",
+   "office": [
+    "300 N. Salisbury Street, Rm. 611",
+    "Raleigh, NC 27603-5925"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Election Law",
+    "Ethics (Chairman)",
+    "Finance (Vice Chairman)",
+    "House Select Committee on Government Efficiency",
+    "House Select Committee on Helene Recovery",
+    "House Select Committee on Oversight and Reform (Chairman)",
+    "House Select Committee on Property Tax Reduction and Reform",
+    "Hse Select Comm to Investigate Alleged Misconduct/Other Matters Incl in Charges Against Rep Brockman",
+    "Insurance",
+    "Oversight (Chairman)",
+    "State and Local Government",
+    "Transportation",
+    "Revenue Laws Study Committee",
+    "Joint Legislative Elections Oversight Committee",
+    "Joint Legislative Oversight Committee on Unemployment Insurance (Vice Chair)",
+    "Joint Legislative Oversight Committee on the North Carolina State Lottery"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h53",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "53",
+   "name": "Julia C. Howard",
+   "last": "Howard",
+   "d": "77",
+   "party": "R",
+   "county": "Davie, Rowan, Yadkin counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/53",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "77",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Howard"
+   },
+   "phone": "919-733-5904",
+   "room": "Rm. 302",
+   "office": [
+    "300 N. Salisbury Street, Rm. 302",
+    "Raleigh, NC 27603-5925"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Energy and Public Utilities",
+    "Finance (Senior Chairman)",
+    "House Select Committee on Property Tax Reduction and Reform (Chairman)",
+    "Hse Select Comm to Investigate Alleged Misconduct/Other Matters Incl in Charges Against Rep Brockman",
+    "Insurance",
+    "Judiciary 3",
+    "Joint Legislative Commission on Governmental Operations",
+    "Revenue Laws Study Committee (Co-Chair)",
+    "Joint Legislative Oversight Committee on Unemployment Insurance (Co-Chair)"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h804",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "804",
+   "name": "Neal Jackson",
+   "last": "Jackson",
+   "d": "78",
+   "party": "R",
+   "county": "Moore, Randolph counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/804",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "78",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "N. Jackson"
+   },
+   "phone": "919-715-4946",
+   "room": "Rm. 406",
+   "office": [
+    "Rm. 406",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h749",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "749",
+   "name": "Keith Kidwell",
+   "last": "Kidwell",
+   "d": "79",
+   "party": "R",
+   "county": "Beaufort, Dare, Hyde, Pamlico counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/749",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "79",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Kidwell"
+   },
+   "phone": "919-733-5881",
+   "room": "Rm. 1206",
+   "office": [
+    "16 West Jones Street, Rm. 1206",
+    "Raleigh, NC 27601-1096"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture and Environment",
+    "Finance (Chairman)",
+    "House Select Committee on Government Efficiency (Chairman)",
+    "House Select Committee on Helene Recovery",
+    "House Select Committee on North Carolina's Transportation Future",
+    "House Select Committee on Property Tax Reduction and Reform",
+    "Judiciary 3",
+    "Regulatory Reform",
+    "State and Local Government (Chairman)",
+    "Joint Legislative Oversight Committee on Justice and Public Safety",
+    "Revenue Laws Study Committee (Vice Chair)"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h687",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "687",
+   "name": "Sam Watford",
+   "last": "Watford",
+   "d": "80",
+   "party": "R",
+   "county": "Davidson County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/687",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "80",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Watford"
+   },
+   "phone": "919-715-2526",
+   "room": "Rm. 632",
+   "office": [
+    "300 N. Salisbury Street, Rm. 632",
+    "Raleigh, NC 27603-5925"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture and Environment",
+    "Energy and Public Utilities",
+    "Finance",
+    "House Select Committee on Property Tax Reduction and Reform",
+    "Housing and Development",
+    "State and Local Government (Chairman)",
+    "Environmental Review Commission (Advisory Member)",
+    "Municipal Incorporations Subcommittee of the Joint Legislative Committee on Local Government",
+    "Joint Legislative Committee on Local Government (Co-Chair)"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h724",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "724",
+   "name": "Larry W. Potts",
+   "last": "Potts",
+   "d": "81",
+   "party": "R",
+   "county": "Davidson County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/724",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "81",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Potts"
+   },
+   "phone": "919-715-0873",
+   "room": "Rm. 307B1",
+   "office": [
+    "300 N. Salisbury Street, Rm. 307B1",
+    "Raleigh, NC 27603-5925"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations (Vice Chairman)",
+    "Appropriations, Health and Human Services (Chairman)",
+    "Education - K-12",
+    "Health (Senior Chairman)",
+    "Homeland Security and Military and Veterans Affairs",
+    "House Select Committee on Involuntary Commitment and Public Safety",
+    "House Select Committee on Property Tax Reduction and Reform",
+    "Insurance",
+    "Judiciary 1",
+    "Joint Legislative Commission on Governmental Operations",
+    "Joint Legislative Oversight Committee on Health and Human Services (Co-Chair)",
+    "Joint Legislative Oversight Committee on Medicaid (Co-Chair)"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h828",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "828",
+   "name": "Brian Echevarria",
+   "last": "Echevarria",
+   "d": "82",
+   "party": "R",
+   "county": "Cabarrus County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/828",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "82",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Echevarria"
+   },
+   "phone": "919-733-5861",
+   "room": "Rm. 536",
+   "office": [
+    "Rm. 536",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h830",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "830",
+   "name": "Grant L. Campbell, MD",
+   "last": "Campbell",
+   "d": "83",
+   "party": "R",
+   "county": "Cabarrus, Rowan counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/830",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "83",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Campbell"
+   },
+   "phone": "919-715-2009",
+   "room": "Rm. 306C",
+   "office": [
+    "Rm. 306C",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h761",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "761",
+   "name": "Jeffrey C. McNeely",
+   "last": "McNeely",
+   "d": "84",
+   "party": "R",
+   "county": "Iredell County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/761",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "84",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "McNeely"
+   },
+   "phone": "919-733-5661",
+   "room": "Rm. 606",
+   "office": [
+    "300 N. Salisbury Street, Rm. 606",
+    "Raleigh, NC 27603-5925"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture and Environment (Chairman)",
+    "Appropriations",
+    "Appropriations, Agriculture and Natural and Economic Resources (Vice Chairman)",
+    "House Select Committee on Helene Recovery",
+    "House Select Committee on North Carolina's Transportation Future (Vice Chairman)",
+    "House Select Committee on Oversight and Reform",
+    "Oversight",
+    "Transportation (Chairman)",
+    "Agriculture and Forestry Awareness Study Commission (Co-Chair)",
+    "Joint Legislative Economic Development and Global Engagement Oversight Committee (Advisory Member)",
+    "Joint Legislative Oversight Committee on Agriculture and Natural and Economic Resources"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h777",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "777",
+   "name": "Dudley Greene",
+   "last": "Greene",
+   "d": "85",
+   "party": "R",
+   "county": "Avery, McDowell, Mitchell, Yancey counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/777",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "85",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Greene"
+   },
+   "phone": "919-733-5862",
+   "room": "Rm. 306B1",
+   "office": [
+    "300 N. Salisbury Street, Rm. 306B1",
+    "Raleigh, NC 27603-5925"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations (Vice Chairman)",
+    "Appropriations, Justice and Public Safety (Chairman)",
+    "Emergency Management and Disaster Recovery (Chairman)",
+    "House Select Committee on Helene Recovery (Chairman)",
+    "House Select Committee on Involuntary Commitment and Public Safety",
+    "Judiciary 2",
+    "State and Local Government (Vice Chairman)",
+    "Joint Legislative Oversight Committee on Justice and Public Safety"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h580",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "580",
+   "name": "Hugh Blackwell",
+   "last": "Blackwell",
+   "d": "86",
+   "party": "R",
+   "county": "Burke County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/580",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "86",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Blackwell"
+   },
+   "phone": "919-733-5805",
+   "room": "Rm. 541",
+   "office": [
+    "300 N. Salisbury Street, Rm. 541",
+    "Raleigh, NC 27603-5925"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations (Chairman)",
+    "Appropriations, Education (Vice Chairman)",
+    "Education - K-12 (Vice Chairman)",
+    "Election Law (Chairman)",
+    "Health",
+    "House Select Committee on Helene Recovery",
+    "House Select Committee on Involuntary Commitment and Public Safety (Chairman)",
+    "House Select Committee on Redistricting (Chairman)",
+    "Judiciary 1 (Vice Chairman)",
+    "Regulatory Reform",
+    "Joint Legislative Education Oversight Committee (Co-Chair)",
+    "Joint Legislative Elections Oversight Committee (Co-Chair)",
+    "Joint Legislative Oversight Committee on Health and Human Services",
+    "Joint Legislative Oversight Committee on Medicaid"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h719",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "719",
+   "name": "Destin Hall",
+   "last": "Hall",
+   "d": "87",
+   "party": "R",
+   "county": "Caldwell, Watauga counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/719",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "87",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "D. Hall"
+   },
+   "phone": "919-733-3451",
+   "room": "Rm. 2304",
+   "office": [
+    "16 West Jones Street, Rm. 2304",
+    "Raleigh, NC 27601-1096"
+   ],
+   "leader": "h",
+   "role": "Speaker of the House",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Joint Legislative Commission on Governmental Operations (Co-Chair)",
+    "Legislative Research Commission (Co-Chair)",
+    "Legislative Research Commission (Ex Officio)",
+    "Legislative Services Commission (Chair)"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h713",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "713",
+   "name": "Mary Belk",
+   "last": "Belk",
+   "d": "88",
+   "party": "D",
+   "county": "Mecklenburg County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/713",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "88",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Belk"
+   },
+   "phone": "919-733-5607",
+   "room": "Rm. 1313",
+   "office": [
+    "16 West Jones Street, Rm. 1313",
+    "Raleigh, NC 27601-1096"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "Appropriations, Transportation",
+    "Election Law",
+    "Health",
+    "Regulatory Reform",
+    "Transportation",
+    "Municipal Incorporations Subcommittee of the Joint Legislative Committee on Local Government",
+    "Joint Legislative Committee on Local Government (Advisory Member)"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h149",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "149",
+   "name": "Mitchell S. Setzer",
+   "last": "Setzer",
+   "d": "89",
+   "party": "R",
+   "county": "Catawba, Iredell counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/149",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "89",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Setzer"
+   },
+   "phone": "919-733-4948",
+   "room": "Rm. 2204",
+   "office": [
+    "16 West Jones Street, Rm. 2204",
+    "Raleigh, NC 27601-1096"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Energy and Public Utilities",
+    "Ethics",
+    "Finance (Senior Chairman)",
+    "House Select Committee on Helene Recovery",
+    "House Select Committee on Property Tax Reduction and Reform (Chairman)",
+    "Insurance (Vice Chairman)",
+    "Joint Legislative Commission on Governmental Operations (Ex Officio)",
+    "Joint Legislative Commission on Governmental Operations",
+    "Revenue Laws Study Committee (Vice Chair)",
+    "Joint Legislative Committee on Local Government"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h1004",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1004",
+   "name": "Dan Kiger",
+   "last": "Kiger",
+   "d": "90",
+   "party": "R",
+   "county": "Surry, Wilkes counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/1004",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "90",
+     "from": "2026-06-23",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Kiger"
+   },
+   "phone": "919-715-1883",
+   "room": "Rm. 418A",
+   "office": [
+    "Rm. 418A",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h592",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "592",
+   "name": "Sarah Stevens",
+   "last": "Stevens",
+   "d": "90",
+   "party": "R",
+   "county": "Surry, Wilkes counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/592",
+   "current": false,
+   "terms": {
+    "2025rs": {
+     "d": "90",
+     "from": "",
+     "to": "2026-06-16"
+    }
+   },
+   "short": {
+    "2025rs": "Stevens"
+   },
+   "phone": "919-715-1883",
+   "room": "Rm. 635",
+   "office": [
+    "Rm. 635",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "left": "2026-06-16"
+  },
+  {
+   "id": "h704",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "704",
+   "name": "Kyle Hall",
+   "last": "Hall",
+   "d": "91",
+   "party": "R",
+   "county": "Forsyth, Stokes counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/704",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "91",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "K. Hall"
+   },
+   "phone": "919-733-5609",
+   "room": "Rm. 305",
+   "office": [
+    "300 N. Salisbury Street, Rm. 305",
+    "Raleigh, NC 27603-5925"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture and Environment",
+    "Appropriations (Senior Chairman)",
+    "Appropriations, Agriculture and Natural and Economic Resources (Vice Chairman)",
+    "Energy and Public Utilities (Chairman)",
+    "Health",
+    "House Select Committee on Helene Recovery",
+    "Insurance",
+    "Rules, Calendar, and Operations of the House",
+    "Environmental Review Commission",
+    "Legislative Ethics Committee",
+    "Joint Legislative Commission on Energy Policy",
+    "Joint Legislative Oversight Committee on Agriculture and Natural and Economic Resources"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h783",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "783",
+   "name": "Terry M. Brown Jr.",
+   "last": "Brown",
+   "d": "92",
+   "party": "D",
+   "county": "Mecklenburg County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/783",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "92",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "T. Brown"
+   },
+   "phone": "919-733-5654",
+   "room": "Rm. 509",
+   "office": [
+    "Rm. 509",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h772",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "772",
+   "name": "Ray Pickett",
+   "last": "Pickett",
+   "d": "93",
+   "party": "R",
+   "county": "Alleghany, Ashe, Watauga counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/772",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "93",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Pickett"
+   },
+   "phone": "919-733-7727",
+   "room": "Rm. 411",
+   "office": [
+    "300 N. Salisbury Street, Rm. 411",
+    "Raleigh, NC 27603-5925"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture and Environment",
+    "Alcoholic Beverage Control (Chairman)",
+    "Appropriations",
+    "Appropriations, Education",
+    "Higher Education (Chairman)",
+    "House Select Committee on Helene Recovery (Vice Chairman)",
+    "Rules, Calendar, and Operations of the House",
+    "State and Local Government",
+    "Transportation",
+    "Joint Legislative Education Oversight Committee",
+    "Joint Legislative Transportation Oversight Committee (Advisory Member)",
+    "Joint Legislative Oversight Committee on Information Technology"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h825",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "825",
+   "name": "Blair Eddins",
+   "last": "Eddins",
+   "d": "94",
+   "party": "R",
+   "county": "Alexander, Wilkes counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/825",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "94",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Eddins"
+   },
+   "phone": "919-733-5935",
+   "room": "Rm. 2219",
+   "office": [
+    "Rm. 2219",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h842",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "842",
+   "name": "Todd Carver",
+   "last": "Carver",
+   "d": "95",
+   "party": "R",
+   "county": "Iredell County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/842",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "95",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Carver"
+   },
+   "phone": "919-733-5741",
+   "room": "Rm. 603",
+   "office": [
+    "Rm. 603",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h697",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "697",
+   "name": "Jay Adams",
+   "last": "Adams",
+   "d": "96",
+   "party": "R",
+   "county": "Catawba County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/697",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "96",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Adams"
+   },
+   "phone": "919-733-5988",
+   "room": "Rm. 2207",
+   "office": [
+    "16 West Jones Street, Rm. 2207",
+    "Raleigh, NC 27601-1096"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "Appropriations, Transportation",
+    "Commerce and Economic Development (Vice Chairman)",
+    "Higher Education",
+    "House Select Committee on Government Efficiency",
+    "House Select Committee on Helene Recovery",
+    "House Select Committee on North Carolina's Transportation Future (Vice Chairman)",
+    "Housing and Development",
+    "Transportation (Chairman)",
+    "Wildlife Resources (Chairman)",
+    "Joint Legislative Committee on Local Government"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h823",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "823",
+   "name": "Heather H. Rhyne",
+   "last": "Rhyne",
+   "d": "97",
+   "party": "R",
+   "county": "Lincoln County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/823",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "97",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Rhyne"
+   },
+   "phone": "919-733-5782",
+   "room": "Rm. 531",
+   "office": [
+    "Rm. 531",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h832",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "832",
+   "name": "Beth Helfrich",
+   "last": "Helfrich",
+   "d": "98",
+   "party": "D",
+   "county": "Mecklenburg County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/832",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "98",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Helfrich"
+   },
+   "phone": "919-733-5828",
+   "room": "Rm. 1019",
+   "office": [
+    "Rm. 1019",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h752",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "752",
+   "name": "Nasif Majeed",
+   "last": "Majeed",
+   "d": "99",
+   "party": "U",
+   "county": "Mecklenburg County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/752",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "99",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Majeed"
+   },
+   "phone": "919-733-5606",
+   "room": "Rm. 1008",
+   "office": [
+    "16 West Jones Street, Rm. 1008",
+    "Raleigh, NC 27601-1096"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture and Environment",
+    "Appropriations",
+    "Appropriations, General Government",
+    "Homeland Security and Military and Veterans Affairs",
+    "House Select Committee on Blockchain and Digital Assets",
+    "House Select Committee on North Carolina's Transportation Future",
+    "House Select Committee on Property Tax Reduction and Reform",
+    "Insurance",
+    "Joint Legislative Oversight Committee on Capital Improvements"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h829",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "829",
+   "name": "Julia Greenfield",
+   "last": "Greenfield",
+   "d": "100",
+   "party": "D",
+   "county": "Mecklenburg County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/829",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "100",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Greenfield"
+   },
+   "phone": "919-715-0706",
+   "room": "Rm. 2121",
+   "office": [
+    "Rm. 2121",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h750",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "750",
+   "name": "Carolyn G. Logan",
+   "last": "Logan",
+   "d": "101",
+   "party": "D",
+   "county": "Mecklenburg County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/750",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "101",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Logan"
+   },
+   "phone": "919-715-2530",
+   "room": "Rm. 503",
+   "office": [
+    "300 N. Salisbury Street, Rm. 503",
+    "Raleigh, NC 27603-5925"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "Appropriations, Capital and Information Technology",
+    "Energy and Public Utilities",
+    "Homeland Security and Military and Veterans Affairs",
+    "House Select Committee on Helene Recovery",
+    "House Select Committee on North Carolina's Transportation Future",
+    "State and Local Government",
+    "Joint Legislative Oversight Committee on General Government"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h322",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "322",
+   "name": "Becky Carney",
+   "last": "Carney",
+   "d": "102",
+   "party": "D",
+   "county": "Mecklenburg County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/322",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "102",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Carney"
+   },
+   "phone": "919-733-5827",
+   "room": "Rm. 1221",
+   "office": [
+    "16 West Jones Street, Rm. 1221",
+    "Raleigh, NC 27601-1096"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Energy and Public Utilities",
+    "Ethics",
+    "Finance",
+    "Health",
+    "Higher Education",
+    "House Select Committee on Property Tax Reduction and Reform",
+    "House Select Committee on Redistricting",
+    "Hse Select Comm to Investigate Alleged Misconduct/Other Matters Incl in Charges Against Rep Brockman",
+    "Rules, Calendar, and Operations of the House",
+    "Transportation",
+    "Joint Legislative Commission on Governmental Operations",
+    "Legislative Research Commission",
+    "Joint Legislative Transportation Oversight Committee",
+    "Revenue Laws Study Committee",
+    "Joint Legislative Oversight Committee on Health and Human Services"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h796",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "796",
+   "name": "Laura Budd",
+   "last": "Budd",
+   "d": "103",
+   "party": "D",
+   "county": "Mecklenburg County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/796",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "103",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Budd"
+   },
+   "phone": "919-733-5800",
+   "room": "Rm. 1015",
+   "office": [
+    "Rm. 1015",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h751",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "751",
+   "name": "Brandon Lofton",
+   "last": "Lofton",
+   "d": "104",
+   "party": "D",
+   "county": "Mecklenburg County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/751",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "104",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Lofton"
+   },
+   "phone": "919-715-3009",
+   "room": "Rm. 1309",
+   "office": [
+    "16 West Jones Street, Rm. 1309",
+    "Raleigh, NC 27601-1096"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture and Environment",
+    "Commerce and Economic Development",
+    "Education - K-12",
+    "Finance",
+    "Hse Select Comm to Investigate Alleged Misconduct/Other Matters Incl in Charges Against Rep Brockman",
+    "Judiciary 1",
+    "Transportation",
+    "Joint Legislative Oversight Committee on Justice and Public Safety"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h817",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "817",
+   "name": "Tricia Ann Cotham",
+   "last": "Cotham",
+   "d": "105",
+   "party": "R",
+   "county": "Mecklenburg County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/817",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "105",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Cotham"
+   },
+   "phone": "919-733-5886",
+   "room": "Rm. 528",
+   "office": [
+    "Rm. 528",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h642",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "642",
+   "name": "Carla D. Cunningham",
+   "last": "Cunningham",
+   "d": "106",
+   "party": "U",
+   "county": "Mecklenburg County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/642",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "106",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Cunningham"
+   },
+   "phone": "919-733-5807",
+   "room": "Rm. 402",
+   "office": [
+    "300 N. Salisbury Street, Rm. 402",
+    "Raleigh, NC 27603-5925"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "Appropriations, Health and Human Services",
+    "Commerce and Economic Development",
+    "Energy and Public Utilities",
+    "Health (Vice Chairman)",
+    "House Select Committee on Blockchain and Digital Assets",
+    "House Select Committee on Government Efficiency",
+    "House Select Committee on Helene Recovery",
+    "House Select Committee on Involuntary Commitment and Public Safety",
+    "House Select Committee on Oversight and Reform",
+    "House Select Committee on Property Tax Reduction and Reform",
+    "Housing and Development",
+    "Hse Select Comm to Investigate Alleged Misconduct/Other Matters Incl in Charges Against Rep Brockman",
+    "Oversight",
+    "Rules, Calendar, and Operations of the House",
+    "Wildlife Resources",
+    "Joint Legislative Commission on Governmental Operations",
+    "North Carolina Child Fatality Task Force",
+    "Joint Legislative Oversight Committee on Health and Human Services (Co-Chair)",
+    "Joint Legislative Oversight Committee on Medicaid"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h836",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "836",
+   "name": "Aisha O. Dew",
+   "last": "Dew",
+   "d": "107",
+   "party": "D",
+   "county": "Mecklenburg County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/836",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "107",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Dew"
+   },
+   "phone": "919-733-5778",
+   "room": "Rm. 1021",
+   "office": [
+    "Rm. 1021",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h606",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "606",
+   "name": "John A. Torbett",
+   "last": "Torbett",
+   "d": "108",
+   "party": "R",
+   "county": "Gaston County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/606",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "108",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Torbett"
+   },
+   "phone": "919-733-5868",
+   "room": "Rm. 538",
+   "office": [
+    "300 N. Salisbury Street, Rm. 538",
+    "Raleigh, NC 27603-5925"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations (Vice Chairman)",
+    "Appropriations, General Government (Chairman)",
+    "Education - K-12",
+    "House Select Committee on Government Efficiency (Chairman)",
+    "House Select Committee on Helene Recovery",
+    "House Select Committee on Involuntary Commitment and Public Safety",
+    "House Select Committee on North Carolina's Transportation Future",
+    "Rules, Calendar, and Operations of the House",
+    "State and Local Government (Chairman)",
+    "Joint Legislative Commission on Governmental Operations",
+    "Joint Legislative Oversight Committee on General Government (Co-Chair)"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h788",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "788",
+   "name": "Donnie Loftis",
+   "last": "Loftis",
+   "d": "109",
+   "party": "R",
+   "county": "Gaston County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/788",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "109",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Loftis"
+   },
+   "phone": "919-733-5809",
+   "room": "Rm. 608",
+   "office": [
+    "Rm. 608",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h618",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "618",
+   "name": "Kelly E. Hastings",
+   "last": "Hastings",
+   "d": "110",
+   "party": "R",
+   "county": "Cleveland, Gaston counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/618",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "110",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Hastings"
+   },
+   "phone": "919-715-2002",
+   "room": "Rm. 2208",
+   "office": [
+    "16 West Jones Street, Rm. 2208",
+    "Raleigh, NC 27601-1096"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations (Vice Chairman)",
+    "Appropriations, Capital and Information Technology (Chairman)",
+    "Energy and Public Utilities",
+    "Higher Education (Chairman)",
+    "House Select Committee on Helene Recovery",
+    "Insurance",
+    "Joint Legislative Commission on Governmental Operations",
+    "Joint Legislative Oversight Committee on Capital Improvements (Co-Chair)"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h841",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "841",
+   "name": "Paul Scott",
+   "last": "Scott",
+   "d": "111",
+   "party": "R",
+   "county": "Cleveland, Rutherford counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/841",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "111",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Scott"
+   },
+   "phone": "919-733-4838",
+   "room": "Rm. 610",
+   "office": [
+    "Rm. 610",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h835",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "835",
+   "name": "Jordan Lopez",
+   "last": "Lopez",
+   "d": "112",
+   "party": "D",
+   "county": "Mecklenburg County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/835",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "112",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Lopez"
+   },
+   "phone": "919-733-5749",
+   "room": "Rm. 1325",
+   "office": [
+    "Rm. 1325",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h762",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "762",
+   "name": "Jake Johnson",
+   "last": "Johnson",
+   "d": "113",
+   "party": "R",
+   "county": "Henderson, McDowell, Polk, Rutherford counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/762",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "113",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Johnson"
+   },
+   "phone": "919-715-4466",
+   "room": "Rm. 529",
+   "office": [
+    "300 N. Salisbury Street, Rm. 529",
+    "Raleigh, NC 27603-5925"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations (Vice Chairman)",
+    "Appropriations, Capital and Information Technology (Chairman)",
+    "Commerce and Economic Development (Vice Chairman)",
+    "Education - K-12",
+    "House Select Committee on Helene Recovery (Vice Chairman)",
+    "House Select Committee on Oversight and Reform (Chairman)",
+    "Oversight (Chairman)",
+    "Wildlife Resources",
+    "Joint Legislative Commission on Governmental Operations",
+    "Joint Legislative Transportation Oversight Committee (Advisory Member)",
+    "Joint Legislative Oversight Committee on Information Technology (Co-Chair)",
+    "Joint Legislative Economic Development and Global Engagement Oversight Committee",
+    "Joint Legislative Oversight Committee on Agriculture and Natural and Economic Resources (Advisory Member)"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h819",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "819",
+   "name": "Eric Ager",
+   "last": "Ager",
+   "d": "114",
+   "party": "D",
+   "county": "Buncombe County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/819",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "114",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Ager"
+   },
+   "phone": "919-715-2013",
+   "room": "Rm. 504",
+   "office": [
+    "Rm. 504",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h809",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "809",
+   "name": "Lindsey Prather",
+   "last": "Prather",
+   "d": "115",
+   "party": "D",
+   "county": "Buncombe County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/809",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "115",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Prather"
+   },
+   "phone": "919-733-5746",
+   "room": "Rm. 1301",
+   "office": [
+    "Rm. 1301",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h696",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "696",
+   "name": "Brian Turner",
+   "last": "Turner",
+   "d": "116",
+   "party": "D",
+   "county": "Buncombe County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/696",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "116",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Turner"
+   },
+   "phone": "919-715-3012",
+   "room": "Rm. 1303",
+   "office": [
+    "16 West Jones Street, Rm. 1303",
+    "Raleigh, NC 27601-1096"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Alcoholic Beverage Control",
+    "Appropriations",
+    "Appropriations, Agriculture and Natural and Economic Resources",
+    "Emergency Management and Disaster Recovery",
+    "Higher Education",
+    "House Select Committee on Helene Recovery",
+    "House Select Committee on Property Tax Reduction and Reform",
+    "Wildlife Resources"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h820",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "820",
+   "name": "Jennifer Balkcom",
+   "last": "Balkcom",
+   "d": "117",
+   "party": "R",
+   "county": "Henderson County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/820",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "117",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Balkcom"
+   },
+   "phone": "919-733-5956",
+   "room": "Rm. 2215",
+   "office": [
+    "Rm. 2215",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h773",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "773",
+   "name": "Mark Pless",
+   "last": "Pless",
+   "d": "118",
+   "party": "R",
+   "county": "Haywood, Madison counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/773",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "118",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Pless"
+   },
+   "phone": "919-733-5732",
+   "room": "Rm. 306A1",
+   "office": [
+    "300 N. Salisbury Street, Rm. 306A1",
+    "Raleigh, NC 27603-5925"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Appropriations",
+    "Appropriations, Health and Human Services",
+    "Emergency Management and Disaster Recovery (Chairman)",
+    "Federal Relations and American Indian Affairs (Vice Chairman)",
+    "House Select Committee on Helene Recovery (Vice Chairman)",
+    "House Select Committee on North Carolina's Transportation Future",
+    "Transportation",
+    "Wildlife Resources",
+    "Joint Legislative Emergency Management Oversight Committee (Co-Chair)",
+    "Governmental Operations, Subcommittee on Hurricane Response and Recovery"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "h715",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "715",
+   "name": "Mike Clampitt",
+   "last": "Clampitt",
+   "d": "119",
+   "party": "R",
+   "county": "Jackson, Swain, Transylvania counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/715",
+   "current": false,
+   "terms": {
+    "2025rs": {
+     "d": "119",
+     "from": "",
+     "to": "2026-03-18"
+    }
+   },
+   "short": {
+    "2025rs": "Clampitt"
+   },
+   "phone": "919-715-3005",
+   "room": "Rm. 633",
+   "office": [
+    "Rm. 633",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "left": "2026-03-18"
+  },
+  {
+   "id": "h1003",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "1003",
+   "name": "Anna Ferguson",
+   "last": "Ferguson",
+   "d": "119",
+   "party": "R",
+   "county": "Jackson, Swain, Transylvania counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/1003",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "119",
+     "from": "2026-04-16",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Ferguson"
+   },
+   "phone": "919-715-3005",
+   "room": "Rm. 633",
+   "office": [
+    "Rm. 633",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "h771",
+   "ch": "h",
+   "first_seen": "2026-12-08",
+   "pid": "771",
+   "name": "Karl E. Gillespie",
+   "last": "Gillespie",
+   "d": "120",
+   "party": "R",
+   "county": "Cherokee, Clay, Graham, Macon counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/771",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "120",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Gillespie"
+   },
+   "phone": "919-733-5859",
+   "room": "Rm. 1227",
+   "office": [
+    "16 West Jones Street, Rm. 1227",
+    "Raleigh, NC 27601-1096"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs",
+   "committees": [
+    "Agriculture and Environment (Chairman)",
+    "Appropriations (Vice Chairman)",
+    "Appropriations, Agriculture and Natural and Economic Resources (Chairman)",
+    "Emergency Management and Disaster Recovery",
+    "Energy and Public Utilities",
+    "Federal Relations and American Indian Affairs",
+    "Health",
+    "House Select Committee on Helene Recovery (Vice Chairman)",
+    "House Select Committee on Redistricting",
+    "Rules, Calendar, and Operations of the House",
+    "Wildlife Resources",
+    "Agriculture and Forestry Awareness Study Commission (Co-Chair)",
+    "Environmental Review Commission (Ex Officio)",
+    "Joint Legislative Oversight Committee on Agriculture and Natural and Economic Resources (Co-Chair)",
+    "Governmental Operations, Subcommittee on Hurricane Response and Recovery"
+   ],
+   "details_checked": "2026-12-08"
+  },
+  {
+   "id": "s435",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "435",
+   "name": "Bobby Hanig",
+   "last": "Hanig",
+   "d": "1",
+   "party": "R",
+   "county": "Bertie, Camden, Currituck, Dare, Gates, Hertford, Northampton, Pasquotank, Perquimans, Tyrrell counties",
+   "url": "https://www.ncleg.gov/Members/Biography/S/435",
+   "current": false,
+   "terms": {
+    "2025rs": {
+     "d": "1",
+     "from": "",
+     "to": "2026-08-24"
+    }
+   },
+   "short": {
+    "2025rs": "Hanig"
+   },
+   "phone": "(919) 715-8293",
+   "room": "Rm. 629",
+   "office": [
+    "Rm. 629",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "left": "2026-08-24"
+  },
+  {
+   "id": "s1003",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "1003",
+   "name": "Jerry Tillett",
+   "last": "Tillett",
+   "d": "1",
+   "party": "R",
+   "county": "Bertie, Camden, Currituck, Dare, Gates, Hertford, Northampton, Pasquotank, Perquimans, Tyrrell counties",
+   "url": "https://www.ncleg.gov/Members/Biography/S/1003",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "1",
+     "from": "2026-09-03",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Tillett"
+   },
+   "phone": "(919) 715-8293",
+   "room": "Rm. 629",
+   "office": [
+    "Rm. 629",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s375",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "375",
+   "name": "Norman W. Sanderson",
+   "last": "Sanderson",
+   "d": "2",
+   "party": "R",
+   "county": "Carteret, Chowan, Halifax, Hyde, Martin, Pamlico, Warren, Washington counties",
+   "url": "https://www.ncleg.gov/Members/Biography/S/375",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "2",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Sanderson"
+   },
+   "phone": "(919) 733-5706",
+   "room": "Rm. 309",
+   "office": [
+    "Rm. 309",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s448",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "448",
+   "name": "Bob Brinson",
+   "last": "Brinson",
+   "d": "3",
+   "party": "R",
+   "county": "Beaufort, Craven, Lenoir counties",
+   "url": "https://www.ncleg.gov/Members/Biography/S/448",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "3",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Brinson"
+   },
+   "phone": "(919) 733-5621",
+   "room": "Rm. 2115",
+   "office": [
+    "Rm. 2115",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s443",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "443",
+   "name": "Buck Newton",
+   "last": "Newton",
+   "d": "4",
+   "party": "R",
+   "county": "Greene, Wayne, Wilson counties",
+   "url": "https://www.ncleg.gov/Members/Biography/S/443",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "4",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "B. Newton"
+   },
+   "phone": "(919) 733-5878",
+   "room": "Rm. 308",
+   "office": [
+    "Rm. 308",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s447",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "447",
+   "name": "Kandie D. Smith",
+   "last": "Smith",
+   "d": "5",
+   "party": "D",
+   "county": "Edgecombe, Pitt counties",
+   "url": "https://www.ncleg.gov/Members/Biography/S/447",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "5",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Smith"
+   },
+   "phone": "(919) 715-8363",
+   "room": "Rm. 1113",
+   "office": [
+    "Rm. 1113",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s426",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "426",
+   "name": "Michael A. Lazzara",
+   "last": "Lazzara",
+   "d": "6",
+   "party": "R",
+   "county": "Onslow County",
+   "url": "https://www.ncleg.gov/Members/Biography/S/426",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "6",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Lazzara"
+   },
+   "phone": "(919) 715-3034",
+   "room": "Rm. 300-C",
+   "office": [
+    "Rm. 300-C",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s387",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "387",
+   "name": "Michael V. Lee",
+   "last": "Lee",
+   "d": "7",
+   "party": "R",
+   "county": "New Hanover County",
+   "url": "https://www.ncleg.gov/Members/Biography/S/387",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "7",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Lee"
+   },
+   "phone": "(919) 715-2525",
+   "room": "Rm. 300-B",
+   "office": [
+    "Rm. 300-B",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s303",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "303",
+   "name": "Bill Rabon",
+   "last": "Rabon",
+   "d": "8",
+   "party": "R",
+   "county": "Brunswick, Columbus, New Hanover counties",
+   "url": "https://www.ncleg.gov/Members/Biography/S/303",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "8",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Rabon"
+   },
+   "phone": "(919) 733-5963",
+   "room": "Rm. 2010",
+   "office": [
+    "Rm. 2010",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s281",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "281",
+   "name": "Brent Jackson",
+   "last": "Jackson",
+   "d": "9",
+   "party": "R",
+   "county": "Bladen, Duplin, Jones, Pender, Sampson counties",
+   "url": "https://www.ncleg.gov/Members/Biography/S/281",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "9",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Jackson"
+   },
+   "phone": "(919) 733-5705",
+   "room": "Rm. 2022",
+   "office": [
+    "Rm. 2022",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s445",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "445",
+   "name": "Benton G. Sawrey",
+   "last": "Sawrey",
+   "d": "10",
+   "party": "R",
+   "county": "Johnston County",
+   "url": "https://www.ncleg.gov/Members/Biography/S/445",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "10",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Sawrey"
+   },
+   "phone": "(919) 715-3040",
+   "room": "Rm. 521",
+   "office": [
+    "Rm. 521",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s427",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "427",
+   "name": "Lisa S. Barnes",
+   "last": "Barnes",
+   "d": "11",
+   "party": "R",
+   "county": "Franklin, Nash, Vance counties",
+   "url": "https://www.ncleg.gov/Members/Biography/S/427",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "11",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Barnes"
+   },
+   "phone": "(919) 715-3030",
+   "room": "Rm. 628",
+   "office": [
+    "Rm. 628",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s412",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "412",
+   "name": "Jim Burgin",
+   "last": "Burgin",
+   "d": "12",
+   "party": "R",
+   "county": "Harnett, Lee, Sampson counties",
+   "url": "https://www.ncleg.gov/Members/Biography/S/412",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "12",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Burgin"
+   },
+   "phone": "(919) 733-5748",
+   "room": "Rm. 620",
+   "office": [
+    "Rm. 620",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s439",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "439",
+   "name": "Lisa Grafstein",
+   "last": "Grafstein",
+   "d": "13",
+   "party": "D",
+   "county": "Wake County",
+   "url": "https://www.ncleg.gov/Members/Biography/S/439",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "13",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Grafstein"
+   },
+   "phone": "(919) 733-9349",
+   "room": "Rm. 1119",
+   "office": [
+    "Rm. 1119",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s268",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "268",
+   "name": "Dan Blue",
+   "last": "Blue",
+   "d": "14",
+   "party": "D",
+   "county": "Wake County",
+   "url": "https://www.ncleg.gov/Members/Biography/S/268",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "14",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Blue"
+   },
+   "phone": "(919) 733-5752",
+   "room": "Rm. 1129",
+   "office": [
+    "Rm. 1129",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s395",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "395",
+   "name": "Jay J. Chaudhuri",
+   "last": "Chaudhuri",
+   "d": "15",
+   "party": "D",
+   "county": "Wake County",
+   "url": "https://www.ncleg.gov/Members/Biography/S/395",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "15",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Chaudhuri"
+   },
+   "phone": "(919) 715-6400",
+   "room": "Rm. 1117",
+   "office": [
+    "Rm. 1117",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s436",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "436",
+   "name": "Gale Adcock",
+   "last": "Adcock",
+   "d": "16",
+   "party": "D",
+   "county": "Wake County",
+   "url": "https://www.ncleg.gov/Members/Biography/S/436",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "16",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Adcock"
+   },
+   "phone": "(919) 715-3036",
+   "room": "Rm. 1104",
+   "office": [
+    "Rm. 1104",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s434",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "434",
+   "name": "Sydney Batch",
+   "last": "Batch",
+   "d": "17",
+   "party": "D",
+   "county": "Wake County",
+   "url": "https://www.ncleg.gov/Members/Biography/S/434",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "17",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Batch"
+   },
+   "phone": "(919) 733-5653",
+   "room": "Rm. 1026",
+   "office": [
+    "Rm. 1026",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s453",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "453",
+   "name": "Terence Everitt",
+   "last": "Everitt",
+   "d": "18",
+   "party": "D",
+   "county": "Granville, Wake counties",
+   "url": "https://www.ncleg.gov/Members/Biography/S/453",
+   "current": false,
+   "terms": {
+    "2025rs": {
+     "d": "18",
+     "from": "",
+     "to": "2026-05-01"
+    }
+   },
+   "short": {
+    "2025rs": "Everitt"
+   },
+   "phone": "(919) 733-5850",
+   "room": "Rm. 1419",
+   "office": [
+    "Rm. 1419",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "left": "2026-05-01"
+  },
+  {
+   "id": "s1002",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "1002",
+   "name": "Haseeb Fatmi",
+   "last": "Fatmi",
+   "d": "18",
+   "party": "D",
+   "county": "Granville, Wake counties",
+   "url": "https://www.ncleg.gov/Members/Biography/S/1002",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "18",
+     "from": "2026-05-21",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Fatmi"
+   },
+   "phone": "(919) 733-5850",
+   "room": "Rm. 1419",
+   "office": [
+    "Rm. 1419",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s440",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "440",
+   "name": "Val Applewhite",
+   "last": "Applewhite",
+   "d": "19",
+   "party": "D",
+   "county": "Cumberland County",
+   "url": "https://www.ncleg.gov/Members/Biography/S/440",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "19",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Applewhite"
+   },
+   "phone": "(919) 733-5776",
+   "room": "Rm. 516",
+   "office": [
+    "Rm. 516",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s422",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "422",
+   "name": "Natalie S. Murdock",
+   "last": "Murdock",
+   "d": "20",
+   "party": "D",
+   "county": "Chatham, Durham counties",
+   "url": "https://www.ncleg.gov/Members/Biography/S/422",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "20",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Murdock"
+   },
+   "phone": "(919) 733-4599",
+   "room": "Rm. 1118",
+   "office": [
+    "Rm. 1118",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s389",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "389",
+   "name": "Tom McInnis",
+   "last": "McInnis",
+   "d": "21",
+   "party": "R",
+   "county": "Cumberland, Moore counties",
+   "url": "https://www.ncleg.gov/Members/Biography/S/389",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "21",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "McInnis"
+   },
+   "phone": "(919) 733-5953",
+   "room": "Rm. 314",
+   "office": [
+    "Rm. 314",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s452",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "452",
+   "name": "Sophia Chitlik",
+   "last": "Chitlik",
+   "d": "22",
+   "party": "D",
+   "county": "Durham County",
+   "url": "https://www.ncleg.gov/Members/Biography/S/452",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "22",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Chitlik"
+   },
+   "phone": "(919) 733-4809",
+   "room": "Rm. 1111",
+   "office": [
+    "Rm. 1111",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s1001",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "1001",
+   "name": "Jonah Garson",
+   "last": "Garson",
+   "d": "23",
+   "party": "D",
+   "county": "Caswell, Orange, Person counties",
+   "url": "https://www.ncleg.gov/Members/Biography/S/1001",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "23",
+     "from": "2026-04-10",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Garson"
+   },
+   "phone": "(919) 733-5804",
+   "room": "Rm. 1121",
+   "office": [
+    "Rm. 1121",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s437",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "437",
+   "name": "Graig Meyer",
+   "last": "Meyer",
+   "d": "23",
+   "party": "D",
+   "county": "Caswell, Orange, Person counties",
+   "url": "https://www.ncleg.gov/Members/Biography/S/437",
+   "current": false,
+   "terms": {
+    "2025rs": {
+     "d": "23",
+     "from": "",
+     "to": "2026-03-31"
+    }
+   },
+   "short": {
+    "2025rs": "Meyer"
+   },
+   "phone": "(919) 733-5804",
+   "room": "Rm. 1121",
+   "office": [
+    "Rm. 1121",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "left": "2026-03-31"
+  },
+  {
+   "id": "s399",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "399",
+   "name": "Danny Earl Britt, Jr.",
+   "last": "Britt",
+   "d": "24",
+   "party": "R",
+   "county": "Hoke, Robeson, Scotland counties",
+   "url": "https://www.ncleg.gov/Members/Biography/S/399",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "24",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Britt"
+   },
+   "phone": "(919) 733-5651",
+   "room": "Rm. 523",
+   "office": [
+    "Rm. 523",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s429",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "429",
+   "name": "Amy S. Galey",
+   "last": "Galey",
+   "d": "25",
+   "party": "R",
+   "county": "Alamance, Randolph counties",
+   "url": "https://www.ncleg.gov/Members/Biography/S/429",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "25",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Galey"
+   },
+   "phone": "(919) 301-1446",
+   "room": "Rm. 311",
+   "office": [
+    "Rm. 311",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s64",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "64",
+   "name": "Phil Berger",
+   "last": "Berger",
+   "d": "26",
+   "party": "R",
+   "county": "Guilford, Rockingham counties",
+   "url": "https://www.ncleg.gov/Members/Biography/S/64",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "26",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Berger"
+   },
+   "phone": "(919) 733-5708",
+   "room": "Rm. 2007",
+   "office": [
+    "Rm. 2007",
+    "Raleigh, NC"
+   ],
+   "leader": "s",
+   "role": "President Pro Tempore of the Senate",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s414",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "414",
+   "name": "Michael Garrett",
+   "last": "Garrett",
+   "d": "27",
+   "party": "D",
+   "county": "Guilford County",
+   "url": "https://www.ncleg.gov/Members/Biography/S/414",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "27",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Garrett"
+   },
+   "phone": "(919) 733-5856",
+   "room": "Rm. 1109",
+   "office": [
+    "Rm. 1109",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s364",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "364",
+   "name": "Gladys A. Robinson",
+   "last": "Robinson",
+   "d": "28",
+   "party": "D",
+   "county": "Guilford County",
+   "url": "https://www.ncleg.gov/Members/Biography/S/364",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "28",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Robinson"
+   },
+   "phone": "(919) 715-3042",
+   "room": "Rm. 1028",
+   "office": [
+    "Rm. 1028",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s423",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "423",
+   "name": "David W. Craven, Jr.",
+   "last": "Craven",
+   "d": "29",
+   "party": "R",
+   "county": "Anson, Montgomery, Randolph, Richmond, Union counties",
+   "url": "https://www.ncleg.gov/Members/Biography/S/423",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "29",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Craven"
+   },
+   "phone": "(919) 733-5870",
+   "room": "Rm. 2108",
+   "office": [
+    "Rm. 2108",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s430",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "430",
+   "name": "Steve Jarvis",
+   "last": "Jarvis",
+   "d": "30",
+   "party": "R",
+   "county": "Davidson, Davie counties",
+   "url": "https://www.ncleg.gov/Members/Biography/S/430",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "30",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Jarvis"
+   },
+   "phone": "(919) 733-5743",
+   "room": "Rm. 525",
+   "office": [
+    "Rm. 525",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s449",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "449",
+   "name": "Dana Jones",
+   "last": "Jones",
+   "d": "31",
+   "party": "R",
+   "county": "Forsyth, Stokes counties",
+   "url": "https://www.ncleg.gov/Members/Biography/S/449",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "31",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Jones"
+   },
+   "phone": "(919) 733-7850",
+   "room": "Rm. 2113",
+   "office": [
+    "Rm. 2113",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s394",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "394",
+   "name": "Paul A. Lowe, Jr.",
+   "last": "Lowe",
+   "d": "32",
+   "party": "D",
+   "county": "Forsyth County",
+   "url": "https://www.ncleg.gov/Members/Biography/S/394",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "32",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Lowe"
+   },
+   "phone": "(919) 733-5620",
+   "room": "Rm. 1127",
+   "office": [
+    "Rm. 1127",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s410",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "410",
+   "name": "Carl Ford",
+   "last": "Ford",
+   "d": "33",
+   "party": "R",
+   "county": "Rowan, Stanly counties",
+   "url": "https://www.ncleg.gov/Members/Biography/S/410",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "33",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Ford"
+   },
+   "phone": "(919) 733-5665",
+   "room": "Rm. 625",
+   "office": [
+    "Rm. 625",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s455",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "455",
+   "name": "Chris Measmer",
+   "last": "Measmer",
+   "d": "34",
+   "party": "R",
+   "county": "Cabarrus County",
+   "url": "https://www.ncleg.gov/Members/Biography/S/455",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "34",
+     "from": "2025-04-08",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Measmer"
+   },
+   "phone": "(919) 733-7223",
+   "room": "Rm. 2106",
+   "office": [
+    "Rm. 2106",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s402",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "402",
+   "name": "Paul Newton",
+   "last": "Newton",
+   "d": "34",
+   "party": "R",
+   "county": "Cabarrus County",
+   "url": "https://www.ncleg.gov/Members/Biography/S/402",
+   "current": false,
+   "terms": {
+    "2025rs": {
+     "d": "34",
+     "from": "",
+     "to": "2025-03-26"
+    }
+   },
+   "short": {
+    "2025rs": "P. Newton"
+   },
+   "phone": "(919) 733-7223",
+   "room": "Rm. 300-B",
+   "office": [
+    "Rm. 300-B",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "left": "2025-03-26"
+  },
+  {
+   "id": "s406",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "406",
+   "name": "Todd Johnson",
+   "last": "Johnson",
+   "d": "35",
+   "party": "R",
+   "county": "Cabarrus, Union counties",
+   "url": "https://www.ncleg.gov/Members/Biography/S/406",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "35",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Johnson"
+   },
+   "phone": "(919) 733-7659",
+   "room": "Rm. 310",
+   "office": [
+    "Rm. 310",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s446",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "446",
+   "name": "Eddie D. Settle",
+   "last": "Settle",
+   "d": "36",
+   "party": "R",
+   "county": "Alexander, Surry, Wilkes, Yadkin counties",
+   "url": "https://www.ncleg.gov/Members/Biography/S/446",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "36",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Settle"
+   },
+   "phone": "(919) 733-5742",
+   "room": "Rm. 2117",
+   "office": [
+    "Rm. 2117",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s405",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "405",
+   "name": "Vickie Sawyer",
+   "last": "Sawyer",
+   "d": "37",
+   "party": "R",
+   "county": "Iredell, Mecklenburg counties",
+   "url": "https://www.ncleg.gov/Members/Biography/S/405",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "37",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Sawyer"
+   },
+   "phone": "(919) 715-3038",
+   "room": "Rm. 312",
+   "office": [
+    "Rm. 312",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s417",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "417",
+   "name": "Mujtaba A. Mohammed",
+   "last": "Mohammed",
+   "d": "38",
+   "party": "D",
+   "county": "Mecklenburg County",
+   "url": "https://www.ncleg.gov/Members/Biography/S/417",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "38",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Mohammed"
+   },
+   "phone": "(919) 733-5955",
+   "room": "Rm. 517",
+   "office": [
+    "Rm. 517",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s431",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "431",
+   "name": "DeAndrea Salvador",
+   "last": "Salvador",
+   "d": "39",
+   "party": "D",
+   "county": "Mecklenburg County",
+   "url": "https://www.ncleg.gov/Members/Biography/S/431",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "39",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Salvador"
+   },
+   "phone": "(919) 733-5655",
+   "room": "Rm. 1120",
+   "office": [
+    "Rm. 1120",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s393",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "393",
+   "name": "Joyce Waddell",
+   "last": "Waddell",
+   "d": "40",
+   "party": "D",
+   "county": "Mecklenburg County",
+   "url": "https://www.ncleg.gov/Members/Biography/S/393",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "40",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Waddell"
+   },
+   "phone": "(919) 733-5650",
+   "room": "Rm. 1106",
+   "office": [
+    "Rm. 1106",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s451",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "451",
+   "name": "Caleb Theodros",
+   "last": "Theodros",
+   "d": "41",
+   "party": "D",
+   "county": "Mecklenburg County",
+   "url": "https://www.ncleg.gov/Members/Biography/S/451",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "41",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Theodros"
+   },
+   "phone": "(919) 715-3050",
+   "room": "Rm. 515",
+   "office": [
+    "Rm. 515",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s454",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "454",
+   "name": "Woodson Bradley",
+   "last": "Bradley",
+   "d": "42",
+   "party": "D",
+   "county": "Mecklenburg County",
+   "url": "https://www.ncleg.gov/Members/Biography/S/454",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "42",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Bradley"
+   },
+   "phone": "(919) 715-8331",
+   "room": "Rm. 518",
+   "office": [
+    "Rm. 518",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s444",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "444",
+   "name": "Brad Overcash",
+   "last": "Overcash",
+   "d": "43",
+   "party": "R",
+   "county": "Gaston County",
+   "url": "https://www.ncleg.gov/Members/Biography/S/444",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "43",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Overcash"
+   },
+   "phone": "(919) 733-5734",
+   "room": "Rm. 526",
+   "office": [
+    "Rm. 526",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s416",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "416",
+   "name": "W. Ted Alexander",
+   "last": "Alexander",
+   "d": "44",
+   "party": "R",
+   "county": "Cleveland, Gaston, Lincoln counties",
+   "url": "https://www.ncleg.gov/Members/Biography/S/416",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "44",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Alexander"
+   },
+   "phone": "(919) 715-0690",
+   "room": "Rm. 621",
+   "office": [
+    "Rm. 621",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s450",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "450",
+   "name": "Mark Hollo",
+   "last": "Hollo",
+   "d": "45",
+   "party": "R",
+   "county": "Caldwell, Catawba counties",
+   "url": "https://www.ncleg.gov/Members/Biography/S/450",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "45",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Hollo"
+   },
+   "phone": "(919) 733-5876",
+   "room": "Rm. 2119",
+   "office": [
+    "Rm. 2119",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s295",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "295",
+   "name": "Warren Daniel",
+   "last": "Daniel",
+   "d": "46",
+   "party": "R",
+   "county": "Buncombe, Burke, McDowell counties",
+   "url": "https://www.ncleg.gov/Members/Biography/S/295",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "46",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Daniel"
+   },
+   "phone": "(919) 715-7823",
+   "room": "Rm. 627",
+   "office": [
+    "Rm. 627",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s298",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "298",
+   "name": "Ralph Hise",
+   "last": "Hise",
+   "d": "47",
+   "party": "R",
+   "county": "Alleghany, Ashe, Avery, Caldwell, Haywood, Madison, Mitchell, Watauga, Yancey counties",
+   "url": "https://www.ncleg.gov/Members/Biography/S/298",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "47",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Hise"
+   },
+   "phone": "(919) 733-3460",
+   "room": "Rm. 300-A",
+   "office": [
+    "Rm. 300-A",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s438",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "438",
+   "name": "Timothy D. Moffitt",
+   "last": "Moffitt",
+   "d": "48",
+   "party": "R",
+   "county": "Henderson, Polk, Rutherford counties",
+   "url": "https://www.ncleg.gov/Members/Biography/S/438",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "48",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Moffitt"
+   },
+   "phone": "(919) 733-5745",
+   "room": "Rm. 520",
+   "office": [
+    "Rm. 520",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s432",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "432",
+   "name": "Julie Mayfield",
+   "last": "Mayfield",
+   "d": "49",
+   "party": "D",
+   "county": "Buncombe County",
+   "url": "https://www.ncleg.gov/Members/Biography/S/432",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "49",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Mayfield"
+   },
+   "phone": "(919) 715-3001",
+   "room": "Rm. 1025",
+   "office": [
+    "Rm. 1025",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  },
+  {
+   "id": "s433",
+   "ch": "s",
+   "first_seen": "2026-12-08",
+   "pid": "433",
+   "name": "Kevin Corbin",
+   "last": "Corbin",
+   "d": "50",
+   "party": "R",
+   "county": "Cherokee, Clay, Graham, Haywood, Jackson, Macon, Swain, Transylvania counties",
+   "url": "https://www.ncleg.gov/Members/Biography/S/433",
+   "current": true,
+   "terms": {
+    "2025rs": {
+     "d": "50",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2025rs": "Corbin"
+   },
+   "phone": "(919) 733-5875",
+   "room": "Rm. 623",
+   "office": [
+    "Rm. 623",
+    "Raleigh, NC"
+   ],
+   "leader": null,
+   "role": "",
+   "last_seen": "2026-12-08",
+   "photo_for": "2025rs"
+  }
+ ]
+}

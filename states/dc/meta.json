@@ -1900,17 +1900,18 @@
    "PR26-0842|2026-12-01|Final Reading, CC|Voice Vote": 1897,
    "PR26-0844|2026-12-01|Final Reading|Voice Vote": 1898,
    "PR26-0845|2026-12-01|Final Reading|Voice Vote": 1899,
-   "PR26-0847|2026-12-01|Final Reading|Voice Vote": 1900
+   "PR26-0847|2026-12-01|Final Reading|Voice Vote": 1900,
+   "B26-0655|2026-12-01|Amendment (Mendelson-Pinto-Bonds)|Roll Call": 1901
   }
  },
  "held": {},
  "sessions": {
   "2025cp26": {
    "votes": 1630,
-   "checked": "2026-12-07"
+   "checked": "2026-12-08"
   }
  },
  "unknown_members": [],
- "last_checked": "2026-12-07T11:23:23+00:00",
+ "last_checked": "2026-12-08T04:46:01+00:00",
  "problems": []
 }
