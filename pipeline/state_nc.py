@@ -422,16 +422,18 @@ def serving(m: dict, session: str, date: str) -> bool:
 def record_id(r: dict, ch: str, by_pid: dict, members: dict) -> str:
     """Our record for a line of the official list. Normally the official member number; if a number is given to
     someone else, or someone is given a new number, the person keeps one record and no one's votes change hands."""
+    def alike(m: dict, r: dict) -> int:
+        return (fold(m["last"]) == fold(r["last"])) + (fold(m["name"]).split()[0] == fold(r["name"]).split()[0]) + (m["d"] == r["d"])
+
     def same(m: dict, r: dict) -> bool:
-        last, first, seat = fold(m["last"]) == fold(r["last"]), fold(m["name"]).split()[0] == fold(r["name"]).split()[0], m["d"] == r["d"]
-        return last + first + seat >= 2          # a new surname, a new district or a fuller first name, but not two of them
+        return alike(m, r) >= 2          # a new surname, a new district or a fuller first name, but not two of them
     here = [m for m in members.values() if m["ch"] == ch]
     mine = [m for m in here if m["pid"] == r["pid"]]
     for m in mine:
         if same(m, r):
             return m["id"]
-    for m in here:          # the same name, whose old number is now unused or someone else's
-        if fold(m["name"]) == fold(r["name"]) and not (m["pid"] in by_pid and same(m, by_pid[m["pid"]])):
+    for m in here:          # the same person (Amanda P. Cook, Amanda Cook), whose old number is now unused or someone else's
+        if (fold(m["name"]) == fold(r["name"]) or alike(m, r) == 3) and not (m["pid"] in by_pid and same(m, by_pid[m["pid"]])):
             return m["id"]
     mid = f"{ch}{r['pid']}"
     if mid in members:
@@ -464,6 +466,14 @@ def update_members(run: Run) -> dict:
             run.problem(f"only {len({r['d'] for r in now})} of {seats} {cname} seats found on the official list; kept the saved list")
             continue
         session = f"{yr}rs"
+        before = [m for m in members.values() if m["ch"] == ch]
+        if before and not any(session in (m.get("terms") or {}) for m in before):          # the first list of a new session
+            empty = sorted({str(d) for d in range(1, seats + 1)} - {r["d"] for r in now}, key=int)
+            if len(empty) > seats * 0.05:
+                run.problem(f"the new {cname} list for {yr}-{yr + 1} is missing {len(empty)} of {seats} districts; kept the last session's members until it is complete")
+                continue
+            if empty:
+                run.problem(f"the new {cname} list for {yr}-{yr + 1} shows no member for District {', '.join(empty)}")
         # The short names used on roll calls, and contacts: a page that fails or is nearly empty keeps what is saved.
         short, contacts, leader = {}, {}, ""
         try:
@@ -811,8 +821,15 @@ def update_votes(run: Run, yr: int, members: dict, meta: dict) -> None:
     new.sort(key=newest, reverse=True)
     if run.args.max_new is not None:
         new = new[:run.args.max_new]
-    # Pages that failed on an earlier run go last, so a few bad pages never keep the rest from being read.
-    todo, read, added = sorted(changed + new + again, key=lambda x: hk(*x) in unread), 0, 0
+    # Pages that failed on an earlier run go last, the longest untried first, so bad pages never keep the rest from being read.
+    todo, read, added = sorted(changed + new + again, key=lambda x: (hk(*x) in unread, (unread.get(hk(*x)) or {}).get("tried", ""))), 0, 0
+
+    def entry(ch: str, n: int) -> dict:
+        """How a roll call that cannot be shown is listed on the page."""
+        row = lists[ch][n]
+        return {"since": (held.get(hk(ch, n)) or unread.get(hk(ch, n)) or {}).get("since", today), "ch": ch, "seq": n, "session": session,
+                "url": f"{SITE}/Legislation/Votes/RollCallVoteTranscript/{yr}/{CODE[ch]}/{n}",
+                "label": f"{CONFIG['chambers'][ch]['name']} roll call {n} on {row['doc']} ({row['date']})", "bill": parse_bill(row["doc"]) or ""}
 
     for i, (ch, n) in enumerate(todo):
         cname = CONFIG["chambers"][ch]["name"]
@@ -835,15 +852,11 @@ def update_votes(run: Run, yr: int, members: dict, meta: dict) -> None:
                 print(f"  {cname} roll call {n} was withdrawn from the official record", flush=True)
                 drop(ch, n)
             elif err:
-                unread.setdefault(hk(ch, n), {"since": today})
+                unread.setdefault(hk(ch, n), {"since": today})["tried"] = today
             continue
         key = parse_bill(row["doc"])
-        entry = {"since": (held.get(hk(ch, n)) or unread.get(hk(ch, n)) or {}).get("since", today), "ch": ch, "seq": n, "session": session, "url": SITE + src,
-                 "label": f"{CONFIG['chambers'][ch]['name']} roll call {n} on {row['doc']} ({row['date']})", "bill": key or ""}
-        if err:          # tried again on the next run; listed on the page if it still fails on another day
-            unread[hk(ch, n)] = {"since": entry["since"]}
-            if not was and entry["since"] < today:
-                held[hk(ch, n)] = entry | {"why": err}
+        if err:          # tried again on the next run; listed on the page if it is still unread on another day
+            unread[hk(ch, n)] = {"since": entry(ch, n)["since"], "tried": today, "why": err}
             continue
         read += 1
         unread.pop(hk(ch, n), None)
@@ -851,7 +864,7 @@ def update_votes(run: Run, yr: int, members: dict, meta: dict) -> None:
         if why:
             if hk(ch, n) not in held:
                 run.problem(f"{cname} roll call {n} held back: {why}")
-            held[hk(ch, n)] = entry | {"why": why}
+            held[hk(ch, n)] = entry(ch, n) | {"why": why}
             path(ch, n).unlink(missing_ok=True)
             saved.pop((ch, n), None)
             continue
@@ -868,6 +881,20 @@ def update_votes(run: Run, yr: int, members: dict, meta: dict) -> None:
             run.changed.append(rec["id"])
         elif any(was.get(k) != rec[k] for k in ("pos", "res", "tot", "act")):
             print(f"  {cname} roll call {n} was changed in the official record; updated", flush=True)
+
+    # ---- pages that have failed since an earlier day, whether or not they were tried today
+    stale = []
+    for ch, rows in lists.items():
+        for n, row in rows.items():
+            u = unread.get(hk(ch, n))
+            if not u or u["since"] >= today:
+                continue
+            if (ch, n) not in saved:
+                held[hk(ch, n)] = entry(ch, n) | {"why": u.get("why") or "its official page could not be read"}
+            elif differs(saved[ch, n], row):
+                stale.append(f"{CONFIG['chambers'][ch]['name']} {n}")
+    if stale:
+        run.problem(f"the official list has changed for roll calls whose own pages cannot be read, so the site still shows the earlier record: {', '.join(stale[:10])}")
 
     # ---- titles and statuses of the bills voted on
     for k in {v["bill"] for v in saved.values()}:
@@ -892,7 +919,7 @@ def update(data, today: dt.date, args) -> Run:
     run.dir.mkdir(parents=True, exist_ok=True)
     meta = read_json(run.dir / "meta.json", {}) or {}
     members = update_members(run)
-    meta["members_session"] = max((int(s[:4]) for m in members.values() if m.get("current") for s in m.get("terms") or {}), default=0)
+    meta["notice"] = notice(today, members)
     try:
         if not any(m.get("current") for m in members.values()):
             run.problem("no member list yet; roll calls not read")
@@ -915,12 +942,22 @@ def update(data, today: dt.date, args) -> Run:
     return run
 
 
+def notice(today: dt.date, members: dict) -> str:
+    """A note on the page from an election until the new members are shown, in both chambers."""
+    yr = session_start(today.year)
+    if today.year > yr:          # the second year of a session: the next one's members are elected in November
+        vote = dt.date(today.year, 11, 2)
+        vote += dt.timedelta(days=(1 - vote.weekday()) % 7)          # the Tuesday after the first Monday
+        return (f"Members elected Nov. {vote.day}, {vote.year} take office Jan. 1, {yr + 2}. Until then, this page shows the members of the "
+                f"{yr}-{yr + 1} session.") if today > vote else ""
+    newest = {ch: max((int(s[:4]) for m in members.values() if m["ch"] == ch and m.get("current") for s in m.get("terms") or {}), default=yr) for ch in "hs"}
+    late = [word for ch, word in (("h", "representatives"), ("s", "senators")) if newest[ch] < yr]
+    return (f"A new term began Jan. 1, {yr}. This page still shows the {yr - 2}-{yr - 1} {' and '.join(late)}, until the General Assembly’s new official "
+            "list can be read.") if late else ""
+
+
 def public_config(meta: dict) -> dict:
-    """A note on the page while the official list still shows the members elected in 2024."""
-    if (meta.get("members_session") or 2025) >= 2027:
-        return {}
-    return {"notice": "Members elected Nov. 3, 2026 take office Jan. 1, 2027. This page shows the members on the General Assembly’s official "
-                      "list, which is still the 2025-2026 session’s."}
+    return {"notice": meta["notice"]} if meta.get("notice") else {}
 
 
 def finish(run: Run, meta: dict) -> None:

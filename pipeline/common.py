@@ -93,6 +93,8 @@ def fetch(url: str, *, headers: dict | None = None, tries: int = 4, timeout: int
             wait = int(retry_after) if retry_after and retry_after.isdigit() else 5 * 2 ** attempt
             print(f"  waiting {min(wait, 120)}s after HTTP {e.code} from {_redact(url).split('?')[0]}", flush=True)
             time.sleep(min(wait, 120))
+        except http.client.InvalidURL as e:
+            raise FetchError(f"{_redact(url)} is not a valid address") from e
         # HTTPException, EOFError and zlib.error: an answer that was cut short.
         except (urllib.error.URLError, TimeoutError, ConnectionError, OSError, http.client.HTTPException, EOFError, zlib.error) as e:
             last = type(e).__name__

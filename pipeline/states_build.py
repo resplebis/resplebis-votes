@@ -38,7 +38,7 @@ KEY_STEP = re.compile(r"third reading|final passage|concur|conference|veto|overr
 VOTE_REF = re.compile(r"^\s*(house|senate)\s+(\d{4}(?:s\d)?)\s*#?\s*(\d+)\s*$", re.I)
 
 
-SMALL_WORDS = {"a", "an", "and", "for", "from", "in", "of", "on", "or", "the", "to", "with"}
+SMALL_WORDS = {"a", "an", "and", "for", "in", "of", "on", "the", "to"}
 
 
 def same_title(printed: str, today: str) -> bool:
@@ -47,13 +47,16 @@ def same_title(printed: str, today: str) -> bool:
     '2025 Appropriations Act.' and '2026 Appropriations Act.' are not."""
     def words(t: str) -> list[str]:
         t = re.sub(r"-AB\s*$|\([A-Z.]{2,}\)", "", t.strip()).lower().replace("&", " and ")          # "-AB" marks a state agency's bill
-        return re.findall(r"[a-z0-9]+", re.sub(r"\b(\w)\.(?=\w\.)", r"\1", re.sub(r"['’]", "", t)))          # P.A.V.E. is one word
+        return re.findall(r"[a-z0-9]+", re.sub(r"\b(\w)\.(?=\w\.)", r"\1", re.sub(r"\.?['’]", "", t)))          # P.A.V.E. is one word
 
     def short_for(a: str, b: str) -> bool:
-        """Is a the word b or an abbreviation of it (mods, modifications)? Numbers must be equal."""
+        """Is one the other word or an abbreviation of it (mods, modifications)? Numbers must be equal."""
         if a == b:
             return True
-        if not a.isalpha() or not b.isalpha() or a[0] != b[0] or re.fullmatch(r"[ivx]+", a) or len(a) > len(b):
+        a, b = sorted((a, b), key=len)
+        if not a.isalpha() or not b.isalpha() or a[0] != b[0] or re.fullmatch(r"[ivx]+", a):
+            return False
+        if re.fullmatch(a + r"(ville|ton|town|burg|boro|field|ia)", b) or b == "stanley":          # Gaston and Gastonia are different places
             return False
         rest = iter(b)
         return all(c in rest for c in a)
@@ -65,6 +68,8 @@ def same_title(printed: str, today: str) -> bool:
     def match(i: int, j: int, p: tuple) -> bool:          # t[i:] stands for all of p[j:]
         if cut and i and j == len(p):
             return True
+        if cut and i and j == len(p) - 1 and (any(w.startswith(p[j]) for w in SMALL_WORDS) or i < len(t) and t[i].startswith(p[j])):
+            return True          # the last word may be cut too
         if i == len(t):
             return all(w in SMALL_WORDS for w in p[j:])
         if t[i] in SMALL_WORDS and match(i + 1, j, p):
@@ -75,13 +80,15 @@ def same_title(printed: str, today: str) -> bool:
             return True
         # An acronym for the next words: SBOE, State Board of Elections; DHHS, Department of Health and Human Services.
         def acronym(k: int, jj: int) -> bool:
+            if k == len(t[i]) or k > 1 and t[i][k:] == "s":          # PTs, Physical Therapists
+                if match(i + 1, jj, p):
+                    return True
             if k == len(t[i]):
-                return match(i + 1, jj, p)
+                return False
             return jj < len(p) and (p[jj][0] == t[i][k] and acronym(k + 1, jj + 1) or p[jj] in SMALL_WORDS and acronym(k, jj + 1))
         return len(t[i]) > 1 and not re.fullmatch(r"[ivx]+", t[i]) and t[i].isalpha() and acronym(0, j)
 
-    whole = tuple(words(printed))
-    return match(0, 0, whole) or cut and match(0, 0, whole[:-1])          # the last word may be cut too
+    return match(0, 0, tuple(words(printed)))
 
 
 def stamp(page: Path, out: Path) -> None:
