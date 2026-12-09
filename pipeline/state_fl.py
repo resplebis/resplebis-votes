@@ -865,11 +865,17 @@ def question(v: dict, b: dict) -> tuple[str, str]:
     kind = re.match(r"[HS](B|JR|CR|R|M)", b["key"]).group(1)
     passed = bool(re.search(r"\bpassed\b", line, re.I))
     # What this chamber did that day with the other chamber's changes to the bill before voting on it again.
-    did = next((x for x in reversed(day[:day.index(line)] if line else day) if re.search(r"\b(?:concur|recede)", x, re.I)), "")
+    before = day[:day.index(line)] if line else day
+    did = next((x for x in reversed(before) if re.search(r"\b(?:concur|recede)", x, re.I)), "")
     if re.search(r"refuse|not concur", did, re.I):
         did = ""
+    # Agreeing to one of the other chamber's changes only after amending it sends the bill back, even when other lines that day say just 'Concur'.
+    since = before[max((i + 1 for i, x in enumerate(before) if re.search(r"\bpassed\b", x, re.I)), default=0):]
+    amended = any(re.search(r"\bconcur.*\bas amended\b", x, re.I) for x in since)
     # That vote can also be recorded under the amendment's number, or with no question printed at all.
     final = raw in ("Passage", "Returning Messages", "Returning Messages | Passage") or passed and bool(m and "Returning Messages" in raw or not raw and did)
+    if "Motion to Co-Introduce" in raw:          # a Yea adds the senator as a co-introducer (of the bill, or of the amendment named)
+        return (f"Motion to Co-Introduce Amendment {m.group(2)} (add co-sponsors to the amendment)" if m else "Motion to Co-Introduce (add co-sponsors)"), "Failed" if y <= n else ""
     # On a bill, a bare 'Adoption' (or one on second reading) can only be of an amendment.
     if not final and (m or re.match(r"(?:Adoption|Amendment)\b", raw) and kind in ("B", "JR") and ("Second Reading" in raw or raw == "Adoption")):
         num = m.group(2) if m else v["amendment"]
@@ -888,7 +894,7 @@ def question(v: dict, b: dict) -> tuple[str, str]:
     if final:
         if re.search(r"\brecede", did, re.I):
             return f"Final passage, withdrawing the {CODE[v['ch']]}’s changes", res
-        if re.search(r"\bconcur.*\bas amended\b", did, re.I):          # 'Concurred in Senate amendment 184030 as amended'
+        if amended:          # 'Concurred in Senate amendment 184030 as amended'
             return f"Passage, agreeing to the {other}’s changes after amending them (sent back to the {other})", res
         return "Final passage" + (f", agreeing to the {other}’s changes" if did else ""), res
     if raw in ("Passage | Third Reading", "Third Reading") or not raw and passed:          # some records print no question
@@ -897,6 +903,8 @@ def question(v: dict, b: dict) -> tuple[str, str]:
         what = raw.split(" | ")[0]
         # Fewer Yeas than Nays fails under any rule; with more Yeas, only the record can say (some motions need two-thirds).
         said = res if "motion" in line.lower() else ""          # a vote on the bill that day can have the same totals
+        if what == "Motion to read Third Time" and not said and any(re.match(r"Read 3rd time", x, re.I) for x in day):
+            said = "Adopted"          # the bill was read the third time that day, which the motion allowed
         return {"Motion to temporarily postpone": "Motion to temporarily postpone the bill (put it off for now)", "Motion to Co-Introduce": "Motion to Co-Introduce (add co-sponsors)",
                 "Motion to read Third Time": "Motion to read the bill a third time on the same day (needs a two-thirds vote)"}.get(what, what), said or ("Failed" if y <= n else "")
     print(f"  new kind of question on {v['id']} ({b['label']}): {raw!r}; history: {line!r}", flush=True)
