@@ -1,0 +1,4309 @@
+{
+ "checked": "2026-12-09",
+ "members": [
+  {
+   "id": "h-edith-ajello",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Edith H. Ajello",
+   "last": "Ajello",
+   "first": "Edith",
+   "d": "1",
+   "party": "D",
+   "county": "Communities: Providence",
+   "office": [],
+   "phone": "(401) 274-7078",
+   "email": "rep-ajello@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/Ajello/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/Ajello/Pages/Biography.aspx",
+   "photo_file": "edith_ajello.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "1",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Judiciary",
+    "Oversight",
+    "State Government and Elections"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-christopher-blazejewski",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Christopher R. Blazejewski",
+   "last": "Blazejewski",
+   "first": "Christopher",
+   "d": "2",
+   "party": "D",
+   "county": "Communities: Providence",
+   "office": [],
+   "phone": "(401) 222-2466",
+   "email": "rep-blazejewski@rilegislature.gov",
+   "contact": "",
+   "role": "Speaker of the House",
+   "leader": "h",
+   "url": "https://www.rilegislature.gov/representatives/blazejewski/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/blazejewski/Pages/Biography.aspx",
+   "photo_file": "christopher_blazejewski.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "2",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-nathan-biah",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Nathan W. Biah",
+   "last": "Biah",
+   "first": "Nathan",
+   "d": "3",
+   "party": "D",
+   "county": "Communities: Providence",
+   "office": [],
+   "phone": "(401) 470-0404",
+   "email": "rep-biah@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/biah/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/biah/Pages/Biography.aspx",
+   "photo_file": "nathan_biah.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "3",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Finance",
+    "Education",
+    "Innovation and Technology"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-rebecca-kislak",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Rebecca M. Kislak",
+   "last": "Kislak",
+   "first": "Rebecca",
+   "d": "4",
+   "party": "D",
+   "county": "Communities: Providence",
+   "office": [],
+   "phone": "(401) 400-2338",
+   "email": "rep-kislak@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/Kislak/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/Kislak/Pages/Biography.aspx",
+   "photo_file": "rebecca_kislak.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "4",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Education (second vice chair)",
+    "Environment and Natural Resources",
+    "Health and Human Services",
+    "Innovation and Technology"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-anthony-desimone",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Anthony J. DeSimone",
+   "last": "DeSimone",
+   "first": "Anthony",
+   "d": "5",
+   "party": "D",
+   "county": "Communities: Providence",
+   "office": [],
+   "phone": "(401) 580-7316",
+   "email": "rep-desimone@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/desimone/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/desimone/Pages/Biography.aspx",
+   "photo_file": "anthony_desimone.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "5",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Corporations",
+    "Municipal Government and Housing",
+    "Special Legislation"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-raymond-hull",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Raymond A. Hull",
+   "last": "Hull",
+   "first": "Raymond",
+   "d": "6",
+   "party": "D",
+   "county": "Communities: Providence, North Providence",
+   "office": [],
+   "phone": "(401) 272-4026",
+   "email": "rep-hull@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/Hull/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/Hull/Pages/Biography.aspx",
+   "photo_file": "raymond_hull.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "6",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Finance",
+    "Municipal Government and Housing",
+    "Veterans' Affairs"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-david-morales",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "David Morales",
+   "last": "Morales",
+   "first": "David",
+   "d": "7",
+   "party": "D",
+   "county": "Communities: Providence",
+   "office": [],
+   "phone": "(401) 480-1322",
+   "email": "rep-morales@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/morales/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/morales/Pages/Biography.aspx",
+   "photo_file": "david_morales.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "7",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Labor",
+    "Innovation and Technology",
+    "Municipal Government and Housing"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-john-lombardi",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "John J. Lombardi",
+   "last": "Lombardi",
+   "first": "John",
+   "d": "8",
+   "party": "D",
+   "county": "Communities: Providence",
+   "office": [],
+   "phone": "(401) 404-4700",
+   "email": "rep-lombardi@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/Lombardi/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/Lombardi/Pages/Biography.aspx",
+   "photo_file": "john_lombardi.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "8",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Special Legislation (second vice chair)",
+    "Small Business",
+    "Veterans' Affairs"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-enrique-sanchez",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Enrique Sanchez",
+   "last": "Sanchez",
+   "first": "Enrique",
+   "d": "9",
+   "party": "D",
+   "county": "Communities: Providence",
+   "office": [],
+   "phone": "(401) 753-8114",
+   "email": "rep-sanchez@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/Sanchez/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/Sanchez/Pages/Biography.aspx",
+   "photo_file": "enrique_sanchez.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "9",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Corporations",
+    "Special Legislation"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-scott-slater",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Scott A. Slater",
+   "last": "Slater",
+   "first": "Scott",
+   "d": "10",
+   "party": "D",
+   "county": "Communities: Providence",
+   "office": [],
+   "phone": "(401) 741-7641",
+   "email": "rep-slater@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/Slater/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/Slater/Pages/Biography.aspx",
+   "photo_file": "scott_slater.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "10",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Finance (first vice chair)",
+    "Rules",
+    "Special Legislation"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-grace-diaz",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Grace Diaz",
+   "last": "Diaz",
+   "first": "Grace",
+   "d": "11",
+   "party": "D",
+   "county": "Communities: Providence",
+   "office": [],
+   "phone": "(401) 575-3641",
+   "email": "rep-diaz@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/Diaz/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/Diaz/Pages/Biography.aspx",
+   "photo_file": "grace_diaz.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "11",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Special Legislation (first vice chair)",
+    "Conduct",
+    "Finance",
+    "Rules",
+    "Small Business"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-jose-batista",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "José F. Batista",
+   "last": "Batista",
+   "first": "José",
+   "d": "12",
+   "party": "D",
+   "county": "Communities: Providence",
+   "office": [],
+   "phone": "(401) 533-2226",
+   "email": "rep-batista@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/batista/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/batista/Pages/Biography.aspx",
+   "photo_file": "jose_batista.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "12",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Judiciary",
+    "Oversight",
+    "Municipal Government and Housing"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-ramon-perez",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Ramon A. Perez",
+   "last": "Perez",
+   "first": "Ramon",
+   "d": "13",
+   "party": "D",
+   "county": "Communities: Providence, Johnston",
+   "office": [],
+   "phone": "(401) 301-6599",
+   "email": "rep-perez@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/perez/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/perez/Pages/Biography.aspx",
+   "photo_file": "ramon_perez.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "13",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Special Legislation",
+    "Labor",
+    "Education"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-charlene-lima",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Charlene Lima",
+   "last": "Lima",
+   "first": "Charlene",
+   "d": "14",
+   "party": "D",
+   "county": "Communities: Cranston, Providence",
+   "office": [],
+   "phone": "(401) 222-2466",
+   "email": "rep-lima@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/Lima/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/Lima/Pages/Biography.aspx",
+   "photo_file": "charlene_lima.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "14",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Small Business"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-christopher-paplauskas",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Christopher G. Paplauskas",
+   "last": "Paplauskas",
+   "first": "Christopher",
+   "d": "15",
+   "party": "R",
+   "county": "Communities: Cranston",
+   "office": [],
+   "phone": "",
+   "email": "rep-paplauskas@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/Paplauskas/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/Paplauskas/Pages/Biography.aspx",
+   "photo_file": "christopher_paplauskas.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "15",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Oversight",
+    "State Government and Elections",
+    "Innovation and Technology",
+    "Special Legislation"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-brandon-potter",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Brandon C. Potter",
+   "last": "Potter",
+   "first": "Brandon",
+   "d": "16",
+   "party": "D",
+   "county": "Communities: Cranston",
+   "office": [],
+   "phone": "(401) 400-2276",
+   "email": "rep-potter@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/potter/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/potter/Pages/Biography.aspx",
+   "photo_file": "brandon_potter.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "16",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Health and Human Services (second vice chair)",
+    "Corporations",
+    "Labor"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-jacquelyn-baginski",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Jacquelyn M. Baginski",
+   "last": "Baginski",
+   "first": "Jacquelyn",
+   "d": "17",
+   "party": "D",
+   "county": "Communities: Cranston",
+   "office": [],
+   "phone": "(401) 310-0009",
+   "email": "rep-baginski@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/baginski/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/baginski/Pages/Biography.aspx",
+   "photo_file": "jacquelyn_baginski.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "17",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Innovation and Technology (chair)",
+    "Finance",
+    "State Government and Elections"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-arthur-handy",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Arthur Handy",
+   "last": "Handy",
+   "first": "Arthur",
+   "d": "18",
+   "party": "D",
+   "county": "Communities: Cranston",
+   "office": [],
+   "phone": "(401) 785-8996",
+   "email": "rep-handy@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/Handy/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/Handy/Pages/Biography.aspx",
+   "photo_file": "arthur_handy.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "18",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Innovation and Technology (first vice chair)",
+    "Environment and Natural Resources",
+    "Health and Human Services",
+    "Oversight"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-joseph-mcnamara",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Joseph M. McNamara",
+   "last": "McNamara",
+   "first": "Joseph",
+   "d": "19",
+   "party": "D",
+   "county": "Communities: Warwick, Cranston",
+   "office": [],
+   "phone": "(401) 941-8319",
+   "email": "rep-mcnamara@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/McNamara/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/McNamara/Pages/Biography.aspx",
+   "photo_file": "joseph_mcnamara.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "19",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Education (chair)",
+    "Labor",
+    "Rules",
+    "Conduct"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-david-bennett",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "David A. Bennett",
+   "last": "Bennett",
+   "first": "David",
+   "d": "20",
+   "party": "D",
+   "county": "Communities: Warwick, Cranston",
+   "office": [],
+   "phone": "(401) 480-4647",
+   "email": "rep-bennett@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/Bennett/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/Bennett/Pages/Biography.aspx",
+   "photo_file": "david_bennett.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "20",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Environment and Natural Resources (chair)",
+    "Health and Human Services",
+    "Judiciary"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-marie-hopkins",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Marie A. Hopkins",
+   "last": "Hopkins",
+   "first": "Marie",
+   "d": "21",
+   "party": "R",
+   "county": "Communities: Warwick",
+   "office": [],
+   "phone": "",
+   "email": "rep-hopkins@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/Hopkins/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/Hopkins/Pages/Biography.aspx",
+   "photo_file": "marie_hopkins.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "21",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Health and Human Services",
+    "Judiciary",
+    "Labor",
+    "Veterans' Affairs"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-joseph-solomon",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Joseph J. Solomon, Jr.",
+   "last": "Solomon",
+   "first": "Joseph",
+   "d": "22",
+   "party": "D",
+   "county": "Communities: Warwick",
+   "office": [],
+   "phone": "(401) 308-3904",
+   "email": "rep-solomon@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/solomon/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/solomon/Pages/Biography.aspx",
+   "photo_file": "joseph_solomon.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "22",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Corporations (chair)",
+    "Oversight",
+    "Veterans' Affairs"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-k-shekarchi",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "K. Joseph Shekarchi",
+   "last": "Shekarchi",
+   "first": "K.",
+   "d": "23",
+   "party": "D",
+   "county": "Communities: Warwick",
+   "office": [],
+   "phone": "(401) 222-2447",
+   "email": "rep-shekarchi@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/Shekarchi/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/Shekarchi/Pages/Biography.aspx",
+   "photo_file": "k_joseph_shekarchi.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "23",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-evan-shanley",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Evan P. Shanley",
+   "last": "Shanley",
+   "first": "Evan",
+   "d": "24",
+   "party": "D",
+   "county": "Communities: Warwick, East Greenwich",
+   "office": [],
+   "phone": "(401) 440-3493",
+   "email": "rep-shanley@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/shanley/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/shanley/Pages/Biography.aspx",
+   "photo_file": "evan_shanley.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "24",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "State Government and Elections (chair)",
+    "Innovation and Technology",
+    "Rules"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-thomas-noret",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Thomas E. Noret",
+   "last": "Noret",
+   "first": "Thomas",
+   "d": "25",
+   "party": "D",
+   "county": "Communities: Coventry, West Warwick",
+   "office": [],
+   "phone": "(401) 641-0813",
+   "email": "rep-noret@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/Noret/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/Noret/Pages/Biography.aspx",
+   "photo_file": "thomas_noret.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "25",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Conduct (first vice chair)",
+    "Education (first vice chair)",
+    "Oversight (second vice chair)",
+    "Judiciary"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-earl-read",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Earl A. Read, III",
+   "last": "Read",
+   "first": "Earl",
+   "d": "26",
+   "party": "D",
+   "county": "Communities: West Warwick, Coventry, Warwick",
+   "office": [],
+   "phone": "",
+   "email": "rep-read@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/Read/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/Read/Pages/Biography.aspx",
+   "photo_file": "earl_read.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "26",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Education",
+    "Veterans' Affairs",
+    "Special Legislation"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-patricia-serpa",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Patricia A. Serpa",
+   "last": "Serpa",
+   "first": "Patricia",
+   "d": "27",
+   "party": "D",
+   "county": "Communities: West Warwick, Coventry",
+   "office": [],
+   "phone": "(401) 828-5687",
+   "email": "rep-serpa@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/Serpa/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/Serpa/Pages/Biography.aspx",
+   "photo_file": "patricia_serpa.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "27",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Oversight (chair)",
+    "Rules (second vice chair)",
+    "Conduct",
+    "Corporations"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-george-nardone",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "George A. Nardone",
+   "last": "Nardone",
+   "first": "George",
+   "d": "28",
+   "party": "R",
+   "county": "Communities: Coventry",
+   "office": [],
+   "phone": "(401) 821-2360",
+   "email": "rep-nardone@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/nardone/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/nardone/Pages/Biography.aspx",
+   "photo_file": "george_nardone.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "28",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Finance",
+    "Environment and Natural Resources",
+    "Small Business"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-sherry-roberts",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Sherry Roberts",
+   "last": "Roberts",
+   "first": "Sherry",
+   "d": "29",
+   "party": "R",
+   "county": "Communities: West Greenwich, Coventry",
+   "office": [],
+   "phone": "(401) 680-0128",
+   "email": "rep-roberts@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/roberts/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/roberts/Pages/Biography.aspx",
+   "photo_file": "sherry_roberts.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "29",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Education",
+    "Finance"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-justine-caldwell",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Justine A. Caldwell",
+   "last": "Caldwell",
+   "first": "Justine",
+   "d": "30",
+   "party": "D",
+   "county": "Communities: East Greenwich, West Greenwich",
+   "office": [],
+   "phone": "(401) 212-7320",
+   "email": "rep-caldwell@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/caldwell/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/caldwell/Pages/Biography.aspx",
+   "photo_file": "justine_caldwell.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "30",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Conduct (chair)",
+    "Corporations (second vice chair)",
+    "Judiciary",
+    "Small Business"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-julie-casimiro",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Julie Casimiro",
+   "last": "Casimiro",
+   "first": "Julie",
+   "d": "31",
+   "party": "D",
+   "current": false,
+   "left": "2026-08-31",
+   "since": "2025-01-07",
+   "terms": [
+    {
+     "d": "31",
+     "from": "2025-01-07",
+     "to": "2026-08-31"
+    }
+   ],
+   "role": "",
+   "leader": null,
+   "email": "",
+   "contact": "",
+   "office": [],
+   "phone": "",
+   "committees": [],
+   "county": "",
+   "url": "https://www.rilegislature.gov/representatives/default.aspx"
+  },
+  {
+   "id": "h-robert-craven",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Robert E. Craven, Sr.",
+   "last": "Craven",
+   "first": "Robert",
+   "d": "32",
+   "party": "D",
+   "county": "Communities: North Kingstown",
+   "office": [],
+   "phone": "(401) 294-2222",
+   "email": "rep-craven@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/Craven/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/Craven/Pages/Biography.aspx",
+   "photo_file": "robert_craven.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "32",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Judiciary",
+    "Innovation and Technology",
+    "Small Business"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-carol-mcentee",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Carol Hagan McEntee",
+   "last": "McEntee",
+   "first": "Carol",
+   "d": "33",
+   "party": "D",
+   "county": "Communities: South Kingstown, Narragansett",
+   "office": [],
+   "phone": "(401) 222-1787",
+   "email": "rep-mcentee@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/McEntee/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/McEntee/Pages/Biography.aspx",
+   "photo_file": "carol_hagen_mcentee.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "33",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Judiciary (chair)",
+    "Environment and Natural Resources",
+    "Labor",
+    "Small Business"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-teresa-tanzi",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Teresa A. Tanzi",
+   "last": "Tanzi",
+   "first": "Teresa",
+   "d": "34",
+   "party": "D",
+   "county": "Communities: South Kingstown, Narragansett",
+   "office": [],
+   "phone": "(401) 527-9468",
+   "email": "rep-tanzi@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/Tanzi/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/Tanzi/Pages/Biography.aspx",
+   "photo_file": "teresa_tanzi.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "34",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Finance",
+    "Innovation, Internet, and Technology",
+    "State Government and Elections"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-kathleen-fogarty",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Kathleen A. Fogarty",
+   "last": "Fogarty",
+   "first": "Kathleen",
+   "d": "35",
+   "party": "D",
+   "county": "Communities: South Kingstown",
+   "office": [],
+   "phone": "(401) 782-1919",
+   "email": "rep-fogarty@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/fogarty/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/fogarty/Pages/Biography.aspx",
+   "photo_file": "kathleen_fogarty.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "35",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Rules (chair)",
+    "Municipal Government and Housing (first vice chair)",
+    "Environment and Natural Resources",
+    "Health and Human Services"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-tina-spears",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Tina L. Spears",
+   "last": "Spears",
+   "first": "Tina",
+   "d": "36",
+   "party": "D",
+   "county": "Communities: Charlestown, South Kingstown, New Shoreham, Westerly",
+   "office": [],
+   "phone": "(401) 480-8237",
+   "email": "rep-spears@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/spears/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/spears/Pages/Biography.aspx",
+   "photo_file": "tina_spears.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "36",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Corporations",
+    "Environment and Natural Resources",
+    "Municipal Government and Housing",
+    "Innovation and Technology"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-samuel-azzinaro",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Samuel A. Azzinaro",
+   "last": "Azzinaro",
+   "first": "Samuel",
+   "d": "37",
+   "party": "D",
+   "county": "Communities: Westerly",
+   "office": [],
+   "phone": "(401) 596-1434",
+   "email": "rep-azzinaro@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/Azzinaro/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/Azzinaro/Pages/Biography.aspx",
+   "photo_file": "sam_azzinaro.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "37",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Veterans’ Affairs (chair)",
+    "Innovation and Technology",
+    "Rules",
+    "Special Legislation"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-brian-kennedy",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Brian Patrick Kennedy",
+   "last": "Kennedy",
+   "first": "Brian",
+   "d": "38",
+   "party": "D",
+   "county": "Communities: Hopkinton, Westerly",
+   "office": [],
+   "phone": "(401) 377-8818",
+   "email": "rep-kennedy@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/Kennedy/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/Kennedy/Pages/Biography.aspx",
+   "photo_file": "brian_patrick_kennedy.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "38",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Corporations",
+    "Innovation and Technology",
+    "Rules",
+    "State Government and Elections",
+    "Conduct"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-megan-cotter",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Megan L. Cotter",
+   "last": "Cotter",
+   "first": "Megan",
+   "d": "39",
+   "party": "D",
+   "county": "Communities: Exeter, Richmond, Hopkinton",
+   "office": [],
+   "phone": "(401) 541-5588",
+   "email": "rep-cotter@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/cotter/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/cotter/Pages/Biography.aspx",
+   "photo_file": "megan_cotter.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "39",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Education",
+    "Health and Human Services",
+    "Small Business"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-michael-chippendale",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Michael Chippendale",
+   "last": "Chippendale",
+   "first": "Michael",
+   "d": "40",
+   "party": "R",
+   "county": "Communities: Foster, Glocester, Coventry",
+   "office": [],
+   "phone": "(401) 222-2259",
+   "email": "rep-chippendale@rilegislature.gov",
+   "contact": "",
+   "role": "Minority Leader",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/Chippendale/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/Chippendale/Pages/Biography.aspx",
+   "photo_file": "michael_chippendale.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "40",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-robert-quattrocchi",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Robert J. Quattrocchi",
+   "last": "Quattrocchi",
+   "first": "Robert",
+   "d": "41",
+   "party": "R",
+   "county": "Communities: Scituate, Cranston",
+   "office": [],
+   "phone": "(401) 764-5143",
+   "email": "rep-quattrocchi@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/quattrocchi/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/quattrocchi/Pages/Biography.aspx",
+   "photo_file": "robert_quattrocchi.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "41",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Oversight",
+    "Municipal Government and Housing",
+    "Special Legislation"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-richard-fascia",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Richard R. Fascia",
+   "last": "Fascia",
+   "first": "Richard",
+   "d": "42",
+   "party": "R",
+   "county": "Communities: Johnston, Cranston",
+   "office": [],
+   "phone": "",
+   "email": "rep-fascia@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/Fascia/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/Fascia/Pages/Biography.aspx",
+   "photo_file": "richard_fascia.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "42",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Education",
+    "Labor",
+    "Municipal Government and Housing"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-deborah-fellela",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Deborah A. Fellela",
+   "last": "Fellela",
+   "first": "Deborah",
+   "d": "43",
+   "party": "D",
+   "county": "Communities: Johnston",
+   "office": [],
+   "phone": "(401) 231-2014",
+   "email": "rep-fellela@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/Fellela/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/Fellela/Pages/Biography.aspx",
+   "photo_file": "deborah_fellela.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "43",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Veterans' Affairs (first vice chair)",
+    "Conduct (second vice chair)",
+    "Labor",
+    "Oversight"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-gregory-costantino",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Gregory J. Costantino",
+   "last": "Costantino",
+   "first": "Gregory",
+   "d": "44",
+   "party": "D",
+   "county": "Communities: Lincoln, Smithfield, Johnston",
+   "office": [],
+   "phone": "(401) 426-0284",
+   "email": "rep-costantino@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/Costantino/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/Costantino/Pages/Biography.aspx",
+   "photo_file": "gregory_costantino.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "44",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-mia-ackerman",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Mia A. Ackerman",
+   "last": "Ackerman",
+   "first": "Mia",
+   "d": "45",
+   "party": "D",
+   "county": "Communities: Cumberland, Lincoln",
+   "office": [],
+   "phone": "(401) 658-0981",
+   "email": "rep-ackerman@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/ackerman/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/ackerman/Pages/Biography.aspx",
+   "photo_file": "mia_ackerman.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "45",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Conduct",
+    "Health and Human Services",
+    "Veterans' Affairs"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-mary-shallcross-smith",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Mary Ann Shallcross Smith",
+   "last": "Shallcross Smith",
+   "first": "Mary",
+   "d": "46",
+   "party": "D",
+   "county": "Communities: Lincoln, Pawtucket",
+   "office": [],
+   "phone": "(401) 727-8982",
+   "email": "rep-shallcross-smith@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/shallcross%20smith/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/shallcross%20smith/Pages/Biography.aspx",
+   "photo_file": "mary_ann_shallcross_smith.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "46",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Small Business (chair)",
+    "Veterans' Affairs (second vice chair)",
+    "Education",
+    "Oversight"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-david-place",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "David J. Place",
+   "last": "Place",
+   "first": "David",
+   "d": "47",
+   "party": "R",
+   "county": "Communities: Burrillville, Glocester",
+   "office": [],
+   "phone": "(401) 286-2088",
+   "email": "rep-place@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/place/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/place/Pages/Biography.aspx",
+   "photo_file": "david_place.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "47",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Judiciary",
+    "Rules",
+    "Health and Human Services",
+    "Oversight"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-brian-newberry",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Brian C. Newberry",
+   "last": "Newberry",
+   "first": "Brian",
+   "d": "48",
+   "party": "R",
+   "county": "Communities: North Smithfield, Burrillville",
+   "office": [],
+   "phone": "(401) 222-2259",
+   "email": "rep-newberry@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/Newberry/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/Newberry/Pages/Biography.aspx",
+   "photo_file": "brian_newberry.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "48",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Corporations",
+    "Rules",
+    "State Government and Elections",
+    "Conduct"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-jon-brien",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Jon D. Brien",
+   "last": "Brien",
+   "first": "Jon",
+   "d": "49",
+   "party": "I",
+   "county": "Communities: Woonsocket, North Smithfield",
+   "office": [],
+   "phone": "(401) 597-5565",
+   "email": "rep-brien@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/brien/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/brien/Pages/Biography.aspx",
+   "photo_file": "jon_brien.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "49",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Labor",
+    "Oversight",
+    "State Government and Elections"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-stephen-casey",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Stephen M. Casey",
+   "last": "Casey",
+   "first": "Stephen",
+   "d": "50",
+   "party": "D",
+   "county": "Communities: Woonsocket",
+   "office": [],
+   "phone": "(508) 942-0484",
+   "email": "rep-casey@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/Casey/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/Casey/Pages/Biography.aspx",
+   "photo_file": "stephen_casey.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "50",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Municipal Government and Housing (chair)",
+    "Corporations",
+    "Labor",
+    "Special Legislation"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-robert-phillips",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Robert D. Phillips",
+   "last": "Phillips",
+   "first": "Robert",
+   "d": "51",
+   "party": "D",
+   "county": "Communities: Woonsocket, Cumberland",
+   "office": [],
+   "phone": "(401) 762-2010",
+   "email": "rep-phillips@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/Phillips/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/Phillips/Pages/Biography.aspx",
+   "photo_file": "robert_phillips.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "51",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Environment and Natural Resources (first vice chair)",
+    "Corporations",
+    "Education",
+    "Rules",
+    "Small Business"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-alex-marszalkowski",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Alex Marszalkowski",
+   "last": "Marszalkowski",
+   "first": "Alex",
+   "d": "52",
+   "party": "D",
+   "county": "Communities: Cumberland",
+   "office": [],
+   "phone": "(401) 714-4425",
+   "email": "rep-marszalkowski@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/Marszalkowski/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/Marszalkowski/Pages/Biography.aspx",
+   "photo_file": "alex_marszalkowski.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "52",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Finance (second vice chair)",
+    "Rules"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-paul-santucci",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Paul M. Santucci",
+   "last": "Santucci",
+   "first": "Paul",
+   "d": "53",
+   "party": "R",
+   "county": "Communities: Smithfield, Glocester",
+   "office": [],
+   "phone": "",
+   "email": "rep-santucci@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/Santucci/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/Santucci/Pages/Biography.aspx",
+   "photo_file": "paul_santucci.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "53",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Environment and Natural Resources",
+    "Innovation and Technology",
+    "Small Business",
+    "Veterans' Affairs",
+    "Conduct"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-william-o-brien",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "William W. O'Brien",
+   "last": "O'Brien",
+   "first": "William",
+   "d": "54",
+   "party": "D",
+   "county": "Communities: North Providence",
+   "office": [],
+   "phone": "(401) 440-4063",
+   "email": "rep-obrien@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/OBrien/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/OBrien/Pages/Biography.aspx",
+   "photo_file": "william_obrien.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "54",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Finance Public Safety Subcommittee (chair)",
+    "Corporations (first vice chair)",
+    "Rules (first vice chair)",
+    "Finance"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-arthur-corvese",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Arthur J. Corvese",
+   "last": "Corvese",
+   "first": "Arthur",
+   "d": "55",
+   "party": "D",
+   "county": "Communities: North Providence",
+   "office": [],
+   "phone": "(401) 353-8695",
+   "email": "rep-corvese@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/Corvese/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/Corvese/Pages/Biography.aspx",
+   "photo_file": "arthur_corvese.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "55",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Labor (chair)",
+    "State Government and Elections (second vice chair)",
+    "Judiciary",
+    "Rules"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-joshua-giraldo",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Joshua J. Giraldo",
+   "last": "Giraldo",
+   "first": "Joshua",
+   "d": "56",
+   "party": "D",
+   "county": "Communities: Central Falls",
+   "office": [],
+   "phone": "(401) 312-4437",
+   "email": "rep-giraldo@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/Giraldo/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/Giraldo/Pages/Biography.aspx",
+   "photo_file": "joshua_giraldo.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "56",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Health and Human Services (first vice chair)",
+    "Education",
+    "Special Legislation",
+    "Veterans' Affairs"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-brandon-voas",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Brandon T. Voas",
+   "last": "Voas",
+   "first": "Brandon",
+   "d": "57",
+   "party": "D",
+   "county": "Communities: Cumberland, Central Falls",
+   "office": [],
+   "phone": "(401) 426-9389",
+   "email": "rep-voas@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/voas/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/voas/Pages/Biography.aspx",
+   "photo_file": "brandon_voas.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "57",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Small Business (second vice chair)",
+    "Corporations",
+    "Education"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-cherie-cruz",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Cherie L. Cruz",
+   "last": "Cruz",
+   "first": "Cherie",
+   "d": "58",
+   "party": "D",
+   "county": "Communities: Pawtucket",
+   "office": [],
+   "phone": "(401) 222-2447",
+   "email": "rep-cruz@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/cruz/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/cruz/Pages/Biography.aspx",
+   "photo_file": "cherie_cruz.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "58",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Judiciary",
+    "Municipal Government and Housing",
+    "Special Legislation"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-jennifer-stewart",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Jennifer A. Stewart",
+   "last": "Stewart",
+   "first": "Jennifer",
+   "d": "59",
+   "party": "D",
+   "county": "Communities: Pawtucket",
+   "office": [],
+   "phone": "(401) 305-0088",
+   "email": "rep-stewart@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/stewart/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/stewart/Pages/Biography.aspx",
+   "photo_file": "jennifer_stewart.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "59",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Health and Human Services",
+    "Innovation and Technology",
+    "State Government and Elections"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-karen-alzate",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Karen Alzate",
+   "last": "Alzate",
+   "first": "Karen",
+   "d": "60",
+   "party": "D",
+   "county": "Communities: Pawtucket, Central Falls",
+   "office": [],
+   "phone": "(401) 663-5600",
+   "email": "rep-alzate@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/Alzate/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/Alzate/Pages/Biography.aspx",
+   "photo_file": "karen_alzate.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "60",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Special Legislation (chair)",
+    "Labor (second vice chair)",
+    "Finance"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-leonela-felix",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Leonela Felix",
+   "last": "Felix",
+   "first": "Leonela",
+   "d": "61",
+   "party": "D",
+   "county": "Communities: Pawtucket",
+   "office": [],
+   "phone": "(401) 269-5364",
+   "email": "rep-felix@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/felix/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/felix/Pages/Biography.aspx",
+   "photo_file": "leonela_felix.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "61",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Judiciary",
+    "Small Business",
+    "Veterans' Affairs"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-mary-messier",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Mary Messier",
+   "last": "Messier",
+   "first": "Mary",
+   "d": "62",
+   "party": "D",
+   "county": "Communities: Pawtucket",
+   "office": [],
+   "phone": "(401) 743-3002",
+   "email": "rep-messier@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/Messier/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/Messier/Pages/Biography.aspx",
+   "photo_file": "mary_messier.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "62",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Labor (first vice chair)",
+    "State Government and Elections (first vice chair)",
+    "Innovation and Technology",
+    "Oversight"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-katherine-kazarian",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Katherine S. Kazarian",
+   "last": "Kazarian",
+   "first": "Katherine",
+   "d": "63",
+   "party": "D",
+   "county": "Communities: East Providence, Pawtucket",
+   "office": [],
+   "phone": "(401) 434-3204",
+   "email": "rep-kazarian@rilegislature.gov",
+   "contact": "",
+   "role": "Majority Leader",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/Kazarian/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/Kazarian/Pages/Biography.aspx",
+   "photo_file": "katherine_kazarian.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "63",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-jenni-furtado",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Jenni A. Furtado",
+   "last": "Furtado",
+   "first": "Jenni",
+   "d": "64",
+   "party": "D",
+   "county": "Communities: East Providence, Pawtucket",
+   "office": [],
+   "phone": "",
+   "email": "rep-furtado@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/Furtado/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/Furtado/Pages/Biography.aspx",
+   "photo_file": "jenni_furtado.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "64",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Labor",
+    "Municipal Government and Housing",
+    "State Government & Elections"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-matthew-dawson",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Matthew S. Dawson",
+   "last": "Dawson",
+   "first": "Matthew",
+   "d": "65",
+   "party": "D",
+   "county": "Communities: East Providence",
+   "office": [],
+   "phone": "(401) 258-3660",
+   "email": "rep-dawson@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/dawson/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/dawson/Pages/Biography.aspx",
+   "photo_file": "matthew_dawson.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "65",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Judiciary (second vice chair)",
+    "Municipal Government and Housing",
+    "State Government and Elections",
+    "Special Legislation"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-jennifer-boylan",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Jennifer Boylan",
+   "last": "Boylan",
+   "first": "Jennifer",
+   "d": "66",
+   "party": "D",
+   "county": "Communities: Barrington, East Providence",
+   "office": [],
+   "phone": "(401) 222-1723",
+   "email": "rep-boylan@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/boylan/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/boylan/Pages/Biography.aspx",
+   "photo_file": "jennifer_boylan.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "66",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Environment and Natural Resources",
+    "Health and Human Services",
+    "Oversight"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-jason-knight",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Jason Knight",
+   "last": "Knight",
+   "first": "Jason",
+   "d": "67",
+   "party": "D",
+   "county": "Communities: Barrington, Warren",
+   "office": [],
+   "phone": "(617) 943-6532",
+   "email": "rep-knight@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/knight/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/knight/Pages/Biography.aspx",
+   "photo_file": "jason_knight.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "67",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Judiciary (first vice chair)",
+    "Environment and Natural Resources",
+    "State Government and Elections"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-june-speakman",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "June Speakman",
+   "last": "Speakman",
+   "first": "June",
+   "d": "68",
+   "party": "D",
+   "county": "Communities: Bristol, Warren",
+   "office": [],
+   "phone": "(401) 258-1134",
+   "email": "rep-speakman@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/speakman/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/speakman/Pages/Biography.aspx",
+   "photo_file": "june_speakman.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "68",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Municipal Government and Housing (second vice chair)",
+    "Oversight",
+    "Environment and Natural Resources",
+    "Health and Human Services"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-susan-donovan",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Susan R. Donovan",
+   "last": "Donovan",
+   "first": "Susan",
+   "d": "69",
+   "party": "D",
+   "county": "Communities: Bristol, Portsmouth",
+   "office": [],
+   "phone": "(401) 253-7837",
+   "email": "rep-donovan@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/donovan/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/donovan/Pages/Biography.aspx",
+   "photo_file": "susan_donovan.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "69",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Health and Human Services (chair)",
+    "Education",
+    "Veterans' Affairs"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-john-edwards",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "John G. Edwards",
+   "last": "Edwards",
+   "first": "John",
+   "d": "70",
+   "party": "D",
+   "county": "Communities: Tiverton",
+   "office": [],
+   "phone": "(401) 662-6280",
+   "email": "rep-edwards@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/Edwards/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/Edwards/Pages/Biography.aspx",
+   "photo_file": "john_edwards.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "70",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Finance",
+    "Labor",
+    "Municipal Government and Housing",
+    "Joint Committee on State Lottery"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-michelle-mcgaw",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Michelle E. McGaw",
+   "last": "McGaw",
+   "first": "Michelle",
+   "d": "71",
+   "party": "D",
+   "county": "Communities: Portsmouth, Tiverton, Little Compton",
+   "office": [],
+   "phone": "(401) 250-3571",
+   "email": "rep-mcgaw@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/mcgaw/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/mcgaw/Pages/Biography.aspx",
+   "photo_file": "michelle_mcgaw.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "71",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "State Government and Elections",
+    "Environment and Natural Resources",
+    "Health and Human Services"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-terri-cortvriend",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Terri Cortvriend",
+   "last": "Cortvriend",
+   "first": "Terri",
+   "d": "72",
+   "party": "D",
+   "county": "Communities: Portsmouth, Middletown",
+   "office": [],
+   "phone": "(401) 472-4789",
+   "email": "rep-cortvriend@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/cortvriend/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/cortvriend/Pages/Biography.aspx",
+   "photo_file": "terri_cortvriend.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "72",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Small Business (first vice chair)",
+    "Finance",
+    "Environment and Natural Resources"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-marvin-abney",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Marvin L. Abney",
+   "last": "Abney",
+   "first": "Marvin",
+   "d": "73",
+   "party": "D",
+   "county": "Communities: Newport, Middletown",
+   "office": [],
+   "phone": "(401) 222-8028",
+   "email": "rep-abney@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/Abney/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/Abney/Pages/Biography.aspx",
+   "photo_file": "marvin_abney.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "73",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Finance (chair)",
+    "Conduct",
+    "Veterans' Affairs"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-alex-finkelman",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Alex S. Finkelman",
+   "last": "Finkelman",
+   "first": "Alex",
+   "d": "74",
+   "party": "D",
+   "county": "Communities: Jamestown, Middletown",
+   "office": [],
+   "phone": "(401) 206-1030",
+   "email": "rep-finkelman@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/finkelman/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/finkelman/Pages/Biography.aspx",
+   "photo_file": "alex_finkelman.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "74",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Finance",
+    "Corporations"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "h-lauren-carson",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Lauren H. Carson",
+   "last": "Carson",
+   "first": "Lauren",
+   "d": "75",
+   "party": "D",
+   "county": "Communities: Newport",
+   "office": [],
+   "phone": "(401) 523-1143",
+   "email": "rep-carson@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/carson/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/carson/Pages/Biography.aspx",
+   "photo_file": "lauren_carson.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "75",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Innovation and Technology (second vice chair)",
+    "Environment and Natural Resources (second vice chair)",
+    "Oversight",
+    "Municipal Government and Housing",
+    "Small Business"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "s-jacob-bissaillon",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Jacob Bissaillon",
+   "last": "Bissaillon",
+   "first": "Jacob",
+   "d": "1",
+   "party": "D",
+   "county": "Communities: Providence",
+   "office": [],
+   "phone": "",
+   "email": "sen-bissaillon@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/senators/bissaillon/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/bissaillon/Pages/Biography.aspx",
+   "photo_file": "jacob_bissaillon.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "1",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Housing & Municipal Government (chair)",
+    "Judiciary (secretary)",
+    "Rules, Government Ethics & Oversight",
+    "Education"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "s-ana-quezada",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Ana B. Quezada",
+   "last": "Quezada",
+   "first": "Ana",
+   "d": "2",
+   "party": "D",
+   "county": "Communities: Providence",
+   "office": [],
+   "phone": "(401) 255-0345",
+   "email": "sen-quezada@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/senators/Quezada/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/Quezada/Pages/Biography.aspx",
+   "photo_file": "ana_quezada.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "2",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Judiciary",
+    "Labor & Gaming"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "s-samuel-zurier",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Samuel D. Zurier",
+   "last": "Zurier",
+   "first": "Samuel",
+   "d": "3",
+   "party": "D",
+   "county": "Communities: Providence",
+   "office": [],
+   "phone": "(401) 644-0925",
+   "email": "sen-zurier@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/senators/zurier/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/zurier/Pages/Biography.aspx",
+   "photo_file": "sam_zurier.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "3",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Rules, Government Ethics & Oversight (vice chair)",
+    "Education (secretary)",
+    "Finance",
+    "Artificial Intelligence & Emerging Technologies"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "s-dominick-ruggerio",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Dominick Ruggerio",
+   "last": "Ruggerio",
+   "first": "Dominick",
+   "d": "4",
+   "party": "D",
+   "current": false,
+   "left": "2025-04-21",
+   "since": "2025-01-07",
+   "terms": [
+    {
+     "d": "4",
+     "from": "2025-01-07",
+     "to": "2025-04-21"
+    }
+   ],
+   "role": "",
+   "leader": null,
+   "email": "",
+   "contact": "",
+   "office": [],
+   "phone": "",
+   "committees": [],
+   "county": "",
+   "url": "https://www.rilegislature.gov/senators/Ruggerio/Pages/Biography.aspx"
+  },
+  {
+   "id": "s-stefano-famiglietti",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Stefano V. Famiglietti",
+   "last": "Famiglietti",
+   "first": "Stefano",
+   "d": "4",
+   "party": "D",
+   "county": "Communities: North Providence, Providence",
+   "office": [],
+   "phone": "(401) 215-3462",
+   "email": "sen-famiglietti@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/senators/famiglietti/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/famiglietti/Pages/Biography.aspx",
+   "photo_file": "stefano_famiglietti.jpg",
+   "since": "2025-08-14",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "4",
+     "from": "2025-08-14",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Commerce",
+    "Housing & Municipal Government",
+    "Labor"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-08-14"
+  },
+  {
+   "id": "s-samuel-bell",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Samuel W. Bell",
+   "last": "Bell",
+   "first": "Samuel",
+   "d": "5",
+   "party": "D",
+   "county": "Communities: Providence",
+   "office": [],
+   "phone": "(401) 680-0725",
+   "email": "sen-bell@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/senators/bell/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/bell/Pages/Biography.aspx",
+   "photo_file": "samuel_bell.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "5",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Commerce"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "s-tiara-mack",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Tiara T. Mack",
+   "last": "Mack",
+   "first": "Tiara",
+   "d": "6",
+   "party": "D",
+   "county": "Communities: Providence",
+   "office": [],
+   "phone": "(401) 288-1288",
+   "email": "sen-mack@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/senators/Mack/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/Mack/Pages/Biography.aspx",
+   "photo_file": "tiara_mack.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "6",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Commerce",
+    "Education",
+    "Housing & Municipal Government"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "s-frank-ciccone",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Frank A. Ciccone, III",
+   "last": "Ciccone",
+   "first": "Frank",
+   "d": "7",
+   "party": "D",
+   "county": "Communities: Providence, Johnston",
+   "office": [],
+   "phone": "(401) 276-5568",
+   "email": "sen-ciccone@rilegislature.gov",
+   "contact": "",
+   "role": "Majority Leader",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/senators/Ciccone/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/Ciccone/Pages/Biography.aspx",
+   "photo_file": "frank_ciccone.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "7",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Joint Committee on State Lottery"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "s-lori-urso",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Lori Urso",
+   "last": "Urso",
+   "first": "Lori",
+   "d": "8",
+   "party": "D",
+   "county": "Communities: Pawtucket",
+   "office": [],
+   "phone": "",
+   "email": "sen-urso@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/senators/Urso/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/Urso/Pages/Biography.aspx",
+   "photo_file": "lori_urso.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "8",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Health & Human Services (secretary)",
+    "Environment & Agriculture",
+    "Artificial Intelligence & Emerging Technologies"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "s-john-burke",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "John P. Burke",
+   "last": "Burke",
+   "first": "John",
+   "d": "9",
+   "party": "D",
+   "county": "Communities: West Warwick",
+   "office": [],
+   "phone": "(401) 374-4721",
+   "email": "sen-burke@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/senators/burke/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/burke/Pages/Biography.aspx",
+   "photo_file": "john_burke.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "9",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Labor & Gaming (chair)",
+    "Artificial Intelligence & Emerging Technologies (vice chair)",
+    "Judiciary",
+    "Housing & Municipal Government"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "s-walter-felag",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Walter S. Felag Jr.",
+   "last": "Felag",
+   "first": "Walter",
+   "d": "10",
+   "party": "D",
+   "county": "Communities: Warren, Bristol, Tiverton",
+   "office": [],
+   "phone": "(401) 245-7521",
+   "email": "sen-felag@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/senators/felag/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/felag/Pages/Biography.aspx",
+   "photo_file": "walter_felag.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "10",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Special Legislation & Veterans' Affairs (chair)",
+    "Finance (second vice chair)"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "s-linda-ujifusa",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Linda L. Ujifusa",
+   "last": "Ujifusa",
+   "first": "Linda",
+   "d": "11",
+   "party": "D",
+   "county": "Communities: Portsmouth, Bristol",
+   "office": [],
+   "phone": "(401) 472-4721",
+   "email": "sen-ujifusa@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/senators/ujifusa/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/ujifusa/Pages/Biography.aspx",
+   "photo_file": "linda_ujifusa.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "11",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Health & Human Services",
+    "Special Legislation & Veterans' Affairs"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "s-louis-dipalma",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Louis P. DiPalma",
+   "last": "DiPalma",
+   "first": "Louis",
+   "d": "12",
+   "party": "D",
+   "county": "Communities: Middletown, Little Compton, Newport, Tiverton",
+   "office": [],
+   "phone": "(401) 847-8540",
+   "email": "sen-dipalma@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/senators/dipalma/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/dipalma/Pages/Biography.aspx",
+   "photo_file": "louis_dipalma.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "12",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Finance (chair)",
+    "Artificial Intelligence & Emerging Technologies (secretary)",
+    "Education"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "s-dawn-euer",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Dawn Euer",
+   "last": "Euer",
+   "first": "Dawn",
+   "d": "13",
+   "party": "D",
+   "county": "Communities: Newport, Jamestown",
+   "office": [],
+   "phone": "(401) 276-5589",
+   "email": "sen-euer@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/senators/euer/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/euer/Pages/Biography.aspx",
+   "photo_file": "dawn_euer.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "13",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Judiciary",
+    "Rules, Government Ethics & Oversight",
+    "Special Legislation & Veterans' Affairs"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "s-valarie-lawson",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Valarie J. Lawson",
+   "last": "Lawson",
+   "first": "Valarie",
+   "d": "14",
+   "party": "D",
+   "county": "Communities: East Providence",
+   "office": [],
+   "phone": "(401) 276-5561",
+   "email": "sen-lawson@rilegislature.gov",
+   "contact": "",
+   "role": "President of the Senate",
+   "leader": "s",
+   "url": "https://www.rilegislature.gov/senators/lawson/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/lawson/Pages/Biography.aspx",
+   "photo_file": "valarie_lawson.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "14",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "s-meghan-kallman",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Meghan E. Kallman",
+   "last": "Kallman",
+   "first": "Meghan",
+   "d": "15",
+   "party": "D",
+   "county": "Communities: Pawtucket, Providence",
+   "office": [],
+   "phone": "(401) 648-9422",
+   "email": "sen-kallman@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/senators/kallman/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/kallman/Pages/Biography.aspx",
+   "photo_file": "meghan_kallman.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "15",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Housing & Municipal Government",
+    "Commerce",
+    "Environment & Agriculture"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "s-jonathon-acosta",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Jonathon Acosta",
+   "last": "Acosta",
+   "first": "Jonathon",
+   "d": "16",
+   "party": "D",
+   "county": "Communities: Central Falls, Pawtucket",
+   "office": [],
+   "phone": "(401) 305-0545",
+   "email": "sen-acosta@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/senators/acosta/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/acosta/Pages/Biography.aspx",
+   "photo_file": "jonathon_acosta.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "16",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Finance (secretary)",
+    "Rules, Government Ethics & Oversight (secretary)",
+    "Special Legislation & Veterans' Affairs"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "s-thomas-paolino",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Thomas J. Paolino",
+   "last": "Paolino",
+   "first": "Thomas",
+   "d": "17",
+   "party": "R",
+   "county": "Communities: Lincoln, North Providence, North Smithfield",
+   "office": [],
+   "phone": "(401) 222-2708",
+   "email": "sen-paolino@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/senators/Paolino/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/Paolino/Pages/Biography.aspx",
+   "photo_file": "thomas_paolino.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "17",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Judiciary",
+    "Education",
+    "Artificial Intelligence & Emerging Technologies"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "s-robert-britto",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Robert Britto",
+   "last": "Britto",
+   "first": "Robert",
+   "d": "18",
+   "party": "D",
+   "county": "Communities: East Providence, Pawtucket",
+   "office": [],
+   "phone": "(401) 447-4226",
+   "email": "sen-britto@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/senators/britto/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/britto/Pages/Biography.aspx",
+   "photo_file": "robert_britto.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "18",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Commerce (chair)",
+    "Environment & Agriculture (vice chair)"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "s-ryan-pearson",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Ryan W. Pearson",
+   "last": "Pearson",
+   "first": "Ryan",
+   "d": "19",
+   "party": "D",
+   "county": "Communities: Cumberland, Lincoln",
+   "office": [],
+   "phone": "(401) 276-5584",
+   "email": "sen-pearson@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/senators/Pearson/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/Pearson/Pages/Biography.aspx",
+   "photo_file": "ryan_pearson.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "19",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Commerce",
+    "Labor & Gaming"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "s-brian-thompson",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Brian J. Thompson",
+   "last": "Thompson",
+   "first": "Brian",
+   "d": "20",
+   "party": "D",
+   "county": "Communities: Woonsocket, Cumberland",
+   "office": [],
+   "phone": "",
+   "email": "sen-thompson@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/senators/Thompson/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/Thompson/Pages/Biography.aspx",
+   "photo_file": "brian_thompson.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "20",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Labor & Gaming (secretary)",
+    "Health & Human Services",
+    "Finance"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "s-gordon-rogers",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Gordon E. Rogers",
+   "last": "Rogers",
+   "first": "Gordon",
+   "d": "21",
+   "party": "R",
+   "county": "Communities: Foster, Coventry, Scituate, West Greenwich",
+   "office": [],
+   "phone": "(401) 222-2708",
+   "email": "sen-rogers@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/senators/Rogers/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/Rogers/Pages/Biography.aspx",
+   "photo_file": "gordon_rogers.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "21",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Housing & Municipal Government (secretary)",
+    "Environment & Agriculture",
+    "Health & Human Services"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "s-david-tikoian",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "David P. Tikoian",
+   "last": "Tikoian",
+   "first": "David",
+   "d": "22",
+   "party": "D",
+   "county": "Communities: Smithfield, North Providence, Lincoln",
+   "office": [],
+   "phone": "(401) 276-5567",
+   "email": "sen-tikoian@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/senators/tikoian/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/tikoian/Pages/Biography.aspx",
+   "photo_file": "david_tikoian.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "22",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "s-jessica-de-la-cruz",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Jessica de la Cruz",
+   "last": "de la Cruz",
+   "first": "Jessica",
+   "d": "23",
+   "party": "R",
+   "county": "Communities: North Smithfield, Burrillville, Glocester",
+   "office": [],
+   "phone": "(401) 484-0155",
+   "email": "sen-delacruz@rilegislature.gov",
+   "contact": "",
+   "role": "Minority Leader",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/senators/de%20la%20Cruz/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/de%20la%20Cruz/Pages/Biography.aspx",
+   "photo_file": "jessica_de_la_cruz.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "23",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Labor & Gaming",
+    "Rules, Government Ethics & Oversight"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "s-melissa-murray",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Melissa A. Murray",
+   "last": "Murray",
+   "first": "Melissa",
+   "d": "24",
+   "party": "D",
+   "county": "Communities: Woonsocket, North Smithfield",
+   "office": [],
+   "phone": "(401) 276-5599",
+   "email": "sen-murray@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/senators/Murray/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/Murray/Pages/Biography.aspx",
+   "photo_file": "melissa_murray.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "24",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Health & Human Services (chair)",
+    "Education (vice chair)",
+    "Housing & Municipal Government",
+    "Joint Committee on State Lottery"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "s-andrew-dimitri",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Andrew R. Dimitri",
+   "last": "Dimitri",
+   "first": "Andrew",
+   "d": "25",
+   "party": "D",
+   "county": "Communities: Johnston",
+   "office": [],
+   "phone": "",
+   "email": "sen-dimitri@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/senators/Dimitri/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/Dimitri/Pages/Biography.aspx",
+   "photo_file": "andrew_dimitri.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "25",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Judiciary",
+    "Labor & Gaming"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "s-todd-patalano",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Todd M. Patalano",
+   "last": "Patalano",
+   "first": "Todd",
+   "d": "26",
+   "party": "D",
+   "county": "Communities: Cranston",
+   "office": [],
+   "phone": "",
+   "email": "sen-patalano@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/senators/Patalano/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/Patalano/Pages/Biography.aspx",
+   "photo_file": "todd_patalano.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "26",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Labor & Gaming (vice chair)",
+    "Judiciary"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "s-hanna-gallo",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Hanna M. Gallo",
+   "last": "Gallo",
+   "first": "Hanna",
+   "d": "27",
+   "party": "D",
+   "county": "Communities: Cranston, West Warwick",
+   "office": [],
+   "phone": "(401) 276-5563",
+   "email": "sen-gallo@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/senators/gallo/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/gallo/Pages/Biography.aspx",
+   "photo_file": "hanna_gallo.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "27",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Education (chair)",
+    "Rules, Government Ethics & Oversight",
+    "Commerce"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "s-lammis-vargas",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Lammis J. Vargas",
+   "last": "Vargas",
+   "first": "Lammis",
+   "d": "28",
+   "party": "D",
+   "county": "Communities: Cranston, Providence",
+   "office": [],
+   "phone": "",
+   "email": "sen-vargas@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/senators/Vargas/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/Vargas/Pages/Biography.aspx",
+   "photo_file": "lammis_vargas.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "28",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Environment & Agriculture (secretary)",
+    "Finance",
+    "Labor & Gaming",
+    "Artificial Intelligence & Emerging Technologies"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "s-peter-appollonio",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Peter A. Appollonio, Jr.",
+   "last": "Appollonio",
+   "first": "Peter",
+   "d": "29",
+   "party": "D",
+   "county": "Communities: Warwick",
+   "office": [],
+   "phone": "",
+   "email": "sen-appollonio@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/senators/Appollonio/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/Appollonio/Pages/Biography.aspx",
+   "photo_file": "peter_appollonio.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "29",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Special Legislation & Veterans' Affairs (secretary)",
+    "Health & Human Services"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "s-mark-mckenney",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Mark P. McKenney",
+   "last": "McKenney",
+   "first": "Mark",
+   "d": "30",
+   "party": "D",
+   "county": "Communities: Warwick",
+   "office": [],
+   "phone": "(401) 578-6258",
+   "email": "sen-mckenney@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/senators/mckenney/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/mckenney/Pages/Biography.aspx",
+   "photo_file": "mark_mckenney.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "30",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Rules, Government Ethics & Oversight (chair)",
+    "Judiciary (vice chair)",
+    "Education"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "s-matthew-lamountain",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Matthew L. LaMountain",
+   "last": "LaMountain",
+   "first": "Matthew",
+   "d": "31",
+   "party": "D",
+   "county": "Communities: Warwick, Cranston",
+   "office": [],
+   "phone": "(401) 206-0822",
+   "email": "sen-lamountain@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/senators/lamountain/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/lamountain/Pages/Biography.aspx",
+   "photo_file": "matthew_lamountain.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "31",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Judiciary (chair)",
+    "Rules, Government Ethics & Oversight",
+    "Special Legislation & Veterans' Affairs"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "s-pamela-lauria",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Pamela J. Lauria",
+   "last": "Lauria",
+   "first": "Pamela",
+   "d": "32",
+   "party": "D",
+   "county": "Communities: Barrington, Bristol, East Providence",
+   "office": [],
+   "phone": "(401) 431-0013",
+   "email": "sen-lauria@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/senators/lauria/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/lauria/Pages/Biography.aspx",
+   "photo_file": "pamela_lauria.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "32",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Health & Human Services (vice chair)",
+    "Special Legislation & Veterans' Affairs"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "s-leonidas-raptakis",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Leonidas P. Raptakis",
+   "last": "Raptakis",
+   "first": "Leonidas",
+   "d": "33",
+   "party": "D",
+   "county": "Communities: Coventry, West Greenwich",
+   "office": [],
+   "phone": "(401) 276-5567",
+   "email": "sen-raptakis@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/senators/Raptakis/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/Raptakis/Pages/Biography.aspx",
+   "photo_file": "leonidas_raptakis.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "33",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Special Legislation & Veterans' Affairs (vice chair)",
+    "Judiciary"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "s-elaine-morgan",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Elaine J. Morgan",
+   "last": "Morgan",
+   "first": "Elaine",
+   "d": "34",
+   "party": "R",
+   "county": "Communities: Hopkinton, Charlestown, Exeter, Richmond, West Greenwich",
+   "office": [],
+   "phone": "(401) 222-2708",
+   "email": "sen-morgan@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/senators/Morgan/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/Morgan/Pages/Biography.aspx",
+   "photo_file": "elaine_morgan.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "34",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Finance",
+    "Special Legislation & Veterans' Affairs",
+    "Commerce"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "s-bridget-valverde",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Bridget Valverde",
+   "last": "Valverde",
+   "first": "Bridget",
+   "d": "35",
+   "party": "D",
+   "county": "Communities: North Kingstown, East Greenwich, South Kingstown",
+   "office": [],
+   "phone": "(401) 276-5589",
+   "email": "sen-valverde@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/senators/Valverde/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/Valverde/Pages/Biography.aspx",
+   "photo_file": "bridget_valverde.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "35",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Education",
+    "Health & Human Services"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "s-alana-dimario",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Alana M. DiMario",
+   "last": "DiMario",
+   "first": "Alana",
+   "d": "36",
+   "party": "D",
+   "county": "Communities: Narragansett, North Kingstown, New Shoreham",
+   "office": [],
+   "phone": "(401) 276-5568",
+   "email": "sen-dimario@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/senators/dimario/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/dimario/Pages/Biography.aspx",
+   "photo_file": "alana_dimario.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "36",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Housing & Municipal Government (vice chair)",
+    "Finance",
+    "Environment & Agriculture"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "s-v-sosnowski",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "V. Susan Sosnowski",
+   "last": "Sosnowski",
+   "first": "V.",
+   "d": "37",
+   "party": "D",
+   "county": "Communities: South Kingstown",
+   "office": [],
+   "phone": "(401) 783-7704",
+   "email": "sen-sosnowski@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/senators/Sosnowski/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/Sosnowski/Pages/Biography.aspx",
+   "photo_file": "v_susan_sosnowski.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "37",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Environment & Agriculture (chair)",
+    "Commerce (vice chair)",
+    "Finance"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  },
+  {
+   "id": "s-victoria-gu",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Victoria Gu",
+   "last": "Gu",
+   "first": "Victoria",
+   "d": "38",
+   "party": "D",
+   "county": "Communities: Charlestown, Westerly, South Kingstown",
+   "office": [],
+   "phone": "(401) 388-0696",
+   "email": "sen-gu@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/senators/gu/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/senators/gu/Pages/Biography.aspx",
+   "photo_file": "victoria_gu.jpg",
+   "since": "2025-01-07",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "38",
+     "from": "2025-01-07",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Artificial Intelligence & Emerging Technologies (chair)",
+    "Commerce",
+    "Environment & Agriculture",
+    "Housing & Municipal Government"
+   ],
+   "details_checked": "2026-12-09",
+   "details_v": 2,
+   "photo_for": "2025-01-07"
+  }
+ ]
+}
