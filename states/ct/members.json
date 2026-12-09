@@ -1,0 +1,7108 @@
+{
+ "checked": "2026-12-09",
+ "members": [
+  {
+   "id": "h-matthew-ritter",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Matthew Ritter",
+   "last": "Ritter",
+   "first": "Matthew",
+   "d": "1",
+   "party": "D",
+   "county": "Town: Hartford",
+   "office": [
+    "Legislative Office Building, Room 4100",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8500",
+   "email": "Matthew.Ritter@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Legislative Management (Chair)"
+   ],
+   "given": "Matthew",
+   "role": "Speaker of the House",
+   "leader": "h",
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "1",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-raghib-allie-brennan",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Raghib Allie-Brennan",
+   "last": "Allie-Brennan",
+   "first": "Raghib",
+   "d": "2",
+   "party": "D",
+   "county": "Towns: Bethel, Danbury",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Raghib.Allie-Brennan@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Energy and Technology",
+    "General Law",
+    "Insurance and Real Estate"
+   ],
+   "given": "Raghib",
+   "role": "Chief Majority Whip",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "2",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-minnie-gonzalez",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Minnie Gonzalez",
+   "last": "Gonzalez",
+   "first": "Minnie",
+   "d": "3",
+   "party": "D",
+   "county": "Town: Hartford",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8500",
+   "email": "Minnie.Gonzalez@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Appropriations",
+    "Housing",
+    "Legislative Management",
+    "Public Safety and Security"
+   ],
+   "given": "Minnie",
+   "role": "Assistant Deputy Speaker Pro Tempore",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "3",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-julio-concepcion",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Julio Concepcion",
+   "last": "Concepcion",
+   "first": "Julio",
+   "d": "4",
+   "party": "D",
+   "county": "Town: Hartford",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8500",
+   "email": "julio.concepcion@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Executive and Legislative Nominations (Chair)",
+    "Finance, Revenue and Bonding",
+    "Transportation"
+   ],
+   "given": "Julio",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "4",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-maryam-khan",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Maryam Khan",
+   "last": "Khan",
+   "first": "Maryam",
+   "d": "5",
+   "party": "D",
+   "county": "Towns: Hartford, South Windsor, Windsor",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Maryam.Khan@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Appropriations",
+    "Education",
+    "Judiciary"
+   ],
+   "given": "Maryam",
+   "role": "Assistant Majority Whip",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "5",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-james-sanchez",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "James Sanchez",
+   "last": "Sanchez",
+   "first": "James",
+   "d": "6",
+   "party": "D",
+   "county": "Towns: Hartford, West Hartford",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "james.sanchez@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Energy and Technology (Vice Chair)",
+    "Appropriations",
+    "Executive and Legislative Nominations"
+   ],
+   "given": "James",
+   "role": "Assistant Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "6",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-joshua-hall",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Joshua Hall",
+   "last": "Hall",
+   "first": "Joshua",
+   "d": "7",
+   "party": "D",
+   "county": "Town: Hartford",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8500",
+   "email": "Joshua.Hall@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Housing",
+    "Labor and Public Employees",
+    "Transportation"
+   ],
+   "given": "Joshua",
+   "role": "Deputy Speaker Pro Tempore",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "7",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-tim-ackert",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Tim Ackert",
+   "last": "Ackert",
+   "first": "Tim",
+   "d": "8",
+   "party": "R",
+   "county": "Towns: Bolton, Columbia, Coventry, Lebanon, Tolland",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "tim.ackert@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Appropriations",
+    "General Law",
+    "Higher Education and Employment Advancement"
+   ],
+   "given": "Tim",
+   "role": "Deputy House Republican Leader At-Large",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "8",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-jason-rojas",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Jason Rojas",
+   "last": "Rojas",
+   "first": "Jason",
+   "d": "9",
+   "party": "D",
+   "county": "Towns: East Hartford, Manchester",
+   "office": [
+    "Legislative Office Building, Room 4100",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8586",
+   "email": "Jason.Rojas@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Legislative Management (Vice Chair)"
+   ],
+   "given": "Jason",
+   "role": "House Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "9",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-henry-genga",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Henry Genga",
+   "last": "Genga",
+   "first": "Henry",
+   "d": "10",
+   "party": "D",
+   "county": "Town: East Hartford",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "henry.genga@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Education",
+    "Public Health",
+    "Public Safety and Security"
+   ],
+   "given": "Henry",
+   "role": "Majority Whip at Large",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "10",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-patrick-biggins",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Patrick Biggins",
+   "last": "Biggins",
+   "first": "Patrick",
+   "d": "11",
+   "party": "D",
+   "county": "Towns: East Hartford, Manchester",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8500",
+   "email": "Patrick.Biggins@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Education",
+    "Public Health",
+    "Regulation Review"
+   ],
+   "given": "Patrick",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "11",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-geoff-luxenberg",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Geoff Luxenberg",
+   "last": "Luxenberg",
+   "first": "Geoff",
+   "d": "12",
+   "party": "D",
+   "county": "Town: Manchester",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Geoff.Luxenberg@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Finance, Revenue and Bonding",
+    "General Law"
+   ],
+   "given": "Geoff",
+   "role": "Assistant Deputy Speaker of the House",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "12",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-jason-doucette",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Jason Doucette",
+   "last": "Doucette",
+   "first": "Jason",
+   "d": "13",
+   "party": "D",
+   "county": "Towns: Glastonbury, Manchester",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Jason.Doucette@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Banking (Chair)",
+    "Environment",
+    "Finance, Revenue and Bonding",
+    "Judiciary"
+   ],
+   "given": "Jason",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "13",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-tom-delnicki",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Tom Delnicki",
+   "last": "Delnicki",
+   "first": "Tom",
+   "d": "14",
+   "party": "R",
+   "county": "Town: South Windsor",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "Tom.Delnicki@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Banking",
+    "Insurance and Real Estate",
+    "Planning and Development"
+   ],
+   "given": "Tom",
+   "role": "Assistant House Republican Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "14",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-bobby-gibson",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Bobby Gibson Jr.",
+   "last": "Gibson",
+   "first": "Bobby",
+   "d": "15",
+   "party": "D",
+   "county": "Towns: Bloomfield, West Hartford",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8500",
+   "email": "Bobby.Gibson@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Appropriations",
+    "Education",
+    "General Law"
+   ],
+   "given": "Bobby",
+   "role": "Deputy Speaker of the House",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "15",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-melissa-osborne",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Melissa Osborne",
+   "last": "Osborne",
+   "first": "Melissa",
+   "d": "16",
+   "party": "D",
+   "county": "Town: Simsbury",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Melissa.Osborne@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Government Administration and Elections (Vice Chair)",
+    "General Law",
+    "Judiciary"
+   ],
+   "given": "Melissa",
+   "role": "Assistant Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "16",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-eleni-kavros-degraw",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Eleni Kavros DeGraw",
+   "last": "Kavros DeGraw",
+   "first": "Eleni",
+   "d": "17",
+   "party": "D",
+   "county": "Towns: Avon, Canton",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Eleni.KavrosDeGraw@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Planning and Development (Chair)",
+    "Appropriations",
+    "Public Health"
+   ],
+   "given": "Eleni",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "17",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-jillian-gilchrest",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Jillian Gilchrest",
+   "last": "Gilchrest",
+   "first": "Jillian",
+   "d": "18",
+   "party": "D",
+   "county": "Town: West Hartford",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Jillian.Gilchrest@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Human Services (Chair)",
+    "Appropriations",
+    "Judiciary",
+    "Public Health"
+   ],
+   "given": "Jillian",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "18",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-tammy-exum",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Tammy Exum",
+   "last": "Exum",
+   "first": "Tammy",
+   "d": "19",
+   "party": "D",
+   "county": "Towns: Avon, West Hartford",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Tammy.Exum@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Appropriations (Vice Chair)"
+   ],
+   "given": "Tammy",
+   "role": "Deputy Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "19",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-kate-farrar",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Kate Farrar",
+   "last": "Farrar",
+   "first": "Kate",
+   "d": "20",
+   "party": "D",
+   "county": "Towns: Newington, West Hartford",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Kate.Farrar@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Internship (Ranking Member)",
+    "Finance, Revenue and Bonding",
+    "Higher Education and Employment Advancement",
+    "Transportation"
+   ],
+   "given": "Kate",
+   "role": "Deputy Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "20",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-mike-demicco",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Mike Demicco",
+   "last": "Demicco",
+   "first": "Mike",
+   "d": "21",
+   "party": "D",
+   "county": "Town: Farmington",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8500",
+   "email": "Mike.Demicco@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Environment",
+    "Energy and Technology",
+    "Human Services",
+    "Public Health"
+   ],
+   "given": "Mike",
+   "role": "Deputy Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "21",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-rebecca-martinez",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Rebecca Martinez",
+   "last": "Martinez",
+   "first": "Rebecca",
+   "d": "22",
+   "party": "D",
+   "county": "Towns: Farmington, Plainville, Southington",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8500",
+   "email": "Rebecca.Martinez@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Appropriations",
+    "General Law",
+    "Committee on Children",
+    "Public Health"
+   ],
+   "given": "Rebecca",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "22",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-devin-carney",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Devin Carney",
+   "last": "Carney",
+   "first": "Devin",
+   "d": "23",
+   "party": "R",
+   "county": "Towns: Lyme, Old Lyme, Old Saybrook, Westbrook",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "Devin.Carney@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Government Oversight (Ranking Member)",
+    "Education",
+    "Finance, Revenue and Bonding",
+    "Transportation"
+   ],
+   "given": "Devin",
+   "role": "House Republican Policy Chairman",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "23",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-emmanuel-sanchez",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Emmanuel Sanchez",
+   "last": "Sanchez",
+   "first": "Emmanuel",
+   "d": "24",
+   "party": "D",
+   "county": "Town: New Britain",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "emmanuel.sanchez@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Labor and Public Employees (Chair)",
+    "Appropriations",
+    "Education"
+   ],
+   "given": "Emmanuel",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "24",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-robert-sanchez",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Robert Sanchez",
+   "last": "Sanchez",
+   "first": "Robert",
+   "d": "25",
+   "party": "D",
+   "current": false,
+   "left": "2025-11-11",
+   "since": "2025-01-08",
+   "terms": [
+    {
+     "d": "25",
+     "from": "2025-01-08",
+     "to": "2025-11-11"
+    }
+   ],
+   "role": "",
+   "leader": null,
+   "email": "",
+   "contact": "",
+   "office": [],
+   "phone": "",
+   "committees": []
+  },
+  {
+   "id": "h-iris-sanchez",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Iris Sanchez",
+   "last": "Sanchez",
+   "first": "Iris",
+   "d": "25",
+   "party": "D",
+   "county": "Town: New Britain",
+   "office": [
+    "Legislative Office Bldg, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "iris.sanchez@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Commerce",
+    "Finance, Revenue and Bonding",
+    "Veterans' and Military Affairs"
+   ],
+   "given": "Iris",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2026-01-13",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "25",
+     "from": "2026-01-13",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-david-defronzo",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "David DeFronzo",
+   "last": "DeFronzo",
+   "first": "David",
+   "d": "26",
+   "party": "D",
+   "county": "Town: New Britain",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8500",
+   "email": "Dave.DeFronzo@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Appropriations",
+    "Education",
+    "Higher Education and Employment Advancement"
+   ],
+   "given": "David",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "26",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-gary-turco",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Gary Turco Jr.",
+   "last": "Turco",
+   "first": "Gary",
+   "d": "27",
+   "party": "D",
+   "county": "Towns: New Britain, Newington",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Gary.Turco@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "General Law (Vice Chair)",
+    "Housing",
+    "Transportation"
+   ],
+   "given": "Gary",
+   "role": "Deputy Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "27",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-amy-morrin-bello",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Amy Morrin Bello",
+   "last": "Morrin Bello",
+   "first": "Amy",
+   "d": "28",
+   "party": "D",
+   "county": "Town: Wethersfield",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "amy.morrinbello@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Government Administration and Elections (Vice Chair)",
+    "Public Health",
+    "Transportation"
+   ],
+   "given": "Amy",
+   "role": "Deputy Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "28",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-kerry-wood",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Kerry Wood",
+   "last": "Wood",
+   "first": "Kerry",
+   "d": "29",
+   "party": "D",
+   "county": "Towns: Rocky Hill, Wethersfield",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Kerry.Wood@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Insurance and Real Estate (Chair)",
+    "Commerce",
+    "Finance, Revenue and Bonding"
+   ],
+   "given": "Kerry",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "29",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-donna-veach",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Donna Veach",
+   "last": "Veach",
+   "first": "Donna",
+   "d": "30",
+   "party": "R",
+   "county": "Towns: Berlin, Southington",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "Donna.Veach@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Internship (Chair)",
+    "Environment",
+    "Finance, Revenue and Bonding",
+    "Judiciary"
+   ],
+   "given": "Donna",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "30",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-jill-barry",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Jill Barry",
+   "last": "Barry",
+   "first": "Jill",
+   "d": "31",
+   "party": "D",
+   "county": "Town: Glastonbury",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Jill.Barry@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Insurance and Real Estate (Vice Chair)",
+    "Finance, Revenue and Bonding",
+    "Public Safety and Security"
+   ],
+   "given": "Jill",
+   "role": "Deputy Majority Whip At Large",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "31",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-christie-carpino",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Christie Carpino",
+   "last": "Carpino",
+   "first": "Christie",
+   "d": "32",
+   "party": "R",
+   "county": "Towns: Cromwell, Portland",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "christie.carpino@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Regulation Review (Chair)",
+    "Government Administration and Elections",
+    "Public Health"
+   ],
+   "given": "Christie",
+   "role": "House Republican Caucus Chairman",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "32",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-brandon-chafee",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Brandon Chafee",
+   "last": "Chafee",
+   "first": "Brandon",
+   "d": "33",
+   "party": "D",
+   "county": "Town: Middletown",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Brandon.Chafee@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Planning and Development (Vice Chair)",
+    "Environment"
+   ],
+   "given": "Brandon",
+   "role": "Deputy Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "33",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-irene-haines",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Irene Haines",
+   "last": "Haines",
+   "first": "Irene",
+   "d": "34",
+   "party": "R",
+   "county": "Towns: East Haddam, East Hampton, Salem",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "Irene.Haines@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Planning and Development (Ranking Member)",
+    "Education",
+    "Executive and Legislative Nominations",
+    "Finance, Revenue and Bonding"
+   ],
+   "given": "Irene",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "34",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-chris-aniskovich",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Chris Aniskovich",
+   "last": "Aniskovich",
+   "first": "Chris",
+   "d": "35",
+   "party": "R",
+   "county": "Towns: Clinton, Killingworth, Westbrook",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "chris.aniskovich@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Commerce (Ranking Member)",
+    "Banking",
+    "General Law"
+   ],
+   "given": "Chris",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "35",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-renee-lamark-muir",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Renee LaMark Muir",
+   "last": "LaMark Muir",
+   "first": "Renee",
+   "d": "36",
+   "party": "D",
+   "county": "Towns: Chester, Deep River, Essex, Haddam",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Renee.LaMarkMuir@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Judiciary",
+    "Planning and Development",
+    "Public Safety and Security"
+   ],
+   "given": "Renee",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "36",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-nicholas-menapace",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Nicholas Menapace",
+   "last": "Menapace",
+   "first": "Nicholas",
+   "d": "37",
+   "party": "D",
+   "county": "Towns: East Lyme, Montville, Salem",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8850",
+   "email": "Nick.Menapace@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Education",
+    "Finance, Revenue and Bonding",
+    "Government Administration and Elections"
+   ],
+   "given": "Nicholas",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "37",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-nick-gauthier",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Nick Gauthier",
+   "last": "Gauthier",
+   "first": "Nick",
+   "d": "38",
+   "party": "D",
+   "county": "Towns: Montville, Waterford",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Nick.Gauthier@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Energy and Technology",
+    "Government Administration and Elections",
+    "Labor and Public Employees"
+   ],
+   "given": "Nick",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "38",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-anthony-nolan",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Anthony Nolan",
+   "last": "Nolan",
+   "first": "Anthony",
+   "d": "39",
+   "party": "D",
+   "county": "Town: New London",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Anthony.Nolan@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Aging",
+    "Appropriations",
+    "Internship",
+    "Veterans' and Military Affairs"
+   ],
+   "given": "Anthony",
+   "role": "Deputy Speaker of the House",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "39",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-daniel-gaiewski",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Daniel Gaiewski",
+   "last": "Gaiewski",
+   "first": "Daniel",
+   "d": "40",
+   "party": "D",
+   "county": "Towns: Groton, New London",
+   "office": [
+    "Legislative Office Bldg, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8500",
+   "email": "daniel.gaiewski@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Appropriations",
+    "Banking",
+    "Commerce",
+    "Veterans' and Military Affairs"
+   ],
+   "given": "Daniel",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-02-28",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "40",
+     "from": "2025-02-28",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-aundre-bumgardner",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Aundre Bumgardner",
+   "last": "Bumgardner",
+   "first": "Aundre",
+   "d": "41",
+   "party": "D",
+   "county": "Towns: Groton, Stonington",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Aundre.Bumgardner@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Environment (Vice Chair)",
+    "Energy and Technology",
+    "Finance, Revenue and Bonding",
+    "Transportation"
+   ],
+   "given": "Aundre",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "41",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-savet-constantine",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Savet Constantine",
+   "last": "Constantine",
+   "first": "Savet",
+   "d": "42",
+   "party": "D",
+   "county": "Towns: New Canaan, Ridgefield, Wilton",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Savet.Constantine@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Finance, Revenue and Bonding (Vice Chair)",
+    "Education",
+    "Energy and Technology"
+   ],
+   "given": "Savet",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "42",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-greg-howard",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Greg Howard",
+   "last": "Howard",
+   "first": "Greg",
+   "d": "43",
+   "party": "R",
+   "county": "Towns: Ledyard, North Stonington, Stonington",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "Greg.Howard@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Public Safety and Security (Ranking Member)",
+    "Education",
+    "Judiciary"
+   ],
+   "given": "Greg",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "43",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-anne-dauphinais",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Anne Dauphinais",
+   "last": "Dauphinais",
+   "first": "Anne",
+   "d": "44",
+   "party": "R",
+   "county": "Towns: Killingly, Plainfield, Sterling",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "Anne.Dauphinais@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Committee on Children (Ranking Member)",
+    "Education",
+    "Public Health"
+   ],
+   "given": "Anne",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "44",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-brian-lanoue",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Brian Lanoue",
+   "last": "Lanoue",
+   "first": "Brian",
+   "d": "45",
+   "party": "R",
+   "county": "Towns: Griswold, Ledyard, Lisbon, Preston, Voluntown",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "Brian.Lanoue@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Committee on Children",
+    "Public Safety and Security",
+    "Veterans' and Military Affairs"
+   ],
+   "given": "Brian",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "45",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-derell-wilson",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Derell Wilson",
+   "last": "Wilson",
+   "first": "Derell",
+   "d": "46",
+   "party": "D",
+   "county": "Town: Norwich",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Derell.Wilson@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Labor and Public Employees (Vice Chair)",
+    "Finance, Revenue and Bonding",
+    "Judiciary"
+   ],
+   "given": "Derell",
+   "role": "Assistant Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "46",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-doug-dubitsky",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Doug Dubitsky",
+   "last": "Dubitsky",
+   "first": "Doug",
+   "d": "47",
+   "party": "R",
+   "county": "Towns: Brooklyn, Canterbury, Chaplin, Lisbon, Norwich, Plainfield, Scotland, Sprague",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "Doug.Dubitsky@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Environment",
+    "Judiciary",
+    "Planning and Development"
+   ],
+   "given": "Doug",
+   "role": "Assistant House Republican Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "47",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-mark-decaprio",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Mark DeCaprio",
+   "last": "DeCaprio",
+   "first": "Mark",
+   "d": "48",
+   "party": "R",
+   "county": "Towns: Bozrah, Colchester, Franklin, Lebanon",
+   "office": [
+    "300 Capitol Avenue, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "Mark.DeCaprio@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Appropriations",
+    "Judiciary",
+    "Public Safety and Security",
+    "Veterans' and Military Affairs"
+   ],
+   "given": "Mark",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "48",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-susan-johnson",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Susan Johnson",
+   "last": "Johnson",
+   "first": "Susan",
+   "d": "49",
+   "party": "D",
+   "county": "Town: Windham",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8500",
+   "email": "Susan.Johnson@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Appropriations",
+    "Education",
+    "Human Services"
+   ],
+   "given": "Susan",
+   "role": "Deputy Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "49",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-patrick-boyd",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Patrick Boyd",
+   "last": "Boyd",
+   "first": "Patrick",
+   "d": "50",
+   "party": "D",
+   "county": "Towns: Ashford, Brooklyn, Eastford, Hampton, Mansfield, Pomfret, Woodstock",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8500",
+   "email": "Pat.Boyd@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Public Safety and Security (Chair)",
+    "Committee on Children",
+    "Veterans' and Military Affairs"
+   ],
+   "given": "Patrick",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "50",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-chris-stewart",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Chris Stewart",
+   "last": "Stewart",
+   "first": "Chris",
+   "d": "51",
+   "party": "R",
+   "county": "Towns: Killingly, Putnam, Thompson",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "chris.stewart@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Education",
+    "Environment",
+    "Human Services"
+   ],
+   "given": "Chris",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "51",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-kurt-vail",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Kurt Vail",
+   "last": "Vail",
+   "first": "Kurt",
+   "d": "52",
+   "party": "R",
+   "county": "Towns: Somers, Stafford, Union, Woodstock",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "Kurt.Vail@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Government Oversight",
+    "Human Services",
+    "Veterans' and Military Affairs"
+   ],
+   "given": "Kurt",
+   "role": "House Republican Whip",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "52",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-tammy-nuccio",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Tammy Nuccio",
+   "last": "Nuccio",
+   "first": "Tammy",
+   "d": "53",
+   "party": "R",
+   "county": "Towns: Tolland, Vernon, Willington",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106"
+   ],
+   "phone": "860-240-8700",
+   "email": "Tammy.Nuccio@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Appropriations (Ranking Member)",
+    "Executive and Legislative Nominations",
+    "Insurance and Real Estate"
+   ],
+   "given": "Tammy",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "53",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-gregory-haddad",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Gregory Haddad",
+   "last": "Haddad",
+   "first": "Gregory",
+   "d": "54",
+   "party": "D",
+   "county": "Town: Mansfield",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8500",
+   "email": "Gregory.Haddad@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Higher Education and Employment Advancement (Chair)",
+    "Appropriations",
+    "Government Administration and Elections"
+   ],
+   "given": "Gregory",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "54",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-steve-weir",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Steve Weir",
+   "last": "Weir",
+   "first": "Steve",
+   "d": "55",
+   "party": "R",
+   "county": "Towns: Andover, Bolton, Glastonbury, Hebron, Marlborough",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "Steve.Weir@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Labor and Public Employees (Ranking Member)",
+    "Higher Education and Employment Advancement",
+    "Housing"
+   ],
+   "given": "Steve",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "55",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-kevin-brown",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Kevin Brown",
+   "last": "Brown",
+   "first": "Kevin",
+   "d": "56",
+   "party": "D",
+   "county": "Town: Vernon",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Kevin.Brown@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Education (Vice Chair)",
+    "Housing",
+    "Internship"
+   ],
+   "given": "Kevin",
+   "role": "Assistant Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "56",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-jaime-foster",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Jaime Foster",
+   "last": "Foster",
+   "first": "Jaime",
+   "d": "57",
+   "party": "D",
+   "county": "Towns: East Windsor, Ellington, Vernon",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Jaime.Foster@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Veterans' and Military Affairs (Chair)",
+    "Banking",
+    "Energy and Technology"
+   ],
+   "given": "Jaime",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "57",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-john-santanella",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "John Santanella",
+   "last": "Santanella",
+   "first": "John",
+   "d": "58",
+   "party": "D",
+   "county": "Town: Enfield",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "John.Santanella@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Commerce",
+    "Planning and Development",
+    "Public Safety and Security"
+   ],
+   "given": "John",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "58",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-carol-hall",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Carol Hall",
+   "last": "Hall",
+   "first": "Carol",
+   "d": "59",
+   "party": "R",
+   "county": "Towns: East Windsor, Enfield",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "Carol.Hall@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Finance, Revenue and Bonding",
+    "Public Safety and Security",
+    "Transportation"
+   ],
+   "given": "Carol",
+   "role": "Assistant House Republican Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "59",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-jane-garibay",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Jane Garibay",
+   "last": "Garibay",
+   "first": "Jane",
+   "d": "60",
+   "party": "D",
+   "county": "Towns: Windsor, Windsor Locks",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Jane.Garibay@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Aging (Chair)",
+    "Appropriations",
+    "Commerce"
+   ],
+   "given": "Jane",
+   "role": "Assistant Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "60",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-tami-zawistowski",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Tami Zawistowski",
+   "last": "Zawistowski",
+   "first": "Tami",
+   "d": "61",
+   "party": "R",
+   "county": "Towns: East Granby, Suffield, Windsor Locks",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "Tami.Zawistowski@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Finance, Revenue and Bonding",
+    "Planning and Development",
+    "Transportation"
+   ],
+   "given": "Tami",
+   "role": "House Republican Policy Chairman",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "61",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-mark-anderson",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Mark Anderson",
+   "last": "Anderson",
+   "first": "Mark",
+   "d": "62",
+   "party": "R",
+   "county": "Towns: Barkhamsted, Granby, Hartland, New Hartford",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "Mark.Anderson@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Veterans' and Military Affairs (Ranking Member)",
+    "Education",
+    "Environment",
+    "Transportation"
+   ],
+   "given": "Mark",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "62",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-jay-case",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Jay Case",
+   "last": "Case",
+   "first": "Jay",
+   "d": "63",
+   "party": "R",
+   "county": "Towns: Colebrook, Torrington, Winchester",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "Jay.Case@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Human Services (Ranking Member)",
+    "Aging",
+    "Higher Education and Employment Advancement",
+    "Internship"
+   ],
+   "given": "Jay",
+   "role": "House Republican Whip",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "63",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-maria-horn",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Maria Horn",
+   "last": "Horn",
+   "first": "Maria",
+   "d": "64",
+   "party": "D",
+   "county": "Towns: Canaan, Cornwall, Goshen, Kent, Norfolk, North Canaan, Salisbury, Sharon, Washington",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8500",
+   "email": "Maria.Horn@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Finance, Revenue and Bonding (Chair)",
+    "Environment",
+    "Energy and Technology"
+   ],
+   "given": "Maria",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "64",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-joe-canino",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Joe Canino",
+   "last": "Canino",
+   "first": "Joe",
+   "d": "65",
+   "party": "R",
+   "county": "Town: Torrington",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "Joe.Canino@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Energy and Technology",
+    "Internship",
+    "Labor and Public Employees",
+    "Public Safety and Security"
+   ],
+   "given": "Joe",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "65",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-karen-reddington-hughes",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Karen Reddington-Hughes",
+   "last": "Reddington-Hughes",
+   "first": "Karen",
+   "d": "66",
+   "party": "R",
+   "county": "Towns: Bethlehem, Litchfield, Morris, Warren, Woodbury",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "Karen.Reddington-Hughes@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Education",
+    "Environment",
+    "Public Health"
+   ],
+   "given": "Karen",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "66",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-bill-buckbee",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Bill Buckbee",
+   "last": "Buckbee",
+   "first": "Bill",
+   "d": "67",
+   "party": "R",
+   "county": "Town: New Milford",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "Bill.Buckbee@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Commerce",
+    "Energy and Technology",
+    "Veterans' and Military Affairs"
+   ],
+   "given": "Bill",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "67",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-joe-polletta",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Joe Polletta",
+   "last": "Polletta",
+   "first": "Joe",
+   "d": "68",
+   "party": "R",
+   "county": "Towns: Waterbury, Watertown",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "Joe.Polletta@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Finance, Revenue and Bonding (Ranking Member)",
+    "Environment",
+    "Public Health"
+   ],
+   "given": "Joe",
+   "role": "Senior House Republican Whip",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "68",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-jason-buchsbaum",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Jason Buchsbaum",
+   "last": "Buchsbaum",
+   "first": "Jason",
+   "d": "69",
+   "party": "R",
+   "county": "Towns: Bridgewater, New Milford, Roxbury, Southbury",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "Jason.Buchsbaum@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Commerce",
+    "Energy and Technology",
+    "Public Safety and Security"
+   ],
+   "given": "Jason",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "69",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-seth-bronko",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Seth Bronko",
+   "last": "Bronko",
+   "first": "Seth",
+   "d": "70",
+   "party": "R",
+   "county": "Town: Naugatuck",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "Seth.Bronko@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Higher Education and Employment Advancement (Ranking Member)",
+    "Government Administration and Elections",
+    "Transportation"
+   ],
+   "given": "Seth",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "70",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-william-pizzuto",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "William Pizzuto",
+   "last": "Pizzuto",
+   "first": "William",
+   "d": "71",
+   "party": "R",
+   "county": "Towns: Middlebury, Waterbury",
+   "office": [
+    "Legislative Office Bldg, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "William.Pizzuto@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Aging",
+    "Human Services",
+    "Committee on Children"
+   ],
+   "given": "William",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "71",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-larry-butler",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Larry Butler",
+   "last": "Butler",
+   "first": "Larry",
+   "d": "72",
+   "party": "D",
+   "county": "Town: Waterbury",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "800-842-8876",
+   "email": "Larry.Butler@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Finance, Revenue and Bonding",
+    "Human Services",
+    "Housing",
+    "Legislative Management"
+   ],
+   "given": "Larry",
+   "role": "Assistant Deputy Speaker Pro Tempore",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "72",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-ronald-napoli",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Ronald Napoli Jr.",
+   "last": "Napoli",
+   "first": "Ronald",
+   "d": "73",
+   "party": "D",
+   "county": "Town: Waterbury",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Ron.Napoli@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Aging",
+    "Finance, Revenue and Bonding"
+   ],
+   "given": "Ronald",
+   "role": "Assistant Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "73",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-michael-digiovancarlo",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Michael DiGiovancarlo",
+   "last": "DiGiovancarlo",
+   "first": "Michael",
+   "d": "74",
+   "party": "D",
+   "county": "Town: Waterbury",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Michael.DiGiovancarlo@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Public Safety and Security (Vice Chair)",
+    "Aging",
+    "Veterans' and Military Affairs"
+   ],
+   "given": "Michael",
+   "role": "Deputy Majority Whip at Large",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "74",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-geraldo-reyes",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Geraldo Reyes Jr.",
+   "last": "Reyes",
+   "first": "Geraldo",
+   "d": "75",
+   "party": "D",
+   "county": "Town: Waterbury",
+   "office": [
+    "Legislative Office Building, Room 4100",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8500",
+   "email": "Geraldo.Reyes@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Appropriations",
+    "Environment",
+    "Legislative Management",
+    "Transportation"
+   ],
+   "given": "Geraldo",
+   "role": "Deputy Speaker Pro Tempore",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "75",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-john-piscopo",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "John Piscopo",
+   "last": "Piscopo",
+   "first": "John",
+   "d": "76",
+   "party": "R",
+   "county": "Towns: Burlington, Harwinton, Litchfield, Thomaston",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "John.Piscopo@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Environment",
+    "Energy and Technology",
+    "Finance, Revenue and Bonding",
+    "Legislative Management"
+   ],
+   "given": "John",
+   "role": "Chief House Republican Whip",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "76",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-cara-christine-pavalock-d-amato",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Cara Christine Pavalock-D'Amato",
+   "last": "Pavalock-D'Amato",
+   "first": "Cara Christine",
+   "d": "77",
+   "party": "R",
+   "county": "Town: Bristol",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "Cara.Pavalock-DAmato@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Insurance and Real Estate (Ranking Member)",
+    "Appropriations",
+    "Judiciary"
+   ],
+   "given": "Cara Christine",
+   "role": "House Republican Whip",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "77",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-joe-hoxha",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Joe Hoxha",
+   "last": "Hoxha",
+   "first": "Joe",
+   "d": "78",
+   "party": "R",
+   "county": "Towns: Bristol, Plymouth",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "joe.hoxha@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Banking (Ranking Member)",
+    "Appropriations",
+    "Government Administration and Elections"
+   ],
+   "given": "Joe",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "78",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-mary-fortier",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Mary Fortier",
+   "last": "Fortier",
+   "first": "Mary",
+   "d": "79",
+   "party": "D",
+   "county": "Town: Bristol",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Mary.Fortier@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Aging (Vice Chair)",
+    "Higher Education and Employment Advancement",
+    "Human Services"
+   ],
+   "given": "Mary",
+   "role": "Assistant Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "79",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-gale-mastrofrancesco",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Gale Mastrofrancesco",
+   "last": "Mastrofrancesco",
+   "first": "Gale",
+   "d": "80",
+   "party": "R",
+   "county": "Towns: Southington, Wolcott",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "Gale.Mastrofrancesco@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Government Administration and Elections (Ranking Member)",
+    "Human Services",
+    "Committee on Children",
+    "Labor and Public Employees"
+   ],
+   "given": "Gale",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "80",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-christopher-poulos",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Christopher Poulos",
+   "last": "Poulos",
+   "first": "Christopher",
+   "d": "81",
+   "party": "D",
+   "county": "Town: Southington",
+   "office": [
+    "Legislative Office Building, Room 4100",
+    "Hartford, CT 06106"
+   ],
+   "phone": "860-240-8585",
+   "email": "Christopher.Poulos@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Education",
+    "Public Safety and Security",
+    "Veterans' and Military Affairs"
+   ],
+   "given": "Christopher",
+   "role": "Assistant Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "81",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-michael-quinn",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Michael Quinn",
+   "last": "Quinn",
+   "first": "Michael",
+   "d": "82",
+   "party": "D",
+   "county": "Town: Meriden",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "MichaelD.Quinn@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Executive and Legislative Nominations",
+    "Judiciary",
+    "Public Safety and Security"
+   ],
+   "given": "Michael",
+   "role": "Assistant Majority Whip",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "82",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-jonathan-fazzino",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Jonathan Fazzino",
+   "last": "Fazzino",
+   "first": "Jonathan",
+   "d": "83",
+   "party": "D",
+   "county": "Towns: Berlin, Cheshire, Meriden",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "jack.Fazzino@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Judiciary (Vice Chair)",
+    "Executive and Legislative Nominations",
+    "Transportation"
+   ],
+   "given": "Jonathan",
+   "role": "Assistant Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "83",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-hilda-santiago",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Hilda Santiago",
+   "last": "Santiago",
+   "first": "Hilda",
+   "d": "84",
+   "party": "D",
+   "county": "Town: Meriden",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8500",
+   "email": "Hilda.Santiago@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Finance, Revenue and Bonding",
+    "Government Administration and Elections",
+    "Human Services",
+    "Legislative Management"
+   ],
+   "given": "Hilda",
+   "role": "Deputy Speaker Pro Tempore",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "84",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-mary-mushinsky",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Mary Mushinsky",
+   "last": "Mushinsky",
+   "first": "Mary",
+   "d": "85",
+   "party": "D",
+   "county": "Town: Wallingford",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8500",
+   "email": "Mary.Mushinsky@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Environment",
+    "Energy and Technology",
+    "Finance, Revenue and Bonding"
+   ],
+   "given": "Mary",
+   "role": "Assistant Deputy Speaker Pro Tempore",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "85",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-vincent-candelora",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Vincent Candelora",
+   "last": "Candelora",
+   "first": "Vincent",
+   "d": "86",
+   "party": "R",
+   "county": "Towns: Durham, East Haven, Guilford, North Branford",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "Vincent.Candelora@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Legislative Management (Ranking Member)"
+   ],
+   "given": "Vincent",
+   "role": "House Republican Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "86",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-dave-yaccarino",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Dave Yaccarino",
+   "last": "Yaccarino",
+   "first": "Dave",
+   "d": "87",
+   "party": "R",
+   "county": "Town: North Haven",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "dave.yaccarino@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Executive and Legislative Nominations (Ranking Member)",
+    "Energy and Technology",
+    "Finance, Revenue and Bonding",
+    "General Law"
+   ],
+   "given": "Dave",
+   "role": "Senior House Republican Whip",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "87",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-josh-elliott",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Josh Elliott",
+   "last": "Elliott",
+   "first": "Josh",
+   "d": "88",
+   "party": "D",
+   "county": "Town: Hamden",
+   "office": [
+    "Legislative Office Building, Room 4100",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8500",
+   "email": "Josh.Elliott@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Finance, Revenue and Bonding",
+    "Judiciary",
+    "Public Health"
+   ],
+   "given": "Josh",
+   "role": "Deputy Speaker of the House",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "88",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-lezlye-zupkus",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Lezlye Zupkus",
+   "last": "Zupkus",
+   "first": "Lezlye",
+   "d": "89",
+   "party": "R",
+   "county": "Towns: Bethany, Cheshire, Prospect, Waterbury",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "Lezlye.Zupkus@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Education (Ranking Member)",
+    "Finance, Revenue and Bonding",
+    "Public Health"
+   ],
+   "given": "Lezlye",
+   "role": "Deputy House Republican Leader At-Large",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "89",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-craig-fishbein",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Craig Fishbein",
+   "last": "Fishbein",
+   "first": "Craig",
+   "d": "90",
+   "party": "R",
+   "county": "Towns: Middlefield, Wallingford",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "Craig.Fishbein@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Judiciary (Ranking Member)",
+    "Public Safety and Security",
+    "Regulation Review"
+   ],
+   "given": "Craig",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "90",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-laurie-sweet",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Laurie Sweet",
+   "last": "Sweet",
+   "first": "Laurie",
+   "d": "91",
+   "party": "D",
+   "county": "Town: Hamden",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Laurie.Sweet@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Environment",
+    "Higher Education and Employment Advancement",
+    "Housing"
+   ],
+   "given": "Laurie",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "91",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-patricia-dillon",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Patricia Dillon",
+   "last": "Dillon",
+   "first": "Patricia",
+   "d": "92",
+   "party": "D",
+   "county": "Town: New Haven",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8500",
+   "email": "Patricia.Dillon@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Appropriations",
+    "Environment",
+    "Judiciary"
+   ],
+   "given": "Patricia",
+   "role": "Deputy Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "92",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-toni-walker",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Toni Walker",
+   "last": "Walker",
+   "first": "Toni",
+   "d": "93",
+   "party": "D",
+   "county": "Town: New Haven",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8500",
+   "email": "Toni.Walker@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Appropriations (Chair)",
+    "Judiciary"
+   ],
+   "given": "Toni",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "93",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-steven-winter",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Steven Winter",
+   "last": "Winter",
+   "first": "Steven",
+   "d": "94",
+   "party": "D",
+   "county": "Towns: Hamden, New Haven",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8500",
+   "email": "steve.winter@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Energy and Technology",
+    "Finance, Revenue and Bonding",
+    "Planning and Development"
+   ],
+   "given": "Steven",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "94",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-juan-candelaria",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Juan Candelaria",
+   "last": "Candelaria",
+   "first": "Juan",
+   "d": "95",
+   "party": "D",
+   "county": "Town: New Haven",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8500",
+   "email": "Juan.Candelaria@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Appropriations",
+    "Education"
+   ],
+   "given": "Juan",
+   "role": "Deputy Speaker Pro Tempore",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "95",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-roland-lemar",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Roland Lemar",
+   "last": "Lemar",
+   "first": "Roland",
+   "d": "96",
+   "party": "D",
+   "county": "Town: New Haven",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8500",
+   "email": "roland.lemar@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "General Law (Chair)",
+    "Finance, Revenue and Bonding",
+    "Planning and Development"
+   ],
+   "given": "Roland",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "96",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-alphonse-paolillo",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Alphonse Paolillo Jr.",
+   "last": "Paolillo",
+   "first": "Alphonse",
+   "d": "97",
+   "party": "D",
+   "county": "Town: New Haven",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8500",
+   "email": "Alphonse.Paolillo@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Finance, Revenue and Bonding",
+    "General Law",
+    "Public Safety and Security"
+   ],
+   "given": "Alphonse",
+   "role": "Assistant Deputy Speaker Pro Tempore",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "97",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-moira-rader",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Moira Rader",
+   "last": "Rader",
+   "first": "Moira",
+   "d": "98",
+   "party": "D",
+   "county": "Towns: Branford, Guilford",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Moira.Rader@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Finance, Revenue and Bonding (Vice Chair)",
+    "Education",
+    "Planning and Development",
+    "Regulation Review"
+   ],
+   "given": "Moira",
+   "role": "Assistant Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "98",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-joseph-zullo",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Joseph Zullo",
+   "last": "Zullo",
+   "first": "Joseph",
+   "d": "99",
+   "party": "R",
+   "county": "Town: East Haven",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "joe.zullo@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Finance, Revenue and Bonding",
+    "Housing",
+    "Planning and Development"
+   ],
+   "given": "Joseph",
+   "role": "Assistant Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "99",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-kai-belton",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Kai Belton",
+   "last": "Belton",
+   "first": "Kai",
+   "d": "100",
+   "party": "D",
+   "county": "Town: Middletown",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "kai.belton@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Public Health (Vice Chair)",
+    "Appropriations",
+    "Committee on Children"
+   ],
+   "given": "Kai",
+   "role": "Assistant Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "100",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-john-michael-parker",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "John-Michael Parker",
+   "last": "Parker",
+   "first": "John-Michael",
+   "d": "101",
+   "party": "D",
+   "county": "Towns: Durham, Madison",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "JohnMichael.Parker@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Environment (Chair)",
+    "Education",
+    "Public Health"
+   ],
+   "given": "John-Michael",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "101",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-robin-comey",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Robin Comey",
+   "last": "Comey",
+   "first": "Robin",
+   "d": "102",
+   "party": "D",
+   "county": "Town: Branford",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Robin.Comey@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Human Services (Vice Chair)",
+    "Education",
+    "Committee on Children"
+   ],
+   "given": "Robin",
+   "role": "Assistant Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "102",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-liz-linehan",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Liz Linehan",
+   "last": "Linehan",
+   "first": "Liz",
+   "d": "103",
+   "party": "D",
+   "county": "Towns: Cheshire, Hamden, Wallingford",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8500",
+   "email": "Liz.Linehan@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Executive and Legislative Nominations",
+    "Public Safety and Security"
+   ],
+   "given": "Liz",
+   "role": "Deputy Speaker of the House",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "103",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-kara-rochelle",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Kara Rochelle",
+   "last": "Rochelle",
+   "first": "Kara",
+   "d": "104",
+   "party": "D",
+   "county": "Towns: Ansonia, Derby",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Kara.Rochelle@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Higher Education and Employment Advancement (Vice Chair)",
+    "Commerce",
+    "Public Safety and Security"
+   ],
+   "given": "Kara",
+   "role": "Deputy Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "104",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-nicole-klarides-ditria",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Nicole Klarides-Ditria",
+   "last": "Klarides-Ditria",
+   "first": "Nicole",
+   "d": "105",
+   "party": "R",
+   "county": "Towns: Beacon Falls, Derby, Seymour",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "Nicole.Klarides-Ditria@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Public Health (Ranking Member)",
+    "Finance, Revenue and Bonding",
+    "Regulation Review"
+   ],
+   "given": "Nicole",
+   "role": "House Republican Whip",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "105",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-mitch-bolinsky",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Mitch Bolinsky",
+   "last": "Bolinsky",
+   "first": "Mitch",
+   "d": "106",
+   "party": "R",
+   "county": "Town: Newtown",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "Mitch.Bolinsky@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Aging (Ranking Member)",
+    "Appropriations",
+    "Education"
+   ],
+   "given": "Mitch",
+   "role": "Assistant House Republican Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "106",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-martin-foncello",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Martin Foncello",
+   "last": "Foncello",
+   "first": "Martin",
+   "d": "107",
+   "party": "R",
+   "county": "Towns: Bethel, Brookfield, Newtown",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "Martin.Foncello@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Appropriations",
+    "Education",
+    "Government Administration and Elections"
+   ],
+   "given": "Martin",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "107",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-patrick-callahan",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Patrick Callahan",
+   "last": "Callahan",
+   "first": "Patrick",
+   "d": "108",
+   "party": "R",
+   "county": "Towns: Danbury, New Fairfield, New Milford, Sherman",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "Patrick.Callahan@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Environment (Ranking Member)",
+    "Judiciary",
+    "Transportation"
+   ],
+   "given": "Patrick",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "108",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-farley-santos",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Farley Santos",
+   "last": "Santos",
+   "first": "Farley",
+   "d": "109",
+   "party": "D",
+   "county": "Town: Danbury",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Farley.Santos@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Banking (Vice Chair)",
+    "General Law",
+    "Government Oversight",
+    "Veterans' and Military Affairs"
+   ],
+   "given": "Farley",
+   "role": "Assistant Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "109",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-bob-godfrey",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Bob Godfrey",
+   "last": "Godfrey",
+   "first": "Bob",
+   "d": "110",
+   "party": "D",
+   "county": "Town: Danbury",
+   "office": [
+    "Legislative Office Building, Room 4100",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8500",
+   "email": "Bob.Godfrey@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Executive and Legislative Nominations (Vice Chair)",
+    "Judiciary",
+    "Legislative Management",
+    "Regulation Review"
+   ],
+   "given": "Bob",
+   "role": "Deputy Speaker Pro Tempore",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "110",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-aimee-berger-girvalo",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Aimee Berger-Girvalo",
+   "last": "Berger-Girvalo",
+   "first": "Aimee",
+   "d": "111",
+   "party": "D",
+   "county": "Town: Ridgefield",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Aimee.Berger-Girvalo@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Transportation (Chair)",
+    "Finance, Revenue and Bonding",
+    "Public Health"
+   ],
+   "given": "Aimee",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "111",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-tony-scott",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Tony Scott",
+   "last": "Scott",
+   "first": "Tony",
+   "d": "112",
+   "party": "R",
+   "county": "Towns: Easton, Monroe, Trumbull",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "Tony.Scott@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Housing (Ranking Member)",
+    "Executive and Legislative Nominations",
+    "Human Services"
+   ],
+   "given": "Tony",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "112",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-jason-perillo",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Jason Perillo",
+   "last": "Perillo",
+   "first": "Jason",
+   "d": "113",
+   "party": "R",
+   "current": false,
+   "left": "2025-02-27",
+   "since": "2025-01-08",
+   "terms": [
+    {
+     "d": "113",
+     "from": "2025-01-08",
+     "to": "2025-02-27"
+    }
+   ],
+   "role": "",
+   "leader": null,
+   "email": "",
+   "contact": "",
+   "office": [],
+   "phone": "",
+   "committees": []
+  },
+  {
+   "id": "h-amy-romano",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Amy Romano",
+   "last": "Romano",
+   "first": "Amy",
+   "d": "113",
+   "party": "R",
+   "county": "Town: Shelton",
+   "office": [
+    "Legislative Office Bldg, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "amy.romano@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Education",
+    "Finance, Revenue and Bonding",
+    "Public Health"
+   ],
+   "given": "Amy",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-04-25",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "113",
+     "from": "2025-04-25",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-mary-welander",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Mary Welander",
+   "last": "Welander",
+   "first": "Mary",
+   "d": "114",
+   "party": "D",
+   "county": "Towns: Derby, Hamden, Orange, Woodbridge",
+   "office": [
+    "Legislative Office Building, Room 4100",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Mary.Welander@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Committee on Children (Vice Chair)",
+    "Regulation Review (Ranking Member)",
+    "Education"
+   ],
+   "given": "Mary",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "114",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-william-heffernan",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "William Heffernan",
+   "last": "Heffernan",
+   "first": "William",
+   "d": "115",
+   "party": "D",
+   "county": "Town: West Haven",
+   "office": [
+    "Legislative Office Bldg, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8500",
+   "email": "Bill.Heffernan@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Commerce",
+    "Public Safety and Security",
+    "Veterans' and Military Affairs"
+   ],
+   "given": "William",
+   "role": "Assistant Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "115",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-trenee-mcgee",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Trenee McGee",
+   "last": "McGee",
+   "first": "Trenee",
+   "d": "116",
+   "party": "D",
+   "county": "Towns: New Haven, West Haven",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Trenee.McGee@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Education",
+    "Finance, Revenue and Bonding",
+    "Government Oversight",
+    "Committee on Children"
+   ],
+   "given": "Trenee",
+   "role": "Deputy Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "116",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-michael-mj-shannon",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Michael \"MJ\" Shannon Jr.",
+   "last": "Shannon",
+   "first": "Michael \"MJ\"",
+   "d": "117",
+   "party": "D",
+   "county": "Towns: Milford, Orange, West Haven",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "mj.shannon@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Environment",
+    "Finance, Revenue and Bonding",
+    "Government Administration and Elections"
+   ],
+   "given": "Michael \"MJ\"",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "117",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-frank-smith",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Frank Smith",
+   "last": "Smith",
+   "first": "Frank",
+   "d": "118",
+   "party": "D",
+   "county": "Town: Milford",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Frank.Smith@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Education",
+    "Environment",
+    "Transportation"
+   ],
+   "given": "Frank",
+   "role": "Assistant Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "118",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-kathy-kennedy",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Kathy Kennedy",
+   "last": "Kennedy",
+   "first": "Kathy",
+   "d": "119",
+   "party": "R",
+   "county": "Towns: Milford, Orange",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "Kathy.Kennedy@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Transportation (Ranking Member)",
+    "Appropriations",
+    "Education",
+    "Public Health"
+   ],
+   "given": "Kathy",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "119",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-kaitlyn-shake",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Kaitlyn Shake",
+   "last": "Shake",
+   "first": "Kaitlyn",
+   "d": "120",
+   "party": "D",
+   "county": "Town: Stratford",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "kaitlyn.shake@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Human Services",
+    "Labor and Public Employees",
+    "Public Safety and Security"
+   ],
+   "given": "Kaitlyn",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "120",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-joseph-gresko",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Joseph Gresko",
+   "last": "Gresko",
+   "first": "Joseph",
+   "d": "121",
+   "party": "D",
+   "county": "Town: Stratford",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106"
+   ],
+   "phone": "860-240-0454",
+   "email": "Joseph.Gresko@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Environment",
+    "Energy and Technology",
+    "Executive and Legislative Nominations",
+    "Legislative Management"
+   ],
+   "given": "Joseph",
+   "role": "Deputy Speaker of the House",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "121",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-ben-mcgorty",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Ben McGorty",
+   "last": "McGorty",
+   "first": "Ben",
+   "d": "122",
+   "party": "R",
+   "county": "Towns: Shelton, Stratford, Trumbull",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "Ben.McGorty@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Commerce",
+    "Public Safety and Security",
+    "Regulation Review"
+   ],
+   "given": "Ben",
+   "role": "Assistant House Republican Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "122",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-david-rutigliano",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "David Rutigliano",
+   "last": "Rutigliano",
+   "first": "David",
+   "d": "123",
+   "party": "R",
+   "county": "Town: Trumbull",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "David.Rutigliano@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "General Law (Ranking Member)",
+    "Executive and Legislative Nominations",
+    "Finance, Revenue and Bonding",
+    "Judiciary",
+    "Legislative Management"
+   ],
+   "given": "David",
+   "role": "Deputy House Republican Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "123",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-andre-baker",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Andre Baker Jr.",
+   "last": "Baker",
+   "first": "Andre",
+   "d": "124",
+   "party": "D",
+   "county": "Town: Bridgeport",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Andre.Baker@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Appropriations",
+    "Banking",
+    "Planning and Development"
+   ],
+   "given": "Andre",
+   "role": "Majority Whip at Large",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "124",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-tom-o-dea",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Tom O'Dea",
+   "last": "O'Dea",
+   "first": "Tom",
+   "d": "125",
+   "party": "R",
+   "county": "Towns: Darien, New Canaan, Stamford",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "Tom.ODea@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Environment",
+    "Judiciary",
+    "Legislative Management",
+    "Transportation"
+   ],
+   "given": "Tom",
+   "role": "Deputy House Republican Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "125",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-fred-gee",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Fred Gee Jr.",
+   "last": "Gee",
+   "first": "Fred",
+   "d": "126",
+   "party": "D",
+   "county": "Town: Bridgeport",
+   "office": [
+    "Legislative Office Building, Room 4100",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Fred.Gee@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Banking",
+    "Finance, Revenue and Bonding",
+    "Public Safety and Security"
+   ],
+   "given": "Fred",
+   "role": "Assistant Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "126",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-marcus-brown",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Marcus Brown",
+   "last": "Brown",
+   "first": "Marcus",
+   "d": "127",
+   "party": "D",
+   "county": "Town: Bridgeport",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Marcus.Brown@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Transportation (Vice Chair)",
+    "Appropriations",
+    "Judiciary"
+   ],
+   "given": "Marcus",
+   "role": "Assistant Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "127",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-christopher-rosario",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Christopher Rosario",
+   "last": "Rosario",
+   "first": "Christopher",
+   "d": "128",
+   "party": "D",
+   "county": "Town: Bridgeport",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8500",
+   "email": "Christopher.Rosario@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Appropriations",
+    "Government Administration and Elections",
+    "Transportation"
+   ],
+   "given": "Christopher",
+   "role": "Deputy Speaker Pro Tempore",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "128",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-steven-stafstrom",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Steven Stafstrom",
+   "last": "Stafstrom",
+   "first": "Steven",
+   "d": "129",
+   "party": "D",
+   "county": "Town: Bridgeport",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8500",
+   "email": "Steven.Stafstrom@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Judiciary (Chair)",
+    "Finance, Revenue and Bonding"
+   ],
+   "given": "Steven",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "129",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-antonio-felipe",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Antonio Felipe",
+   "last": "Felipe",
+   "first": "Antonio",
+   "d": "130",
+   "party": "D",
+   "county": "Town: Bridgeport",
+   "office": [
+    "Legislative Office Bldg, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "antonio.felipe@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Housing (Chair)",
+    "Appropriations",
+    "Education"
+   ],
+   "given": "Antonio",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "130",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-arnold-jensen",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Arnold Jensen",
+   "last": "Jensen",
+   "first": "Arnold",
+   "d": "131",
+   "party": "R",
+   "county": "Towns: Naugatuck, Oxford, Southbury",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "Arnold.Jensen@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Environment",
+    "Energy and Technology",
+    "General Law",
+    "Housing"
+   ],
+   "given": "Arnold",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "131",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-jennifer-leeper",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Jennifer Leeper",
+   "last": "Leeper",
+   "first": "Jennifer",
+   "d": "132",
+   "party": "D",
+   "county": "Town: Fairfield",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Jennifer.Leeper@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Education (Chair)",
+    "Appropriations",
+    "Environment"
+   ],
+   "given": "Jennifer",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "132",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-cristin-mccarthy-vahey",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Cristin McCarthy Vahey",
+   "last": "McCarthy Vahey",
+   "first": "Cristin",
+   "d": "133",
+   "party": "D",
+   "county": "Towns: Bridgeport, Fairfield",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8362",
+   "email": "Cristin.McCarthyVahey@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Public Health (Chair)",
+    "Appropriations",
+    "Transportation"
+   ],
+   "given": "Cristin",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "133",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-sarah-keitt",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Sarah Keitt",
+   "last": "Keitt",
+   "first": "Sarah",
+   "d": "134",
+   "party": "D",
+   "county": "Towns: Fairfield, Trumbull",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "sarah.keitt@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Commerce (Vice Chair)",
+    "Human Services",
+    "Committee on Children",
+    "Public Health"
+   ],
+   "given": "Sarah",
+   "role": "Assistant Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "134",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-anne-hughes",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Anne Hughes",
+   "last": "Hughes",
+   "first": "Anne",
+   "d": "135",
+   "party": "D",
+   "county": "Towns: Easton, Redding, Weston",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Anne.Hughes@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Aging",
+    "Energy and Technology",
+    "Human Services",
+    "Labor and Public Employees"
+   ],
+   "given": "Anne",
+   "role": "Assistant Majority Whip",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "135",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-jonathan-steinberg",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Jonathan Steinberg",
+   "last": "Steinberg",
+   "first": "Jonathan",
+   "d": "136",
+   "party": "D",
+   "county": "Town: Westport",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-0562",
+   "email": "Jonathan.Steinberg@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Energy and Technology (Chair)",
+    "Environment",
+    "Public Health"
+   ],
+   "given": "Jonathan",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "136",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-kadeem-roberts",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Kadeem Roberts",
+   "last": "Roberts",
+   "first": "Kadeem",
+   "d": "137",
+   "party": "D",
+   "county": "Town: Norwalk",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Kadeem.Roberts@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Housing (Vice Chair)",
+    "Education",
+    "Judiciary"
+   ],
+   "given": "Kadeem",
+   "role": "Assistant Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "137",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-kenneth-gucker",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Kenneth Gucker",
+   "last": "Gucker",
+   "first": "Kenneth",
+   "d": "138",
+   "party": "D",
+   "county": "Town: Danbury",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8500",
+   "email": "ken.gucker@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Government Oversight (Vice Chair)",
+    "Education",
+    "Environment",
+    "Planning and Development"
+   ],
+   "given": "Kenneth",
+   "role": "Assistant Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "138",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-kevin-ryan",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Kevin Ryan",
+   "last": "Ryan",
+   "first": "Kevin",
+   "d": "139",
+   "party": "D",
+   "current": false,
+   "left": "2025-11-23",
+   "since": "2025-01-08",
+   "terms": [
+    {
+     "d": "139",
+     "from": "2025-01-08",
+     "to": "2025-11-23"
+    }
+   ],
+   "role": "",
+   "leader": null,
+   "email": "",
+   "contact": "",
+   "office": [],
+   "phone": "",
+   "committees": []
+  },
+  {
+   "id": "h-larry-pemberton",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Larry Pemberton Jr.",
+   "last": "Pemberton",
+   "first": "Larry",
+   "d": "139",
+   "party": "D",
+   "county": "Towns: Ledyard, Montville, Norwich",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8500",
+   "email": "larry.pemberton@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Education",
+    "General Law"
+   ],
+   "given": "Larry",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2026-01-21",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "139",
+     "from": "2026-01-21",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-travis-simms",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Travis Simms",
+   "last": "Simms",
+   "first": "Travis",
+   "d": "140",
+   "party": "D",
+   "county": "Town: Norwalk",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Travis.Simms@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Appropriations",
+    "Judiciary",
+    "Transportation"
+   ],
+   "given": "Travis",
+   "role": "Assistant Deputy Speaker of the House",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "140",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-tracy-marra",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Tracy Marra",
+   "last": "Marra",
+   "first": "Tracy",
+   "d": "141",
+   "party": "R",
+   "county": "Towns: Darien, Norwalk",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "Tracy.Marra@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Energy and Technology (Ranking Member)",
+    "Public Health",
+    "Transportation"
+   ],
+   "given": "Tracy",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "141",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-lucy-dathan",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Lucy Dathan",
+   "last": "Dathan",
+   "first": "Lucy",
+   "d": "142",
+   "party": "D",
+   "county": "Towns: New Canaan, Norwalk",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8376",
+   "email": "Lucy.Dathan@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Government Oversight (Chair)",
+    "Appropriations",
+    "Human Services"
+   ],
+   "given": "Lucy",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "142",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-dominique-johnson",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Dominique Johnson",
+   "last": "Johnson",
+   "first": "Dominique",
+   "d": "143",
+   "party": "D",
+   "county": "Towns: Norwalk, Westport",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Dominique.Johnson@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Environment",
+    "Government Administration and Elections",
+    "Judiciary"
+   ],
+   "given": "Dominique",
+   "role": "Deputy Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "143",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-hubert-delany",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Hubert Delany",
+   "last": "Delany",
+   "first": "Hubert",
+   "d": "144",
+   "party": "D",
+   "county": "Town: Stamford",
+   "office": [
+    "Legislative Office Bldg, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Hubert.Delany@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Veterans' and Military Affairs (Vice Chair)",
+    "Appropriations",
+    "Judiciary"
+   ],
+   "given": "Hubert",
+   "role": "Assistant Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "144",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-corey-paris",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Corey Paris",
+   "last": "Paris",
+   "first": "Corey",
+   "d": "145",
+   "party": "D",
+   "county": "Town: Stamford",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "corey.paris@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Committee on Children (Chair)",
+    "Appropriations (Vice Chair)",
+    "Higher Education and Employment Advancement"
+   ],
+   "given": "Corey",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "145",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-eilish-collins-main",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Eilish Collins Main",
+   "last": "Collins Main",
+   "first": "Eilish",
+   "d": "146",
+   "party": "D",
+   "county": "Town: Stamford",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Eilish.CollinsMain@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Commerce",
+    "Higher Education and Employment Advancement",
+    "Transportation"
+   ],
+   "given": "Eilish",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "146",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-matt-blumenthal",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Matt Blumenthal",
+   "last": "Blumenthal",
+   "first": "Matt",
+   "d": "147",
+   "party": "D",
+   "county": "Town: Stamford",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Matt.Blumenthal@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Government Administration and Elections (Chair)",
+    "Judiciary",
+    "Transportation"
+   ],
+   "given": "Matt",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "147",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-jonathan-jacobson",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Jonathan Jacobson",
+   "last": "Jacobson",
+   "first": "Jonathan",
+   "d": "148",
+   "party": "D",
+   "county": "Town: Stamford",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "jonathan.jacobson@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Environment",
+    "Judiciary",
+    "Transportation"
+   ],
+   "given": "Jonathan",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "148",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-tina-courpas",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Tina Courpas",
+   "last": "Courpas",
+   "first": "Tina",
+   "d": "149",
+   "party": "R",
+   "county": "Towns: Greenwich, Stamford",
+   "office": [
+    "Legislative Office Building, Room 4200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8700",
+   "email": "Tina.Courpas@housegop.ct.gov",
+   "contact": "",
+   "committees": [
+    "Appropriations",
+    "Education",
+    "Housing"
+   ],
+   "given": "Tina",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "149",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-stephen-meskers",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Stephen Meskers",
+   "last": "Meskers",
+   "first": "Stephen",
+   "d": "150",
+   "party": "D",
+   "county": "Town: Greenwich",
+   "office": [
+    "Legislative Office Building, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "Stephen.Meskers@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Commerce (Chair)",
+    "Human Services",
+    "Insurance and Real Estate"
+   ],
+   "given": "Stephen",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "150",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "h-hector-arzeno",
+   "ch": "h",
+   "first_seen": "2026-12-09",
+   "name": "Hector Arzeno",
+   "last": "Arzeno",
+   "first": "Hector",
+   "d": "151",
+   "party": "D",
+   "county": "Town: Greenwich",
+   "office": [
+    "300 Capitol Ave., LOB, Room 4000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8585",
+   "email": "hector.arzeno@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Education",
+    "Environment",
+    "Transportation"
+   ],
+   "given": "Hector",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/hlist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "151",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "s-john-fonfara",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "John W. Fonfara",
+   "last": "Fonfara",
+   "first": "John",
+   "d": "1",
+   "party": "D",
+   "county": "Towns: Hartford and Wethersfield",
+   "office": [
+    "Legislative Office Building, Room 3705",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-0043",
+   "email": "",
+   "contact": "https://www.senatedems.ct.gov/senator/john-fonfara/email-contact",
+   "committees": [
+    "Finance, Revenue and Bonding (Chair)",
+    "General Law (Vice Chair)",
+    "Executive and Legislative Nominations",
+    "Legislative Management",
+    "Planning and Development",
+    "Public Safety and Security"
+   ],
+   "given": "John",
+   "role": "Deputy Senate President Pro Tempore",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/slist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "1",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "s-douglas-mccrory",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Douglas McCrory",
+   "last": "McCrory",
+   "first": "Douglas",
+   "d": "2",
+   "party": "D",
+   "county": "Towns: Hartford, Bloomfield and Windsor",
+   "office": [
+    "Legislative Office Building, Room 3105",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8600",
+   "email": "",
+   "contact": "https://www.senatedems.ct.gov/senator/doug-mccrory/email-contact",
+   "committees": [
+    "Education (Chair)",
+    "Government Oversight (Vice Chair)",
+    "Public Health (Vice Chair)",
+    "Appropriations",
+    "Energy and Technology",
+    "Housing",
+    "Planning and Development"
+   ],
+   "given": "Douglas",
+   "role": "Deputy Senate President Pro Tempore",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/slist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "2",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "s-saud-anwar",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Saud Anwar",
+   "last": "Anwar",
+   "first": "Saud",
+   "d": "3",
+   "party": "D",
+   "county": "Towns: East Hartford, East Windsor, Ellington, and South Windsor",
+   "office": [
+    "Legislative Office Building, Room 3300",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8600",
+   "email": "",
+   "contact": "https://www.senatedems.ct.gov/senator/saud-anwar/email-contact",
+   "committees": [
+    "Public Health (Chair)",
+    "Insurance and Real Estate (Vice Chair)",
+    "Appropriations",
+    "Human Services",
+    "Housing"
+   ],
+   "given": "Saud",
+   "role": "Deputy Senate President Pro Tempore",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/slist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "3",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "s-md-rahman",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "MD Rahman",
+   "last": "Rahman",
+   "first": "MD",
+   "d": "4",
+   "party": "D",
+   "county": "Towns: Andover, Bolton, Glastonbury and Manchester",
+   "office": [
+    "Legislative Office Building, Room 3300",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8600",
+   "email": "",
+   "contact": "https://www.senatedems.ct.gov/senator/md-rahman/email-contact",
+   "committees": [
+    "Planning and Development (Chair)",
+    "Commerce (Vice Chair)",
+    "Finance, Revenue and Bonding",
+    "Judiciary",
+    "Public Health"
+   ],
+   "given": "MD",
+   "role": "Deputy Senate President Pro Tempore",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/slist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "4",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "s-derek-slap",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Derek Slap",
+   "last": "Slap",
+   "first": "Derek",
+   "d": "5",
+   "party": "D",
+   "county": "Towns: Bloomfield, Burlington, Farmington, and West Hartford",
+   "office": [
+    "Legislative Office Building, Room 1000",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-1436",
+   "email": "",
+   "contact": "https://www.senatedems.ct.gov/senator/derek-slap/email-contact",
+   "committees": [
+    "Higher Education and Employment Advancement (Chair)",
+    "Public Safety and Security (Vice Chair)",
+    "Appropriations",
+    "Government Oversight",
+    "Public Health"
+   ],
+   "given": "Derek",
+   "role": "Deputy Senate Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/slist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "5",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "s-rick-lopes",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Rick Lopes",
+   "last": "Lopes",
+   "first": "Rick",
+   "d": "6",
+   "party": "D",
+   "county": "Towns: Berlin, Farmington and New Britain",
+   "office": [
+    "Legislative Office Building",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8600",
+   "email": "",
+   "contact": "https://www.senatedems.ct.gov/senator/rick-lopes/email-contact",
+   "committees": [
+    "Environment (Chair)",
+    "Transportation (Vice Chair)",
+    "Finance, Revenue and Bonding",
+    "General Law",
+    "Government Oversight",
+    "Legislative Management"
+   ],
+   "given": "Rick",
+   "role": "Deputy Senate Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/slist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "6",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "s-john-kissel",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "John A. Kissel",
+   "last": "Kissel",
+   "first": "John",
+   "d": "7",
+   "party": "R",
+   "county": "Towns: East Granby, Ellington, Enfield, Granby, Somers, Suffield, Windsor, and Windsor Locks",
+   "office": [
+    "Legislative Office Building, Room 3400",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-0531",
+   "email": "John.A.Kissel@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Judiciary (Ranking Member)",
+    "Regulation Review (Ranking Member)",
+    "Finance, Revenue and Bonding",
+    "General Law"
+   ],
+   "given": "John",
+   "role": "Chief Deputy Senate Republican Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/slist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "7",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "s-paul-honig",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Paul Honig",
+   "last": "Honig",
+   "first": "Paul",
+   "d": "8",
+   "party": "D",
+   "county": "Towns: Avon, Barkhamsted, Canton, Colebrook, Granby, Hartland, Harwinton, New Hartford, Norfolk, Simsbury, and Torrington",
+   "office": [
+    "Legislative Office Building, Room 3300",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8600",
+   "email": "",
+   "contact": "https://www.senatedems.ct.gov/senator/paul-honig/email-contact",
+   "committees": [
+    "Veterans' and Military Affairs (Chair)",
+    "Banking (Vice Chair)",
+    "Government Administration and Elections (Vice Chair)",
+    "Finance, Revenue and Bonding",
+    "Insurance and Real Estate",
+    "Planning and Development",
+    "Public Safety and Security"
+   ],
+   "given": "Paul",
+   "role": "Deputy Senate Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/slist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "8",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "s-matthew-lesser",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Matthew L. Lesser",
+   "last": "Lesser",
+   "first": "Matthew",
+   "d": "9",
+   "party": "D",
+   "county": "Towns: Cromwell, Middletown, Newington, Rocky Hill and Wethersfield",
+   "office": [
+    "Legislative Office Building, Room 3300",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-0511",
+   "email": "",
+   "contact": "https://www.senatedems.ct.gov/senator/matt-lesser/email-contact",
+   "committees": [
+    "Human Services (Chair)",
+    "Veterans' and Military Affairs (Vice Chair)",
+    "Appropriations",
+    "Insurance and Real Estate",
+    "Judiciary",
+    "Labor and Public Employees"
+   ],
+   "given": "Matthew",
+   "role": "Deputy Senate Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/slist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "9",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "s-gary-winfield",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Gary A. Winfield",
+   "last": "Winfield",
+   "first": "Gary",
+   "d": "10",
+   "party": "D",
+   "county": "Towns: New Haven and West Haven",
+   "office": [
+    "Legislative Office Building, Room 2500",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-0475",
+   "email": "",
+   "contact": "https://www.senatedems.ct.gov/senator/gary-winfield/email-contact",
+   "committees": [
+    "Judiciary (Chair)",
+    "Education (Vice Chair)",
+    "Appropriations",
+    "Executive and Legislative Nominations",
+    "Government Administration and Elections",
+    "Legislative Management",
+    "Veterans' and Military Affairs"
+   ],
+   "given": "Gary",
+   "role": "Chief Deputy Senate Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/slist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "10",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "s-martin-looney",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Martin M. Looney",
+   "last": "Looney",
+   "first": "Martin",
+   "d": "11",
+   "party": "D",
+   "county": "Towns: New Haven, and Hamden",
+   "office": [
+    "Legislative Office Building, Room 3300",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8614",
+   "email": "",
+   "contact": "https://www.senatedems.ct.gov/senator/martin-m-looney/email-contact",
+   "committees": [
+    "Legislative Management (Chair)",
+    "Executive and Legislative Nominations (Vice Chair)"
+   ],
+   "given": "Martin",
+   "role": "President Pro Tempore of the Senate",
+   "leader": "s",
+   "url": "https://www.cga.ct.gov/asp/menu/slist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "11",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "s-christine-cohen",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Christine Cohen",
+   "last": "Cohen",
+   "first": "Christine",
+   "d": "12",
+   "party": "D",
+   "county": "Towns: Branford, Durham, East Haven, Guilford, Killingworth, Madison, Middlefield, North Branford and Rockfall",
+   "office": [
+    "Legislative Office Building, Room 3200",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8600",
+   "email": "",
+   "contact": "https://www.senatedems.ct.gov/senator/christine-cohen/email-contact",
+   "committees": [
+    "Transportation (Chair)",
+    "Committee on Children (Vice Chair)",
+    "Environment",
+    "Finance, Revenue and Bonding",
+    "Higher Education and Employment Advancement"
+   ],
+   "given": "Christine",
+   "role": "Deputy Senate President Pro Tempore",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/slist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "12",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "s-jan-hochadel",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Jan Hochadel",
+   "last": "Hochadel",
+   "first": "Jan",
+   "d": "13",
+   "party": "D",
+   "county": "Towns: Cheshire, Meriden, Middlefield, and Middletown",
+   "office": [
+    "Legislative Office Bldg, Room 3300",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8600",
+   "email": "",
+   "contact": "https://www.senatedems.ct.gov/senator/jan-hochadel/email-contact",
+   "committees": [
+    "Aging (Chair)",
+    "Environment (Vice Chair)",
+    "Banking",
+    "Housing",
+    "Public Health"
+   ],
+   "given": "Jan",
+   "role": "Deputy Senate Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/slist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "13",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "s-james-maroney",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "James J. Maroney",
+   "last": "Maroney",
+   "first": "James",
+   "d": "14",
+   "party": "D",
+   "county": "Towns: Milford, Orange, West Haven & Woodbridge",
+   "office": [
+    "Legislative Office Building, Room 3300",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8600",
+   "email": "",
+   "contact": "https://www.senatedems.ct.gov/senator/james-maroney/email-contact",
+   "committees": [
+    "General Law (Chair)",
+    "Energy and Technology (Vice Chair)",
+    "Aging",
+    "Finance, Revenue and Bonding",
+    "Higher Education and Employment Advancement"
+   ],
+   "given": "James",
+   "role": "Deputy Senate Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/slist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "14",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "s-joan-hartley",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Joan V. Hartley",
+   "last": "Hartley",
+   "first": "Joan",
+   "d": "15",
+   "party": "D",
+   "county": "Towns: Waterbury, Middlebury and Naugatuck",
+   "office": [
+    "Legislative Office Building, Room 1805",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-0006",
+   "email": "",
+   "contact": "https://www.senatedems.ct.gov/senator/joan-hartley/email-contact",
+   "committees": [
+    "Commerce (Chair)",
+    "Appropriations (Vice Chair)",
+    "Executive and Legislative Nominations",
+    "Legislative Management",
+    "Regulation Review"
+   ],
+   "given": "Joan",
+   "role": "Chief Deputy Senate President Pro Tempore",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/slist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "15",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "s-rob-sampson",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Rob Sampson",
+   "last": "Sampson",
+   "first": "Rob",
+   "d": "16",
+   "party": "R",
+   "county": "Towns: Cheshire, Prospect, Southington, Wolcott and Waterbury",
+   "office": [
+    "Legislative Office Building, Room 3400",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8800",
+   "email": "rob.sampson@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Government Administration and Elections (Ranking Member)",
+    "Government Oversight (Ranking Member)",
+    "Housing (Ranking Member)",
+    "Labor and Public Employees (Ranking Member)"
+   ],
+   "given": "Rob",
+   "role": "Senior Deputy Senate Republican Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/slist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "16",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "s-jorge-cabrera",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Jorge Cabrera",
+   "last": "Cabrera",
+   "first": "Jorge",
+   "d": "17",
+   "party": "D",
+   "county": "Towns: Ansonia, Beacon Falls, Bethany, Derby, Hamden, Naugatuck and Woodbridge",
+   "office": [
+    "Legislative Office Building",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8600",
+   "email": "",
+   "contact": "https://www.senatedems.ct.gov/senator/jorge-cabrera/email-contact",
+   "committees": [
+    "Insurance and Real Estate (Chair)",
+    "Finance, Revenue and Bonding (Vice Chair)",
+    "Labor and Public Employees (Vice Chair)",
+    "Energy and Technology",
+    "Judiciary",
+    "Transportation"
+   ],
+   "given": "Jorge",
+   "role": "Deputy Senate President Pro Tempore",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/slist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "17",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "s-heather-somers",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Heather S. Somers",
+   "last": "Somers",
+   "first": "Heather",
+   "d": "18",
+   "party": "R",
+   "county": "Towns: Griswold, Groton, North Stonington, Plainfield, Preston, Sterling, Stonington and Voluntown",
+   "office": [
+    "Legislative Office Building, Room 3501",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8800",
+   "email": "Heather.Somers@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Appropriations (Ranking Member)",
+    "Public Health (Ranking Member)",
+    "Commerce",
+    "Education",
+    "Regulation Review"
+   ],
+   "given": "Heather",
+   "role": "Senior Deputy Senate Republican Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/slist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "18",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "s-catherine-osten",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Catherine A. Osten",
+   "last": "Osten",
+   "first": "Catherine",
+   "d": "19",
+   "party": "D",
+   "county": "Towns: Columbia, Franklin, Hebron, Lebanon, Ledyard, Lisbon, Marlborough, Montville, Norwich and Sprague",
+   "office": [
+    "Legislative Office Building, Room 2700",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8600",
+   "email": "",
+   "contact": "https://www.senatedems.ct.gov/senator/cathy-osten/email-contact",
+   "committees": [
+    "Appropriations (Chair)",
+    "General Law",
+    "Legislative Management",
+    "Regulation Review",
+    "Transportation",
+    "Veterans' and Military Affairs"
+   ],
+   "given": "Catherine",
+   "role": "Deputy Senate President Pro Tempore",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/slist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "19",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "s-martha-marx",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Martha Marx",
+   "last": "Marx",
+   "first": "Martha",
+   "d": "20",
+   "party": "D",
+   "county": "Towns: Bozrah, East Lyme, Montville, New London, Old Lyme, Old Saybrook, Salem and Waterford",
+   "office": [
+    "Legislative Office Building, Room 3300",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8600",
+   "email": "",
+   "contact": "https://www.senatedems.ct.gov/senator/martha-marx/email-contact",
+   "committees": [
+    "Housing (Chair)",
+    "Public Health (Vice Chair)",
+    "Aging",
+    "Appropriations",
+    "Insurance and Real Estate",
+    "Committee on Children"
+   ],
+   "given": "Martha",
+   "role": "Deputy Senate Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/slist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "20",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "s-jason-perillo",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Jason Perillo",
+   "last": "Perillo",
+   "first": "Jason",
+   "d": "21",
+   "party": "R",
+   "county": "Towns: Monroe, Seymour, Shelton and Stratford",
+   "office": [
+    "Legislative Office Bldg, Room 3400",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8800",
+   "email": "Jason.Perillo@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Human Services (Ranking Member)",
+    "Committee on Children (Ranking Member)",
+    "Finance, Revenue and Bonding",
+    "Judiciary"
+   ],
+   "given": "Jason",
+   "role": "",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/slist.asp",
+   "since": "2025-02-28",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "21",
+     "from": "2025-02-28",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "s-sujata-gadkar-wilcox",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Sujata Gadkar-Wilcox",
+   "last": "Gadkar-Wilcox",
+   "first": "Sujata",
+   "d": "22",
+   "party": "D",
+   "county": "Towns: Bridgeport, Monroe & Trumbull",
+   "office": [
+    "Legislative Office Building",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8600",
+   "email": "",
+   "contact": "https://www.senatedems.ct.gov/senator/sujata-gadkar-wilcox/email-contact",
+   "committees": [
+    "Government Oversight (Chair)",
+    "Regulation Review (Chair)",
+    "Higher Education and Employment Advancement (Vice Chair)",
+    "Judiciary (Vice Chair)",
+    "Education",
+    "General Law",
+    "Internship",
+    "Transportation"
+   ],
+   "given": "Sujata",
+   "role": "Deputy Senate Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/slist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "22",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "s-herron-gaston",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Herron Gaston",
+   "last": "Gaston",
+   "first": "Herron",
+   "d": "23",
+   "party": "D",
+   "county": "Towns: Bridgeport and Stratford",
+   "office": [
+    "Legislative Office Building, Room 3300",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8600",
+   "email": "",
+   "contact": "https://www.senatedems.ct.gov/senator/herron-keyon-gaston/email-contact",
+   "committees": [
+    "Public Safety and Security (Chair)",
+    "Housing (Vice Chair)",
+    "Finance, Revenue and Bonding",
+    "Human Services",
+    "Judiciary"
+   ],
+   "given": "Herron",
+   "role": "Deputy Senate President Pro Tempore",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/slist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "23",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "s-julie-kushner",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Julie Kushner",
+   "last": "Kushner",
+   "first": "Julie",
+   "d": "24",
+   "party": "D",
+   "county": "Towns: Danbury, New Fairfield, and Ridgefield",
+   "office": [
+    "Legislative Office Building, Room 3800",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-0509",
+   "email": "",
+   "contact": "https://www.senatedems.ct.gov/senator/julie-kushner/email-contact",
+   "committees": [
+    "Labor and Public Employees (Chair)",
+    "Appropriations (Vice Chair)",
+    "Education",
+    "Executive and Legislative Nominations",
+    "Committee on Children",
+    "Public Health"
+   ],
+   "given": "Julie",
+   "role": "Deputy Senate President Pro Tempore",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/slist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "24",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "s-bob-duff",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Bob Duff",
+   "last": "Duff",
+   "first": "Bob",
+   "d": "25",
+   "party": "D",
+   "county": "Town: Norwalk amd Darien",
+   "office": [
+    "Legislative Office Building, Room 3300",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-0414",
+   "email": "",
+   "contact": "https://www.senatedems.ct.gov/senator/bob-duff/email-contact",
+   "committees": [
+    "Executive and Legislative Nominations (Chair)",
+    "Legislative Management (Vice Chair)"
+   ],
+   "given": "Bob",
+   "role": "Senate Majority Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/slist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "25",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "s-ceci-maher",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Ceci Maher",
+   "last": "Maher",
+   "first": "Ceci",
+   "d": "26",
+   "party": "D",
+   "county": "Towns: Darien, New Canaan, Redding, Ridgefield, Stamford, Weston, Westport and Wilton",
+   "office": [
+    "Legislative Office Building, Room 3300",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8600",
+   "email": "",
+   "contact": "https://www.senatedems.ct.gov/senator/ceci-maher/email-contact",
+   "committees": [
+    "Internship (Chair)",
+    "Committee on Children (Chair)",
+    "Human Services (Vice Chair)",
+    "Environment",
+    "Energy and Technology",
+    "Judiciary"
+   ],
+   "given": "Ceci",
+   "role": "Deputy Senate President Pro Tempore",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/slist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "26",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "s-patricia-billie-miller",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Patricia Billie Miller",
+   "last": "Miller",
+   "first": "Patricia Billie",
+   "d": "27",
+   "party": "D",
+   "county": "Towns: Stamford and Darien",
+   "office": [
+    "Legislative Office Building, Room 3300",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8600",
+   "email": "",
+   "contact": "https://www.senatedems.ct.gov/senator/patricia-billie-miller/email-contact",
+   "committees": [
+    "Banking (Chair)",
+    "Aging (Vice Chair)",
+    "Finance, Revenue and Bonding (Vice Chair)",
+    "Commerce",
+    "Education",
+    "Judiciary"
+   ],
+   "given": "Patricia Billie",
+   "role": "Deputy Senate President Pro Tempore",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/slist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "27",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "s-tony-hwang",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Tony Hwang",
+   "last": "Hwang",
+   "first": "Tony",
+   "d": "28",
+   "party": "R",
+   "county": "Towns: Bethel, Easton, Fairfield, and Newtown",
+   "office": [
+    "Legislative Office Building, Room 3602",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8805",
+   "email": "Tony.Hwang@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Aging (Ranking Member)",
+    "Insurance and Real Estate (Ranking Member)",
+    "Transportation (Ranking Member)",
+    "Finance, Revenue and Bonding",
+    "Planning and Development"
+   ],
+   "given": "Tony",
+   "role": "Chief Deputy Senate Republican Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/slist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "28",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "s-mae-flexer",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Mae Flexer",
+   "last": "Flexer",
+   "first": "Mae",
+   "d": "29",
+   "party": "D",
+   "county": "Towns: Brooklyn, Canterbury, Killingly, Mansfield, Pomfret, Putnam, Scotland, Thompson and Windham",
+   "office": [
+    "Legislative Office Building, Room 1805",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8634",
+   "email": "",
+   "contact": "https://www.senatedems.ct.gov/senator/mae-flexer/email-contact",
+   "committees": [
+    "Government Administration and Elections (Chair)",
+    "Judiciary (Vice Chair)",
+    "Appropriations",
+    "Education",
+    "Higher Education and Employment Advancement",
+    "Veterans' and Military Affairs"
+   ],
+   "given": "Mae",
+   "role": "Deputy Senate President Pro Tempore & Federal Relations Liaison",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/slist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "29",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "s-stephen-harding",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Stephen G. Harding Jr.",
+   "last": "Harding",
+   "first": "Stephen",
+   "d": "30",
+   "party": "R",
+   "county": "Towns: Bethlehem, Brookfield, Canaan, Cornwall, Goshen, Kent, Litchfield, Morris, New Fairfield, New Milford, North Canaan, Salisbury, Sharon, Sherman, Torrington, Warren, Washington, and Winchester",
+   "office": [
+    "Legislative Office Building, Room 3400",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8800",
+   "email": "Stephen.Harding@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Environment (Ranking Member)",
+    "Legislative Management (Ranking Member)",
+    "Appropriations",
+    "Executive and Legislative Nominations"
+   ],
+   "given": "Stephen",
+   "role": "Senate Republican Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/slist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "30",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "s-henri-martin",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Henri Martin",
+   "last": "Martin",
+   "first": "Henri",
+   "d": "31",
+   "party": "R",
+   "county": "Towns: Bristol, Harwinton, Plainville, Plymouth and Thomaston",
+   "office": [
+    "Legislative Office Building, Room 3400",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-0529",
+   "email": "Henri.Martin@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Commerce (Ranking Member)",
+    "Higher Education and Employment Advancement (Ranking Member)",
+    "Executive and Legislative Nominations",
+    "Finance, Revenue and Bonding",
+    "Legislative Management",
+    "Transportation"
+   ],
+   "given": "Henri",
+   "role": "Senate Republican Leader Pro Tempore",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/slist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "31",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "s-eric-berthel",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Eric C. Berthel",
+   "last": "Berthel",
+   "first": "Eric",
+   "d": "32",
+   "party": "R",
+   "county": "Towns: Bethel, Bethlehem, Bridgewater, Brookfield, Middlebury, Oxford, Roxbury, Seymour, Southbury, Washington, Watertown, and Woodbury",
+   "office": [
+    "Legislative Office Building, Room 3400",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8800",
+   "email": "Eric.Berthel@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Banking (Ranking Member)",
+    "Education (Ranking Member)",
+    "Executive and Legislative Nominations (Ranking Member)",
+    "Internship (Ranking Member)",
+    "Appropriations"
+   ],
+   "given": "Eric",
+   "role": "Chief Deputy Senate Republican Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/slist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "32",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "s-norman-needleman",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Norman Needleman",
+   "last": "Needleman",
+   "first": "Norman",
+   "d": "33",
+   "party": "D",
+   "county": "",
+   "office": [
+    "Legislative Office Building, Room 3300",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-0428",
+   "email": "",
+   "contact": "https://www.senatedems.ct.gov/senator/norm-needleman/email-contact",
+   "committees": [
+    "Energy and Technology (Chair)",
+    "Planning and Development (Vice Chair)",
+    "Commerce",
+    "Finance, Revenue and Bonding",
+    "Transportation"
+   ],
+   "given": "Norman",
+   "role": "Deputy Senate President Pro Tempore",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/slist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "33",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "s-paul-cicarella",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Paul Cicarella",
+   "last": "Cicarella",
+   "first": "Paul",
+   "d": "34",
+   "party": "R",
+   "county": "Towns: Durham, East Haven, North Haven, Wallingford, and Northford",
+   "office": [
+    "Legislative Office Building",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8800",
+   "email": "Paul.Cicarella@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "General Law (Ranking Member)",
+    "Public Safety and Security (Ranking Member)",
+    "Government Oversight",
+    "Judiciary",
+    "Legislative Management",
+    "Regulation Review",
+    "Veterans' and Military Affairs"
+   ],
+   "given": "Paul",
+   "role": "Senior Deputy Senate Republican Leader",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/slist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "34",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "s-jeff-gordon",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Jeff Gordon",
+   "last": "Gordon",
+   "first": "Jeff",
+   "d": "35",
+   "party": "R",
+   "county": "Towns: Ashford, Chaplin, Coventry, Eastford, Ellington, Hampton, Stafford, Thompson, Tolland, Union, Vernon, Willington, and Woodstock",
+   "office": [
+    "Legislative Office Building, Room 3400",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8800",
+   "email": "Jeff.Gordon@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Planning and Development (Ranking Member)",
+    "Veterans' and Military Affairs (Ranking Member)",
+    "Appropriations",
+    "Public Health",
+    "Public Safety and Security"
+   ],
+   "given": "Jeff",
+   "role": "Senate Republican Whip",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/slist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "35",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  },
+  {
+   "id": "s-ryan-fazio",
+   "ch": "s",
+   "first_seen": "2026-12-09",
+   "name": "Ryan Fazio",
+   "last": "Fazio",
+   "first": "Ryan",
+   "d": "36",
+   "party": "R",
+   "county": "Towns: Greenwich, New Canaan, and Stamford",
+   "office": [
+    "Legislative Office Bldg, Room 3400",
+    "Hartford, CT 06106-1591"
+   ],
+   "phone": "860-240-8800",
+   "email": "Ryan.Fazio@cga.ct.gov",
+   "contact": "",
+   "committees": [
+    "Energy and Technology (Ranking Member)",
+    "Finance, Revenue and Bonding (Ranking Member)",
+    "Education",
+    "Planning and Development",
+    "Transportation"
+   ],
+   "given": "Ryan",
+   "role": "Senate Republican Whip",
+   "leader": null,
+   "url": "https://www.cga.ct.gov/asp/menu/slist.asp",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "current": true,
+   "terms": [
+    {
+     "d": "36",
+     "from": "2025-01-08",
+     "to": null
+    }
+   ]
+  }
+ ]
+}
