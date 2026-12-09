@@ -1,0 +1,32 @@
+# RHODE ISLAND EDITOR'S HIGHLIGHTS (votes.resplebis.com/states/rhode-island)
+#
+# Works like the Congress highlights.yml. These lead the Rhode Island page, newest first. Each
+# highlight follows a bill through every floor vote on it, in both chambers. When a new vote
+# happens on a tracked bill, it is added automatically the next morning.
+#
+# How to edit on GitHub.com: open this file, click the pencil icon, make the change, then
+# click "Commit changes". The site updates within a few minutes. Full instructions: EDITING.md
+#
+# Fields:
+#   headline   (required) what readers see as the card title
+#   short      (optional) a short name used in vote lists
+#   topic      (optional) one topic id from states/ri/topics.yml, e.g. ice, budget, energy
+#   track      (required) the bill number(s), e.g. H 7183, S 2260. House and Senate bills and
+#              resolutions are numbered in one series each year: in 2026 the House's from 7000
+#              and the Senate's from 2001; in 2027 they start again.
+#   session    (optional) the year the numbers belong to: 2025, 2026, 2027 or 2028.
+#              Defaults to the year in "added". Bill numbers start again every year.
+#   summary    (optional) your plain-English summary. Shown as "Res Plebis summary".
+#   note       (optional) a short factual note shown under the summary
+#   added      (required) the date you added it, YYYY-MM-DD
+#   hide       (optional) set to true to take a highlight off the page without deleting it
+#
+# Example (delete the # signs to use it):
+#
+# - headline: Absentee voting for all (2026)
+#   short: Absentee voting
+#   topic: elections
+#   track: [H 7183]
+#   session: 2026
+#   added: 2026-12-09
+#   summary: One to three plain-English sentences in Res Plebis's voice.

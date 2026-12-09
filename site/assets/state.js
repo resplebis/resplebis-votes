@@ -334,7 +334,7 @@
     const link = CFG.links.member.replace('{id}', encodeURIComponent(m.id)).replace('{url}', m.url || '');
     return '<dl class="profile">' +
       ((m.committees || []).length ? '<div><dt>Committees</dt><dd>' + m.committees.map(esc).join('<br>') + '</dd></div>' : '') +
-      ((m.office || []).length || m.phone ? '<div><dt>' + esc(CFG.officeLabel || CFG.capital + ' office') + '</dt><dd>' + (m.office || []).map(esc).join('<br>') + (m.phone ? '<br><a href="tel:' + esc(m.phone.replace(/\D/g, '')) + '">' + esc(m.phone) + '</a>' : '') + '</dd></div>' : '') +
+      ((m.office || []).length || m.phone ? '<div><dt>' + esc(CFG.officeLabel || CFG.capital + ' office') + '</dt><dd>' + (m.office || []).map(esc).join('<br>') + (m.phone ? ((m.office || []).length ? '<br>' : '') + '<a href="tel:' + esc(m.phone.replace(/\D/g, '')) + '">' + esc(m.phone) + '</a>' : '') + '</dd></div>' : '') +
       '<div class="links">' + (m.email ? '<a href="mailto:' + esc(m.email) + '">' + esc(m.email) + '</a>' : '') +
       (m.contact ? '<a href="' + esc(safeUrl(m.contact)) + '" target="_blank" rel="noopener">Email form ↗</a>' : '') + '<a href="' + esc(safeUrl(link)) + '" target="_blank" rel="noopener">' + esc((CFG.memberLink || {})[m.ch] || 'Official page') + ' ↗</a></div></dl>';
   }

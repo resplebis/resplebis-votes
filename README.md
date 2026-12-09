@@ -170,6 +170,16 @@ Florida sources (no key). www.flsenate.gov covers both chambers; its robots.txt 
 | Senators | `/Senators` and `/Senators/2024-2026` (party, district, counties, dates), each senator's page (offices, committees, portrait) |
 | Map, lookup | Census TIGERweb 500K House and Senate layers, `make_state_map.py FL --separate`; Census geocoder |
 
+Rhode Island sources (no key; one request a second to each server; status.rilegislature.gov, whose robots.txt closes the whole site, is never read):
+
+| What | Source |
+|---|---|
+| Votes | votes.rilegislature.gov: `/Votes/{House|Senate}/{2026}` (session days), `/Votes/{House}/Session/{20260611}` (that day's roll calls), `/Votes/{House}/Report/{id}` (sequence number, date and time, the calendar item, totals, each member by surname: Y, N, NV, R). The House's consent calendar has one page for the calendar and one per bill, all with one sequence number. Pages read are kept in `reports/{year}.json`. Ids: `2026rs-h-319`. |
+| Results | The House and Senate Journals (PDF), `www.rilegislature.gov/journals/housejournals//2026%20House%20Journals/06-11-2026.pdf` and `…/senatejournals//2026%20Senate%20Journals/SJ%2006-11-2026.pdf`, found through the Journal list pages. Each roll call's sentence gives the question and result; its YEAS/NAYS lists must match the vote page name by name. Senate consent calendars get their bills here. Kept in `journals/{year}.json`. |
+| Bills | webserver.rilegislature.gov: `/BillText26/HouseText26/HouseText26.html` (every text; the newest version gives the title and the Legislative Council's explanation), `/Lawrevision/plshort/pl2026bil.htm` (public laws by bill), `/lawrevision/veto2026.htm` (vetoes) |
+| Members | `www.rilegislature.gov/Lists/legislationInformation/AllItems.aspx` (district, party, towns, email, phone, leadership post, photo file), biography pages (committees), `/LegislationPictures/{file}` (photos). Members who left and service dates: `CHANGES` and `CHAIRS` in `state_ri.py`. |
+| Map, lookup | Census TIGERweb 500K House and Senate layers, `make_state_map.py RI --separate --offset 0.0005`; Census geocoder |
+
 Adding a state: write `pipeline/state_<st>.py` with a `CONFIG` and `update()` like Maryland's
 or Virginia's (plus `parse_bill`, `bill_label`, and optionally `bill_url`, `area_key`,
 `public_config`, `KEY_STEP`, `AMEND`), add it to `pipeline/state_connectors.py`, run

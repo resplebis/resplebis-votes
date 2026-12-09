@@ -438,6 +438,45 @@ Differences worth knowing:
   pipeline/certs/, so the site is still fully checked. If GoDaddy's certificate changes, ask Claude to
   replace that file.
 
+**Rhode Island** (https://votes.resplebis.com/states/rhode-island) has its own
+https://github.com/resplebis/resplebis-votes/blob/main/states/ri/highlights.yml and
+https://github.com/resplebis/resplebis-votes/blob/main/states/ri/topics.yml (same topic ids).
+Differences worth knowing:
+
+- The 75 House and 38 Senate districts are drawn separately.
+- Bill numbers are written like `track: [H 7183]` or `track: [S 2260]`. Bills and resolutions share one
+  series of numbers in each chamber, and numbers start again every year: `session: 2026`.
+- Votes come from the General Assembly's floor-vote website (votes.rilegislature.gov), usually posted the
+  same day. It names members by surname only, so each name is matched to the member serving that day. The
+  presiding officer ("Mr. Speaker", "Madam President") is matched by date, from the list in
+  pipeline/state_ri.py (CHAIRS).
+- What a vote was on and its result come from the official House or Senate Journal for that day, whose
+  lists of yeas and nays must agree with the vote website name by name. Until the Journal is out (usually
+  a few days; the last day of a session waits until the next sitting), a vote shows its totals and says
+  so; it is filled in automatically. When the Journal names different members with the same totals, the
+  vote is listed under "Votes not shown yet". When the Journal does not print the roll call, the vote shows
+  its totals and a note if its vote page says what it was on (for example, when the House took a vote again
+  a minute later and the Journal kept the first); otherwise it is listed under "Votes not shown yet".
+- The House passes uncontested bills together on a consent calendar: one vote, listing every bill. The
+  Senate's consent calendar pages do not name the bills, so those votes appear once the Senate Journal is
+  out.
+- A House rule lets an absent representative vote by proxy. The vote website shows these as ordinary
+  votes; a note says so where the House Journal records it.
+- Not listed: attendance roll calls, votes on nominations and appointments, votes approving the Journal,
+  and voice votes (no names are recorded).
+- Each vote shows the bill's **Explanation by the Legislative Council**, the General Assembly's own
+  summary of the bill's newest text, and "Became law" with its public law chapter from the Office of Law
+  Revision. Committee steps are not shown: the bill status website (status.rilegislature.gov) asks
+  automated readers not to use it. Each bill links to its official text.
+- Photos are the General Assembly's official photos, credited. Phone numbers are the ones the General
+  Assembly lists for each member.
+- **Seat changes:** the member list shows only who serves today, so the members who left and the dates
+  each new member took office are written in pipeline/state_ri.py (CHANGES). After a resignation or
+  special election, votes naming the new member are held back ("matches no member serving that day")
+  until Claude adds the date the member was sworn in. House District 31 is vacant until Jan. 5, 2027.
+- The members elected Nov. 3, 2026 take office Jan. 5, 2027. Until then the page shows the members
+  serving now; new names in the member list are added when the new term begins.
+
 ## 4. Run an update right now
 
 Go to https://github.com/resplebis/resplebis-votes/actions/workflows/update.yml, click
