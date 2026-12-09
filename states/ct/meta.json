@@ -1,8 +1,12 @@
 {
  "data_year": 2026,
  "held": {},
- "last_checked": "2026-12-09T16:14:52+00:00",
- "problems": [],
+ "last_checked": "2026-12-09T16:40:24+00:00",
+ "problems": [
+  "the list of 2026 House vote records could not be read (ftp://ftp.cga.ct.gov/2026/vote/h/pdf/ failed after 2 tries (URLError)); kept the saved ones",
+  "the list of 2026 House Journals could not be read (ftp://ftp.cga.ct.gov/2026/jnl/h/pdf/ failed after 2 tries (URLError)); kept the saved ones",
+  "the list of 2025 Senate vote records could not be read (ftp://ftp.cga.ct.gov/2025/vote/s/pdf/ failed after 2 tries (URLError)); kept the saved ones"
+ ],
  "bills": {
   "2026": {
    "checked": "2026-12-09",

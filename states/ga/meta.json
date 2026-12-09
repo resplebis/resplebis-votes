@@ -95,7 +95,7 @@
   }
  },
  "notice": "Georgia’s votes come from the official House and Senate Journals, which are published after the session. The 2026 files are dated July (House) and December (Senate), so votes from the 2027 session will not appear here until after it ends. Members elected in November 2026 take office Jan. 11, 2027. Until then, this page shows the members serving now.",
- "last_checked": "2026-12-09T11:58:48+00:00",
+ "last_checked": "2026-12-09T16:24:42+00:00",
  "problems": [
   "the House’s list of members could not be read (FetchError: https://www.legis.ga.gov/api/document/docs/default-source/house-document-library/housemember_publicinfo.xls failed after 2 tries (URLError)); its details were kept as they were"
  ]
