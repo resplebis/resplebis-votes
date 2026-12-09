@@ -369,7 +369,12 @@ Differences worth knowing:
 - The Senate's website asks automated readers to wait 10 seconds between pages, so on a busy day some
   votes can arrive a day later. The update says how many bills are still to open.
 - A vote is shown only when every name matches one member serving that day and the votes add up to the
-  official totals; otherwise it is listed under "Votes not shown yet".
+  official totals; otherwise it is listed under "Votes not shown yet". One House vote (HB 399, March 13,
+  2026) stays there on purpose: its record names a member the House says took office 11 days later.
+- The Senate's website sometimes replaces an old roll call's record with a later one under the same file
+  name. Those votes are held back with "a different time or totals". Ask Claude to take them from the
+  official Senate Journal, as was done for SB 2506-E and SB 2508-E (May 12, 2026); the page then says
+  where the vote came from.
 - After voters decide on a constitutional amendment, ask Claude to add the official result: the
   Legislature's website does not give it.
 

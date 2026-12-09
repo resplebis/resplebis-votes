@@ -553,7 +553,8 @@ def update_details(run: Run, members: dict) -> None:
             break
         try:
             if m["ch"] == "s":
-                d = parse_senator(run.get(m["url"][len(SITE):]))
+                # A current senator's page '/Senators/2026-2028/S9' redirects to '/Senators/S9'; ask for that one directly.
+                d = parse_senator(run.get(re.sub(r"^/Senators/\d{4}-\d{4}/(S\d+)$", r"/Senators/\1", m["url"][len(SITE):])))
             else:
                 d = parse_rep_contact(run.get(f"/Sections/Representatives/contactmember.aspx?MemberId={m['pid']}", HOUSE))
         except FetchError as e:
@@ -761,23 +762,27 @@ def match_votes(rec: dict, members: dict) -> tuple[dict, dict, str]:
 # Keyed like the held list: session:chamber-date-time-bill number as in the bill's address. Names as the Journal prints them
 # ("Mr. President" is the Senate President, Albritton). To add one: copy the Journal's lists and give the page.
 SJ_2026_II = SITE + "/usercontent/session/archive/journals/2026/2026-sj-bound-vII.pdf"
+_MAY12_EXCUSED = "Bradley Burton DiCeglie Grall Gruters Osgood Polsky Sharief"          # 'Excused:' at that morning's roll call
 _SB2506E_YEAS = ("Albritton Arrington Avila Berman Bernard Boyd Bracy_Davis Brodeur Burgess Calatayud Davis Gaetz Garcia Harrell Hooper Jones Leek Martin "
                  "Massullo Mayfield McClain Nathan Passidomo Pizzo Rodriguez Rouson Simon Smith Truenow Trumbull Wright Yarborough")
 JOURNAL = {
-    "2026s5:s-2026-05-12-10:16-2506E": {"seq": 2, "q": "Third Reading", "yeas": _SB2506E_YEAS, "nays": "", "page": "Special Session E, May 12, 2026, page 7",
+    "2026s5:s-2026-05-12-10:16-2506E": {"seq": 2, "q": "Third Reading", "yeas": _SB2506E_YEAS, "nays": "", "excused": _MAY12_EXCUSED, "page": "Special Session E, May 12, 2026, page 7",
                                          "url": SJ_2026_II + "#page=254"},
-    "2026s5:s-2026-05-12-10:18-2508E": {"seq": 3, "q": "Third Reading", "yeas": _SB2506E_YEAS, "nays": "", "page": "Special Session E, May 12, 2026, page 7",
+    "2026s5:s-2026-05-12-10:18-2508E": {"seq": 3, "q": "Third Reading", "yeas": _SB2506E_YEAS, "nays": "", "excused": _MAY12_EXCUSED, "page": "Special Session E, May 12, 2026, page 7",
                                          "url": SJ_2026_II + "#page=254"},
 }
 
 
+MORE_NEEDED = "The official record lists this as failed although more members voted Yea than Nay: some questions need a two-thirds vote."
+
+
 def journal_vote(row: dict, j: dict, members: dict, doc: str) -> tuple[dict, dict, dict, str]:
-    """A Senate roll call from the Journal's lists: (record, votes, districts, problem). Senators serving that day who are on
-    neither list are shown as not voting."""
-    names = {k: [x.replace("_", " ") for x in j[k].split()] for k in ("yeas", "nays")}
+    """A Senate roll call from the Journal's lists: (record, votes, districts, problem). Senators the Journal lists as excused
+    that day are shown as excused; any others on neither list as not voting."""
+    names = {k: [x.replace("_", " ") for x in j.get(k, "").split()] for k in ("yeas", "nays", "excused")}
     pos, d = {}, {}
     sitting = [m for m in members.values() if m["ch"] == "s" and serving(m, row["date"])]
-    for k, code in (("yeas", "Y"), ("nays", "N")):
+    for k, code in (("yeas", "Y"), ("nays", "N"), ("excused", "E")):
         for n in names[k]:
             hits = [m for m in sitting if any(fold(x).replace(" ", "") == fold(n).replace(" ", "") for x in m["names"])]
             if len(hits) != 1 or hits[0]["id"] in pos:
@@ -795,7 +800,8 @@ def journal_vote(row: dict, j: dict, members: dict, doc: str) -> tuple[dict, dic
 
 def journal_note(j: dict) -> str:
     return (f"The Senate's own record of this roll call was later replaced on its website by another vote's record, so this vote comes from the official "
-            f"Senate Journal ({j['page']}). The Journal lists only Yeas and Nays; the other senators are shown as not voting.")
+            f"Senate Journal ({j['page']}). " + ("The Journal lists the Yeas, the Nays and the senators excused that day; any other senator is shown as not voting."
+                                                 if j.get("excused") else "The Journal lists only Yeas and Nays; the other senators are shown as not voting."))
 
 
 def after_note(after: list, pref: list = ()) -> str:
@@ -845,8 +851,13 @@ def question(v: dict, b: dict) -> tuple[str, str]:
            "Passed" if re.search(r"\bpassed\b", line, re.I) else "")
     m = re.match(r"([A-Z]{1,3}) - (\d{6})\b", raw)
     kind = re.match(r"[HS](B|JR|CR|R|M)", b["key"]).group(1)
-    # Agreeing to the other chamber's amendment and passing the bill can be recorded under that amendment's number.
-    final = raw in ("Passage", "Returning Messages", "Returning Messages | Passage") or bool(m and "Returning Messages" in raw and re.search(r"\bpassed\b", line, re.I))
+    passed = bool(re.search(r"\bpassed\b", line, re.I))
+    # What this chamber did that day with the other chamber's changes to the bill before voting on it again.
+    did = next((x for x in reversed(day[:day.index(line)] if line else day) if re.search(r"\b(?:concur|recede)", x, re.I)), "")
+    if re.search(r"refuse|not concur", did, re.I):
+        did = ""
+    # That vote can also be recorded under the amendment's number, or with no question printed at all.
+    final = raw in ("Passage", "Returning Messages", "Returning Messages | Passage") or passed and bool(m and "Returning Messages" in raw or not raw and did)
     # On a bill, a bare 'Adoption' (or one on second reading) can only be of an amendment.
     if not final and (m or re.match(r"(?:Adoption|Amendment)\b", raw) and kind in ("B", "JR") and ("Second Reading" in raw or raw == "Adoption")):
         num = m.group(2) if m else v["amendment"]
@@ -863,12 +874,12 @@ def question(v: dict, b: dict) -> tuple[str, str]:
     if kind in ("R", "CR", "M") and re.match(r"(?:Adoption|Passage|Third Reading|Second Reading)", raw):
         return f"Adoption of the {'memorial' if kind == 'M' else 'resolution'}", "Adopted" if res == "Passed" else res
     if final:
-        # One chamber changed the other's bill; the history says what this one did with the changes before voting again.
-        did = next((x for x in reversed(day[:day.index(line)] if line else day) if re.search(r"\b(?:concur|recede)", x, re.I)), "")
-        if re.search(r"refuse|not concur", did, re.I):
-            did = ""
-        return ("Final passage" + (f", withdrawing the {CODE[v['ch']]}’s changes" if re.search(r"\brecede", did, re.I) else f", agreeing to the {other}’s changes" if did else "")), res
-    if raw in ("Passage | Third Reading", "Third Reading") or not raw and re.search(r"\bpassed\b", line, re.I):          # some records print no question
+        if re.search(r"\brecede", did, re.I):
+            return f"Final passage, withdrawing the {CODE[v['ch']]}’s changes", res
+        if re.search(r"\bconcur.*\bas amended\b", did, re.I):          # 'Concurred in Senate amendment 184030 as amended'
+            return f"Passage, agreeing to the {other}’s changes after amending them (sent back to the {other})", res
+        return "Final passage" + (f", agreeing to the {other}’s changes" if did else ""), res
+    if raw in ("Passage | Third Reading", "Third Reading") or not raw and passed:          # some records print no question
         return ("Passage as amended" if re.search(r"\bas amended\b", line) else "Passage"), res
     if raw.startswith("Motion"):
         what = raw.split(" | ")[0]
@@ -1108,6 +1119,8 @@ def update_bills(run: Run, session: str, rows: list[dict], members: dict, meta: 
         for vid in sorted(mine):
             v = saved[vid]
             v["act"], v["res"] = question(v, b)
+            note = v["note"].replace(MORE_NEEDED, "").strip()
+            v["note"] = f"{note} {MORE_NEEDED}".strip() if v["res"] == "Failed" and v["tot"]["Y"] > v["tot"]["N"] else note
             write_json(folder / f"{vid}.json", v)
         if mine or any(h.get("bill") == b["key"] and h["session"] == session for h in held.values()):
             bills[b["key"]] = bill_record(b, session)
