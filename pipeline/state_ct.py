@@ -271,7 +271,9 @@ class Run:
         if wait > 0:
             time.sleep(wait)
         try:
-            out = fetch(url, timeout=120, tries=2, binary=binary, context=self.ctx if kind == "site" else None)
+            # From GitHub's servers the FTP server often leaves a request hanging: give up on a try sooner and try more often.
+            out = fetch(url, timeout=30 if kind == "ftp" else 120, tries=4 if kind == "ftp" else 2, binary=binary,
+                        context=self.ctx if kind == "site" else None)
             self.failures[kind] = 0
             return out
         except FetchError:
@@ -1100,15 +1102,27 @@ def entries_of(roll: str, ch: str) -> list:
     return out
 
 
-def read_listing(run: Run, year: int, kind: str, ch: str) -> dict | None:
-    """{file name: 'date time size'} for one FTP folder; {} if the folder does not exist yet, None if it could not be read."""
+def read_listing(run: Run, year: int, kind: str, ch: str, meta: dict) -> dict | None:
+    """{file name: 'date time size'} for one FTP folder; {} if the folder does not exist yet, None if it was not read today.
+    A past year's folders rarely change, so they are read once a week. A folder that cannot be read is read again on the next
+    run; it is reported as a problem only after three days without a good read (the saved records are kept meanwhile)."""
+    key, seen, today = f"{year}-{kind}-{ch}", meta.setdefault("listed", {}), run.today.isoformat()
+    if year < (meta.get("data_year") or run.today.year) and seen.get(key, "") >= (run.today - dt.timedelta(days=6)).isoformat():
+        return None
+    what = f"the list of {year} {CODE[ch]} {'vote records' if kind == 'vote' else 'Journals'}"
     try:
         raw = run.get(f"{FTP}/{year}/{kind}/{ch}/pdf/", binary=True)
     except FetchError as e:
         if re.search(r"550|No such|not found|HTTP 404", str(e), re.I):
+            seen[key] = today
             return {}
-        run.problem(f"the list of {year} {CODE[ch]} {'vote records' if kind == 'vote' else 'Journals'} could not be read ({e}); kept the saved ones")
+        since = seen.setdefault(key, today)
+        if since < (run.today - dt.timedelta(days=2)).isoformat():
+            run.problem(f"{what} has not been readable since {ap(since)} ({e}); kept the saved ones")
+        else:
+            print(f"  {what} could not be read today ({e}); kept the saved ones, tried again on the next run", flush=True)
         return None
+    seen[key] = today
     return listing(raw.decode("latin-1") if isinstance(raw, bytes) else raw)
 
 
@@ -1117,7 +1131,7 @@ def update_journals(run: Run, year: int, meta: dict) -> dict:
     path = run.dir / "journals" / f"{year}.json"
     saved = read_json(path, {}) or {}
     for ch in "hs":
-        lst = read_listing(run, year, "jnl", ch)
+        lst = read_listing(run, year, "jnl", ch, meta)
         if lst is None:
             continue
         todo = sorted((n for n in lst if JNL_FILE.fullmatch(n) and ((saved.get(n) or {}).get("sig"), (saved.get(n) or {}).get("v")) != (lst[n], JNL_VERSION)),
@@ -1298,7 +1312,7 @@ def update_votes(run: Run, year: int, members: dict, meta: dict, sessions: dict)
                 saved[v["id"]] = v
     lists = {}
     for ch in "hs":
-        lst = read_listing(run, year, "vote", ch)
+        lst = read_listing(run, year, "vote", ch, meta)
         if lst is not None:
             lists[ch] = {n: x for n, x in lst.items() if FILE.fullmatch(n)}
     groups: dict[tuple, list] = {}

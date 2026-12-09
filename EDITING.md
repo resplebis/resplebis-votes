@@ -430,6 +430,9 @@ Differences worth knowing:
 - A bill counts as "Passed by both chambers" only when both passed the same version: if the second
   chamber amended it and the first never agreed, or a chamber reconsidered its vote, the status says so,
   and a reconsidered vote carries a note.
+- New files are found through the General Assembly's FTP server, which often fails to answer GitHub's
+  servers. A list that cannot be read is tried again the next morning (nothing saved is lost); the run
+  reports it only after three days without a good read. Lists for past years are read once a week.
 - The website (cga.ct.gov) sends its security certificate without the intermediate certificate that
   links it to GoDaddy's root. Browsers fill it in on their own; the update supplies it from
   pipeline/certs/, so the site is still fully checked. If GoDaddy's certificate changes, ask Claude to
