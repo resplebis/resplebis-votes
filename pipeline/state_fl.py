@@ -761,6 +761,7 @@ def match_votes(rec: dict, members: dict) -> tuple[dict, dict, str]:
 # gets the same vote number on another day. These come from the official Senate Journal instead, which lists Yeas and Nays only.
 # Keyed like the held list: session:chamber-date-time-bill number as in the bill's address. Names as the Journal prints them
 # ("Mr. President" is the Senate President, Albritton). To add one: copy the Journal's lists and give the page.
+SJ_2026_I = SITE + "/usercontent/session/archive/journals/2026/2026-sj-bound-vI.pdf"
 SJ_2026_II = SITE + "/usercontent/session/archive/journals/2026/2026-sj-bound-vII.pdf"
 _MAY12_EXCUSED = "Bradley Burton DiCeglie Grall Gruters Osgood Polsky Sharief"          # 'Excused:' at that morning's roll call
 _SB2506E_YEAS = ("Albritton Arrington Avila Berman Bernard Boyd Bracy_Davis Brodeur Burgess Calatayud Davis Gaetz Garcia Harrell Hooper Jones Leek Martin "
@@ -770,6 +771,12 @@ JOURNAL = {
                                          "url": SJ_2026_II + "#page=254"},
     "2026s5:s-2026-05-12-10:18-2508E": {"seq": 3, "q": "Third Reading", "yeas": _SB2506E_YEAS, "nays": "", "excused": _MAY12_EXCUSED, "page": "Special Session E, May 12, 2026, page 7",
                                          "url": SJ_2026_II + "#page=254"},
+    # Passage on Feb. 11, 2026 (sequence 11), replaced by the vote of March 13, 2026 that has the same number.
+    "2026rs:s-2026-02-11-13:26-7040": {"seq": 11, "q": "Third Reading",
+                                        "yeas": "Albritton Avila Boyd Bradley Brodeur Burgess Burton Calatayud DiCeglie Gaetz Garcia Grall Gruters Harrell Hooper Leek "
+                                                "Martin Massullo Mayfield McClain Passidomo Pizzo Rodriguez Rouson Simon Truenow Trumbull Wright Yarborough",
+                                        "nays": "Arrington Berman Bernard Bracy_Davis Davis Jones Osgood Polsky Sharief Smith", "excused": "",
+                                        "who": "All 39 senators present that day voted.", "page": "Feb. 11, 2026, page 294", "url": SJ_2026_I + "#page=301"},
 }
 
 
@@ -799,9 +806,10 @@ def journal_vote(row: dict, j: dict, members: dict, doc: str) -> tuple[dict, dic
 
 
 def journal_note(j: dict) -> str:
+    who = j.get("who") or ("The Journal lists the Yeas, the Nays and the senators excused that day; any other senator is shown as not voting." if j.get("excused")
+                           else "The Journal lists only Yeas and Nays; the other senators are shown as not voting.")
     return (f"The Senate's own record of this roll call was later replaced on its website by another vote's record, so this vote comes from the official "
-            f"Senate Journal ({j['page']}). " + ("The Journal lists the Yeas, the Nays and the senators excused that day; any other senator is shown as not voting."
-                                                 if j.get("excused") else "The Journal lists only Yeas and Nays; the other senators are shown as not voting."))
+            f"Senate Journal ({j['page']}). {who}")
 
 
 def after_note(after: list, pref: list = ()) -> str:
@@ -843,10 +851,14 @@ def question(v: dict, b: dict) -> tuple[str, str]:
 
     v: the saved vote, with 'raw' (the lines printed on the vote record) and 'amendment' (its number)."""
     raw, day = " | ".join(v["raw"]), on_day(b, v)
+    local = raw.startswith("Local Bills")          # the Senate's local-bill calendar; the question follows, if one is printed
+    raw = re.sub(r"^Local Bills(?: \| |$)", "", raw)
     y, n = v["tot"]["Y"], v["tot"]["N"]
     other = CODE["h" if v["ch"] == "s" else "s"]
     # The line of the bill's history that gives this vote's totals.
     line = next((x for x in day if any((int(a), int(c)) == (y, n) for a, c in TOTALS.findall(x))), "")
+    if local and not line:          # the history can give other totals (HB 4031 of 2025: 36-0 there; 35-1 on the record and in the Journal)
+        line = next((x for x in day if re.search(r"\bpassed\b", x, re.I)), "")
     res = ("Failed" if re.search(r"\bfail|not (?:passed|adopted)|\blost\b", line, re.I) else "Adopted" if re.search(r"\badopted\b", line.split("YEAS")[0], re.I) and "pass" not in line.lower() else
            "Passed" if re.search(r"\bpassed\b", line, re.I) else "")
     m = re.match(r"([A-Z]{1,3}) - (\d{6})\b", raw)
@@ -885,7 +897,8 @@ def question(v: dict, b: dict) -> tuple[str, str]:
         what = raw.split(" | ")[0]
         # Fewer Yeas than Nays fails under any rule; with more Yeas, only the record can say (some motions need two-thirds).
         said = res if "motion" in line.lower() else ""          # a vote on the bill that day can have the same totals
-        return what + {"Motion to temporarily postpone": " the bill (put it off for now)", "Motion to Co-Introduce": " (add co-sponsors)"}.get(what, ""), said or ("Failed" if y <= n else "")
+        return {"Motion to temporarily postpone": "Motion to temporarily postpone the bill (put it off for now)", "Motion to Co-Introduce": "Motion to Co-Introduce (add co-sponsors)",
+                "Motion to read Third Time": "Motion to read the bill a third time on the same day (needs a two-thirds vote)"}.get(what, what), said or ("Failed" if y <= n else "")
     print(f"  new kind of question on {v['id']} ({b['label']}): {raw!r}; history: {line!r}", flush=True)
     return raw.replace(" | ", ", "), res
 

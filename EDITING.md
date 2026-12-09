@@ -373,8 +373,10 @@ Differences worth knowing:
   2026) stays there on purpose: its record names a member the House says took office 11 days later.
 - The Senate's website sometimes replaces an old roll call's record with a later one under the same file
   name. Those votes are held back with "a different time or totals". Ask Claude to take them from the
-  official Senate Journal, as was done for SB 2506-E and SB 2508-E (May 12, 2026); the page then says
-  where the vote came from.
+  official Senate Journal, as was done for SB 7040 (Feb. 11, 2026) and SB 2506-E and SB 2508-E
+  (May 12, 2026); the page then says where the vote came from.
+- The House numbers every roll call, including attendance ("quorum") calls. Those are not votes on
+  bills, so some numbers are missing from the list on purpose.
 - After voters decide on a constitutional amendment, ask Claude to add the official result: the
   Legislature's website does not give it.
 
