@@ -1,0 +1,74 @@
+{
+ "held": {
+  "2026rs:h-2026-03-13-14:29-399": {
+   "since": "2026-12-08",
+   "ch": "h",
+   "seq": 858,
+   "session": "2026rs",
+   "url": "https://www.flsenate.gov/Session/Bill/2026/399/Vote/HouseVote_h00399e1858.PDF",
+   "why": "it lists Holley for District 51, but the official member list shows Hilary Holley serving that district from March 24, 2026 to Nov. 3, 2026",
+   "label": "House vote on HB 399, March 13, 2026 (73–27)",
+   "bill": "HB399"
+  }
+ },
+ "retry": {
+  "2026rs:399": "2026-12-09"
+ },
+ "sessions": {
+  "2027rs": {
+   "checked": "2026-12-08",
+   "votes": 0,
+   "left": 0
+  },
+  "2026s6": {
+   "checked": "2026-12-08",
+   "votes": 11,
+   "left": 0
+  },
+  "2026s5": {
+   "checked": "2026-12-08",
+   "votes": 54,
+   "left": 0
+  },
+  "2026s4": {
+   "checked": "2026-12-08",
+   "votes": 5,
+   "left": 0
+  },
+  "2026s0": {
+   "checked": "2026-12-08",
+   "votes": 0,
+   "left": 0
+  },
+  "2026rs": {
+   "checked": "2026-12-08",
+   "votes": 731,
+   "left": 0
+  },
+  "2025s3": {
+   "checked": "2026-12-08",
+   "votes": 6,
+   "left": 0
+  },
+  "2025s2": {
+   "checked": "2026-12-08",
+   "votes": 3,
+   "left": 0
+  },
+  "2025s1": {
+   "checked": "2026-12-08",
+   "votes": 0,
+   "left": 0
+  },
+  "2025rs": {
+   "checked": "2026-12-08",
+   "votes": 783,
+   "left": 0
+  }
+ },
+ "committees_checked": "2026-12-08",
+ "last_checked": "2026-12-09T08:07:10+00:00",
+ "problems": [
+  "House vote on HB 399 (March 13, 2026) held back: it lists Holley for District 51, but the official member list shows Hilary Holley serving that district from March 24, 2026 to Nov. 3, 2026"
+ ]
+}

@@ -1,0 +1,7427 @@
+{
+ "checked": "2026-12-08",
+ "members": [
+  {
+   "id": "h4763",
+   "ch": "h",
+   "pid": "4763",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "1",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "1",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Salzman"
+   ],
+   "name": "Michelle Salzman",
+   "last": "Salzman",
+   "d": "1",
+   "party": "R",
+   "county": "Part of Escambia County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4763&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5001",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4710",
+   "ch": "h",
+   "pid": "4710",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "2",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Andrade"
+   ],
+   "name": "Robert Alexander “Alex” Andrade",
+   "last": "Andrade",
+   "d": "2",
+   "party": "R",
+   "county": "Parts of Escambia and Santa Rosa counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4710&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h5076",
+   "ch": "h",
+   "pid": "5076",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "2",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Fay"
+   ],
+   "name": "Jon Fay",
+   "last": "Fay",
+   "d": "2",
+   "party": "R",
+   "county": "Parts of Escambia and Santa Rosa counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5076&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h5063",
+   "ch": "h",
+   "pid": "5063",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "3",
+     "from": "2025-06-10",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "3",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Boyles"
+   ],
+   "name": "Nathan Boyles",
+   "last": "Boyles",
+   "d": "3",
+   "party": "R",
+   "county": "Parts of Okaloosa and Santa Rosa counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5063&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5003",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4861",
+   "ch": "h",
+   "pid": "4861",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "3",
+     "from": "2024-11-06",
+     "to": "2025-01-01"
+    }
+   },
+   "names": [
+    "Rudman"
+   ],
+   "name": "Joel Rudman",
+   "last": "Rudman",
+   "d": "3",
+   "party": "R",
+   "county": "Parts of Okaloosa and Santa Rosa counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4861&LegislativeTermId=91",
+   "current": false,
+   "left": "2025-01-01",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h4764",
+   "ch": "h",
+   "pid": "4764",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "4",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "4",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Maney"
+   ],
+   "name": "Patt Maney",
+   "last": "Maney",
+   "d": "4",
+   "party": "R",
+   "county": "Part of Okaloosa County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4764&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5004",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4864",
+   "ch": "h",
+   "pid": "4864",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "5",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "5",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Abbott"
+   ],
+   "name": "Shane G. Abbott",
+   "last": "Abbott",
+   "d": "5",
+   "party": "R",
+   "county": "Calhoun, Holmes, Jackson, Walton and Washington counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4864&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5005",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h5081",
+   "ch": "h",
+   "pid": "5081",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "6",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Berry"
+   ],
+   "name": "Tricia E. Berry",
+   "last": "Berry",
+   "d": "6",
+   "party": "R",
+   "county": "Bay County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5081&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4862",
+   "ch": "h",
+   "pid": "4862",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "6",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Griffitts"
+   ],
+   "name": "Philip Wayne “Griff” Griffitts Jr.",
+   "last": "Griffitts",
+   "d": "6",
+   "party": "R",
+   "county": "Bay County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4862&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h4756",
+   "ch": "h",
+   "pid": "4756",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "7",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "7",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Shoaf"
+   ],
+   "name": "Jason Shoaf",
+   "last": "Shoaf",
+   "d": "7",
+   "party": "R",
+   "county": "Dixie, Franklin, Gulf, Hamilton, Lafayette, Liberty, Suwannee, Taylor, Wakulla and parts of Jefferson and Leon counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4756&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [
+    "Commerce Committee (Chair)"
+   ],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5007",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4863",
+   "ch": "h",
+   "pid": "4863",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "8",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "8",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Franklin"
+   ],
+   "name": "Gallop Franklin II",
+   "last": "Franklin",
+   "d": "8",
+   "party": "D",
+   "county": "Gadsden and part of Leon counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4863&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5008",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4765",
+   "ch": "h",
+   "pid": "4765",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "9",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "9",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Tant"
+   ],
+   "name": "Allison Tant",
+   "last": "Tant",
+   "d": "9",
+   "party": "D",
+   "county": "Madison and parts of Jefferson and Leon counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4765&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5009",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4708",
+   "ch": "h",
+   "pid": "4708",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "10",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Brannan"
+   ],
+   "name": "Robert Charles “Chuck” Brannan III",
+   "last": "Brannan",
+   "d": "10",
+   "party": "R",
+   "county": "Baker, Bradford, Columbia, Union and part of Alachua counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4708&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h5089",
+   "ch": "h",
+   "pid": "5089",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "10",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Rawson"
+   ],
+   "name": "Marshall Rawson",
+   "last": "Rawson",
+   "d": "10",
+   "party": "R",
+   "county": "Baker, Bradford, Columbia, Union and part of Alachua counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5089&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4767",
+   "ch": "h",
+   "pid": "4767",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "11",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "11",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Garrison"
+   ],
+   "name": "Sam Garrison",
+   "last": "Garrison",
+   "d": "11",
+   "party": "R",
+   "county": "Part of Clay County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4767&LegislativeTermId=92",
+   "current": true,
+   "leader": "h",
+   "role": "Speaker of the House",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5011",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4712",
+   "ch": "h",
+   "pid": "4712",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "12",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Duggan"
+   ],
+   "name": "Wyman Duggan",
+   "last": "Duggan",
+   "d": "12",
+   "party": "R",
+   "county": "Part of Duval County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4712&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h5083",
+   "ch": "h",
+   "pid": "5083",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "12",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Freeman"
+   ],
+   "name": "Terrance Freeman",
+   "last": "Freeman",
+   "d": "12",
+   "party": "R",
+   "county": "Part of Duval County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5083&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4263",
+   "ch": "h",
+   "pid": "4263",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "13",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Gibson"
+   ],
+   "name": "Audrey Gibson",
+   "last": "Gibson",
+   "d": "13",
+   "party": "D",
+   "county": "Part of Duval County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4263&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4766",
+   "ch": "h",
+   "pid": "4766",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "13",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Nixon"
+   ],
+   "name": "Angela “Angie” Nixon",
+   "last": "Nixon",
+   "d": "13",
+   "party": "D",
+   "county": "Part of Duval County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4766&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h4652",
+   "ch": "h",
+   "pid": "4652",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "14",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "14",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Daniels"
+   ],
+   "name": "Kimberly Daniels",
+   "last": "Daniels",
+   "d": "14",
+   "party": "D",
+   "county": "Part of Duval County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4652&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5014",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4865",
+   "ch": "h",
+   "pid": "4865",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "15",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "15",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Black"
+   ],
+   "name": "Dean Black",
+   "last": "Black",
+   "d": "15",
+   "party": "R",
+   "county": "Nassau and part of Duval counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4865&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5015",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4869",
+   "ch": "h",
+   "pid": "4869",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "16",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "16",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Michael"
+   ],
+   "name": "Kiyan Michael",
+   "last": "Michael",
+   "d": "16",
+   "party": "R",
+   "county": "Part of Duval County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4869&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5016",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4866",
+   "ch": "h",
+   "pid": "4866",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "17",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "17",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Baker"
+   ],
+   "name": "Jessica Baker",
+   "last": "Baker",
+   "d": "17",
+   "party": "R",
+   "county": "Part of Duval County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4866&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5017",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4905",
+   "ch": "h",
+   "pid": "4905",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "18",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "18",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Kendall"
+   ],
+   "name": "Kim Kendall",
+   "last": "Kendall",
+   "d": "18",
+   "party": "R",
+   "county": "Part of St. Johns County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4905&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5018",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4906",
+   "ch": "h",
+   "pid": "4906",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "19",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "19",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Greco"
+   ],
+   "name": "Sam Greco",
+   "last": "Greco",
+   "d": "19",
+   "party": "R",
+   "county": "Flagler and part of St. Johns counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4906&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5019",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4907",
+   "ch": "h",
+   "pid": "4907",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "20",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "20",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Sapp"
+   ],
+   "name": "Judson Sapp",
+   "last": "Sapp",
+   "d": "20",
+   "party": "R",
+   "county": "Putnam and parts of Clay, Marion and St. Johns counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4907&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5020",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4768",
+   "ch": "h",
+   "pid": "4768",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "21",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Hinson"
+   ],
+   "name": "Yvonne Hayes Hinson",
+   "last": "Hinson",
+   "d": "21",
+   "party": "D",
+   "county": "Parts of Alachua and Marion counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4768&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h5088",
+   "ch": "h",
+   "pid": "5088",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "21",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Randall"
+   ],
+   "name": "Jacquelyn Randall",
+   "last": "Randall",
+   "d": "21",
+   "party": "D",
+   "county": "Parts of Alachua and Marion counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5088&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4908",
+   "ch": "h",
+   "pid": "4908",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "22",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Johnson"
+   ],
+   "name": "Chad Johnson",
+   "last": "Johnson",
+   "d": "22",
+   "party": "R",
+   "county": "Gilchrist, Levy and part of Alachua counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4908&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h5090",
+   "ch": "h",
+   "pid": "5090",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "22",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Trask"
+   ],
+   "name": "Amy Trask",
+   "last": "Trask",
+   "d": "22",
+   "party": "D",
+   "county": "Gilchrist, Levy and part of Alachua counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5090&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4909",
+   "ch": "h",
+   "pid": "4909",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "23",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "23",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Grow"
+   ],
+   "name": "J.J. Grow",
+   "last": "Grow",
+   "d": "23",
+   "party": "R",
+   "county": "Citrus and part of Marion counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4909&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5023",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4901",
+   "ch": "h",
+   "pid": "4901",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "24",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "24",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Chamberlin"
+   ],
+   "name": "Ryan Chamberlin",
+   "last": "Chamberlin",
+   "d": "24",
+   "party": "R",
+   "county": "Part of Marion County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4901&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5024",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4868",
+   "ch": "h",
+   "pid": "4868",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "25",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "25",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Yarkosky"
+   ],
+   "name": "Taylor Michael Yarkosky",
+   "last": "Yarkosky",
+   "d": "25",
+   "party": "R",
+   "county": "Part of Lake County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4868&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5025",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4910",
+   "ch": "h",
+   "pid": "4910",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "26",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "26",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Cobb"
+   ],
+   "name": "Nan Cobb",
+   "last": "Cobb",
+   "d": "26",
+   "party": "R",
+   "county": "Part of Lake County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4910&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5026",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4911",
+   "ch": "h",
+   "pid": "4911",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "27",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "27",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Gentry"
+   ],
+   "name": "Richard Gentry",
+   "last": "Gentry",
+   "d": "27",
+   "party": "R",
+   "county": "Parts of Lake, Marion and Volusia counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4911&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5027",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4912",
+   "ch": "h",
+   "pid": "4912",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "28",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "28",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Partington"
+   ],
+   "name": "Bill Partington",
+   "last": "Partington",
+   "d": "28",
+   "party": "R",
+   "county": "Part of Volusia County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4912&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5028",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4770",
+   "ch": "h",
+   "pid": "4770",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "29",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "29",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Barnaby"
+   ],
+   "name": "Webster Barnaby",
+   "last": "Barnaby",
+   "d": "29",
+   "party": "R",
+   "county": "Part of Volusia County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4770&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5029",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4867",
+   "ch": "h",
+   "pid": "4867",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "30",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "30",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Tramont"
+   ],
+   "name": "Chase Tramont",
+   "last": "Tramont",
+   "d": "30",
+   "party": "R",
+   "county": "Parts of Brevard and Volusia counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4867&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5030",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4748",
+   "ch": "h",
+   "pid": "4748",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "31",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Sirois"
+   ],
+   "name": "Tyler I. Sirois",
+   "last": "Sirois",
+   "d": "31",
+   "party": "R",
+   "county": "Part of Brevard County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4748&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h5087",
+   "ch": "h",
+   "pid": "5087",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "31",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Woodside"
+   ],
+   "name": "Matt Woodside",
+   "last": "Woodside",
+   "d": "31",
+   "party": "R",
+   "county": "Part of Brevard County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5087&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h5064",
+   "ch": "h",
+   "pid": "5064",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "32",
+     "from": "2025-06-10",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "32",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Hodgers"
+   ],
+   "name": "Brian Hodgers",
+   "last": "Hodgers",
+   "d": "32",
+   "party": "R",
+   "county": "Part of Brevard County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5064&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5032",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4456",
+   "ch": "h",
+   "pid": "4456",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "32",
+     "from": "2024-11-06",
+     "to": "2025-06-09"
+    }
+   },
+   "names": [
+    "Mayfield"
+   ],
+   "name": "Debbie Mayfield",
+   "last": "Mayfield",
+   "d": "32",
+   "party": "R",
+   "county": "Part of Brevard County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4456&LegislativeTermId=91",
+   "current": false,
+   "left": "2025-06-09",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h5120",
+   "ch": "h",
+   "pid": "5120",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "33",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "McDow"
+   ],
+   "name": "Dan McDow",
+   "last": "McDow",
+   "d": "33",
+   "party": "D",
+   "county": "Part of Brevard County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5120&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4913",
+   "ch": "h",
+   "pid": "4913",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "33",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Miller"
+   ],
+   "name": "Monique Miller",
+   "last": "Miller",
+   "d": "33",
+   "party": "R",
+   "county": "Part of Brevard County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4913&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h4870",
+   "ch": "h",
+   "pid": "4870",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "34",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "34",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Brackett"
+   ],
+   "name": "Robert A. “Robbie” Brackett",
+   "last": "Brackett",
+   "d": "34",
+   "party": "R",
+   "county": "Indian River and part of Brevard counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4870&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5034",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4914",
+   "ch": "h",
+   "pid": "4914",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "35",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Booth"
+   ],
+   "name": "Erika Booth",
+   "last": "Booth",
+   "d": "35",
+   "party": "R",
+   "county": "Parts of Orange and Osceola counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4914&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h5093",
+   "ch": "h",
+   "pid": "5093",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "35",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Gray"
+   ],
+   "name": "Eric Gray",
+   "last": "Gray",
+   "d": "35",
+   "party": "D",
+   "county": "Parts of Orange and Osceola counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5093&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h5095",
+   "ch": "h",
+   "pid": "5095",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "36",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Block"
+   ],
+   "name": "Darryl Block",
+   "last": "Block",
+   "d": "36",
+   "party": "D",
+   "county": "Part of Seminole County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5095&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4871",
+   "ch": "h",
+   "pid": "4871",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "36",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Plakon"
+   ],
+   "name": "Rachel Saunders Plakon",
+   "last": "Plakon",
+   "d": "36",
+   "party": "R",
+   "county": "Part of Seminole County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4871&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h5097",
+   "ch": "h",
+   "pid": "5097",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "37",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Aman"
+   ],
+   "name": "Jane Aman",
+   "last": "Aman",
+   "d": "37",
+   "party": "D",
+   "county": "Parts of Orange and Seminole counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5097&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4872",
+   "ch": "h",
+   "pid": "4872",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "37",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Plasencia"
+   ],
+   "name": "Susan Plasencia",
+   "last": "Plasencia",
+   "d": "37",
+   "party": "R",
+   "county": "Parts of Orange and Seminole counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4872&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h5104",
+   "ch": "h",
+   "pid": "5104",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "38",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Dean"
+   ],
+   "name": "Nik Dean",
+   "last": "Dean",
+   "d": "38",
+   "party": "D",
+   "county": "Part of Seminole County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5104&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4718",
+   "ch": "h",
+   "pid": "4718",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "38",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Smith"
+   ],
+   "name": "David Smith",
+   "last": "Smith",
+   "d": "38",
+   "party": "R",
+   "county": "Part of Seminole County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4718&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h4873",
+   "ch": "h",
+   "pid": "4873",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "39",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Bankson"
+   ],
+   "name": "Douglas Michael “Doug” Bankson",
+   "last": "Bankson",
+   "d": "39",
+   "party": "R",
+   "county": "Parts of Orange and Seminole counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4873&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h5106",
+   "ch": "h",
+   "pid": "5106",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "39",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Fox"
+   ],
+   "name": "Jarod Fox",
+   "last": "Fox",
+   "d": "39",
+   "party": "D",
+   "county": "Parts of Orange and Seminole counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5106&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4874",
+   "ch": "h",
+   "pid": "4874",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "40",
+     "from": "2024-11-06",
+     "to": "2025-09-01"
+    }
+   },
+   "names": [
+    "Bracy Davis"
+   ],
+   "name": "LaVon Bracy Davis",
+   "last": "Bracy Davis",
+   "d": "40",
+   "party": "D",
+   "county": "Part of Orange County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4874&LegislativeTermId=91",
+   "current": false,
+   "left": "2025-09-01",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h5065",
+   "ch": "h",
+   "pid": "5065",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "40",
+     "from": "2025-09-02",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "40",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Young"
+   ],
+   "name": "RaShon Young",
+   "last": "Young",
+   "d": "40",
+   "party": "D",
+   "county": "Part of Orange County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5065&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5040",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4269",
+   "ch": "h",
+   "pid": "4269",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "41",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "41",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Antone"
+   ],
+   "name": "Bruce Hadley Antone",
+   "last": "Antone",
+   "d": "41",
+   "party": "D",
+   "county": "Part of Orange County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4269&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5041",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4746",
+   "ch": "h",
+   "pid": "4746",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "42",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Eskamani"
+   ],
+   "name": "Anna V. Eskamani",
+   "last": "Eskamani",
+   "d": "42",
+   "party": "D",
+   "county": "Part of Orange County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4746&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h5119",
+   "ch": "h",
+   "pid": "5119",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "42",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Sousa Lazaballet"
+   ],
+   "name": "Felipe Sousa Lazaballet",
+   "last": "Sousa Lazaballet",
+   "d": "42",
+   "party": "D",
+   "county": "Part of Orange County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5119&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4875",
+   "ch": "h",
+   "pid": "4875",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "43",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "López"
+   ],
+   "name": "Johanna López",
+   "last": "López",
+   "d": "43",
+   "party": "D",
+   "county": "Part of Orange County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4875&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h5109",
+   "ch": "h",
+   "pid": "5109",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "43",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Vilchez Santiago"
+   ],
+   "name": "Samuel Vilchez Santiago",
+   "last": "Vilchez Santiago",
+   "d": "43",
+   "party": "D",
+   "county": "Part of Orange County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5109&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4877",
+   "ch": "h",
+   "pid": "4877",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "44",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "44",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Harris"
+   ],
+   "name": "Jennifer “Rita” Harris",
+   "last": "Harris",
+   "d": "44",
+   "party": "D",
+   "county": "Part of Orange County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4877&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5044",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4915",
+   "ch": "h",
+   "pid": "4915",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "45",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "45",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Spencer"
+   ],
+   "name": "Leonard Spencer",
+   "last": "Spencer",
+   "d": "45",
+   "party": "D",
+   "county": "Parts of Orange and Osceola counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4915&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5045",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4916",
+   "ch": "h",
+   "pid": "4916",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "46",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "46",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Alvarez"
+   ],
+   "name": "Jose Alvarez",
+   "last": "Alvarez",
+   "d": "46",
+   "party": "D",
+   "county": "Part of Osceola County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4916&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5046",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h5085",
+   "ch": "h",
+   "pid": "5085",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "47",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Nieves"
+   ],
+   "name": "Anthony Nieves",
+   "last": "Nieves",
+   "d": "47",
+   "party": "D",
+   "county": "Parts of Orange and Osceola counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5085&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4878",
+   "ch": "h",
+   "pid": "4878",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "47",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Stark"
+   ],
+   "name": "Paula A. Stark",
+   "last": "Stark",
+   "d": "47",
+   "party": "R",
+   "county": "Parts of Orange and Osceola counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4878&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h4917",
+   "ch": "h",
+   "pid": "4917",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "48",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "48",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Albert"
+   ],
+   "name": "Jon Albert",
+   "last": "Albert",
+   "d": "48",
+   "party": "R",
+   "county": "Part of Polk County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4917&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5048",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4918",
+   "ch": "h",
+   "pid": "4918",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "49",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "49",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Kincart Jonsson"
+   ],
+   "name": "Jennifer Kincart Jonsson",
+   "last": "Kincart Jonsson",
+   "d": "49",
+   "party": "R",
+   "county": "Part of Polk County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4918&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5049",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4879",
+   "ch": "h",
+   "pid": "4879",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "50",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "50",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Canady"
+   ],
+   "name": "Jennifer Canady",
+   "last": "Canady",
+   "d": "50",
+   "party": "R",
+   "county": "Part of Polk County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4879&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [
+    "Policy & Strategy Committee (Chair)"
+   ],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5050",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h5110",
+   "ch": "h",
+   "pid": "5110",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "51",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Hernandez"
+   ],
+   "name": "Octavio Hernandez",
+   "last": "Hernandez",
+   "d": "51",
+   "party": "D",
+   "county": "Part of Polk County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5110&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h5072",
+   "ch": "h",
+   "pid": "5072",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "51",
+     "from": "2026-03-24",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Holley"
+   ],
+   "name": "Hilary Holley",
+   "last": "Holley",
+   "d": "51",
+   "party": "R",
+   "county": "Part of Polk County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5072&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h4704",
+   "ch": "h",
+   "pid": "4704",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "51",
+     "from": "2024-11-06",
+     "to": "2026-03-17"
+    }
+   },
+   "names": [
+    "Tomkow"
+   ],
+   "name": "Josie Tomkow",
+   "last": "Tomkow",
+   "d": "51",
+   "party": "R",
+   "county": "Part of Polk County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4704&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-03-17",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h5070",
+   "ch": "h",
+   "pid": "5070",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "52",
+     "from": "2026-03-24",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "52",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Scott"
+   ],
+   "name": "Samantha Scott",
+   "last": "Scott",
+   "d": "52",
+   "party": "R",
+   "county": "Sumter and part of Hernando counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5070&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5052",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4880",
+   "ch": "h",
+   "pid": "4880",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "52",
+     "from": "2024-11-06",
+     "to": "2025-09-18"
+    }
+   },
+   "names": [
+    "Temple"
+   ],
+   "name": "John Paul Temple",
+   "last": "Temple",
+   "d": "52",
+   "party": "R",
+   "county": "Sumter and part of Hernando counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4880&LegislativeTermId=91",
+   "current": false,
+   "left": "2025-09-18",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h5108",
+   "ch": "h",
+   "pid": "5108",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "53",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Hawkins"
+   ],
+   "name": "Brian Hawkins",
+   "last": "Hawkins",
+   "d": "53",
+   "party": "R",
+   "county": "Parts of Hernando and Pasco counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5108&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4890",
+   "ch": "h",
+   "pid": "4890",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "53",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Holcomb"
+   ],
+   "name": "Jeff Holcomb",
+   "last": "Holcomb",
+   "d": "53",
+   "party": "R",
+   "county": "Parts of Hernando and Pasco counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4890&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h4758",
+   "ch": "h",
+   "pid": "4758",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "54",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "54",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Maggard"
+   ],
+   "name": "Randall Scott “Randy” Maggard",
+   "last": "Maggard",
+   "d": "54",
+   "party": "R",
+   "county": "Part of Pasco County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4758&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe St",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5054",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h5075",
+   "ch": "h",
+   "pid": "5075",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "55",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Price"
+   ],
+   "name": "Walter Price",
+   "last": "Price",
+   "d": "55",
+   "party": "R",
+   "county": "Part of Pasco County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5075&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4881",
+   "ch": "h",
+   "pid": "4881",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "55",
+     "from": "2024-11-06",
+     "to": "2026-08-05"
+    }
+   },
+   "names": [
+    "Steele"
+   ],
+   "name": "Kevin M. Steele",
+   "last": "Steele",
+   "d": "55",
+   "party": "R",
+   "county": "Part of Pasco County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4881&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-08-05",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h4882",
+   "ch": "h",
+   "pid": "4882",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "56",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "56",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Yeager"
+   ],
+   "name": "Bradford Troy “Brad” Yeager",
+   "last": "Yeager",
+   "d": "56",
+   "party": "R",
+   "county": "Part of Pasco County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4882&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5056",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4885",
+   "ch": "h",
+   "pid": "4885",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "57",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "57",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Anderson"
+   ],
+   "name": "Adam Anderson",
+   "last": "Anderson",
+   "d": "57",
+   "party": "R",
+   "county": "Part of Pinellas County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4885&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5057",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4210",
+   "ch": "h",
+   "pid": "4210",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "58",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "58",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Berfield"
+   ],
+   "name": "Kimberly Berfield",
+   "last": "Berfield",
+   "d": "58",
+   "party": "R",
+   "county": "Part of Pinellas County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4210&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5058",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4886",
+   "ch": "h",
+   "pid": "4886",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "59",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "59",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Jacques"
+   ],
+   "name": "Berny Jacques",
+   "last": "Jacques",
+   "d": "59",
+   "party": "R",
+   "county": "Part of Pinellas County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4886&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5059",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4887",
+   "ch": "h",
+   "pid": "4887",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "60",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Cross"
+   ],
+   "name": "Lindsay Cross",
+   "last": "Cross",
+   "d": "60",
+   "party": "D",
+   "county": "Part of Pinellas County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4887&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h5107",
+   "ch": "h",
+   "pid": "5107",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "60",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Polega-Quigley"
+   ],
+   "name": "Lindsay Polega-Quigley",
+   "last": "Polega-Quigley",
+   "d": "60",
+   "party": "D",
+   "county": "Part of Pinellas County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5107&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4778",
+   "ch": "h",
+   "pid": "4778",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "61",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "61",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Chaney"
+   ],
+   "name": "Linda Chaney",
+   "last": "Chaney",
+   "d": "61",
+   "party": "R",
+   "county": "Parts of Hillsborough and Pinellas counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4778&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5061",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h5084",
+   "ch": "h",
+   "pid": "5084",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "62",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Darling"
+   ],
+   "name": "Kyandra Darling",
+   "last": "Darling",
+   "d": "62",
+   "party": "D",
+   "county": "Parts of Hillsborough and Pinellas counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5084&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4781",
+   "ch": "h",
+   "pid": "4781",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "62",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Rayner"
+   ],
+   "name": "Michele K. Rayner",
+   "last": "Rayner",
+   "d": "62",
+   "party": "D",
+   "county": "Parts of Hillsborough and Pinellas counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4781&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h5082",
+   "ch": "h",
+   "pid": "5082",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "63",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Coffie-Leeks"
+   ],
+   "name": "Jacqueline Coffie-Leeks",
+   "last": "Coffie-Leeks",
+   "d": "63",
+   "party": "D",
+   "county": "Part of Hillsborough County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5082&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4736",
+   "ch": "h",
+   "pid": "4736",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "63",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Hart-Lowman"
+   ],
+   "name": "Dianne “Ms Dee” Hart-Lowman",
+   "last": "Hart-Lowman",
+   "d": "63",
+   "party": "D",
+   "county": "Part of Hillsborough County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4736&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h5073",
+   "ch": "h",
+   "pid": "5073",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "64",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Salazar"
+   ],
+   "name": "Luis Salazar",
+   "last": "Salazar",
+   "d": "64",
+   "party": "D",
+   "county": "Part of Hillsborough County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5073&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4752",
+   "ch": "h",
+   "pid": "4752",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "64",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Valdés"
+   ],
+   "name": "Susan L. Valdés",
+   "last": "Valdés",
+   "d": "64",
+   "party": "R",
+   "county": "Part of Hillsborough County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4752&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h4888",
+   "ch": "h",
+   "pid": "4888",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "65",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "65",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Gonzalez Pittman"
+   ],
+   "name": "Karen Gonzalez Pittman",
+   "last": "Gonzalez Pittman",
+   "d": "65",
+   "party": "R",
+   "county": "Part of Hillsborough County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4888&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5065",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4779",
+   "ch": "h",
+   "pid": "4779",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "66",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "66",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Koster"
+   ],
+   "name": "Traci Koster",
+   "last": "Koster",
+   "d": "66",
+   "party": "R",
+   "county": "Part of Hillsborough County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4779&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [
+    "Appropriations Committee (Chair)"
+   ],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5066",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4745",
+   "ch": "h",
+   "pid": "4745",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "67",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Driskell"
+   ],
+   "name": "Fentrice Driskell",
+   "last": "Driskell",
+   "d": "67",
+   "party": "D",
+   "county": "Part of Hillsborough County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4745&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h5074",
+   "ch": "h",
+   "pid": "5074",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "67",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Viera"
+   ],
+   "name": "Luis Viera",
+   "last": "Viera",
+   "d": "67",
+   "party": "D",
+   "county": "Part of Hillsborough County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5074&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h5077",
+   "ch": "h",
+   "pid": "5077",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "68",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Gill"
+   ],
+   "name": "Ryan Gill",
+   "last": "Gill",
+   "d": "68",
+   "party": "R",
+   "county": "Part of Hillsborough County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5077&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4686",
+   "ch": "h",
+   "pid": "4686",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "68",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "McClure"
+   ],
+   "name": "Lawrence McClure",
+   "last": "McClure",
+   "d": "68",
+   "party": "R",
+   "county": "Part of Hillsborough County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4686&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h4889",
+   "ch": "h",
+   "pid": "4889",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "69",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Alvarez"
+   ],
+   "name": "Daniel Antonio “Danny” Alvarez",
+   "last": "Alvarez",
+   "d": "69",
+   "party": "R",
+   "county": "Part of Hillsborough County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4889&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h5100",
+   "ch": "h",
+   "pid": "5100",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "69",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Herrmann"
+   ],
+   "name": "Ashley Elizabeth Herrmann",
+   "last": "Herrmann",
+   "d": "69",
+   "party": "D",
+   "county": "Part of Hillsborough County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5100&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4919",
+   "ch": "h",
+   "pid": "4919",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "70",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "70",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Owen"
+   ],
+   "name": "Michael Owen",
+   "last": "Owen",
+   "d": "70",
+   "party": "R",
+   "county": "Parts of Hillsborough and Manatee counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4919&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5070",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4733",
+   "ch": "h",
+   "pid": "4733",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "71",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Robinson"
+   ],
+   "name": "William Cloud “Will” Robinson Jr.",
+   "last": "Robinson",
+   "d": "71",
+   "party": "R",
+   "county": "Part of Manatee County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4733&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h5078",
+   "ch": "h",
+   "pid": "5078",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "71",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Varnadore"
+   ],
+   "name": "Jordan G. Varnadore",
+   "last": "Varnadore",
+   "d": "71",
+   "party": "R",
+   "county": "Part of Manatee County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5078&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4920",
+   "ch": "h",
+   "pid": "4920",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "72",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "72",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Conerly"
+   ],
+   "name": "William “Bill” Conerly",
+   "last": "Conerly",
+   "d": "72",
+   "party": "R",
+   "county": "Part of Manatee County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4920&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5072",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4780",
+   "ch": "h",
+   "pid": "4780",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "73",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "73",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "McFarland"
+   ],
+   "name": "Fiona McFarland",
+   "last": "McFarland",
+   "d": "73",
+   "party": "R",
+   "county": "Part of Sarasota County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4780&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [
+    "Education & Employment Committee (Chair)"
+   ],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5073",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4731",
+   "ch": "h",
+   "pid": "4731",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "74",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Buchanan"
+   ],
+   "name": "James Buchanan",
+   "last": "Buchanan",
+   "d": "74",
+   "party": "R",
+   "county": "Part of Sarasota County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4731&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h5079",
+   "ch": "h",
+   "pid": "5079",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "74",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Pachota"
+   ],
+   "name": "Nick Pachota",
+   "last": "Pachota",
+   "d": "74",
+   "party": "R",
+   "county": "Part of Sarasota County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5079&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4921",
+   "ch": "h",
+   "pid": "4921",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "75",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "75",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Nix"
+   ],
+   "name": "Danny Nix Jr.",
+   "last": "Nix",
+   "d": "75",
+   "party": "R",
+   "county": "Parts of Charlotte and Sarasota counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4921&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5075",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4922",
+   "ch": "h",
+   "pid": "4922",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "76",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "76",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Oliver"
+   ],
+   "name": "Vanessa Oliver",
+   "last": "Oliver",
+   "d": "76",
+   "party": "R",
+   "county": "DeSoto and parts of Charlotte and Lee counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4922&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5076",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4892",
+   "ch": "h",
+   "pid": "4892",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "77",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "77",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Esposito"
+   ],
+   "name": "Tiffany Esposito",
+   "last": "Esposito",
+   "d": "77",
+   "party": "R",
+   "county": "Part of Lee County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4892&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5077",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h5080",
+   "ch": "h",
+   "pid": "5080",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "78",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Frantz"
+   ],
+   "name": "Susan Frantz",
+   "last": "Frantz",
+   "d": "78",
+   "party": "R",
+   "county": "Part of Lee County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5080&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4785",
+   "ch": "h",
+   "pid": "4785",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "78",
+     "from": "2024-11-06",
+     "to": "2026-05-20"
+    }
+   },
+   "names": [
+    "Persons-Mulicka"
+   ],
+   "name": "Jenna Persons-Mulicka",
+   "last": "Persons-Mulicka",
+   "d": "78",
+   "party": "R",
+   "county": "Part of Lee County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4785&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-05-20",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h4783",
+   "ch": "h",
+   "pid": "4783",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "79",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "79",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Giallombardo"
+   ],
+   "name": "Mike Giallombardo",
+   "last": "Giallombardo",
+   "d": "79",
+   "party": "R",
+   "county": "Part of Lee County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4783&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5079",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4782",
+   "ch": "h",
+   "pid": "4782",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "80",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "80",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Botana"
+   ],
+   "name": "Adam Botana",
+   "last": "Botana",
+   "d": "80",
+   "party": "R",
+   "county": "Parts of Collier and Lee counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4782&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [
+    "Rules & Calendar Committee (Chair)"
+   ],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5080",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4923",
+   "ch": "h",
+   "pid": "4923",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "81",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "81",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Benarroch"
+   ],
+   "name": "Yvette Benarroch",
+   "last": "Benarroch",
+   "d": "81",
+   "party": "R",
+   "county": "Part of Collier County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4923&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5081",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4784",
+   "ch": "h",
+   "pid": "4784",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "82",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Melo"
+   ],
+   "name": "Lauren Melo",
+   "last": "Melo",
+   "d": "82",
+   "party": "R",
+   "county": "Hendry and part of Collier counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4784&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h5091",
+   "ch": "h",
+   "pid": "5091",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "82",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Priddy"
+   ],
+   "name": "Liesa Priddy",
+   "last": "Priddy",
+   "d": "82",
+   "party": "R",
+   "county": "Hendry and part of Collier counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5091&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4776",
+   "ch": "h",
+   "pid": "4776",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "83",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "83",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Tuck"
+   ],
+   "name": "Kaylee Tuck",
+   "last": "Tuck",
+   "d": "83",
+   "party": "R",
+   "county": "Glades, Hardee, Highlands and Okeechobee counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4776&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [
+    "Judiciary Committee (Chair)"
+   ],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5083",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4788",
+   "ch": "h",
+   "pid": "4788",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "84",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "84",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Trabulsy"
+   ],
+   "name": "Dana Trabulsy",
+   "last": "Trabulsy",
+   "d": "84",
+   "party": "R",
+   "county": "Part of St. Lucie County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4788&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5084",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h5092",
+   "ch": "h",
+   "pid": "5092",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "85",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Bonna"
+   ],
+   "name": "Anthony Bonna",
+   "last": "Bonna",
+   "d": "85",
+   "party": "R",
+   "county": "Parts of Martin and St. Lucie counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5092&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4728",
+   "ch": "h",
+   "pid": "4728",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "85",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Overdorf"
+   ],
+   "name": "Tobin Rogers “Toby” Overdorf",
+   "last": "Overdorf",
+   "d": "85",
+   "party": "R",
+   "county": "Parts of Martin and St. Lucie counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4728&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h4787",
+   "ch": "h",
+   "pid": "4787",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "86",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "86",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Snyder"
+   ],
+   "name": "John Snyder",
+   "last": "Snyder",
+   "d": "86",
+   "party": "R",
+   "county": "Parts of Martin and Palm Beach counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4787&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [
+    "State Affairs Committee (Chair)"
+   ],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5086",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4754",
+   "ch": "h",
+   "pid": "4754",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "87",
+     "from": "2024-11-06",
+     "to": "2025-08-18"
+    }
+   },
+   "names": [
+    "Caruso"
+   ],
+   "name": "Michael A. “Mike” Caruso",
+   "last": "Caruso",
+   "d": "87",
+   "party": "R",
+   "county": "Part of Palm Beach County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4754&LegislativeTermId=91",
+   "current": false,
+   "left": "2025-08-18",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h5069",
+   "ch": "h",
+   "pid": "5069",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "87",
+     "from": "2026-03-24",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Gregory"
+   ],
+   "name": "Emily Gregory",
+   "last": "Gregory",
+   "d": "87",
+   "party": "D",
+   "county": "Part of Palm Beach County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5069&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h5094",
+   "ch": "h",
+   "pid": "5094",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "87",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Maples"
+   ],
+   "name": "Jon Maples",
+   "last": "Maples",
+   "d": "87",
+   "party": "R",
+   "county": "Part of Palm Beach County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5094&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4842",
+   "ch": "h",
+   "pid": "4842",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "88",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "88",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Edmonds"
+   ],
+   "name": "Jervonte “Tae” Edmonds",
+   "last": "Edmonds",
+   "d": "88",
+   "party": "D",
+   "county": "Part of Palm Beach County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4842&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5088",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4924",
+   "ch": "h",
+   "pid": "4924",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "89",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "89",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Tendrich"
+   ],
+   "name": "Debra Tendrich",
+   "last": "Tendrich",
+   "d": "89",
+   "party": "D",
+   "county": "Part of Palm Beach County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4924&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5089",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4750",
+   "ch": "h",
+   "pid": "4750",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "90",
+     "from": "2024-11-06",
+     "to": "2025-07-18"
+    }
+   },
+   "names": [
+    "Casello"
+   ],
+   "name": "Joe Casello",
+   "last": "Casello",
+   "d": "90",
+   "party": "D",
+   "county": "Part of Palm Beach County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4750&LegislativeTermId=91",
+   "current": false,
+   "left": "2025-07-18",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h5067",
+   "ch": "h",
+   "pid": "5067",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "90",
+     "from": "2025-12-09",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "90",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Long"
+   ],
+   "name": "Rob Long",
+   "last": "Long",
+   "d": "90",
+   "party": "D",
+   "county": "Part of Palm Beach County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5067&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5090",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4891",
+   "ch": "h",
+   "pid": "4891",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "91",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "91",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Gossett-Seidman"
+   ],
+   "name": "Peggy Gossett-Seidman",
+   "last": "Gossett-Seidman",
+   "d": "91",
+   "party": "R",
+   "county": "Part of Palm Beach County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4891&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5091",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4786",
+   "ch": "h",
+   "pid": "4786",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "92",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "92",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Skidmore"
+   ],
+   "name": "Kelly Skidmore",
+   "last": "Skidmore",
+   "d": "92",
+   "party": "D",
+   "county": "Part of Palm Beach County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4786&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5092",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4925",
+   "ch": "h",
+   "pid": "4925",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "93",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Gerwig"
+   ],
+   "name": "Anne Gerwig",
+   "last": "Gerwig",
+   "d": "93",
+   "party": "R",
+   "county": "Part of Palm Beach County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4925&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h5096",
+   "ch": "h",
+   "pid": "5096",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "93",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Mangeney"
+   ],
+   "name": "August Mangeney",
+   "last": "Mangeney",
+   "d": "93",
+   "party": "D",
+   "county": "Part of Palm Beach County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5096&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h5101",
+   "ch": "h",
+   "pid": "5101",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "94",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Holmes"
+   ],
+   "name": "Elizabeth Holmes",
+   "last": "Holmes",
+   "d": "94",
+   "party": "D",
+   "county": "Part of Palm Beach County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5101&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4926",
+   "ch": "h",
+   "pid": "4926",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "94",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Weinberger"
+   ],
+   "name": "Meg Weinberger",
+   "last": "Weinberger",
+   "d": "94",
+   "party": "R",
+   "county": "Part of Palm Beach County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4926&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h4799",
+   "ch": "h",
+   "pid": "4799",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "95",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "95",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Hunschofsky"
+   ],
+   "name": "Christine Hunschofsky",
+   "last": "Hunschofsky",
+   "d": "95",
+   "party": "D",
+   "county": "Part of Broward County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4799&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5095",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4757",
+   "ch": "h",
+   "pid": "4757",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "96",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "96",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Daley"
+   ],
+   "name": "Dan Daley",
+   "last": "Daley",
+   "d": "96",
+   "party": "D",
+   "county": "Part of Broward County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4757&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "403 House Office Building",
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5096",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4893",
+   "ch": "h",
+   "pid": "4893",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "97",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "97",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Dunkley"
+   ],
+   "name": "Lisa Dunkley",
+   "last": "Dunkley",
+   "d": "97",
+   "party": "D",
+   "county": "Part of Broward County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4893&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5097",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4927",
+   "ch": "h",
+   "pid": "4927",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "98",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "98",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Rosenwald"
+   ],
+   "name": "Mitch Rosenwald",
+   "last": "Rosenwald",
+   "d": "98",
+   "party": "D",
+   "county": "Part of Broward County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4927&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5098",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4843",
+   "ch": "h",
+   "pid": "4843",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "99",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "99",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Campbell"
+   ],
+   "name": "Daryl Campbell",
+   "last": "Campbell",
+   "d": "99",
+   "party": "D",
+   "county": "Part of Broward County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4843&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5099",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h5103",
+   "ch": "h",
+   "pid": "5103",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "100",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Ferguson"
+   ],
+   "name": "Michael Terence Ferguson",
+   "last": "Ferguson",
+   "d": "100",
+   "party": "D",
+   "county": "Part of Broward County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5103&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4722",
+   "ch": "h",
+   "pid": "4722",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "100",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "LaMarca"
+   ],
+   "name": "Chip LaMarca",
+   "last": "LaMarca",
+   "d": "100",
+   "party": "R",
+   "county": "Part of Broward County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4722&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h4895",
+   "ch": "h",
+   "pid": "4895",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "101",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Cassel"
+   ],
+   "name": "Hillary Cassel",
+   "last": "Cassel",
+   "d": "101",
+   "party": "R",
+   "county": "Part of Broward County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4895&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h5102",
+   "ch": "h",
+   "pid": "5102",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "101",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Delmay"
+   ],
+   "name": "Todd Delmay",
+   "last": "Delmay",
+   "d": "101",
+   "party": "D",
+   "county": "Part of Broward County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5102&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h5099",
+   "ch": "h",
+   "pid": "5099",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "102",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Friend"
+   ],
+   "name": "Mike Friend",
+   "last": "Friend",
+   "d": "102",
+   "party": "D",
+   "county": "Part of Broward County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5099&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4724",
+   "ch": "h",
+   "pid": "4724",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "102",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Gottlieb"
+   ],
+   "name": "Michael “Mike” Gottlieb",
+   "last": "Gottlieb",
+   "d": "102",
+   "party": "D",
+   "county": "Part of Broward County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4724&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h4793",
+   "ch": "h",
+   "pid": "4793",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "103",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "103",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Bartleman"
+   ],
+   "name": "Robin Bartleman",
+   "last": "Bartleman",
+   "d": "103",
+   "party": "D",
+   "county": "Part of Broward County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4793&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5103",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4791",
+   "ch": "h",
+   "pid": "4791",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "104",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "104",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Robinson"
+   ],
+   "name": "Felicia Simone Robinson",
+   "last": "Robinson",
+   "d": "104",
+   "party": "D",
+   "county": "Parts of Broward and Miami-Dade counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4791&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5104",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4789",
+   "ch": "h",
+   "pid": "4789",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "105",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "105",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Woodson"
+   ],
+   "name": "Marie Paule Woodson",
+   "last": "Woodson",
+   "d": "105",
+   "party": "D",
+   "county": "Parts of Broward and Miami-Dade counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4789&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5105",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h5098",
+   "ch": "h",
+   "pid": "5098",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "106",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Baez-Geller"
+   ],
+   "name": "Lucia Baez-Geller",
+   "last": "Baez-Geller",
+   "d": "106",
+   "party": "D",
+   "county": "Part of Miami-Dade County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5098&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4900",
+   "ch": "h",
+   "pid": "4900",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "106",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Basabe"
+   ],
+   "name": "Fabián Basabe",
+   "last": "Basabe",
+   "d": "106",
+   "party": "R",
+   "county": "Part of Miami-Dade County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4900&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h4928",
+   "ch": "h",
+   "pid": "4928",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "107",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "107",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Aristide"
+   ],
+   "name": "Wallace Aristide",
+   "last": "Aristide",
+   "d": "107",
+   "party": "D",
+   "county": "Part of Miami-Dade County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4928&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5107",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4522",
+   "ch": "h",
+   "pid": "4522",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "108",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Campbell"
+   ],
+   "name": "Daphne D. Campbell",
+   "last": "Campbell",
+   "d": "108",
+   "party": "D",
+   "county": "Part of Miami-Dade County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4522&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4716",
+   "ch": "h",
+   "pid": "4716",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "108",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Joseph"
+   ],
+   "name": "Dotie Joseph",
+   "last": "Joseph",
+   "d": "108",
+   "party": "D",
+   "county": "Part of Miami-Dade County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4716&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h4011",
+   "ch": "h",
+   "pid": "4011",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "109",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Bush"
+   ],
+   "name": "James Bush III",
+   "last": "Bush",
+   "d": "109",
+   "party": "D",
+   "county": "Part of Miami-Dade County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4011&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4897",
+   "ch": "h",
+   "pid": "4897",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "109",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Gantt"
+   ],
+   "name": "Ashley Viola Gantt",
+   "last": "Gantt",
+   "d": "109",
+   "party": "D",
+   "county": "Part of Miami-Dade County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4897&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-11-03",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h4792",
+   "ch": "h",
+   "pid": "4792",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "110",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "110",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Fabricio"
+   ],
+   "name": "Tom Fabricio",
+   "last": "Fabricio",
+   "d": "110",
+   "party": "R",
+   "county": "Part of Miami-Dade County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4792&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5110",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4794",
+   "ch": "h",
+   "pid": "4794",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "111",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "111",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Borrero"
+   ],
+   "name": "David Borrero",
+   "last": "Borrero",
+   "d": "111",
+   "party": "R",
+   "county": "Part of Miami-Dade County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4794&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5111",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4796",
+   "ch": "h",
+   "pid": "4796",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "112",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "112",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Rizo"
+   ],
+   "name": "Alex Rizo",
+   "last": "Rizo",
+   "d": "112",
+   "party": "R",
+   "county": "Part of Miami-Dade County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4796&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5112",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4896",
+   "ch": "h",
+   "pid": "4896",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "113",
+     "from": "2024-11-06",
+     "to": "2025-11-18"
+    }
+   },
+   "names": [
+    "Lopez"
+   ],
+   "name": "Vicki L. Lopez",
+   "last": "Lopez",
+   "d": "113",
+   "party": "R",
+   "county": "Part of Miami-Dade County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4896&LegislativeTermId=91",
+   "current": false,
+   "left": "2025-11-18",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h5105",
+   "ch": "h",
+   "pid": "5105",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "113",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Romero Roses"
+   ],
+   "name": "Gloria Romero Roses",
+   "last": "Romero Roses",
+   "d": "113",
+   "party": "D",
+   "county": "Part of Miami-Dade County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5105&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4800",
+   "ch": "h",
+   "pid": "4800",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "114",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "114",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Busatta"
+   ],
+   "name": "Demi Busatta",
+   "last": "Busatta",
+   "d": "114",
+   "party": "R",
+   "county": "Part of Miami-Dade County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4800&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [
+    "Health & Human Services Committee (Chair)"
+   ],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5114",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4929",
+   "ch": "h",
+   "pid": "4929",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "115",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "115",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Blanco"
+   ],
+   "name": "Omar Blanco",
+   "last": "Blanco",
+   "d": "115",
+   "party": "R",
+   "county": "Part of Miami-Dade County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4929&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5115",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4690",
+   "ch": "h",
+   "pid": "4690",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "116",
+     "from": "2024-11-06",
+     "to": "2026-08-21"
+    }
+   },
+   "names": [
+    "Perez"
+   ],
+   "name": "Daniel Perez",
+   "last": "Perez",
+   "d": "116",
+   "party": "R",
+   "county": "Part of Miami-Dade County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4690&LegislativeTermId=91",
+   "current": false,
+   "left": "2026-08-21",
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h5086",
+   "ch": "h",
+   "pid": "5086",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "116",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Perez-Biliskov"
+   ],
+   "name": "Ashley Perez-Biliskov",
+   "last": "Perez-Biliskov",
+   "d": "116",
+   "party": "R",
+   "county": "Part of Miami-Dade County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=5086&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4798",
+   "ch": "h",
+   "pid": "4798",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "117",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "117",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Chambliss"
+   ],
+   "name": "Kevin D. Chambliss",
+   "last": "Chambliss",
+   "d": "117",
+   "party": "D",
+   "county": "Part of Miami-Dade County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4798&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5117",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4902",
+   "ch": "h",
+   "pid": "4902",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "118",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "118",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Redondo"
+   ],
+   "name": "Mike Redondo",
+   "last": "Redondo",
+   "d": "118",
+   "party": "R",
+   "county": "Part of Miami-Dade County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4902&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [
+    "Health Care Appropriations Subcommittee (Chair)"
+   ],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5118",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4898",
+   "ch": "h",
+   "pid": "4898",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "119",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "119",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Porras"
+   ],
+   "name": "Juan Carlos Porras",
+   "last": "Porras",
+   "d": "119",
+   "party": "R",
+   "county": "Part of Miami-Dade County",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4898&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5119",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "h4797",
+   "ch": "h",
+   "pid": "4797",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "120",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "120",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Mooney"
+   ],
+   "name": "James Vernon “Jim” Mooney Jr.",
+   "last": "Mooney",
+   "d": "120",
+   "party": "R",
+   "county": "Monroe and part of Miami-Dade counties",
+   "url": "https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId=4797&LegislativeTermId=92",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "committees": [],
+   "office": [
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5120",
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s4804",
+   "ch": "s",
+   "pid": "4804",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "1",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "1",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Gaetz"
+   ],
+   "name": "Don Gaetz",
+   "last": "Gaetz",
+   "d": "1",
+   "party": "R",
+   "county": "Escambia, Santa Rosa counties and part of Okaloosa County",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S1",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "office": [
+    "405 Senate Building",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100"
+   ],
+   "phone": "(850) 487-5001",
+   "email": "gaetz.don.web@flsenate.gov",
+   "committees": [
+    "Education (Chair)",
+    "Health Policy (Vice Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5389",
+   "ch": "s",
+   "pid": "5389",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "2",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "2",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Trumbull"
+   ],
+   "name": "Jay Trumbull",
+   "last": "Trumbull",
+   "d": "2",
+   "party": "R",
+   "county": "Bay, Calhoun, Holmes, Jackson, Walton, Washington counties and part of Okaloosa County",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S2",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "office": [
+    "416 Senate Building",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100"
+   ],
+   "phone": "(850) 487-5002",
+   "email": "trumbull.jay.web@flsenate.gov",
+   "committees": [
+    "Appropriations (Chair)",
+    "Joint Legislative Budget Commission (Alternating Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5522",
+   "ch": "s",
+   "pid": "5522",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "3",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "3",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Simon"
+   ],
+   "name": "Corey Simon",
+   "last": "Simon",
+   "d": "3",
+   "party": "R",
+   "county": "Dixie, Franklin, Gadsden, Gulf, Hamilton, Jefferson, Lafayette, Leon, Liberty, Madison, Suwannee, Taylor, Wakulla counties",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S3",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "office": [
+    "303 Senate Building",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100",
+    "FAX (850) 487-5086"
+   ],
+   "phone": "(850) 487-5003",
+   "email": "simon.corey.web@flsenate.gov",
+   "committees": [
+    "Appropriations Committee on Pre-K - 12 Education (Chair)",
+    "Education (Vice Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5394",
+   "ch": "s",
+   "pid": "5394",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "4",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "4",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Yarborough"
+   ],
+   "name": "Clay Yarborough",
+   "last": "Yarborough",
+   "d": "4",
+   "party": "R",
+   "county": "Nassau County and part of Duval County",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S4",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "office": [
+    "412 Senate Building",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100",
+    "FAX (850) 410-4805"
+   ],
+   "phone": "(850) 487-5004",
+   "email": "yarborough.clay.web@flsenate.gov",
+   "committees": [
+    "Commerce and Tourism (Chair)",
+    "Joint Legislative Auditing Committee (Alternating Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5385",
+   "ch": "s",
+   "pid": "5385",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "5",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "5",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Davis"
+   ],
+   "name": "Tracie Davis",
+   "last": "Davis",
+   "d": "5",
+   "party": "D",
+   "county": "Part of Duval County",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S5",
+   "current": true,
+   "leader": null,
+   "role": "Minority Leader",
+   "office": [
+    "228 Senate Building",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100",
+    "FAX (888) 263-0641"
+   ],
+   "phone": "(850) 487-5005",
+   "email": "davis.tracie.web@flsenate.gov",
+   "committees": [
+    "Appropriations Committee on Higher Education (Vice Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5476",
+   "ch": "s",
+   "pid": "5476",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "6",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "6",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Bradley"
+   ],
+   "name": "Jennifer Bradley",
+   "last": "Bradley",
+   "d": "6",
+   "party": "R",
+   "county": "Baker, Bradford, Clay, Columbia, Gilchrist, Union counties and part of Alachua County",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S6",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "office": [
+    "406 Senate Building",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100"
+   ],
+   "phone": "(850) 487-5006",
+   "email": "bradley.jennifer.web@flsenate.gov",
+   "committees": [
+    "Appropriations Committee on Transportation, Tourism, and Economic Development (Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5232",
+   "ch": "s",
+   "pid": "5232",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "7",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "7",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Leek"
+   ],
+   "name": "Thomas J. “Tom” Leek",
+   "last": "Leek",
+   "d": "7",
+   "party": "R",
+   "county": "Flagler, Putnam, St. Johns counties and part of Volusia County",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S7",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "office": [
+    "413 Senate Building",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100"
+   ],
+   "phone": "(850) 487-5007",
+   "email": "leek.tom.web@flsenate.gov",
+   "committees": [
+    "Regulated Industries (Chair)",
+    "Banking and Insurance (Vice Chair)",
+    "Joint Committee on Public Counsel Oversight (Alternating Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5635",
+   "ch": "s",
+   "pid": "5635",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "8",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Johansson"
+   ],
+   "name": "Jake Johansson",
+   "last": "Johansson",
+   "d": "8",
+   "party": "R",
+   "county": "Parts of Brevard, Volusia counties",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S8",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "office": [
+    "315 Senate Building",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100"
+   ],
+   "phone": "(850) 487-5008",
+   "email": "johansson.jake.web@flsenate.gov",
+   "committees": [
+    "Military and Veterans Affairs, Space, and Domestic Security (Chair)",
+    "Community Affairs (Vice Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5346",
+   "ch": "s",
+   "pid": "5346",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "8",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Wright"
+   ],
+   "name": "Tom A. Wright",
+   "last": "Wright",
+   "d": "8",
+   "party": "R",
+   "county": "Parts of Brevard, Volusia counties",
+   "url": "https://www.flsenate.gov/Senators/2024-2026/S8/5346",
+   "current": false,
+   "leader": null,
+   "role": "",
+   "left": "2026-11-03"
+  },
+  {
+   "id": "s5571",
+   "ch": "s",
+   "pid": "5571",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "9",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "9",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "McClain"
+   ],
+   "name": "Stan McClain",
+   "last": "McClain",
+   "d": "9",
+   "party": "R",
+   "county": "Levy, Marion counties and part of Alachua County",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S9",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "office": [
+    "309 Senate Building",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100"
+   ],
+   "phone": "(850) 487-5009",
+   "email": "mcclain.stan.web@flsenate.gov",
+   "committees": [
+    "Community Affairs (Chair)",
+    "Finance and Tax (Vice Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5077",
+   "ch": "s",
+   "pid": "5077",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "10",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Brodeur"
+   ],
+   "name": "Jason Brodeur",
+   "last": "Brodeur",
+   "d": "10",
+   "party": "R",
+   "county": "Seminole County and part of Orange County",
+   "url": "https://www.flsenate.gov/Senators/2024-2026/S10/5077",
+   "current": false,
+   "leader": null,
+   "role": "",
+   "left": "2026-11-03"
+  },
+  {
+   "id": "s5637",
+   "ch": "s",
+   "pid": "5637",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "10",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Lowndes"
+   ],
+   "name": "John Lowndes",
+   "last": "Lowndes",
+   "d": "10",
+   "party": "D",
+   "county": "Seminole County and part of Orange County",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S10",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "office": [
+    "224 Senate Building"
+   ],
+   "phone": "(850) 487-5010",
+   "email": "lowndes.john.web@flsenate.gov",
+   "committees": [
+    "Environment and Natural Resources (Vice Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5410",
+   "ch": "s",
+   "pid": "5410",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "11",
+     "from": "2024-11-06",
+     "to": "2025-07-21"
+    }
+   },
+   "names": [
+    "Ingoglia"
+   ],
+   "name": "Blaise Ingoglia",
+   "last": "Ingoglia",
+   "d": "11",
+   "party": "R",
+   "county": "Citrus, Hernando, Sumter counties and part of Pasco County",
+   "url": "https://www.flsenate.gov/Senators/2024-2026/S11/5410",
+   "current": false,
+   "leader": null,
+   "role": "",
+   "left": "2025-07-21"
+  },
+  {
+   "id": "s5603",
+   "ch": "s",
+   "pid": "5603",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "11",
+     "from": "2025-12-09",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "11",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Massullo"
+   ],
+   "name": "Ralph E. Massullo Jr.",
+   "last": "Massullo",
+   "d": "11",
+   "party": "R",
+   "county": "Citrus, Hernando, Sumter counties and part of Pasco County",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S11",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "office": [
+    "308 Senate Building",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100"
+   ],
+   "phone": "(850) 487-5011",
+   "email": "massullo.ralph.web@flsenate.gov",
+   "committees": [
+    "Health Policy (Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5414",
+   "ch": "s",
+   "pid": "5414",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "12",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "12",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Burton"
+   ],
+   "name": "Colleen Burton",
+   "last": "Burton",
+   "d": "12",
+   "party": "R",
+   "county": "Part of Polk County",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S12",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "office": [
+    "415 Senate Building",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100"
+   ],
+   "phone": "(850) 487-5012",
+   "email": "burton.colleen.web@flsenate.gov",
+   "committees": [
+    "Fiscal Policy (Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5492",
+   "ch": "s",
+   "pid": "5492",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "13",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "13",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Truenow"
+   ],
+   "name": "Keith L. Truenow",
+   "last": "Truenow",
+   "d": "13",
+   "party": "R",
+   "county": "Lake County and part of Orange County",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S13",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "office": [
+    "410 Senate Building",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100"
+   ],
+   "phone": "(850) 487-5013",
+   "email": "truenow.keith.web@flsenate.gov",
+   "committees": [
+    "Appropriations Committee on Agriculture, Environment, and General Government (Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5523",
+   "ch": "s",
+   "pid": "5523",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "14",
+     "from": "2024-11-06",
+     "to": "2025-08-12"
+    }
+   },
+   "names": [
+    "Collins"
+   ],
+   "name": "Jay Collins",
+   "last": "Collins",
+   "d": "14",
+   "party": "R",
+   "county": "Part of Hillsborough County",
+   "url": "https://www.flsenate.gov/Senators/2024-2026/S14/5523",
+   "current": false,
+   "leader": null,
+   "role": "",
+   "left": "2025-08-12"
+  },
+  {
+   "id": "s5606",
+   "ch": "s",
+   "pid": "5606",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "14",
+     "from": "2026-03-24",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "14",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Nathan"
+   ],
+   "name": "Brian Nathan",
+   "last": "Nathan",
+   "d": "14",
+   "party": "D",
+   "county": "Part of Hillsborough County",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S14",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "office": [
+    "222 Senate Building",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100"
+   ],
+   "phone": "(850) 487-5014",
+   "email": "nathan.brian.web@flsenate.gov",
+   "committees": [
+    "Appropriations Committee on Agriculture, Environment, and General Government (Vice Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5601",
+   "ch": "s",
+   "pid": "5601",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "15",
+     "from": "2025-09-02",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "15",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Bracy Davis"
+   ],
+   "name": "LaVon Bracy Davis",
+   "last": "Bracy Davis",
+   "d": "15",
+   "party": "D",
+   "county": "Part of Orange County",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S15",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "office": [
+    "212 Senate Building",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100"
+   ],
+   "phone": "(850) 487-5015",
+   "email": "bracydavis.lavon.web@flsenate.gov",
+   "committees": [
+    "Criminal Justice (Vice Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5418",
+   "ch": "s",
+   "pid": "5418",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "15",
+     "from": "2024-11-06",
+     "to": "2025-02-13"
+    }
+   },
+   "names": [
+    "Thompson"
+   ],
+   "name": "Geraldine F. “Geri” Thompson",
+   "last": "Thompson",
+   "d": "15",
+   "party": "D",
+   "county": "Part of Orange County",
+   "url": "https://www.flsenate.gov/Senators/2024-2026/S15/5418",
+   "current": false,
+   "leader": null,
+   "role": "",
+   "left": "2025-02-13"
+  },
+  {
+   "id": "s5638",
+   "ch": "s",
+   "pid": "5638",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "16",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Driskell"
+   ],
+   "name": "Fentrice Driskell",
+   "last": "Driskell",
+   "d": "16",
+   "party": "D",
+   "county": "Parts of Hillsborough, Pinellas counties",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S16",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "office": [
+    "226 Senate Building",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100"
+   ],
+   "phone": "(850) 487-5016",
+   "email": "driskell.fentrice.web@flsenate.gov",
+   "committees": [
+    "Judiciary (Vice Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5203",
+   "ch": "s",
+   "pid": "5203",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "16",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Rouson"
+   ],
+   "name": "Darryl Ervin Rouson",
+   "last": "Rouson",
+   "d": "16",
+   "party": "D",
+   "county": "Parts of Hillsborough, Pinellas counties",
+   "url": "https://www.flsenate.gov/Senators/2024-2026/S16/5203",
+   "current": false,
+   "leader": null,
+   "role": "",
+   "left": "2026-11-03"
+  },
+  {
+   "id": "s5256",
+   "ch": "s",
+   "pid": "5256",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "17",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "17",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Smith"
+   ],
+   "name": "Carlos Guillermo Smith",
+   "last": "Smith",
+   "d": "17",
+   "party": "D",
+   "county": "Part of Orange County",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S17",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "office": [
+    "214 Senate Building",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100"
+   ],
+   "phone": "(850) 487-5017",
+   "email": "smith.carlos.web@flsenate.gov",
+   "committees": [
+    "Appropriations Committee on Transportation, Tourism, and Economic Development (Vice Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5365",
+   "ch": "s",
+   "pid": "5365",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "18",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "18",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "DiCeglie"
+   ],
+   "name": "Nick DiCeglie",
+   "last": "DiCeglie",
+   "d": "18",
+   "party": "R",
+   "county": "Part of Pinellas County",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S18",
+   "current": true,
+   "leader": null,
+   "role": "Majority Leader",
+   "office": [
+    "318 Senate Building",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100"
+   ],
+   "phone": "(850) 487-5018",
+   "email": "diceglie.nick.web@flsenate.gov",
+   "committees": [
+    "Governmental Oversight and Accountability (Vice Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5260",
+   "ch": "s",
+   "pid": "5260",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "19",
+     "from": "2024-11-06",
+     "to": "2025-03-31"
+    }
+   },
+   "names": [
+    "Fine"
+   ],
+   "name": "Randy Fine",
+   "last": "Fine",
+   "d": "19",
+   "party": "R",
+   "county": "Part of Brevard County",
+   "url": "https://www.flsenate.gov/Senators/2024-2026/S19/5260",
+   "current": false,
+   "leader": null,
+   "role": "",
+   "left": "2025-03-31"
+  },
+  {
+   "id": "s5199",
+   "ch": "s",
+   "pid": "5199",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "19",
+     "from": "2025-06-10",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "19",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Mayfield"
+   ],
+   "name": "Debbie Mayfield",
+   "last": "Mayfield",
+   "d": "19",
+   "party": "R",
+   "county": "Part of Brevard County",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S19",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "office": [
+    "302 Senate Building",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100"
+   ],
+   "phone": "(850) 487-5019",
+   "email": "mayfield.debbie.web@flsenate.gov",
+   "committees": [
+    "Environment and Natural Resources (Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5070",
+   "ch": "s",
+   "pid": "5070",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "20",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "20",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Boyd"
+   ],
+   "name": "Jim Boyd",
+   "last": "Boyd",
+   "d": "20",
+   "party": "R",
+   "county": "Parts of Hillsborough, Manatee counties",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S20",
+   "current": true,
+   "leader": "s",
+   "role": "President of the Senate",
+   "office": [
+    "318 Senate Building",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100"
+   ],
+   "phone": "(850) 487-5020",
+   "email": "boyd.jim.web@flsenate.gov",
+   "committees": [],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5344",
+   "ch": "s",
+   "pid": "5344",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "21",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Hooper"
+   ],
+   "name": "Ed Hooper",
+   "last": "Hooper",
+   "d": "21",
+   "party": "R",
+   "county": "Parts of Pasco, Pinellas counties",
+   "url": "https://www.flsenate.gov/Senators/2024-2026/S21/5344",
+   "current": false,
+   "leader": null,
+   "role": "",
+   "left": "2026-11-03"
+  },
+  {
+   "id": "s5631",
+   "ch": "s",
+   "pid": "5631",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "21",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Nocco"
+   ],
+   "name": "Chris Nocco",
+   "last": "Nocco",
+   "d": "21",
+   "party": "R",
+   "county": "Parts of Pasco, Pinellas counties",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S21",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "office": [
+    "312 Senate Building",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100"
+   ],
+   "phone": "(850) 487-5021",
+   "email": "nocco.chris.web@flsenate.gov",
+   "committees": [
+    "Criminal Justice (Chair)",
+    "Transportation (Vice Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5632",
+   "ch": "s",
+   "pid": "5632",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "22",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Buchanan"
+   ],
+   "name": "James Buchanan",
+   "last": "Buchanan",
+   "d": "22",
+   "party": "R",
+   "county": "Sarasota County and part of Manatee County",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S22",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "office": [
+    "313 Senate Building",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100"
+   ],
+   "phone": "(850) 487-5022",
+   "email": "buchanan.james.web@flsenate.gov",
+   "committees": [
+    "Judiciary (Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5347",
+   "ch": "s",
+   "pid": "5347",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "22",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Gruters"
+   ],
+   "name": "Joe Gruters",
+   "last": "Gruters",
+   "d": "22",
+   "party": "R",
+   "county": "Sarasota County and part of Manatee County",
+   "url": "https://www.flsenate.gov/Senators/2024-2026/S22/5347",
+   "current": false,
+   "leader": null,
+   "role": "",
+   "left": "2026-11-03"
+  },
+  {
+   "id": "s5169",
+   "ch": "s",
+   "pid": "5169",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "23",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "23",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Burgess"
+   ],
+   "name": "Danny Burgess",
+   "last": "Burgess",
+   "d": "23",
+   "party": "R",
+   "county": "Parts of Hillsborough, Pasco counties",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S23",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "office": [
+    "400 Senate Building",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100"
+   ],
+   "phone": "(850) 487-5023",
+   "email": "burgess.danny.web@flsenate.gov",
+   "committees": [
+    "Rules (Chair)",
+    "Military and Veterans Affairs, Space, and Domestic Security (Vice Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5570",
+   "ch": "s",
+   "pid": "5570",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "24",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "24",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Bernard"
+   ],
+   "name": "Mack Bernard",
+   "last": "Bernard",
+   "d": "24",
+   "party": "D",
+   "county": "Part of Palm Beach County",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S24",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "office": [
+    "202 Senate Building",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100"
+   ],
+   "phone": "(850) 487-5024",
+   "email": "bernard.mack.web@flsenate.gov",
+   "committees": [
+    "Agriculture (Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5494",
+   "ch": "s",
+   "pid": "5494",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "25",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "25",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Arrington"
+   ],
+   "name": "Kristen Aston Arrington",
+   "last": "Arrington",
+   "d": "25",
+   "party": "D",
+   "county": "Osceola County and part of Orange County",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S25",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "office": [
+    "210 Senate Building",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100"
+   ],
+   "phone": "(850) 487-5025",
+   "email": "arrington.kristen.web@flsenate.gov",
+   "committees": [
+    "Rules (Vice Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5339",
+   "ch": "s",
+   "pid": "5339",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "26",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Berman"
+   ],
+   "name": "Lori Berman",
+   "last": "Berman",
+   "d": "26",
+   "party": "D",
+   "county": "Part of Palm Beach County",
+   "url": "https://www.flsenate.gov/Senators/2024-2026/S26/5339",
+   "current": false,
+   "leader": null,
+   "role": "",
+   "left": "2026-11-03"
+  },
+  {
+   "id": "s5633",
+   "ch": "s",
+   "pid": "5633",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "26",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Silvers"
+   ],
+   "name": "David Silvers",
+   "last": "Silvers",
+   "d": "26",
+   "party": "D",
+   "county": "Part of Palm Beach County",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S26",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "office": [
+    "216 Senate Building",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100"
+   ],
+   "phone": "(850) 487-5026",
+   "email": "silvers.david.web@flsenate.gov",
+   "committees": [
+    "Commerce and Tourism (Vice Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5342",
+   "ch": "s",
+   "pid": "5342",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "27",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "27",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Albritton"
+   ],
+   "name": "Ben Albritton",
+   "last": "Albritton",
+   "d": "27",
+   "party": "R",
+   "county": "Charlotte, DeSoto, Hardee counties and parts of Lee, Polk counties",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S27",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "office": [
+    "409 The Capitol",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100"
+   ],
+   "phone": "(850) 487-5027",
+   "email": "albritton.ben.web@flsenate.gov",
+   "committees": [
+    "Governmental Oversight and Accountability (Chair)",
+    "Agriculture (Vice Chair)",
+    "Joint Select Committee on Collective Bargaining (Alternating Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5634",
+   "ch": "s",
+   "pid": "5634",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "28",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Melo"
+   ],
+   "name": "Lauren Uhlich Melo",
+   "last": "Melo",
+   "d": "28",
+   "party": "R",
+   "county": "Collier, Hendry counties and part of Lee County",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S28",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "office": [
+    "306 Senate Building",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100"
+   ],
+   "phone": "(850) 487-5028",
+   "email": "melo.lauren.web@flsenate.gov",
+   "committees": [
+    "Banking and Insurance (Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5196",
+   "ch": "s",
+   "pid": "5196",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "28",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Passidomo"
+   ],
+   "name": "Kathleen Passidomo",
+   "last": "Passidomo",
+   "d": "28",
+   "party": "R",
+   "county": "Collier, Hendry counties and part of Lee County",
+   "url": "https://www.flsenate.gov/Senators/2024-2026/S28/5196",
+   "current": false,
+   "leader": null,
+   "role": "",
+   "left": "2026-11-03"
+  },
+  {
+   "id": "s5426",
+   "ch": "s",
+   "pid": "5426",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "29",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "29",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Grall"
+   ],
+   "name": "Erin Grall",
+   "last": "Grall",
+   "d": "29",
+   "party": "R",
+   "county": "Glades, Highlands, Indian River, Okeechobee counties and part of St. Lucie County",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S29",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "office": [
+    "408 Senate Building",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100"
+   ],
+   "phone": "(850) 487-5029",
+   "email": "grall.erin.web@flsenate.gov",
+   "committees": [
+    "Ethics and Elections (Chair)",
+    "Finance and Tax (Chair)",
+    "Joint Administrative Procedures Committee (Alternating Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5189",
+   "ch": "s",
+   "pid": "5189",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "30",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Book"
+   ],
+   "name": "Lauren Book",
+   "last": "Book",
+   "d": "30",
+   "party": "D",
+   "county": "Parts of Broward, Palm Beach counties",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S30",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "office": [
+    "218 Senate Building",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100"
+   ],
+   "phone": "(850) 487-5030",
+   "email": "book.lauren.web@flsenate.gov",
+   "committees": [
+    "Fiscal Policy (Vice Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5371",
+   "ch": "s",
+   "pid": "5371",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "30",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Polsky"
+   ],
+   "name": "Tina Scott Polsky",
+   "last": "Polsky",
+   "d": "30",
+   "party": "D",
+   "county": "Parts of Broward, Palm Beach counties",
+   "url": "https://www.flsenate.gov/Senators/2024-2026/S30/5371",
+   "current": false,
+   "leader": null,
+   "role": "",
+   "left": "2026-11-03"
+  },
+  {
+   "id": "s5348",
+   "ch": "s",
+   "pid": "5348",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "31",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "31",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Harrell"
+   ],
+   "name": "Gayle Harrell",
+   "last": "Harrell",
+   "d": "31",
+   "party": "R",
+   "county": "Martin County and parts of Palm Beach, St. Lucie counties",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S31",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "office": [
+    "404 Senate Building",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100"
+   ],
+   "phone": "(850) 487-5031",
+   "email": "harrell.gayle.web@flsenate.gov",
+   "committees": [
+    "Appropriations Committee on Health and Human Services (Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5520",
+   "ch": "s",
+   "pid": "5520",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "32",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "32",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Osgood"
+   ],
+   "name": "Rosalind Osgood",
+   "last": "Osgood",
+   "d": "32",
+   "party": "D",
+   "county": "Part of Broward County",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S32",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "office": [
+    "213 Senate Building",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100"
+   ],
+   "phone": "(850) 487-5032",
+   "email": "osgood.rosalind.web@flsenate.gov",
+   "committees": [
+    "Appropriations (Vice Chair)",
+    "Ethics and Elections (Vice Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5524",
+   "ch": "s",
+   "pid": "5524",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "33",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "33",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Martin"
+   ],
+   "name": "Jonathan Martin",
+   "last": "Martin",
+   "d": "33",
+   "party": "R",
+   "county": "Part of Lee County",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S33",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "office": [
+    "414 Senate Building",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100"
+   ],
+   "phone": "(850) 487-5033",
+   "email": "martin.jonathan.web@flsenate.gov",
+   "committees": [
+    "Transportation (Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5636",
+   "ch": "s",
+   "pid": "5636",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2026": {
+     "d": "34",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Gantt"
+   ],
+   "name": "Ashley Viola Gantt",
+   "last": "Gantt",
+   "d": "34",
+   "party": "D",
+   "county": "Part of Miami-Dade County",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S34",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "office": [
+    "220 Senate Building",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100"
+   ],
+   "phone": "(850) 487-5034",
+   "email": "gantt.ashley.web@flsenate.gov",
+   "committees": [
+    "Appropriations Committee on Pre-K - 12 Education (Vice Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5453",
+   "ch": "s",
+   "pid": "5453",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "34",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    }
+   },
+   "names": [
+    "Jones"
+   ],
+   "name": "Shevrin D. “Shev” Jones",
+   "last": "Jones",
+   "d": "34",
+   "party": "D",
+   "county": "Part of Miami-Dade County",
+   "url": "https://www.flsenate.gov/Senators/2024-2026/S34/5453",
+   "current": false,
+   "leader": null,
+   "role": "",
+   "left": "2026-11-03"
+  },
+  {
+   "id": "s5572",
+   "ch": "s",
+   "pid": "5572",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "35",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "35",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Sharief"
+   ],
+   "name": "Barbara Sharief",
+   "last": "Sharief",
+   "d": "35",
+   "party": "D",
+   "county": "Part of Broward County",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S35",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "office": [
+    "205 Senate Building",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100"
+   ],
+   "phone": "(850) 487-5035",
+   "email": "sharief.barbara.web@flsenate.gov",
+   "committees": [
+    "Appropriations Committee on Health and Human Services (Vice Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5515",
+   "ch": "s",
+   "pid": "5515",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "36",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "36",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Garcia"
+   ],
+   "name": "Ileana Garcia",
+   "last": "Garcia",
+   "d": "36",
+   "party": "R",
+   "county": "Part of Miami-Dade County",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S36",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "office": [
+    "314 Senate Building",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100"
+   ],
+   "phone": "(850) 487-5036",
+   "email": "garcia.ileana.web@flsenate.gov",
+   "committees": [
+    "Appropriations Committee on Criminal and Civil Justice (Chair)",
+    "Children, Families, and Elder Affairs (Vice Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5345",
+   "ch": "s",
+   "pid": "5345",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "37",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "37",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Pizzo"
+   ],
+   "name": "Jason W. B. Pizzo",
+   "last": "Pizzo",
+   "d": "37",
+   "party": "NPA",
+   "county": "Parts of Broward, Miami-Dade counties",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S37",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "office": [
+    "305 Senate Building",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100"
+   ],
+   "phone": "(850) 487-5037",
+   "email": "pizzo.jason.web@flsenate.gov",
+   "committees": [
+    "Children, Families, and Elder Affairs (Chair)",
+    "Appropriations Committee on Criminal and Civil Justice (Vice Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5525",
+   "ch": "s",
+   "pid": "5525",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "38",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "38",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Calatayud"
+   ],
+   "name": "Alexis Calatayud",
+   "last": "Calatayud",
+   "d": "38",
+   "party": "R",
+   "county": "Part of Miami-Dade County",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S38",
+   "current": true,
+   "leader": null,
+   "role": "",
+   "office": [
+    "310 Senate Building",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100"
+   ],
+   "phone": "(850) 487-5038",
+   "email": "calatayud.alexis.web@flsenate.gov",
+   "committees": [
+    "Appropriations Committee on Higher Education (Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  },
+  {
+   "id": "s5459",
+   "ch": "s",
+   "pid": "5459",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "39",
+     "from": "2024-11-06",
+     "to": "2026-08-25"
+    }
+   },
+   "names": [
+    "Avila"
+   ],
+   "name": "Bryan Avila",
+   "last": "Avila",
+   "d": "39",
+   "party": "R",
+   "county": "Part of Miami-Dade County",
+   "url": "https://www.flsenate.gov/Senators/2024-2026/S39/5459",
+   "current": false,
+   "leader": null,
+   "role": "",
+   "left": "2026-08-25"
+  },
+  {
+   "id": "s5379",
+   "ch": "s",
+   "pid": "5379",
+   "first_seen": "2026-12-08",
+   "terms": {
+    "2024": {
+     "d": "40",
+     "from": "2024-11-06",
+     "to": "2026-11-03"
+    },
+    "2026": {
+     "d": "40",
+     "from": "2026-11-04",
+     "to": "2028-11-07"
+    }
+   },
+   "names": [
+    "Rodriguez"
+   ],
+   "name": "Ana Maria Rodriguez",
+   "last": "Rodriguez",
+   "d": "40",
+   "party": "R",
+   "county": "Monroe County and part of Miami-Dade County",
+   "url": "https://www.flsenate.gov/Senators/2026-2028/S40",
+   "current": true,
+   "leader": null,
+   "role": "President Pro Tempore of the Senate",
+   "office": [
+    "411 Senate Building",
+    "404 South Monroe Street",
+    "Tallahassee, FL 32399-1100"
+   ],
+   "phone": "(850) 487-5040",
+   "email": "rodriguez.anamaria.web@flsenate.gov",
+   "committees": [
+    "Regulated Industries (Vice Chair)"
+   ],
+   "details_checked": "2026-12-08",
+   "photo_for": "2026"
+  }
+ ]
+}
