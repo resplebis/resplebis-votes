@@ -380,6 +380,46 @@ Differences worth knowing:
 - After voters decide on a constitutional amendment, ask Claude to add the official result: the
   Legislature's website does not give it.
 
+**Connecticut** (https://votes.resplebis.com/states/connecticut) has its own
+https://github.com/resplebis/resplebis-votes/blob/main/states/ct/highlights.yml and
+https://github.com/resplebis/resplebis-votes/blob/main/states/ct/topics.yml (same topic ids).
+Differences worth knowing:
+
+- The 151 House and 36 Senate districts are drawn separately.
+- Bill numbers are written like `track: [HB 5001]`, `track: [SB 1]` or `track: [HJ 11]` (a joint
+  resolution). House bills are numbered from 5001 and Senate bills from 1, and numbers start again every
+  year: `session: 2026`. The November 2025 special session is `session: 2025s1`.
+- Every roll call has an official record, posted the same day, with each member's vote. House records
+  list members by surname only, so each name is matched to the member serving that day.
+- What a vote was on (passage, an amendment or a motion) and its result come from the official House or
+  Senate Journal for that day. The House Journal usually comes out the next day; the Senate Journal can
+  take weeks. Until then a vote shows its totals and says the Journal is not out yet; it is filled in
+  automatically. The Journal prints the roll call again, and the two must agree name by name.
+- A few roll calls are not printed in the Journal with the same time and totals. They are shown with
+  their official totals and a note. For example, the Senate’s 42 roll calls of April 8, 2026 at 4:14
+  p.m. (nominations on that day’s consent calendar) are 36-0 on their records, but the Journal prints the
+  consent calendar vote as 32-3 at 3:53 p.m.
+- Each vote shows the bill's **Statement of Purpose**, the General Assembly's own description. It is
+  written for the bill as printed, so when an amendment was adopted on the floor the page says it may not
+  describe the bill as passed.
+- **No photos.** The General Assembly's website asks automated readers not to copy its photos, so cards
+  show initials.
+- **Contact:** Senate Democrats publish no email addresses, only an email form on their caucus website;
+  their cards link to that form. No other party or caucus websites are linked.
+- **Seat changes:** the Legislator Database lists only who serves today, so the members who left and the
+  dates each new member was sworn in are written in pipeline/state_ct.py (CHANGES). After a resignation
+  or special election, House votes naming the new member are held back ("matches no member serving that
+  day") until Claude adds the date the member was sworn in.
+- A vote is shown only when every name matches one member serving that day, every member serving that
+  day is listed, and the votes add up to the official totals; otherwise it is listed under "Votes not
+  shown yet".
+- Roll calls that are not about a bill or resolution, such as appeals of the chair's ruling, are not
+  listed.
+- The website (cga.ct.gov) sends its security certificate without the intermediate certificate that
+  links it to GoDaddy's root. Browsers fill it in on their own; the update supplies it from
+  pipeline/certs/, so the site is still fully checked. If GoDaddy's certificate changes, ask Claude to
+  replace that file.
+
 ## 4. Run an update right now
 
 Go to https://github.com/resplebis/resplebis-votes/actions/workflows/update.yml, click

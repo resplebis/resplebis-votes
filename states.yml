@@ -11,7 +11,7 @@
 #
 # A state can be "open" only once Res Plebis has built its data connection (Maryland,
 # Virginia, D.C., Delaware, New Jersey, Pennsylvania, New York, North Carolina, South
-# Carolina, Georgia and Florida today).
+# Carolina, Georgia, Florida and Connecticut today).
 # If a state is set to open too early, the update stops with a message and the site keeps
 # showing the previous version.
 #
@@ -61,3 +61,7 @@
 - state: FL
   status: open
   note: Legislature · 160 lawmakers · votes since 2025 · 2027 session from March 2
+
+- state: CT
+  status: open
+  note: General Assembly · 187 lawmakers · 2025-26 votes · 2027 session from Jan. 6

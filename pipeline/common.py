@@ -64,9 +64,10 @@ def _redact(text: str) -> str:
 
 def fetch(url: str, *, headers: dict | None = None, tries: int = 4, timeout: int = 45,
           binary: bool = False, allow_404: bool = False, first_bytes: int | None = None,
-          retry_403: bool = False):
+          retry_403: bool = False, context=None):
     """GET a URL with retries on 429 / 5xx / network errors (and 403 when retry_403 is set:
-    senate.gov answers 403 for a while when it thinks requests come too fast)."""
+    senate.gov answers 403 for a while when it thinks requests come too fast). context: an ssl.SSLContext for a site
+    whose certificate needs help to be checked (Connecticut's leaves out an intermediate certificate)."""
     h = {"User-Agent": USER_AGENT}
     if first_bytes:
         h["Range"] = f"bytes=0-{first_bytes - 1}"
@@ -78,7 +79,7 @@ def fetch(url: str, *, headers: dict | None = None, tries: int = 4, timeout: int
     for attempt in range(tries):
         try:
             req = urllib.request.Request(url, headers=h)
-            with urllib.request.urlopen(req, timeout=timeout) as r:
+            with urllib.request.urlopen(req, timeout=timeout, context=context) as r:
                 body = r.read()
                 if r.headers.get("Content-Encoding") == "gzip":
                     body = gzip.decompress(body)

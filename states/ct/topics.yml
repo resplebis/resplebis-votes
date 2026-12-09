@@ -1,0 +1,285 @@
+# CONNECTICUT TOPIC WATCHLIST
+#
+# Works like the Congress topics.yml. Every morning, each new Connecticut floor vote is checked
+# against these topics. A vote is tagged when any of a topic's words appear in the bill's official
+# title. Tagged passage votes show up as "Watchlist" cards for 45 days
+# and go into the morning watchlist email, in its Connecticut section.
+#
+# How to edit (on GitHub.com: open this file, click the pencil icon, then "Commit changes"):
+#   words:       matched anywhere, capitals ignored ("deport" also matches "deportation")
+#   exact_case:  matched only with these exact capitals, as whole words (use for ICE, PURA)
+#   exclude:     a vote is NOT tagged if its text contains one of these
+#   (A bill that is missed can be added in states/ct/highlights.yml.)
+#
+# The "id" is used in links and in states/ct/highlights.yml. Keep it short, lowercase, no
+# spaces, and don't change it once in use. Topics appear on the site in this order.
+
+- id: ice
+  name: Immigration & ICE
+  words:
+    - immigra
+    - deport
+    - 287(g)
+    - detainer
+    - sanctuar
+    - asylum
+    - refugee
+    - migrant
+    - unauthorized alien
+    - illegal alien
+    - border protection
+  exact_case: [ICE]
+  exclude: [ice cream]
+
+- id: budget
+  name: Budget & taxes
+  words:
+    - budget
+    - appropriations
+    - taxation
+    - property tax
+    - fuel tax
+    - sales tax
+    - income tax
+    - local option tax
+    - business tax
+    - bonding
+    - bond authorization
+    - general obligation bonds
+    - spending cap
+    - volatility cap
+    - special transportation fund
+    - conveyance tax
+    - mill rate
+    - tax exemption
+    - tax credit
+    - tax relief
+    - tax rate
+    - property assessment
+    - internal revenue code
+    - debt reduction
+    - state revenue
+  exclude: [tax credit scholarship]
+
+- id: energy
+  name: Energy & utilities
+  words:
+    - energy
+    - renewable
+    - offshore wind
+    - electric
+    - nuclear
+    - solar
+    - natural gas
+    - oil and gas
+    - data center
+    - public utilities regulatory authority
+    - electric distribution
+    - ratepayer
+    - utilities
+    - utility service
+    - utility rate
+    - utility relocation
+    - power bill
+  exact_case: [PURA]
+  exclude: [electric bicycle, electric vehicle]
+
+- id: environment
+  name: Environment
+  words:
+    - environment
+    - environmental protection
+    - pfas
+    - polyfluoroalkyl
+    - pollut
+    - stormwater
+    - wastewater
+    - sewage
+    - biosolids
+    - coastal
+    - resilien
+    - climate
+    - greenhouse
+    - geoengineering
+    - wildlife
+    - endangered species
+    - threatened species
+    - long island sound
+    - natural resources
+    - drinking water
+    - water quality
+    - water resource
+    - water management
+    - open space
+    - state land
+    - state park
+    - brownfield
+    - landfill
+    - solid waste
+    - waste management
+    - waste reduction
+    - waste incineration
+    - recycling
+
+- id: health
+  name: Health care
+  words:
+    - medicaid
+    - health
+    - hospital
+    - prescription
+    - prescribing
+    - pharmac
+    - drug price
+    - physician
+    - nurse
+    - nursing
+    - medical
+    - medicine
+    - patient
+    - opioid
+    - abortion
+    - pregnan
+    - unborn
+    - cancer
+    - diabetes
+    - alzheimer
+    - parkinson
+    - rare disease
+    - dental
+    - optometry
+    - surgical
+    - surgery
+    - stem cell
+    - assisted living
+    - memory care
+    - newborn screening
+    - breast
+    - fertility
+    - immuniz
+    - vaccin
+    - substance abuse
+  exact_case: [HUSKY]
+  exclude: [veterinary, animal health, medical examiner, relief of, relief/]
+
+- id: housing
+  name: Housing
+  words:
+    - housing
+    - eviction
+    - tenant
+    - landlord
+    - homeowner
+    - homebuyer
+    - condominium
+    - community association
+    - residential propert
+    - residential dwelling
+    - property insurance
+    - affordable housing
+    - zoning
+    - fair rent
+    - vacation rental
+    - squatter
+    - homeless
+  exact_case: [HOA]
+
+- id: education
+  name: Education
+  words:
+    - school
+    - education
+    - educator
+    - teacher
+    - student
+    - classroom
+    - early learning
+    - prekindergarten
+    - pre-kindergarten
+    - child care
+    - college
+    - university
+    - universities
+    - scholarship
+    - baccalaureate
+    - reading intervention
+    - interscholastic
+    - school diploma
+  exact_case: [UConn, CSCU]
+  exclude: [non-school property, driving school, umpire school, continuing education, relief of, relief/]
+
+- id: elections
+  name: Elections
+  words:
+    - election
+    - voter
+    - voting
+    - ballot
+    - polling location
+    - campaign finance
+    - candidate qualif
+    - redistrict
+    - congressional district
+    - constitutional amendment
+    - absentee
+    - early voting
+  exclude: [selection, election law center, relief of, relief/]
+
+- id: safety
+  name: Public safety & courts
+  words:
+    - criminal
+    - crime
+    - felon
+    - misdemeanor
+    - offense
+    - offender
+    - sexual predator
+    - firearm
+    - handgun
+    - weapon
+    - police
+    - law enforcement
+    - state marshal
+    - sentenc
+    - parole
+    - probation
+    - pretrial
+    - bail bond
+    - prison
+    - inmate
+    - corrections
+    - correctional
+    - court
+    - juvenile justice
+    - death penalty
+    - battery
+    - trafficking
+    - domestic violence
+    - dating violence
+    - protective order
+    - restraining order
+    - controlled substance
+    - fentanyl
+    - search warrant
+    - public safety
+    - terroris
+  exclude: [relief of, relief/, pension]
+
+- id: labor
+  name: Labor & jobs
+  words:
+    - minimum wage
+    - paid family
+    - paid sick
+    - unemployment
+    - workforce
+    - workplace
+    - workers’ comp
+    - workers' comp
+    - apprentice
+    - collective bargaining
+    - labor pool
+    - employee
+    - employment
+  exclude: [improvement district, relief of, relief/]

@@ -289,12 +289,12 @@
     const notes = [];
     if (v.blk && v.blk.length > 1) notes.push('One roll call took up all of these bills together: ' + esc(v.blk.join(', ')) + '.');
     if (v.chair) notes.push('The Senate tied, and the Lieutenant Governor, who presides, voted ' + esc(WORD[v.chair] || v.chair) + ' to break the tie.');
-    else if (['VA', 'NC'].includes(CFG.st) && v.ch === 's' && v.tot[0] === v.tot[1] && /Passed|Agreed|Adopted|Concurred/.test(v.res || '')) notes.push('The senators’ votes are tied. In ' + esc(CFG.name) + ' the Lieutenant Governor, who presides over the Senate, may break a tie; the official record of this vote does not list that vote.');
+    else if (['VA', 'NC', 'CT'].includes(CFG.st) && v.ch === 's' && v.tot[0] === v.tot[1] && /Passed|Agreed|Adopted|Concurred/.test(v.res || '')) notes.push('The senators’ votes are tied. In ' + esc(CFG.name) + ' the Lieutenant Governor, who presides over the Senate, may break a tie; the official record of this vote does not list that vote.');
     // North Carolina: a bill can be rewritten and retitled after a chamber votes on it.
     if (v.swap) notes.push('Before this vote, the ' + esc(chName(v.swap)) + ' adopted an amendment that replaced the bill’s whole text. The bill’s official name, shown here, may not describe that text.');
     if (v.now && CFG.st === 'GA') notes.push('The title above is from the text voted on. The bill’s official name is “' + esc(v.now) + (/[.?!…]$/.test(v.now) ? '' : '.') + '” A chamber can change or replace a bill’s text while its number and official name stay the same.');
     else if (v.now) notes.push('“' + esc(v.title) + '” is ' + (CFG.st === 'SC' ? 'from the title printed with this vote.' : 'the title printed on this roll call.') + ' The bill’s title today is “' + esc(v.now) + (/[.?!…]$/.test(v.now) ? '' : '.') + '” A bill’s contents can change along with its title.');
-    if (CUR && CUR.id === v.id && CUR.sum) notes.push('<b>Official summary</b> (of the bill’s latest version): ' + esc(CUR.sum));
+    if (CUR && CUR.id === v.id && CUR.sum) notes.push('<b>' + esc(CFG.sumLabel || 'Official summary') + '</b> (' + esc(CUR.sumNote || CFG.sumNote || 'of the bill’s latest version') + '): ' + esc(CUR.sum));
     if (v.note) notes.push(esc(v.note));
     if (v.printed) notes.push('The bill’s official history lists this vote as ' + v.printed[0] + '–' + v.printed[1] + (v.printed[2] ? ' with ' + v.printed[2] + ' abstaining' : '') +
       '. The member-by-member record, shown here, has ' + v.tot[0] + '–' + v.tot[1] + (v.tot[4] ? ' with ' + v.tot[4] + ' abstaining' : '') + '.');
@@ -325,7 +325,8 @@
     return '<dl class="profile">' +
       ((m.committees || []).length ? '<div><dt>Committees</dt><dd>' + m.committees.map(esc).join('<br>') + '</dd></div>' : '') +
       ((m.office || []).length || m.phone ? '<div><dt>' + esc(CFG.officeLabel || CFG.capital + ' office') + '</dt><dd>' + (m.office || []).map(esc).join('<br>') + (m.phone ? '<br><a href="tel:' + esc(m.phone.replace(/\D/g, '')) + '">' + esc(m.phone) + '</a>' : '') + '</dd></div>' : '') +
-      '<div class="links">' + (m.email ? '<a href="mailto:' + esc(m.email) + '">' + esc(m.email) + '</a>' : '') + '<a href="' + esc(safeUrl(link)) + '" target="_blank" rel="noopener">Official page ↗</a></div></dl>';
+      '<div class="links">' + (m.email ? '<a href="mailto:' + esc(m.email) + '">' + esc(m.email) + '</a>' : '') +
+      (m.contact ? '<a href="' + esc(safeUrl(m.contact)) + '" target="_blank" rel="noopener">Email form ↗</a>' : '') + '<a href="' + esc(safeUrl(link)) + '" target="_blank" rel="noopener">' + esc((CFG.memberLink || {})[m.ch] || 'Official page') + ' ↗</a></div></dl>';
   }
   function historyHtml(m) {
     const hd = histData.get(areaOf(m));

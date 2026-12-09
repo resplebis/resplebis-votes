@@ -1,0 +1,32 @@
+# CONNECTICUT EDITOR'S HIGHLIGHTS (votes.resplebis.com/states/connecticut)
+#
+# Works like the Congress highlights.yml. These lead the Connecticut page, newest first. Each
+# highlight follows a bill through every floor vote on it, in both chambers. When a new vote
+# happens on a tracked bill, it is added automatically the next morning.
+#
+# How to edit on GitHub.com: open this file, click the pencil icon, make the change, then
+# click "Commit changes". The site updates within a few minutes. Full instructions: EDITING.md
+#
+# Fields:
+#   headline   (required) what readers see as the card title
+#   short      (optional) a short name used in vote lists
+#   topic      (optional) one topic id from states/ct/topics.yml, e.g. ice, budget, energy
+#   track      (required) the bill number(s), e.g. HB 5001, SB 1, HJ 11. A bill keeps its number
+#              in both chambers. House bills are numbered from 5001, Senate bills from 1.
+#   session    (optional) the session the numbers belong to: 2025, 2026 or 2027 for a regular
+#              session, or 2025s1 for the year's first special session (Nov. 12-13, 2025).
+#              Defaults to the year in "added". Bill numbers start again every year.
+#   summary    (optional) your plain-English summary. Shown as "Res Plebis summary".
+#   note       (optional) a short factual note shown under the summary
+#   added      (required) the date you added it, YYYY-MM-DD
+#   hide       (optional) set to true to take a highlight off the page without deleting it
+#
+# Example (delete the # signs to use it):
+#
+# - headline: Absentee voting for all (2026)
+#   short: Absentee voting
+#   topic: elections
+#   track: [HB 5001]
+#   session: 2026
+#   added: 2026-12-09
+#   summary: One to three plain-English sentences in Res Plebis's voice.
