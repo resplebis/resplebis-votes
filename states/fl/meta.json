@@ -21,22 +21,22 @@
    "left": 0
   },
   "2026s6": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "votes": 11,
    "left": 0
   },
   "2026s5": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "votes": 54,
    "left": 0
   },
   "2026s4": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "votes": 5,
    "left": 0
   },
   "2026s0": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "votes": 0,
    "left": 0
   },
@@ -67,8 +67,6 @@
   }
  },
  "committees_checked": "2026-12-08",
- "last_checked": "2026-12-09T08:07:10+00:00",
- "problems": [
-  "House vote on HB 399 (March 13, 2026) held back: it lists Holley for District 51, but the official member list shows Hilary Holley serving that district from March 24, 2026 to Nov. 3, 2026"
- ]
+ "last_checked": "2026-12-09T08:09:48+00:00",
+ "problems": []
 }
