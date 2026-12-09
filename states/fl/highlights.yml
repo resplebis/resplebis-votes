@@ -11,7 +11,7 @@
 #   headline   (required) what readers see as the card title
 #   short      (optional) a short name used in vote lists
 #   topic      (optional) one topic id from states/fl/topics.yml, e.g. ice, budget, energy
-#   track      (required) the bill number(s), e.g. HB 1205, SB 4, HJR 1F. Leave out "CS/". A bill
+#   track      (required) the bill number(s), e.g. HB 1205, SB 4, HJR 1-F. Leave out "CS/". A bill
 #              keeps its number in both chambers. Often a House bill and a Senate bill on the
 #              same subject (companions) are filed, and only one of them is voted on.
 #   session    (optional) the session the numbers belong to: 2025, 2026 or 2027 for a regular
@@ -28,7 +28,7 @@
 # - headline: The 2026 property tax amendment
 #   short: Property tax amendment
 #   topic: budget
-#   track: [HJR 1F]
+#   track: [HJR 1-F]
 #   session: 2026F
 #   added: 2026-12-08
 #   summary: One to three plain-English sentences in Res Plebis's voice.

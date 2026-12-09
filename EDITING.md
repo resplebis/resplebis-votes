@@ -358,7 +358,7 @@ Differences worth knowing:
 - Bill numbers are written like `track: [HB 1205]`, `track: [SB 4]` or `track: [HJR 1215]`. Leave out
   "CS/", which only means that a committee rewrote the bill. Numbers start again every year and in every
   special session: `session: 2026` is the 2026 regular session and `session: 2026F` is a special
-  session, whose bill numbers end in the same letter (`track: [HJR 1F]`).
+  session, whose bill numbers end in the same letter, as the Legislature writes them (`track: [HJR 1-F]`).
 - Often the same bill is filed in both chambers (companions) and only one is voted on. The other shows
   as "Set aside … for a companion bill that passed", with its number. Track the one that passed.
 - Each vote shows the Legislature's own **official summary** of the bill. It describes the bill's latest

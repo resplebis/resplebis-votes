@@ -160,8 +160,11 @@ def parse_bill(text: str):
 
 
 def bill_label(key: str) -> str:
-    m = re.fullmatch(r"([A-Z]+)(\d+[A-Z]?)", key or "")
-    return f"{m.group(1)} {m.group(2)}" if m else (key or "")
+    """'HB1205' -> 'HB 1205'; a special session's bill as the Legislature writes it: 'SB2506E' -> 'SB 2506-E', 'SR1O' -> 'SR 1-Org.'"""
+    m = re.fullmatch(r"([A-Z]+?)(\d+)([A-Z]?)", key or "")
+    if not m:
+        return key or ""
+    return f"{m.group(1)} {m.group(2)}" + ("-Org." if m.group(3) == "O" else f"-{m.group(3)}" if m.group(3) else "")
 
 
 def official(session: str) -> str:
@@ -690,11 +693,24 @@ def parse_vote(text: str) -> dict | None:
     if not (seq and when and a is not None and tot and a < b):
         return None
     out = {"seq": int(seq.group(1)), "ch": "h" if seq.group(2)[0] == "H" else "s", "date": us_date(seq.group(3)), "time": clock(when.group(1)),
-           "doc": L[a + 1] if a + 1 < b else "", "q": L[a + 2:b], "y": int(tot.group(1)), "n": int(tot.group(2)), "nv": int(tot.group(3)), "names": [], "odd": [], "after": []}
-    late = next((i for i, x in enumerate(L) if x.startswith("Votes after roll call")), len(L))
-    for x in L[late + 1:]:          # 'Osgood—Nay to Yea', 'Gruters—Yea': not part of the list or the totals
-        m = re.fullmatch(r"(.+?)\s*[—–-]\s*(Yea|Nay)(?: to (Yea|Nay))?", x)
-        (out["after"] if m else out["odd"]).append((re.sub(r"^(President|Speaker) ", "", m.group(1)), m.group(2), m.group(3) or "") if m else x)
+           "doc": L[a + 1] if a + 1 < b else "", "q": L[a + 2:b], "y": int(tot.group(1)), "n": int(tot.group(2)), "nv": int(tot.group(3)), "names": [], "odd": [], "after": [], "pref": []}
+    late = next((i for i, x in enumerate(L) if x.startswith(("Votes after roll call", "Indication of Vote Preference"))), len(L))
+    part = ""
+    for x in L[late:]:
+        if x.startswith(("Votes after roll call", "Indication of Vote Preference")):
+            part = x
+            continue
+        # 'Osgood—Nay to Yea', 'Gruters—Yea' (after the roll call); 'March 09, 2026: Yea—Martin' (a later indication of a preference).
+        # Neither is part of the list or the totals.
+        m = re.fullmatch(r"(.+?)\s*[—–-]\s*(Yea|Nay)(?: to (Yea|Nay))?", x) if part.startswith("Votes after") else None
+        p = re.fullmatch(r"(?:([A-Z][a-z]+ \d\d?, \d{4}):\s*)?(Yea|Nay)\s*[—–-]\s*(.+)", x) if part.startswith("Indication") else None
+        if m:
+            out["after"].append((re.sub(r"^(President|Speaker) ", "", m.group(1)), m.group(2), m.group(3) or ""))
+        elif p:
+            when = dt.datetime.strptime(p.group(1), "%B %d, %Y").date().isoformat() if p.group(1) else ""
+            out["pref"] += [(when, p.group(2), re.sub(r"^(President|Speaker) ", "", n.strip())) for n in p.group(3).split(",") if n.strip()]
+        else:
+            out["odd"].append(x)
     for x in L[b + 1:late]:
         if x.startswith("Presiding - "):          # the member in the chair is also in the list below, with any vote
             continue
@@ -703,6 +719,13 @@ def parse_vote(text: str) -> dict | None:
         if rest:
             out["odd"].append(rest)
     return out
+
+
+def names_on(doc: str) -> set:
+    """The bills a vote record is about: 'CS/HB 1205, 1st Eng.' -> {HB1205}; 'CS/CS/SB's 658 & 608' -> {SB658, SB608}."""
+    first = re.split(r"[ ,]+\(|,", doc)[0]
+    two = re.fullmatch(r"(?:CS/)*([HS](?:B|JR|CR|R|M))'s (\d+) & (\d+)", first.strip())
+    return {two.group(1) + two.group(2), two.group(1) + two.group(3)} if two else {parse_bill(first)}
 
 
 def match_votes(rec: dict, members: dict) -> tuple[dict, dict, str]:
@@ -716,6 +739,12 @@ def match_votes(rec: dict, members: dict) -> tuple[dict, dict, str]:
         hits = [m for m in members.values() if m["ch"] == rec["ch"] and (serving(m, rec["date"]) or {}).get("d") == dist]
         hits = [m for m in hits if any(same_person(x, last) for x in m["names"])]
         if len(hits) != 1:
+            other = [m for m in members.values() if m["ch"] == rec["ch"] and any(same_person(x, last) for x in m["names"])
+                     and any(t["d"] == dist for t in (m.get("terms") or {}).values())]
+            if not hits and len(other) == 1:
+                t = next(t for t in other[0]["terms"].values() if t["d"] == dist)
+                return {}, {}, (f"it lists {name} for District {dist}, but the official member list shows {other[0]['name']} serving that district "
+                                f"from {ap(t['from'])}{' to ' + ap(t['to']) if t.get('to') and t['to'] < '9999' else ''}")
             return {}, {}, f"{name} of District {dist} does not match exactly one member serving that day"
         if dist in seats:
             return {}, {}, f"two members are listed for District {dist}"
@@ -727,11 +756,57 @@ def match_votes(rec: dict, members: dict) -> tuple[dict, dict, str]:
     return pos, d, ""
 
 
-def after_note(after: list) -> str:
-    """The votes a Senate record adds below the roll call, in words."""
+# Senate roll calls whose own record on the Senate's site was later replaced: the site reuses a record's file name when a bill
+# gets the same vote number on another day. These come from the official Senate Journal instead, which lists Yeas and Nays only.
+# Keyed like the held list: session:chamber-date-time-bill number as in the bill's address. Names as the Journal prints them
+# ("Mr. President" is the Senate President, Albritton). To add one: copy the Journal's lists and give the page.
+SJ_2026_II = SITE + "/usercontent/session/archive/journals/2026/2026-sj-bound-vII.pdf"
+_SB2506E_YEAS = ("Albritton Arrington Avila Berman Bernard Boyd Bracy_Davis Brodeur Burgess Calatayud Davis Gaetz Garcia Harrell Hooper Jones Leek Martin "
+                 "Massullo Mayfield McClain Nathan Passidomo Pizzo Rodriguez Rouson Simon Smith Truenow Trumbull Wright Yarborough")
+JOURNAL = {
+    "2026s5:s-2026-05-12-10:16-2506E": {"seq": 2, "q": "Third Reading", "yeas": _SB2506E_YEAS, "nays": "", "page": "Special Session E, May 12, 2026, page 7",
+                                         "url": SJ_2026_II + "#page=254"},
+    "2026s5:s-2026-05-12-10:18-2508E": {"seq": 3, "q": "Third Reading", "yeas": _SB2506E_YEAS, "nays": "", "page": "Special Session E, May 12, 2026, page 7",
+                                         "url": SJ_2026_II + "#page=254"},
+}
+
+
+def journal_vote(row: dict, j: dict, members: dict, doc: str) -> tuple[dict, dict, dict, str]:
+    """A Senate roll call from the Journal's lists: (record, votes, districts, problem). Senators serving that day who are on
+    neither list are shown as not voting."""
+    names = {k: [x.replace("_", " ") for x in j[k].split()] for k in ("yeas", "nays")}
+    pos, d = {}, {}
+    sitting = [m for m in members.values() if m["ch"] == "s" and serving(m, row["date"])]
+    for k, code in (("yeas", "Y"), ("nays", "N")):
+        for n in names[k]:
+            hits = [m for m in sitting if any(fold(x).replace(" ", "") == fold(n).replace(" ", "") for x in m["names"])]
+            if len(hits) != 1 or hits[0]["id"] in pos:
+                return {}, {}, {}, f"{n} in the Senate Journal does not match exactly one senator serving that day"
+            pos[hits[0]["id"]] = code
+    for m in sitting:
+        pos.setdefault(m["id"], "X")
+    d = {m["id"]: serving(m, row["date"])["d"] for m in sitting}
+    rec = {"seq": j["seq"], "ch": "s", "date": row["date"], "time": row["time"], "doc": doc, "q": [j["q"]], "y": len(names["yeas"]), "n": len(names["nays"]),
+           "after": [], "pref": []}
+    if (rec["y"], rec["n"]) != (row["y"], row["n"]):
+        return {}, {}, {}, "the Senate Journal's lists do not add up to the totals on the bill's page"
+    return rec, pos, d, ""
+
+
+def journal_note(j: dict) -> str:
+    return (f"The Senate's own record of this roll call was later replaced on its website by another vote's record, so this vote comes from the official "
+            f"Senate Journal ({j['page']}). The Journal lists only Yeas and Nays; the other senators are shown as not voting.")
+
+
+def after_note(after: list, pref: list = ()) -> str:
+    """The votes a Senate record adds below the roll call, and any later indication of a preference, in words."""
     say = {("Yea", ""): "{} as voting Yea", ("Nay", ""): "{} as voting Nay", ("Yea", "Nay"): "{} as changing from Yea to Nay", ("Nay", "Yea"): "{} as changing from Nay to Yea"}
     parts = [words.format(listed([n for n, a, b in after if (a, b) == k])) for k, words in say.items() if any((a, b) == k for _, a, b in after)]
-    return f"After the roll call, the official record lists {listed(parts)}. The totals and the map show the roll call itself." if parts else ""
+    out = [f"After the roll call, the official record lists {listed(parts)}."] if parts else []
+    for when, how in dict.fromkeys((w, h) for w, h, _ in pref):
+        who = listed([n for w, h, n in pref if (w, h) == (when, how)])
+        out.append(f"{'On ' + ap(when) + ', ' if when else 'Later, '}the official record lists {who} as indicating a preference of {how} on this vote.")
+    return " ".join(out + ["The totals and the map show the roll call itself."]) if out else ""
 
 
 def listed(x: list[str]) -> str:
@@ -743,7 +818,7 @@ def listed(x: list[str]) -> str:
 # What the build counts as a bill's main votes, and as votes about amendments.
 KEY_STEP = re.compile(r"^(Passage|Final passage|Conference report|Veto override|Adoption of the)\b")
 AMEND = re.compile(r"^(?:Amendment|Motion\b.* amendment)\b")
-TOTALS = re.compile(r"YEAS (\d+),? NAYS (\d+)", re.I)
+TOTALS = re.compile(r"YEAS ?(\d+)\s*,?\s*NAYS ?(\d+)", re.I)          # "YEAS 113 , NAYS 0" and "YEAS112" too
 
 
 def on_day(b: dict, v: dict) -> list[str]:
@@ -769,26 +844,31 @@ def question(v: dict, b: dict) -> tuple[str, str]:
     res = ("Failed" if re.search(r"\bfail|not (?:passed|adopted)|\blost\b", line, re.I) else "Adopted" if re.search(r"\badopted\b", line.split("YEAS")[0], re.I) and "pass" not in line.lower() else
            "Passed" if re.search(r"\bpassed\b", line, re.I) else "")
     m = re.match(r"([A-Z]{1,3}) - (\d{6})\b", raw)
-    if m or re.match(r"(?:Adoption|Amendment)\b", raw) and b["key"][1:2] != "R" and "Second Reading" in raw:
+    kind = re.match(r"[HS](B|JR|CR|R|M)", b["key"]).group(1)
+    # Agreeing to the other chamber's amendment and passing the bill can be recorded under that amendment's number.
+    final = raw in ("Passage", "Returning Messages", "Returning Messages | Passage") or bool(m and "Returning Messages" in raw and re.search(r"\bpassed\b", line, re.I))
+    # On a bill, a bare 'Adoption' (or one on second reading) can only be of an amendment.
+    if not final and (m or re.match(r"(?:Adoption|Amendment)\b", raw) and kind in ("B", "JR") and ("Second Reading" in raw or raw == "Adoption")):
         num = m.group(2) if m else v["amendment"]
         a = b["amendments"].get(num) or {}
         what = AMEND_KIND.get(m.group(1), "") if m else ""
         what = what or next((w for pat, w in AMEND_WORDS if re.search(pat, a.get("kind", ""), re.I)), "")
         by = f"offered by {a['by']}" if a.get("by") else ""
         note = ", ".join(x for x in (what, by) if x)
-        return f"Amendment{f' {num}' if num else ''}" + (f" ({note})" if note else "" if num else " (the vote record does not say which one)"), amendment_result(num, v, b, day)
+        return f"Amendment{f' {num}' if num else ''}" + (f" ({note})" if note else "" if num else " (the vote record does not say which one)"), amendment_result(num, v, b, day) or ("Failed" if y <= n else "")
     if "Conference Committee Report" in raw:
         return "Conference report and final passage", res
-    kind = re.match(r"[HS](B|JR|CR|R|M)", b["key"]).group(1)
+    if raw.startswith("Cosponsorship"):          # taken right after passage; a Yea lists the member as a co-sponsor
+        return "Co-sponsorship (a Yea adds the member as a co-sponsor)", ""
     if kind in ("R", "CR", "M") and re.match(r"(?:Adoption|Passage|Third Reading|Second Reading)", raw):
         return f"Adoption of the {'memorial' if kind == 'M' else 'resolution'}", "Adopted" if res == "Passed" else res
-    if raw in ("Passage", "Returning Messages", "Returning Messages | Passage"):
+    if final:
         # One chamber changed the other's bill; the history says what this one did with the changes before voting again.
         did = next((x for x in reversed(day[:day.index(line)] if line else day) if re.search(r"\b(?:concur|recede)", x, re.I)), "")
         if re.search(r"refuse|not concur", did, re.I):
             did = ""
         return ("Final passage" + (f", withdrawing the {CODE[v['ch']]}’s changes" if re.search(r"\brecede", did, re.I) else f", agreeing to the {other}’s changes" if did else "")), res
-    if raw in ("Passage | Third Reading", "Third Reading"):
+    if raw in ("Passage | Third Reading", "Third Reading") or not raw and re.search(r"\bpassed\b", line, re.I):          # some records print no question
         return ("Passage as amended" if re.search(r"\bas amended\b", line) else "Passage"), res
     if raw.startswith("Motion"):
         what = raw.split(" | ")[0]
@@ -867,7 +947,7 @@ def status_words(b: dict, session: str) -> tuple[str, str, bool, bool]:
         other = companions(rest) or companions(main)
         return (f"Set aside in the {here} for a companion bill that passed: {other}" if companions(rest) else
                 f"Set aside in the {here} for another bill: {other}" if other else f"Set aside in the {here} (laid on the table)"), "", False, True
-    d = re.search(r"failed to pass.*?YEAS (\d+),? NAYS (\d+)", main, re.I)
+    d = re.search(r"failed to pass.*?YEAS ?(\d+)\s*,?\s*NAYS ?(\d+)", main, re.I)
     if d:
         return f"Failed to pass in the {here}, {ap(when)} ({d.group(1)}–{d.group(2)})", "", False, True
     if re.match(r"Adopted", main) and b["key"][1] == "R":
@@ -970,27 +1050,30 @@ def update_bills(run: Run, session: str, rows: list[dict], members: dict, meta: 
         before = [v for v in saved.values() if v["bill"] == b["key"]]
         for row in b["votes"]:
             hk = f"{session}:{row['ch']}-{row['date']}-{row['time']}-{r['num']}"
-            was = next((v for v in before if (v["ch"], v["date"], v["time"], v["src"]) == (row["ch"], row["date"], row["time"], SITE + row["pdf"])), None)
+            src = JOURNAL[hk]["url"] if hk in JOURNAL else SITE + row["pdf"]
+            was = next((v for v in before if (v["ch"], v["date"], v["time"], v["src"]) == (row["ch"], row["date"], row["time"], src)), None)
             if was and (was["tot"]["Y"], was["tot"]["N"]) == (row["y"], row["n"]):
                 was["amendment"] = row["amendment"]
                 mine.add(was["id"])
                 held.pop(hk, None)
                 continue
-            why, rec = "", {}
-            try:
-                rec = read_vote(run, row)
-                if not rec:
-                    why = "its official record could not be understood"
-            except Exception as e:          # one unreadable record never stops the rest
-                print(f"  {b['label']} vote of {row['date']} {row['time']} could not be read ({type(e).__name__}: {e})", flush=True)
-                why = "its official record could not be read"
-            pos, d = {}, {}
-            if not why and (rec["ch"], rec["date"], rec["time"], rec["y"], rec["n"]) != (row["ch"], row["date"], row["time"], row["y"], row["n"]):
-                why = "its official record and the bill’s page give a different time or totals"
-            if not why and parse_bill(re.split(r"[ ,]+\(|,", rec["doc"])[0]) != b["key"]:
-                why = f"its official record names another bill ({rec['doc']})"
-            if not why:
-                pos, d, why = match_votes(rec, members)
+            why, rec, pos, d = "", {}, {}, {}
+            if hk in JOURNAL:          # its own record was replaced on the site; read from the Senate Journal
+                rec, pos, d, why = journal_vote(row, JOURNAL[hk], members, b["label"])
+            else:
+                try:
+                    rec = read_vote(run, row)
+                    if not rec:
+                        why = "its official record could not be understood"
+                except Exception as e:          # one unreadable record never stops the rest
+                    print(f"  {b['label']} vote of {row['date']} {row['time']} could not be read ({type(e).__name__}: {e})", flush=True)
+                    why = "its official record could not be read"
+                if not why and (rec["ch"], rec["date"], rec["time"], rec["y"], rec["n"]) != (row["ch"], row["date"], row["time"], row["y"], row["n"]):
+                    why = "its official record and the bill’s page give a different time or totals"
+                if not why and b["key"] not in names_on(rec["doc"]):
+                    why = f"its official record names another bill ({rec['doc']})"
+                if not why:
+                    pos, d, why = match_votes(rec, members)
             if why:
                 ok = False
                 if hk not in held:
@@ -1002,8 +1085,8 @@ def update_bills(run: Run, session: str, rows: list[dict], members: dict, meta: 
             # House votes are numbered through the term; Senate votes start again at 1 each day, so the date is part of the number.
             seq = rec["seq"] if rec["ch"] == "h" else int(rec["date"][5:7] + rec["date"][8:10]) * 1000 + rec["seq"]
             v = {"id": f"{session}-{rec['ch']}-{seq}", "ch": rec["ch"], "session": session, "seq": seq, "date": rec["date"], "time": rec["time"], "bill": b["key"],
-                 "q": "", "act": "", "res": "", "note": after_note(rec["after"]), "tot": {k: sum(1 for c in pos.values() if c == k) for k in "YNXEA"}, "doc": rec["doc"], "raw": rec["q"],
-                 "amendment": row["amendment"], "version": row["version"], "src": SITE + row["pdf"], "bill_url": bill_url(b["key"], session), "pos": pos, "d": d, "read": today}
+                 "q": "", "act": "", "res": "", "note": journal_note(JOURNAL[hk]) if hk in JOURNAL else after_note(rec["after"], rec.get("pref", [])), "tot": {k: sum(1 for c in pos.values() if c == k) for k in "YNXEA"}, "doc": rec["doc"], "raw": rec["q"],
+                 "amendment": row["amendment"], "version": row["version"], "src": src, "bill_url": bill_url(b["key"], session), "pos": pos, "d": d, "read": today}
             if v["id"] in saved and saved[v["id"]]["bill"] != b["key"]:
                 run.problem(f"{v['id']} is the number of votes on two bills: {saved[v['id']]['bill']} and {b['key']}")
                 ok = False
