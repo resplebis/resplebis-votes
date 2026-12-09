@@ -6,6 +6,8 @@
   }
  },
  "held": {},
- "last_checked": "2026-12-09T21:21:59+00:00",
- "problems": []
+ "last_checked": "2026-12-09T21:55:22+00:00",
+ "problems": [
+  "election results could not be read (HTTP 403 for https://elections.maryland.gov/elections/2026/general_results/gen_results_2026_5.html)"
+ ]
 }
