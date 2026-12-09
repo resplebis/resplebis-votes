@@ -28,7 +28,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import fetch, write_json  # noqa: E402
 
-FIPS = {"MD": "24", "VA": "51", "DE": "10", "DC": "11", "NJ": "34", "PA": "42", "NY": "36", "NC": "37", "SC": "45", "GA": "13", "FL": "12", "CT": "09", "RI": "44"}
+FIPS = {"MD": "24", "VA": "51", "DE": "10", "DC": "11", "NJ": "34", "PA": "42", "NY": "36", "NC": "37", "SC": "45", "GA": "13", "FL": "12", "CT": "09", "RI": "44", "MA": "25"}
 LAYER = "https://tigerweb.geo.census.gov/arcgis/rest/services/Generalized_ACS2024/Legislative/MapServer/{n}/query"
 LOWER, UPPER = 9, 8   # 2024 State Legislative Districts - Lower / Upper, 500K
 ROOT = Path(__file__).resolve().parent.parent
@@ -80,7 +80,7 @@ def main() -> int:
                     if len(pts) >= 4:
                         parts.append("M" + "L".join(f"{x:g},{y:g}" for x, y in pts) + "Z")
             out[code] = "".join(parts)
-        return dict(sorted(out.items(), key=lambda kv: (int("".join(c for c in kv[0] if c.isdigit())), kv[0])))
+        return dict(sorted(out.items(), key=lambda kv: (int("".join(c for c in kv[0] if c.isdigit()) or 0), kv[0])))
 
     doc = {"w": W, "h": H, "source": "U.S. Census Bureau, 2024 state legislative districts (500K)",
            "proj": {"k": round(k, 6), "minx": round(minx, 6), "miny": round(miny, 6), "s": round(s, 4)}}

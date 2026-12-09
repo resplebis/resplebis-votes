@@ -180,6 +180,17 @@ Rhode Island sources (no key; one request a second to each server; status.rilegi
 | Members | `www.rilegislature.gov/Lists/legislationInformation/AllItems.aspx` (district, party, towns, email, phone, leadership post, photo file), biography pages (committees), `/LegislationPictures/{file}` (photos). Members who left and service dates: `CHANGES` and `CHAIRS` in `state_ri.py`. |
 | Map, lookup | Census TIGERweb 500K House and Senate layers, `make_state_map.py RI --separate --offset 0.0005`; Census geocoder |
 
+Massachusetts sources (no key; malegislature.gov, whose robots.txt closes nothing; one request a second, and the server takes a few seconds to answer):
+
+| What | Source |
+|---|---|
+| Votes | `/RollCall/194/HouseRollCall{n}.pdf` and `/RollCall/194/SenateRollCall{n}.pdf`: each roll call's tally sheet (House: bill, question, date and time, totals, each member by surname with Y, N, X or P; Senate: bill, question, the yeas and nays by name with their counts). The Senate's numbers come from `/api/GeneralCourts/194/Branches/Senate/RollCalls`; the House's are asked for in turn until five in a row are missing. Sheets read are kept, with their text, in `sheets/{court}.json`. Ids: `2025rs-h-254` (the 194th General Court is session `2025rs`). |
+| Senate yeas and nays by member | `/api/GeneralCourts/194/Branches/Senate/RollCalls/{n}` (member codes; its "Absent" list is not used: senators not named on the sheet did not vote) |
+| Results, Senate dates | `/api/GeneralCourts/194/Documents/{H5700}/DocumentHistoryActions`: entries like "Passed to be engrossed - 152 YEAS to 0 NAYS (See YEA and NAY No. 275)" and "Passed to be engrossed -see Roll Call #241 (Yeas 35 to Nays 4)"; the chapter of the Acts when a bill becomes law |
+| Bills, amendments | `/api/GeneralCourts/194/Documents/{H5700}` (title, sponsor), `/api/GeneralCourts/194/Documents/{H5699}/Branches/House/Amendments/{160}` (title, sponsor). Kept in `bills/{session}.json`. |
+| Members | `/api/GeneralCourts/194/LegislativeMembers` and `/…/LegislativeMembers/{code}` (name, branch, district, party, leadership post, email, room, phone). Service dates: `CHANGES` in `state_ma.py`, from the House and Senate Journals. `/Legislators/Members/House` and `/Senate` (the members serving now) are compared with it once a week. |
+| Map, lookup | Census TIGERweb 500K House and Senate layers, `make_state_map.py MA --separate --offset 0.0008` (keys are the Census Bureau's district names; `dnames` in the page settings gives the Legislature's); Census geocoder |
+
 Adding a state: write `pipeline/state_<st>.py` with a `CONFIG` and `update()` like Maryland's
 or Virginia's (plus `parse_bill`, `bill_label`, and optionally `bill_url`, `area_key`,
 `public_config`, `KEY_STEP`, `AMEND`), add it to `pipeline/state_connectors.py`, run

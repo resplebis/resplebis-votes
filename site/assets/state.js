@@ -53,7 +53,11 @@
   const areaOf = m => SEP ? m.ch + m.d : WARDS ? m.d : num(m.d);
   // A member's title inside a sentence: 'delegate', 'representative', but New York's 'Assembly member' keeps its capital.
   const memberWord = ch => CFG.chambers[ch].member.replace(/^(?!Assembly\b)\S+/, w => w.toLowerCase());
-  const distName = key => chWord(key[0]) + ' District ' + key.slice(1);
+  // Massachusetts names its districts ('10th Bristol District'); CFG.dnames has each one's official name.
+  const distName = key => CFG.dnames ? CFG.dnames[key] || key.slice(1) + ' District' : chWord(key[0]) + ' District ' + key.slice(1);
+  // Named districts are listed by county, then number ('Bristol 10' for the 10th Bristol).
+  const ORD = {first: 1, second: 2, third: 3, fourth: 4, fifth: 5, sixth: 6, seventh: 7, eighth: 8, ninth: 9, tenth: 10};
+  const sortName = key => distName(key).replace(/^(\d+)(?:st|nd|rd|th)\s+(.*)$/i, '$2 $1').replace(/^(first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth)\s+(.*)$/i, (_, o, r) => r + ' ' + ORD[o.toLowerCase()]);
   const seatName = d => d === 'AL' ? 'At-large' : 'Ward ' + d;
   // Is the map shaded by the vote on it? (In the separate layout, only on that vote's chamber's map.)
   const shading = () => !!CUR && (!SEP || CUR.ch === S.layer);
@@ -180,7 +184,7 @@
     h += '<g id="g-sel"></g><g id="g-lbl"></g>';
     svg.innerHTML = h;
     const lbl = [];
-    svg.querySelectorAll('path.ld').forEach(p => { const b = p.getBBox(); lbl.push('<text class="lbl" data-sd="' + p.dataset.sd + '" data-a="' + (b.width * b.height).toFixed(0) + '" x="' + (b.x + b.width / 2).toFixed(1) + '" y="' + (b.y + b.height / 2).toFixed(1) + '">' + p.dataset.sd + '</text>'); });
+    if (!CFG.dnames) svg.querySelectorAll('path.ld').forEach(p => { const b = p.getBBox(); lbl.push('<text class="lbl" data-sd="' + p.dataset.sd + '" data-a="' + (b.width * b.height).toFixed(0) + '" x="' + (b.x + b.width / 2).toFixed(1) + '" y="' + (b.y + b.height / 2).toFixed(1) + '">' + p.dataset.sd + '</text>'); });
     $('#g-lbl').innerHTML = lbl.join('');
     svg.classList.remove('loading');
   }
@@ -288,7 +292,7 @@
     if (!shading()) { $('#map-table').innerHTML = '<p class="note">Pick a vote to see totals by district.</p>'; return; }
     const units = SEP ? UNITS() : CUR.ch === 'h' ? SUBS : [...new Set(SUBS.map(num))];
     $('#map-table').innerHTML = '<table><thead><tr><th scope="col">District</th><th scope="col">Yea</th><th scope="col">Nay</th><th scope="col">Other</th></tr></thead><tbody>' +
-      units.map(u => { const t = counts(u); return '<tr><td>' + u + '</td><td>' + t[0] + '</td><td>' + t[1] + '</td><td>' + t[2] + '</td></tr>'; }).join('') + '</tbody></table>';
+      units.map(u => { const t = counts(u); return '<tr><td>' + (SEP && CFG.dnames ? esc(distName(CUR.ch + u)) : u) + '</td><td>' + t[0] + '</td><td>' + t[1] + '</td><td>' + t[2] + '</td></tr>'; }).join('') + '</tbody></table>';
   }
   function renderMapShows() {
     const v = BYID[S.vote];
@@ -349,7 +353,7 @@
   function card(m, expanded) {
     const role = m.role || (m.leader === 'h' ? 'Speaker of the House' : m.leader === 's' ? 'President of the Senate' : '');
     const future = m.since && m.since > TODAY;
-    const meta = [PARTY[m.party] || m.party, WARDS ? seatName(m.d) : 'District ' + m.d, role, future ? 'Takes office ' + apDate(m.since) : (m.since_exact && m.since >= CFG.term.start.slice(0, 4) - 4 + '' ? 'In office since ' + apDate(m.since) : '')].filter(Boolean).join(' · ');
+    const meta = [PARTY[m.party] || m.party, WARDS ? seatName(m.d) : CFG.dnames ? distName(m.ch + m.d) : 'District ' + m.d, role, future ? 'Takes office ' + apDate(m.since) : (m.since_exact && m.since >= CFG.term.start.slice(0, 4) - 4 + '' ? 'In office since ' + apDate(m.since) : '')].filter(Boolean).join(' · ');
     const code = memberCode(m), open = expanded || S.open.has(m.id);
     let h = '<article class="member' + (open ? ' big' : '') + '">' + photo(m) +
       '<div><div class="m-name">' + esc(m.title || CFG.chambers[m.ch].short) + ' ' + esc(m.name) + '</div><div class="m-meta">' + esc(meta) + '</div>' +
@@ -390,7 +394,7 @@
       p.innerHTML = '<div class="kicker">Your lawmakers</div><h2>' + esc(distName('h' + S.you.h)) + ' · ' + esc(distName('s' + S.you.s)) + '</h2>' +
         '<p class="state-sub">' + esc((del || sen || {}).county || '') + '</p>' +
         '<p class="you-box">Your address is in <b>' + esc(distName('h' + S.you.h)) + '</b> and <b>' + esc(distName('s' + S.you.s)) + '</b>. ' +
-        esc(CFG.name) + '’s ' + esc(chWord('h')) + ' and Senate districts are drawn separately, so the two numbers differ.</p>' +
+        esc(CFG.name) + (/s$/.test(CFG.name) ? '’ ' : '’s ') + esc(chWord('h')) + ' and Senate districts are drawn separately' + (CFG.dnames ? '.' : ', so the two numbers differ.') + '</p>' +
         (CUR ? districtSummary(CUR.ch, S.you[CUR.ch]) : '') + chamberBlock('s', S.you.s, true) + chamberBlock('h', S.you.h, true);
       return;
     }
@@ -527,7 +531,13 @@
     if (SEP) {
       const L = GEO.layers, m = (a || '').toLowerCase().match(/^h0*(\d+)-s0*(\d+)$/), one = (a || '').toLowerCase().match(/^([hs])0*(\d+)$/);
       if (m && L.h[m[1]] && L.s[m[2]]) return {you: {h: m[1], s: m[2]}, n: null, id: id || null};
-      return {you: null, n: one && L[one[1]][one[2]] ? one[1] + one[2] : null, id: id || null};
+      if (one && L[one[1]][one[2]]) return {you: null, n: one[1] + one[2], id: id || null};
+      // Named districts (Massachusetts): "#h10th Bristol" (one district) or "#h10th Bristol-sBristol and Norfolk" (an address's two).
+      const t = a || '';
+      if (/^[hs]./.test(t) && L[t[0]][t.slice(1)]) return {you: null, n: t, id: id || null};
+      for (let i = t.indexOf('-s'); t[0] === 'h' && i > 1; i = t.indexOf('-s', i + 1))
+        if (L.h[t.slice(1, i)] && L.s[t.slice(i + 2)]) return {you: {h: t.slice(1, i), s: t.slice(i + 2)}, n: null, id: id || null};
+      return {you: null, n: null, id: id || null};
     }
     if (WARDS && /^w\d$/i.test(a || '')) return {sd: null, n: SUBS.includes(a.slice(1)) ? a.slice(1) : null, id: id || null};
     const sd = (a || '').toUpperCase().replace(/^0+/, '');
@@ -699,7 +709,7 @@
     $('#notice').innerHTML = notes;
     const byNum = (a, b) => +a - +b;
     $('#dist-select').innerHTML = '<option value="">Choose a ' + (WARDS ? 'ward' : 'district') + '…</option>' + (SEP
-      ? ['h', 's'].map(ch => '<optgroup label="' + esc(chName(ch)) + '">' + Object.keys(GEO.layers[ch]).sort(byNum).map(n => '<option value="' + ch + n + '">' + esc(distName(ch + n)) + '</option>').join('') + '</optgroup>').join('')
+      ? ['h', 's'].map(ch => '<optgroup label="' + esc(chName(ch)) + '">' + Object.keys(GEO.layers[ch]).sort(CFG.dnames ? (a, b) => sortName(ch + a).localeCompare(sortName(ch + b), 'en', {numeric: true}) : byNum).map(n => '<option value="' + ch + n + '">' + esc(distName(ch + n)) + '</option>').join('') + '</optgroup>').join('')
       : Array.from({length: CFG.districts}, (_, i) => String(i + 1)).map(n => {
         const ss = SUBS.filter(sd => num(sd) === n); return '<option value="' + n + '">' + (WARDS ? 'Ward ' : 'District ') + n + (ss.length > 1 ? ' (' + ss.join(', ') + ')' : '') + '</option>'; }).join(''));
     renderAbout();

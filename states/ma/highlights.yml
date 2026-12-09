@@ -1,0 +1,32 @@
+# MASSACHUSETTS EDITOR'S HIGHLIGHTS (votes.resplebis.com/states/massachusetts)
+#
+# Works like the Congress highlights.yml. These lead the Massachusetts page, newest first. Each
+# highlight follows a bill through every floor vote on it, in both chambers. When a new vote
+# happens on a tracked bill, it is added automatically the next morning.
+#
+# How to edit on GitHub.com: open this file, click the pencil icon, make the change, then
+# click "Commit changes". The site updates within a few minutes. Full instructions: EDITING.md
+#
+# Fields:
+#   headline   (required) what readers see as the card title
+#   short      (optional) a short name used in vote lists
+#   topic      (optional) one topic id from states/ma/topics.yml, e.g. ice, budget, energy
+#   track      (required) the bill number(s), e.g. H.5555 or S.2726 (H 5555 works too). Each
+#              General Court numbers its bills once for its two years: the 194th's (2025 and 2026)
+#              House bills run from H.1, its Senate bills from S.1; the 195th's start again in 2027.
+#   session    (optional) either year of the General Court the numbers belong to: 2025 or 2026 for
+#              the 194th, 2027 or 2028 for the 195th. Defaults to the year in "added".
+#   summary    (optional) your plain-English summary. Shown as "Res Plebis summary".
+#   note       (optional) a short factual note shown under the summary
+#   added      (required) the date you added it, YYYY-MM-DD
+#   hide       (optional) set to true to take a highlight off the page without deleting it
+#
+# Example (delete the # signs to use it):
+#
+# - headline: Supplemental budget (fall 2026)
+#   short: Supplemental budget
+#   topic: budget
+#   track: [H.5700]
+#   session: 2026
+#   added: 2026-12-09
+#   summary: One to three plain-English sentences in Res Plebis's voice.

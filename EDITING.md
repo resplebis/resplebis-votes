@@ -477,6 +477,39 @@ Differences worth knowing:
 - The members elected Nov. 3, 2026 take office Jan. 5, 2027. Until then the page shows the members
   serving now; new names in the member list are added when the new term begins.
 
+**Massachusetts** (https://votes.resplebis.com/states/massachusetts) has its own
+https://github.com/resplebis/resplebis-votes/blob/main/states/ma/highlights.yml and
+https://github.com/resplebis/resplebis-votes/blob/main/states/ma/topics.yml (same topic ids).
+Differences worth knowing:
+
+- The 160 House and 40 Senate districts are drawn separately and known by name ("10th Bristol",
+  "Plymouth and Barnstable"), not by number.
+- The Legislature (officially the General Court) sits for two years and numbers its bills once for both:
+  the 194th General Court is 2025 and 2026. Bill numbers are written like `track: [H.5700]` or
+  `track: [S.2726]`, with `session: 2025` or `session: 2026` (either year of the 194th).
+- Votes come from each roll call's official tally sheet. House sheets name members by surname (with an
+  initial where two share one), so each name is matched to the member serving that day; the Speaker is
+  "Mr. Speaker". Senate sheets name those voting yea and nay (the early 2025 sheets also the absent and
+  any who answered "present"); every other senator serving that day is shown as not voting. The Senate's
+  yeas and nays must also agree, name by name, with the Legislature's data service.
+- Each vote's result (and the day of each Senate roll call) comes from the bill's official history. Until
+  the history records it, a vote shows its totals and says so.
+- Votes on a numbered floor amendment show the amendment's title and sponsor from the data service.
+- Not listed: quorum calls, the Senate's election of its President, and voice votes (no names are
+  recorded). Committee votes are not included.
+- A roll call on a bill the Senate or House then reprinted under a new number ("Reprinted as amended, see
+  S18") is shown under the number on the tally sheet; its result comes from the new number's history.
+- No member photos: the Legislature's terms of use do not allow its photos to be used without its written
+  consent. Member cards show initials. Phone numbers and State House rooms are the Legislature's.
+- **Seat changes:** the data service lists everyone who served, without dates, so the dates each member's
+  service began or ended are written in pipeline/state_ma.py (CHANGES), from the House and Senate
+  Journals. After a resignation or special election, votes naming the new member are held back ("matches
+  no member serving that day") until Claude adds the date the member was sworn in. Once a week the update
+  also compares the members shown as serving with the Legislature's own lists of current members
+  (malegislature.gov/Legislators/Members/House and /Senate) and reports any difference.
+- The members elected Nov. 3, 2026 take office as the 195th General Court on Jan. 6, 2027. The page
+  switches to them once the data service lists them; the 2025-2026 votes stay on the page.
+
 ## 4. Run an update right now
 
 Go to https://github.com/resplebis/resplebis-votes/actions/workflows/update.yml, click
