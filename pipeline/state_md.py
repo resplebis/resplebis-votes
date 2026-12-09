@@ -319,6 +319,9 @@ def update_elected(run: Run) -> None:
     term = CONFIG["term"]
     if run.today.isoformat() >= term["start"]:
         return       # the new legislature has taken office; members come from the General Assembly now
+    saved = read_json(run.dir / "elected.json", {}) or {}
+    if saved.get("year") == term["elected"] and saved.get("official"):
+        return       # the certified results do not change, so the State Board's site is not read again
     out = {"year": term["elected"], "checked": run.today.isoformat(), "official": True, "s": {}, "h": {}}
     for ch, n in (("s", 5), ("h", 6)):
         url = SBE.format(year=term["elected"], n=n)
