@@ -155,8 +155,18 @@
     if (!shading()) return 'idle';
     const t = counts(sd), k = t[0] + t[1];
     if (!k) return 'none';
-    const s = t[0] / k;
-    return s === 1 ? 'ya' : s >= 0.6 ? 'ym' : s > 0.4 ? 'sp' : s > 0 ? 'nm' : 'na';
+    return shareBin(t[0] / k);
+  }
+  const shareBin = s => s === 1 ? 'ya' : s >= 0.6 ? 'ym' : s > 0.4 ? 'sp' : s > 0 ? 'nm' : 'na';
+  // The legend lists only the shades this map can show. With one lawmaker per district (every Senate, and
+  // most Houses) a district voted Yea or Nay, never "Mostly" or "Divided"; two per district (New Jersey's
+  // Assembly) can also split evenly; three (some Maryland districts) can give any shade.
+  function legendHtml() {
+    const most = Math.max(1, ...UNITS().map(sd => unitVoters(sd).length)), can = new Set();
+    for (let k = 1; k <= most; k++) for (let y = 0; y <= k; y++) can.add(shareBin(y / k));
+    const one = most === 1, word = {ya: one ? 'Yea' : BIN.ya.label, na: one ? 'Nay' : BIN.na.label, none: one ? 'No Yea or Nay vote' : BIN.none.label};
+    return ['ya','ym','sp','nm','na'].filter(k => can.has(k)).concat('none').map(k => '<span><span class="sw" style="background:' +
+      (k === 'none' ? 'repeating-linear-gradient(45deg,#F1EDE5 0 3px,#CFC8BC 3px 5px)' : BIN[k].fill) + '"></span>' + (word[k] || BIN[k].label) + '</span>').join('');
   }
   function drawMap() {
     const svg = $('#map'), P = LD(), units = UNITS();
@@ -212,7 +222,7 @@
       if (S.you && GEO.d[S.you]) sel += '<path class="you"' + sw(1.8) + ' d="' + GEO.d[S.you] + '"/>';
     }
     $('#g-sel').innerHTML = sel;
-    $('#legend').innerHTML = shading() ? ['ya','ym','sp','nm','na','none'].map(k => '<span><span class="sw" style="background:' + (k === 'none' ? 'repeating-linear-gradient(45deg,#F1EDE5 0 3px,#CFC8BC 3px 5px)' : BIN[k].fill) + '"></span>' + BIN[k].label + '</span>').join('') : '';
+    $('#legend').innerHTML = shading() ? legendHtml() : '';
     $('#legend-note').textContent = !shading() ? (SEP && CUR ? 'This map shows ' + chWord(S.layer) + ' districts; the vote above was in the ' + chName(CUR.ch) + '. Switch to the ' + chWord(CUR.ch) + ' map to see it.' : '') :
       (SEP ? 'Each district is shaded by its ' + memberWord(CUR.ch) + '’s vote.' : WARDS ? 'Each ward is shaded by its ward Councilmember’s vote.' : CUR.ch === 'h' ? 'Each district' + (SUBS.length > CFG.districts ? ' or subdistrict' : '') + ' is shaded by how its ' + memberWord('h') + 's voted.' : 'Each district is shaded by its senator’s vote.') + ' Only Yea and Nay votes count toward the shading.';
     if (WARDS) renderCitywide();
