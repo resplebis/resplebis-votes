@@ -395,10 +395,20 @@ Differences worth knowing:
   Senate Journal for that day. The House Journal usually comes out the next day; the Senate Journal can
   take weeks. Until then a vote shows its totals and says the Journal is not out yet; it is filled in
   automatically. The Journal prints the roll call again, and the two must agree name by name.
-- A few roll calls are not printed in the Journal with the same time and totals. They are shown with
-  their official totals and a note. For example, the Senate’s 42 roll calls of April 8, 2026 at 4:14
-  p.m. (nominations on that day’s consent calendar) are 36-0 on their records, but the Journal prints the
-  consent calendar vote as 32-3 at 3:53 p.m.
+- The Journal sometimes prints a roll call with another vote's time and totals, or under the wrong bill.
+  The update then looks for the entry that fits: for an item the Journal placed on a consent calendar, that
+  calendar's vote; otherwise the one entry under the bill's own heading on the same question with the
+  result the official totals give. The vote then shows what it was on from that entry, its time and totals
+  from the official record, and a note saying so. For example, the Senate's 42 roll calls of April 8, 2026
+  at 4:14 p.m. (nominations on that day's consent calendar) are 36-0 on their records, but the Journal
+  prints the consent calendar vote as 32-3 at 3:53 p.m. When no entry fits, the vote shows its official
+  totals and a note.
+- Senate records from 2025 name the question ("ADOPT SENATE AMD A LCO 8971"), but the label is sometimes
+  left over from the vote before. When the Journal says that amendment was decided by voice vote, or lists
+  the item on the consent calendar, the page follows the Journal and says so. Other disagreements are
+  shown from the record, with a note. When the record and the Journal give an amendment different LCO
+  numbers, the page shows both. When the Journal's sentence names a different bill (a misprint), the page
+  says which bill the record is for.
 - Each vote shows the bill's **Statement of Purpose**, the General Assembly's own description. It is
   written for the bill as printed, so when an amendment was adopted on the floor the page says it may not
   describe the bill as passed.
@@ -413,8 +423,13 @@ Differences worth knowing:
 - A vote is shown only when every name matches one member serving that day, every member serving that
   day is listed, and the votes add up to the official totals; otherwise it is listed under "Votes not
   shown yet".
-- Roll calls that are not about a bill or resolution, such as appeals of the chair's ruling, are not
-  listed.
+- Not listed: roll calls whose record names no bill or resolution (such as some appeals of the chair's
+  ruling), and roll calls cut short. Twice in 2026 the Senate took a vote again minutes later because
+  fewer than half the senators had voted the first time; only the vote taken again is shown, so no one
+  appears "absent" from a vote that was not completed.
+- A bill counts as "Passed by both chambers" only when both passed the same version: if the second
+  chamber amended it and the first never agreed, or a chamber reconsidered its vote, the status says so,
+  and a reconsidered vote carries a note.
 - The website (cga.ct.gov) sends its security certificate without the intermediate certificate that
   links it to GoDaddy's root. Browsers fill it in on their own; the update supplies it from
   pipeline/certs/, so the site is still fully checked. If GoDaddy's certificate changes, ask Claude to
