@@ -36,6 +36,7 @@
     "Interstate Cooperation",
     "Rural Development"
    ],
+   "role": "",
    "since": "2021-01-11",
    "since_exact": true
   },
@@ -75,6 +76,7 @@
     "Retirement",
     "Small Business Development"
    ],
+   "role": "",
    "since": "2014-02-11",
    "since_exact": true
   },
@@ -111,6 +113,7 @@
     "Small Business Development",
     "Transportation"
    ],
+   "role": "",
    "since": "2023-01-09",
    "since_exact": true
   },
@@ -149,6 +152,7 @@
     "Transportation",
     "Ways and Means"
    ],
+   "role": "",
    "since": "2017-11-20",
    "since_exact": true
   },
@@ -189,6 +193,7 @@
     "Transportation",
     "Ways and Means"
    ],
+   "role": "",
    "since": "2019-02-12",
    "since_exact": true
   },
@@ -228,6 +233,7 @@
     "Regulated Industries",
     "Ways and Means"
    ],
+   "role": "",
    "since": "2017-01-09",
    "since_exact": true
   },
@@ -264,6 +270,7 @@
     "Rural Development",
     "Small Business Development"
    ],
+   "role": "",
    "since": "2023-02-06",
    "since_exact": true
   },
@@ -303,6 +310,7 @@
     "Judiciary Non-Civil",
     "Rules"
    ],
+   "role": "",
    "since": "2021-01-11",
    "since_exact": true
   },
@@ -379,6 +387,7 @@
     "Public Safety and Homeland Security",
     "Special Committee on Resource Management"
    ],
+   "role": "",
    "since": "2021-01-11",
    "since_exact": true
   },
@@ -418,6 +427,7 @@
     "Regulated Industries",
     "Rules"
    ],
+   "role": "",
    "since": "2010-05-25",
    "since_exact": true
   },
@@ -456,6 +466,7 @@
     "Public Safety and Homeland Security",
     "Rules"
    ],
+   "role": "",
    "since": "2013-01-14",
    "since_exact": true
   },
@@ -495,6 +506,7 @@
     "Special Committee on Healthcare",
     "Transportation"
    ],
+   "role": "",
    "since": "2007-01-08",
    "since_exact": true
   },
@@ -534,6 +546,7 @@
     "Reapportionment and Redistricting",
     "Transportation"
    ],
+   "role": "",
    "since": "2019-01-14",
    "since_exact": true
   },
@@ -612,6 +625,7 @@
     "Judiciary",
     "Ways and Means"
    ],
+   "role": "",
    "since": "2013-01-14",
    "since_exact": true
   },
@@ -653,6 +667,7 @@
     "Motor Vehicles",
     "Special Rules"
    ],
+   "role": "",
    "since": "2019-01-14",
    "since_exact": true
   },
@@ -690,6 +705,7 @@
     "Judiciary Juvenile",
     "Small Business Development"
    ],
+   "role": "",
    "since": "2020-01-11",
    "since_exact": true
   },
@@ -728,6 +744,7 @@
     "Judiciary Non-Civil",
     "Technology and Infrastructure Innovation"
    ],
+   "role": "",
    "since": "2019-01-14",
    "since_exact": true
   },
@@ -767,6 +784,7 @@
     "State Planning and Community Affairs",
     "Transportation"
    ],
+   "role": "",
    "since": "2021-01-11",
    "since_exact": true
   },
@@ -807,6 +825,7 @@
     "Technology and Infrastructure Innovation",
     "Transportation"
    ],
+   "role": "",
    "since": "2021-01-11",
    "since_exact": true
   },
@@ -843,6 +862,7 @@
     "Game, Fish and Parks",
     "Public Safety and Homeland Security"
    ],
+   "role": "",
    "since": "2023-01-09",
    "since_exact": true
   },
@@ -898,6 +918,7 @@
     "Judiciary Non-Civil",
     "Transportation"
    ],
+   "role": "",
    "since": "2026-01-10",
    "since_exact": true
   },
@@ -935,6 +956,7 @@
     "Higher Education",
     "Ways and Means"
    ],
+   "role": "",
    "since": "2023-01-09",
    "since_exact": true
   },
@@ -974,6 +996,7 @@
     "Special Committee on Resource Management",
     "Ways and Means"
    ],
+   "role": "",
    "since": "2017-01-09",
    "since_exact": true
   },
@@ -1012,6 +1035,7 @@
     "Regulated Industries",
     "Transportation"
    ],
+   "role": "",
    "since": "2021-01-11",
    "since_exact": true
   },
@@ -1052,6 +1076,7 @@
     "Rules",
     "Special Committee on Healthcare"
    ],
+   "role": "",
    "since": "2013-01-14",
    "since_exact": true
   },
@@ -1088,6 +1113,7 @@
     "Technology and Infrastructure Innovation",
     "Transportation"
    ],
+   "role": "",
    "since": "2023-01-09",
    "since_exact": true
   },
@@ -1126,6 +1152,7 @@
     "Judiciary Juvenile",
     "Regulated Industries"
    ],
+   "role": "",
    "since": "2017-01-09",
    "since_exact": true
   },
@@ -1163,6 +1190,7 @@
     "Regulated Industries",
     "Transportation"
    ],
+   "role": "",
    "since": "2023-01-09",
    "since_exact": true
   },
@@ -1201,6 +1229,7 @@
     "Human Relations and Aging",
     "State Properties"
    ],
+   "role": "",
    "since": "2011-12-14",
    "since_exact": true
   },
@@ -1239,6 +1268,7 @@
     "Rules",
     "State Planning and Community Affairs"
    ],
+   "role": "",
    "since": "2019-04-26",
    "since_exact": true
   },
@@ -1278,6 +1308,7 @@
     "Rules",
     "Transportation"
    ],
+   "role": "",
    "since": "1991-01-14",
    "since_exact": true
   },
@@ -1351,6 +1382,7 @@
     "Human Relations and Aging",
     "Interstate Cooperation"
    ],
+   "role": "",
    "since": "2023-01-09",
    "since_exact": true
   },
@@ -1426,6 +1458,7 @@
     "Natural Resources and Environment",
     "Retirement"
    ],
+   "role": "",
    "since": "2019-01-14",
    "since_exact": true
   },
@@ -1462,6 +1495,7 @@
     "Judiciary Juvenile",
     "Retirement"
    ],
+   "role": "",
    "since": "2011-01-10",
    "since_exact": true
   },
@@ -1497,6 +1531,7 @@
     "Public Safety and Homeland Security",
     "State Properties"
    ],
+   "role": "",
    "since": "2023-01-09",
    "since_exact": true
   },
@@ -1534,6 +1569,7 @@
     "Natural Resources and Environment",
     "Public Safety and Homeland Security"
    ],
+   "role": "",
    "since": "2023-01-09",
    "since_exact": true
   },
@@ -1571,6 +1607,7 @@
     "State Properties",
     "Transportation"
    ],
+   "role": "",
    "since": "2013-01-14",
    "since_exact": true
   },
@@ -1606,6 +1643,7 @@
     "Governmental Affairs",
     "Interstate Cooperation"
    ],
+   "role": "",
    "since": "2025-01-13",
    "since_exact": true
   },
@@ -1681,6 +1719,7 @@
     "Technology and Infrastructure Innovation",
     "Ways and Means"
    ],
+   "role": "",
    "since": "1995-01-09",
    "since_exact": true
   },
@@ -1720,6 +1759,7 @@
     "Rules",
     "Special Committee on Healthcare"
    ],
+   "role": "",
    "since": "1997-01-13",
    "since_exact": true
   },
@@ -1758,6 +1798,7 @@
     "Transportation",
     "Ways and Means"
    ],
+   "role": "",
    "since": "2011-11-01",
    "since_exact": true
   },
@@ -1837,6 +1878,7 @@
     "State Properties",
     "Ways and Means"
    ],
+   "role": "",
    "since": "2023-01-09",
    "since_exact": true
   },
@@ -1875,6 +1917,7 @@
     "Rules",
     "Ways and Means"
    ],
+   "role": "",
    "since": "2003-01-13",
    "since_exact": true
   },
@@ -1911,6 +1954,7 @@
     "Public and Community Health",
     "Special Rules"
    ],
+   "role": "",
    "since": "2023-01-09",
    "since_exact": true
   },
@@ -1946,6 +1990,7 @@
     "Judiciary Non-Civil",
     "State Planning and Community Affairs"
    ],
+   "role": "",
    "since": "2023-01-09",
    "since_exact": true
   },
@@ -1982,6 +2027,7 @@
     "Judiciary Non-Civil",
     "State Planning and Community Affairs"
    ],
+   "role": "",
    "since": "2021-01-11",
    "since_exact": true
   },
@@ -2020,6 +2066,7 @@
     "Judiciary Non-Civil",
     "Urban Affairs"
    ],
+   "role": "",
    "since": "2023-01-09",
    "since_exact": true
   },
@@ -2056,6 +2103,7 @@
     "Intragovernmental Coordination",
     "Small Business Development"
    ],
+   "role": "",
    "since": "2019-01-14",
    "since_exact": true
   },
@@ -2091,6 +2139,7 @@
     "Economic Development and Tourism",
     "Small Business Development"
    ],
+   "role": "",
    "since": "2023-01-09",
    "since_exact": true
   },
@@ -2126,6 +2175,7 @@
     "Information and Audits",
     "Small Business Development"
    ],
+   "role": "",
    "since": "2025-01-13",
    "since_exact": true
   },
@@ -2163,6 +2213,7 @@
     "Rules",
     "Technology and Infrastructure Innovation"
    ],
+   "role": "",
    "since": "2021-01-11",
    "since_exact": true
   },
@@ -2237,6 +2288,7 @@
     "Governmental Affairs",
     "Information and Audits"
    ],
+   "role": "",
    "since": "2023-01-09",
    "since_exact": true
   },
@@ -2274,6 +2326,7 @@
     "Transportation",
     "Ways and Means"
    ],
+   "role": "",
    "since": "2005-01-10",
    "since_exact": true
   },
@@ -2309,6 +2362,7 @@
     "Creative Arts and Entertainment",
     "Special Rules"
    ],
+   "role": "",
    "since": "2025-01-13",
    "since_exact": true
   },
@@ -2383,6 +2437,7 @@
     "Small Business Development",
     "Urban Affairs"
    ],
+   "role": "",
    "since": "2017-12-15",
    "since_exact": true
   },
@@ -2418,6 +2473,7 @@
     "Defense and Veterans Affairs",
     "Special Rules"
    ],
+   "role": "",
    "since": "2025-01-13",
    "since_exact": true
   },
@@ -2454,6 +2510,7 @@
     "Information and Audits",
     "Intragovernmental Coordination"
    ],
+   "role": "",
    "since": "2025-01-13",
    "since_exact": true
   },
@@ -2491,6 +2548,7 @@
     "Motor Vehicles",
     "Reapportionment and Redistricting"
    ],
+   "role": "",
    "since": "2013-01-14",
    "since_exact": true
   },
@@ -2526,6 +2584,7 @@
     "Education",
     "Higher Education"
    ],
+   "role": "",
    "since": "2023-01-09",
    "since_exact": true
   },
@@ -2562,6 +2621,7 @@
     "Regulated Industries",
     "State Planning and Community Affairs"
    ],
+   "role": "",
    "since": "2023-06-29",
    "since_exact": true
   },
@@ -2599,6 +2659,7 @@
     "Natural Resources and Environment",
     "Small Business Development"
    ],
+   "role": "",
    "since": "2017-01-09",
    "since_exact": true
   },
@@ -2638,6 +2699,7 @@
     "Small Business Development",
     "Special Committee on Resource Management"
    ],
+   "role": "",
    "since": "1997-01-13",
    "since_exact": true
   },
@@ -2673,6 +2735,7 @@
     "Interstate Cooperation",
     "Natural Resources and Environment"
    ],
+   "role": "",
    "since": "2025-01-13",
    "since_exact": true
   },
@@ -2710,6 +2773,7 @@
     "Natural Resources and Environment",
     "Special Committee on Resource Management"
    ],
+   "role": "",
    "since": "2023-01-09",
    "since_exact": true
   },
@@ -2748,6 +2812,7 @@
     "Industry and Labor",
     "Interstate Cooperation"
    ],
+   "role": "",
    "since": "2017-01-09",
    "since_exact": true
   },
@@ -2783,6 +2848,7 @@
     "State Planning and Community Affairs",
     "State Properties"
    ],
+   "role": "",
    "since": "2025-01-13",
    "since_exact": true
   },
@@ -2818,6 +2884,7 @@
     "Human Relations and Aging",
     "Small Business Development"
    ],
+   "role": "",
    "since": "2023-03-27",
    "since_exact": true
   },
@@ -2855,6 +2922,7 @@
     "Insurance",
     "Reapportionment and Redistricting"
    ],
+   "role": "",
    "since": "2011-01-10",
    "since_exact": true
   },
@@ -2891,6 +2959,7 @@
     "Higher Education",
     "Small Business Development"
    ],
+   "role": "",
    "since": "2017-01-09",
    "since_exact": true
   },
@@ -2929,6 +2998,7 @@
     "MARTOC",
     "Motor Vehicles"
    ],
+   "role": "",
    "since": "2013-01-14",
    "since_exact": true
   },
@@ -2965,6 +3035,7 @@
     "Public Safety and Homeland Security",
     "Ways and Means"
    ],
+   "role": "",
    "since": "2021-01-11",
    "since_exact": true
   },
@@ -3000,6 +3071,7 @@
     "Natural Resources and Environment",
     "Technology and Infrastructure Innovation"
    ],
+   "role": "",
    "since": "2023-01-09",
    "since_exact": true
   },
@@ -3035,6 +3107,7 @@
     "Energy, Utilities and Telecommunications",
     "State Planning and Community Affairs"
    ],
+   "role": "",
    "since": "2025-01-13",
    "since_exact": true
   },
@@ -3074,6 +3147,7 @@
     "Interstate Cooperation",
     "Intragovernmental Coordination"
    ],
+   "role": "",
    "since": "2017-01-09",
    "since_exact": true
   },
@@ -3109,6 +3183,7 @@
     "Energy, Utilities and Telecommunications",
     "Human Relations and Aging"
    ],
+   "role": "",
    "since": "2023-01-09",
    "since_exact": true
   },
@@ -3147,6 +3222,7 @@
     "Public and Community Health",
     "Technology and Infrastructure Innovation"
    ],
+   "role": "",
    "since": "2003-01-13",
    "since_exact": true
   },
@@ -3186,6 +3262,7 @@
     "Special Committee on Resource Management",
     "Urban Affairs"
    ],
+   "role": "",
    "since": "2001-01-08",
    "since_exact": true
   },
@@ -3221,6 +3298,7 @@
     "Public and Community Health",
     "Technology and Infrastructure Innovation"
    ],
+   "role": "",
    "since": "2023-01-09",
    "since_exact": true
   },
@@ -3258,6 +3336,7 @@
     "Natural Resources and Environment",
     "Urban Affairs"
    ],
+   "role": "",
    "since": "2019-01-14",
    "since_exact": true
   },
@@ -3295,6 +3374,7 @@
     "Regulated Industries",
     "Urban Affairs"
    ],
+   "role": "",
    "since": "2003-01-13",
    "since_exact": true
   },
@@ -3330,6 +3410,7 @@
     "Intragovernmental Coordination",
     "Judiciary"
    ],
+   "role": "",
    "since": "2023-01-09",
    "since_exact": true
   },
@@ -3401,6 +3482,7 @@
     "Energy, Utilities and Telecommunications",
     "Higher Education"
    ],
+   "role": "",
    "since": "2021-03-16",
    "since_exact": true
   },
@@ -3437,6 +3519,7 @@
     "Motor Vehicles",
     "Special Rules"
    ],
+   "role": "",
    "since": "2021-01-11",
    "since_exact": true
   },
@@ -3474,6 +3557,7 @@
     "Education",
     "Small Business Development"
    ],
+   "role": "",
    "since": "2015-11-12",
    "since_exact": true
   },
@@ -3524,6 +3608,8 @@
    "phone": "(404) 656-0126",
    "email": "venola.mason@house.ga.gov",
    "county": "DeKalb and Gwinnett counties",
+   "committees": [],
+   "role": "",
    "since": "2026-04-18",
    "since_exact": true
   },
@@ -3560,6 +3646,7 @@
     "Judiciary Non-Civil",
     "Small Business Development"
    ],
+   "role": "",
    "since": "2011-01-10",
    "since_exact": true
   },
@@ -3595,6 +3682,7 @@
     "State Properties",
     "Technology and Infrastructure Innovation"
    ],
+   "role": "",
    "since": "2025-01-13",
    "since_exact": true
   },
@@ -3630,6 +3718,7 @@
     "Information and Audits",
     "Interstate Cooperation"
    ],
+   "role": "",
    "since": "2023-01-09",
    "since_exact": true
   },
@@ -3666,6 +3755,7 @@
     "Health",
     "Retirement"
    ],
+   "role": "",
    "since": "2021-01-11",
    "since_exact": true
   },
@@ -3702,6 +3792,7 @@
     "Judiciary",
     "Reapportionment and Redistricting"
    ],
+   "role": "",
    "since": "2023-01-09",
    "since_exact": true
   },
@@ -3741,6 +3832,7 @@
     "Intragovernmental Coordination",
     "Transportation"
    ],
+   "role": "",
    "since": "2014-01-12",
    "since_exact": true
   },
@@ -3781,6 +3873,7 @@
     "Technology and Infrastructure Innovation",
     "Ways and Means"
    ],
+   "role": "",
    "since": "2011-01-10",
    "since_exact": true
   },
@@ -3816,6 +3909,7 @@
     "Human Relations and Aging",
     "Small Business Development"
    ],
+   "role": "",
    "since": "2023-01-09",
    "since_exact": true
   },
@@ -3928,6 +4022,7 @@
     "Intragovernmental Coordination",
     "Transportation"
    ],
+   "role": "",
    "since": "2025-01-13",
    "since_exact": true
   },
@@ -3963,6 +4058,7 @@
     "Economic Development and Tourism",
     "Urban Affairs"
    ],
+   "role": "",
    "since": "2025-12-18",
    "since_exact": true
   },
@@ -4060,6 +4156,7 @@
     "Higher Education",
     "Interstate Cooperation"
    ],
+   "role": "",
    "since": "2019-01-14",
    "since_exact": true
   },
@@ -4096,6 +4193,7 @@
     "Motor Vehicles",
     "State Planning and Community Affairs"
    ],
+   "role": "",
    "since": "2013-12-05",
    "since_exact": true
   },
@@ -4131,6 +4229,7 @@
     "Education",
     "Technology and Infrastructure Innovation"
    ],
+   "role": "",
    "since": "2023-01-09",
    "since_exact": true
   },
@@ -4167,6 +4266,7 @@
     "Intragovernmental Coordination",
     "Small Business Development"
    ],
+   "role": "",
    "since": "2023-01-09",
    "since_exact": true
   },
@@ -4280,6 +4380,7 @@
     "Higher Education",
     "Information and Audits"
    ],
+   "role": "",
    "since": "2023-01-09",
    "since_exact": true
   },
@@ -4316,6 +4417,7 @@
     "Energy, Utilities and Telecommunications",
     "Interstate Cooperation"
    ],
+   "role": "",
    "since": "2021-01-11",
    "since_exact": true
   },
@@ -4353,6 +4455,7 @@
     "Small Business Development",
     "Transportation"
    ],
+   "role": "",
    "since": "2019-01-14",
    "since_exact": true
   },
@@ -4388,6 +4491,7 @@
     "Judiciary Juvenile",
     "State Properties"
    ],
+   "role": "",
    "since": "2025-01-13",
    "since_exact": true
   },
@@ -4426,6 +4530,7 @@
     "Technology and Infrastructure Innovation",
     "Ways and Means"
    ],
+   "role": "",
    "since": "2021-01-11",
    "since_exact": true
   },
@@ -4462,6 +4567,7 @@
     "Natural Resources and Environment",
     "Transportation"
    ],
+   "role": "",
    "since": "2023-03-06",
    "since_exact": true
   },
@@ -4502,6 +4608,7 @@
     "Urban Affairs",
     "Ways and Means"
    ],
+   "role": "",
    "since": "2019-01-14",
    "since_exact": true
   },
@@ -4537,6 +4644,7 @@
     "Health",
     "Intragovernmental Coordination"
    ],
+   "role": "",
    "since": "2026-01-08",
    "since_exact": true
   },
@@ -4672,6 +4780,7 @@
     "State Planning and Community Affairs",
     "Ways and Means"
    ],
+   "role": "",
    "since": "2015-01-10",
    "since_exact": true
   },
@@ -4707,6 +4816,7 @@
     "Public Safety and Homeland Security",
     "Transportation"
    ],
+   "role": "",
    "since": "2024-03-20",
    "since_exact": true
   },
@@ -4742,6 +4852,7 @@
     "Intragovernmental Coordination",
     "Public Safety and Homeland Security"
    ],
+   "role": "",
    "since": "2025-01-13",
    "since_exact": true
   },
@@ -4781,6 +4892,7 @@
     "Urban Affairs",
     "Ways and Means"
    ],
+   "role": "",
    "since": "2017-01-09",
    "since_exact": true
   },
@@ -4820,6 +4932,7 @@
     "Rural Development",
     "Transportation"
    ],
+   "role": "",
    "since": "2009-01-12",
    "since_exact": true
   },
@@ -4855,6 +4968,7 @@
     "Interstate Cooperation",
     "Public and Community Health"
    ],
+   "role": "",
    "since": "2023-01-09",
    "since_exact": true
   },
@@ -4903,7 +5017,10 @@
     "Atlanta, GA 30334"
    ],
    "phone": "(404) 656-0126",
+   "email": "",
    "county": "Richmond County",
+   "committees": [],
+   "role": "",
    "since": "2026-04-15",
    "since_exact": true
   },
@@ -4940,6 +5057,7 @@
     "Interstate Cooperation",
     "Transportation"
    ],
+   "role": "",
    "since": "2025-01-13",
    "since_exact": true
   },
@@ -4979,6 +5097,7 @@
     "Technology and Infrastructure Innovation",
     "Ways and Means"
    ],
+   "role": "",
    "since": "2013-12-16",
    "since_exact": true
   },
@@ -5018,6 +5137,7 @@
     "Small Business Development",
     "Transportation"
    ],
+   "role": "",
    "since": "2019-01-14",
    "since_exact": true
   },
@@ -5057,6 +5177,7 @@
     "Special Committee on Resource Management",
     "Ways and Means"
    ],
+   "role": "",
    "since": "2011-02-23",
    "since_exact": true
   },
@@ -5093,6 +5214,7 @@
     "State Planning and Community Affairs",
     "Ways and Means"
    ],
+   "role": "",
    "since": "2021-01-11",
    "since_exact": true
   },
@@ -5132,6 +5254,7 @@
     "Retirement",
     "Transportation"
    ],
+   "role": "",
    "since": "2021-01-11",
    "since_exact": true
   },
@@ -5170,6 +5293,7 @@
     "State Properties",
     "Ways and Means"
    ],
+   "role": "",
    "since": "2003-01-13",
    "since_exact": true
   },
@@ -5209,6 +5333,7 @@
     "Transportation",
     "Ways and Means"
    ],
+   "role": "",
    "since": "2019-01-14",
    "since_exact": true
   },
@@ -5245,6 +5370,7 @@
     "Special Committee on Resource Management",
     "Transportation"
    ],
+   "role": "",
    "since": "2024-05-15",
    "since_exact": true
   },
@@ -5281,6 +5407,7 @@
     "Public and Community Health",
     "Special Committee on Resource Management"
    ],
+   "role": "",
    "since": "2023-01-09",
    "since_exact": true
   },
@@ -5357,6 +5484,7 @@
     "Energy, Utilities and Telecommunications",
     "Urban Affairs"
    ],
+   "role": "",
    "since": "2017-01-09",
    "since_exact": true
   },
@@ -5392,6 +5520,7 @@
     "Interstate Cooperation",
     "State Planning and Community Affairs"
    ],
+   "role": "",
    "since": "2025-01-13",
    "since_exact": true
   },
@@ -5431,6 +5560,7 @@
     "Regulated Industries",
     "Ways and Means"
    ],
+   "role": "",
    "since": "2019-01-14",
    "since_exact": true
   },
@@ -5467,6 +5597,7 @@
     "Economic Development and Tourism",
     "Urban Affairs"
    ],
+   "role": "",
    "since": "2025-01-13",
    "since_exact": true
   },
@@ -5508,6 +5639,7 @@
     "Special Committee on Resource Management",
     "Technology and Infrastructure Innovation"
    ],
+   "role": "",
    "since": "2015-08-20",
    "since_exact": true
   },
@@ -5544,6 +5676,7 @@
     "Education",
     "Special Rules"
    ],
+   "role": "",
    "since": "2023-01-09",
    "since_exact": true
   },
@@ -5583,6 +5716,7 @@
     "Small Business Development",
     "Ways and Means"
    ],
+   "role": "",
    "since": "2019-01-14",
    "since_exact": true
   },
@@ -5618,6 +5752,7 @@
     "Special Rules",
     "State Planning and Community Affairs"
    ],
+   "role": "",
    "since": "2025-01-13",
    "since_exact": true
   },
@@ -5658,6 +5793,7 @@
     "State Planning and Community Affairs",
     "Ways and Means"
    ],
+   "role": "",
    "since": "2013-01-14",
    "since_exact": true
   },
@@ -5696,6 +5832,7 @@
     "Public and Community Health",
     "Special Rules"
    ],
+   "role": "",
    "since": "2019-01-14",
    "since_exact": true
   },
@@ -5733,6 +5870,7 @@
     "Energy, Utilities and Telecommunications",
     "Small Business Development"
    ],
+   "role": "",
    "since": "2019-12-24",
    "since_exact": true
   },
@@ -5768,6 +5906,7 @@
     "Human Relations and Aging",
     "Insurance"
    ],
+   "role": "",
    "since": "2023-01-09",
    "since_exact": true
   },
@@ -5806,6 +5945,7 @@
     "Rules",
     "Rural Development"
    ],
+   "role": "",
    "since": "1983-01-10",
    "since_exact": true
   },
@@ -5845,6 +5985,7 @@
     "Special Committee on Resource Management",
     "Ways and Means"
    ],
+   "role": "",
    "since": "2011-01-10",
    "since_exact": true
   },
@@ -5883,6 +6024,7 @@
     "Natural Resources and Environment",
     "Transportation"
    ],
+   "role": "",
    "since": "2021-07-22",
    "since_exact": true
   },
@@ -5921,6 +6063,7 @@
     "Special Committee on Resource Management",
     "State Properties"
    ],
+   "role": "",
    "since": "2014-01-12",
    "since_exact": true
   },
@@ -5960,6 +6103,7 @@
     "Human Relations and Aging",
     "Public and Community Health"
    ],
+   "role": "",
    "since": "1985-01-14",
    "since_exact": true
   },
@@ -5989,6 +6133,7 @@
    "phone": "(404) 656-5020",
    "email": "jon.burns@house.ga.gov",
    "county": "Bulloch, Effingham and Screven counties",
+   "committees": [],
    "role": "Speaker of the House",
    "since": "2005-01-10",
    "since_exact": true
@@ -6026,6 +6171,7 @@
     "Interstate Cooperation",
     "Retirement"
    ],
+   "role": "",
    "since": "2023-01-09",
    "since_exact": true
   },
@@ -6064,6 +6210,7 @@
     "Rules",
     "Transportation"
    ],
+   "role": "",
    "since": "2013-01-14",
    "since_exact": true
   },
@@ -6102,6 +6249,7 @@
     "Reapportionment and Redistricting",
     "Transportation"
    ],
+   "role": "",
    "since": "2016-05-05",
    "since_exact": true
   },
@@ -6137,6 +6285,7 @@
     "Judiciary",
     "State Planning and Community Affairs"
    ],
+   "role": "",
    "since": "2023-01-09",
    "since_exact": true
   },
@@ -6175,6 +6324,7 @@
     "Urban Affairs",
     "Ways and Means"
    ],
+   "role": "",
    "since": "1997-07-20",
    "since_exact": true
   },
@@ -6212,6 +6362,7 @@
     "Human Relations and Aging",
     "Urban Affairs"
    ],
+   "role": "",
    "since": "2021-11-10",
    "since_exact": true
   },
@@ -6251,6 +6402,7 @@
     "Public Safety and Homeland Security",
     "Special Committee on Healthcare"
    ],
+   "role": "",
    "since": "2014-01-12",
    "since_exact": true
   },
@@ -6291,6 +6443,7 @@
     "Regulated Industries",
     "Retirement"
    ],
+   "role": "",
    "since": "2021-01-11",
    "since_exact": true
   },
@@ -6330,6 +6483,7 @@
     "Rules",
     "Rural Development"
    ],
+   "role": "",
    "since": "2003-01-13",
    "since_exact": true
   },
@@ -6365,6 +6519,7 @@
     "Public and Community Health",
     "Rural Development"
    ],
+   "role": "",
    "since": "2025-01-13",
    "since_exact": true
   },
@@ -6400,6 +6555,7 @@
     "Natural Resources and Environment",
     "Rural Development"
    ],
+   "role": "",
    "since": "2025-01-13",
    "since_exact": true
   },
@@ -6439,6 +6595,7 @@
     "State Planning and Community Affairs",
     "Transportation"
    ],
+   "role": "",
    "since": "2020-02-06",
    "since_exact": true
   },
@@ -6478,6 +6635,7 @@
     "Special Committee on Resource Management",
     "Ways and Means"
    ],
+   "role": "",
    "since": "2023-02-06",
    "since_exact": true
   },
@@ -6517,6 +6675,7 @@
     "Special Committee on Healthcare",
     "Transportation"
    ],
+   "role": "",
    "since": "2011-01-10",
    "since_exact": true
   },
@@ -6555,6 +6714,7 @@
     "Transportation",
     "Ways and Means"
    ],
+   "role": "",
    "since": "2014-01-12",
    "since_exact": true
   },
@@ -6593,6 +6753,7 @@
     "Public and Community Health",
     "Technology and Infrastructure Innovation"
    ],
+   "role": "",
    "since": "2018-02-20",
    "since_exact": true
   },
@@ -6664,6 +6825,8 @@
    "phone": "(404) 656-7859",
    "email": "alvin.payton@house.ga.gov",
    "county": "Lowndes County",
+   "committees": [],
+   "role": "",
    "since": "2026-06-16",
    "since_exact": true
   },
@@ -6722,6 +6885,7 @@
     "Game, Fish and Parks",
     "Small Business Development"
    ],
+   "role": "",
    "since": "2019-01-14",
    "since_exact": true
   },
@@ -6758,6 +6922,7 @@
     "Judiciary Juvenile",
     "Natural Resources and Environment"
    ],
+   "role": "",
    "since": "2023-01-09",
    "since_exact": true
   },
@@ -6797,6 +6962,7 @@
     "Public Safety and Homeland Security",
     "State Properties"
    ],
+   "role": "",
    "since": "2019-01-14",
    "since_exact": true
   },
