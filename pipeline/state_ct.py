@@ -773,7 +773,7 @@ def provisional(v: dict) -> tuple[str, str]:
     number it gives as necessary. Otherwise no question and no result are claimed."""
     lab, need, kind = v.get("label", ""), v["need"], v["bill"][1]
     passed = v["tot"]["Y"] >= need[0]
-    m = re.match(r"ADOPT\s+(HOUSE|SENATE)\s+AMD\s+([A-Z]+)(?:\s+LCO\s+(\d+))?", lab)
+    m = re.match(r"ADOPT\s+(HOUSE|SENATE)\s+AMD\s+([A-Z]{1,2}?)(?=\s|LCO|$)\s*(?:LCO\s*(\d+))?", lab)
     if m:
         return f'{m.group(1).title()} Amendment Schedule "{m.group(2)}"' + (f" (LCO {m.group(3)})" if m.group(3) else ""), "Adopted" if passed else "Rejected"
     if lab == "CONSENT CALENDAR":
@@ -790,7 +790,7 @@ def provisional(v: dict) -> tuple[str, str]:
 def record_question(v: dict) -> str | None:
     """What the record's own label says the roll call was on: 'amd A', 'final', or None (most records have no label)."""
     lab = v.get("label", "")
-    m = re.match(r"(?:ADOPT|PASS)?\s*(?:SENATE|HOUSE)\s+AMD\s+([A-Z]+)", lab)
+    m = re.match(r"(?:ADOPT|PASS)?\s*(?:SENATE|HOUSE)\s+AMD\s+([A-Z]{1,2}?)(?=\s|LCO|$)", lab)
     if m:
         return "amd " + m.group(1)
     return "final" if re.match(r"PASS\b|ADOPT\b|AS AMENDED BY\b|CONSENT CALENDAR\b", lab) else None
@@ -1182,7 +1182,7 @@ def narrow(v: dict, found: list) -> list:
     if consent:
         return consent
     lab = v.get("label", "")
-    m = re.match(r"ADOPT\s+(?:HOUSE|SENATE)\s+AMD\s+([A-Z]+)", lab)
+    m = re.match(r"ADOPT\s+(?:HOUSE|SENATE)\s+AMD\s+([A-Z]{1,2}?)(?=\s|LCO|$)", lab)
     if m:
         found = [x for x in found if decided_amendment(x[1]) == m.group(1)]
     elif record_question(v) == "final":
@@ -1474,14 +1474,21 @@ def apply_journals(run: Run, year: int, saved: dict, journals: dict, members: di
                 v["act"], v["res"] = question(b, kind)
                 v["q"], v["note"] = (b.get("sentence") or f'{b["said"]} was {b["result"]}') + ".", ""
                 rec, jq = record_question(v), act_question(v["act"])
-                lab = re.match(r"ADOPT\s+(HOUSE|SENATE)\s+AMD\s+([A-Z]+)(?:\s+LCO\s+(\d+))?", v.get("label", ""))
+                lab = re.match(r"ADOPT\s+(HOUSE|SENATE)\s+AMD\s+([A-Z]{1,2}?)(?=\s|LCO|$)\s*(?:LCO\s*(\d+))?", v.get("label", ""))
                 if rec and jq and rec != jq:          # the Journal's sentence and the record's own label disagree
-                    if lab and lab.group(2) in b.get("voice", []) or is_consent(b) and set(v.get("bills") or [v["bill"]]) & set(j.get("consent", [])):
+                    voice = bool(lab) and lab.group(2) in b.get("voice", [])
+                    consent = is_consent(b) and set(v.get("bills") or [v["bill"]]) & set(j.get("consent", []))
+                    prior = None if voice or consent or not lab or jq != "final" else next(
+                        (x for x in sorted(saved.values(), key=lambda x: -x["seq"]) if x["ch"] == v["ch"] and x["date"] == v["date"]
+                         and x["bill"] == v["bill"] and x["seq"] < v["seq"] and matches.get(x["id"]) and matches[x["id"]][1]
+                         and decided_amendment(matches[x["id"]][1]) == lab.group(2)), None)
+                    if voice or consent or prior:
                         # The record's label is left over from an earlier question: the Journal says that amendment was decided by
-                        # voice vote, or lists this item on the consent calendar.
+                        # voice vote or by an earlier roll call, or lists this item on the consent calendar.
                         v["note"] = (f"The official record of this roll call is labeled “{v['label']}”, but "
-                                     + (f"the {jname} says that amendment was decided earlier by voice vote, and" if lab and lab.group(2) in b.get("voice", [])
-                                        else f"the {jname} places this item on the consent calendar, and")
+                                     + (f"the {jname} says that amendment was decided earlier by voice vote, and" if voice
+                                        else f"the {jname} places this item on the consent calendar, and" if consent
+                                        else f"the {jname} prints the vote on that amendment as the roll call at {ampm(prior['time'])}, and")
                                      + f" prints this roll call’s time and totals with the sentence “{v['q']}” What it was on is taken from the Journal.")
                     else:
                         v["act"], v["res"] = provisional(v)
