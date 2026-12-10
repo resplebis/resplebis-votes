@@ -1645,7 +1645,15 @@ def save_photo(run: Run, m: dict, url: str) -> bool:
     photos = run.dir / "photos"
     photos.mkdir(parents=True, exist_ok=True)
     try:
-        img = ImageOps.exif_transpose(Image.open(io.BytesIO(run.caucus_get(url, binary=True))))
+        raw = None
+        full = re.sub(r"-\d+x\d+(\.\w+)$", r"\1", url)          # a WordPress size copy: try the full-size original first
+        if full != url:
+            try:
+                raw = run.caucus_get(full, binary=True)
+                Image.open(io.BytesIO(raw)).verify()
+            except Exception:          # noqa: BLE001 - no original: the listed copy
+                raw = None
+        img = ImageOps.exif_transpose(Image.open(io.BytesIO(raw or run.caucus_get(url, binary=True))))
         if img.mode in ("RGBA", "LA", "P"):
             img = img.convert("RGBA")
             back = Image.new("RGBA", img.size, (255, 255, 255, 255))

@@ -21,6 +21,7 @@ from __future__ import annotations
 
 import datetime as dt
 import hashlib
+import io
 import re
 import time
 import unicodedata
@@ -61,6 +62,7 @@ CONFIG = {
         ["Athens area", [-83.60, 33.80, -83.15, 34.10]],
     ],
     "words": {"X": "Not voting", "E": "Excused", "A": "Suspended"},
+    "credit": {"h": "Georgia General Assembly", "s": "Georgia General Assembly"},          # under each official portrait
     "tally": [["X", "not voting"], ["E", "excused"], ["A", "suspended"]],
     "page": {"VOTE": "roll call", "FRESH": "Votes added when the official Journals come out"},
     # Shown instead of "each vote appears the morning after it happens".
@@ -115,6 +117,17 @@ KEY_STEP = re.compile(r"^(Passage|Agreeing to (House|Senate) \w+|Withdrawing Sen
 AMEND = re.compile(r"^Amendment\b|^Motion\b.*\bamendment\b")
 SEARCH = {"2025rs": 1033, "2026s1": 1034}          # the sessions' numbers in the official bill search
 DELAY = 2.0                # seconds between requests
+PHOTO_SIZE = (208, 256)
+PORTRAITS = SITE + "/api/images/default-source/portraits/"          # the official portraits the member pages show
+PORTRAIT_SIZE = "?size=mpLg"          # the size the member pages ask for (261 x 348 pixels)
+# Portrait files whose names do not follow "last-first-member number.jpg" from the member's listed name (as the member pages
+# show them on Dec. 10, 2026).
+PHOTO_FILE: dict[int, str] = {
+    5071: "wayfer-baker-sylvia-5071.jpg", 5073: "howard-justin-5073.jpg", 770: "kendrick-dar-shun-770.jpg",
+    5045: "martinez-reynaldo--rey--5045.jpg", 5079: "myles-lc-5079.jpg", 4960: "williams--jr-noel-4960.jpg",
+    5084: "o-steen-angie-5084.jpg", 5058: "cannon-charles--chas--5058.jpg", 4878: "walker--iii-larry-4878.jpg",
+    851: "jones-ii-harold-851.jpg", 855: "rhett-michael--doc--855.jpg", 4909: "payne-chuck--4909.jpg",
+}
 BUDGET_MINUTES = 25        # Georgia's share of the daily job; anything left is read on the next run
 JOB_MINUTES = 95           # and never past this long after the state update started (the GitHub job stops at 2 hours)
 MAX_FAILURES = 3           # requests in a row that fail: the website is down, so stop for today
@@ -1054,7 +1067,12 @@ def update(data, today: dt.date, args) -> Run:
     meta = read_json(run.dir / "meta.json", {}) or {}
     terms, sources, titles = load_terms(), load_sources(), load_titles()          # a mistake in one of the files stops the update with its message
     fixed = load_terms()          # votes are matched only against members.yml, so reading a Journal again gives the same result
+    old = {m["id"]: m for m in (read_json(run.dir / "members.json", {}) or {}).get("members", [])}
     members = update_members(run, terms, meta)
+    for m in members.values():
+        for k in ("photo_src", "photo_saved", "photo_missing"):
+            if (old.get(m["id"]) or {}).get(k):
+                m[k] = old[m["id"]][k]
     write_json(run.dir / "members.json", {"checked": today.isoformat(), "members": sorted(members.values(), key=lambda m: (m["ch"], int(m["d"]), m["last"], m["id"]))}, pretty=True)
     try:
         look_for_new(run, sources, meta)
@@ -1066,6 +1084,9 @@ def update(data, today: dt.date, args) -> Run:
             if today.weekday() == 0 and today.day <= 7:
                 run.problem(f"states/ga/journals.yml has no status report for {year}, so its bills show names from the Journals and no outcomes. Please add the final one")
         meta["notice"] = notice(today, terms, read, [x for x in sources["journals"] if mostly_held(meta["journals"].get(x["file"]) or {})])
+        if not args.skip_photos:
+            update_photos(run, members)
+            write_json(run.dir / "members.json", {"checked": today.isoformat(), "members": sorted(members.values(), key=lambda m: (m["ch"], int(m["d"]), m["last"], m["id"]))}, pretty=True)
     finally:
         meta.update({"last_checked": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(), "problems": run.problems})
         write_json(run.dir / "meta.json", meta, pretty=True)
@@ -1074,6 +1095,81 @@ def update(data, today: dt.date, args) -> Run:
         write_json(run.dir / "changes.json", {"run": meta["last_checked"], "votes": sorted(set(carry) | set(run.changed)),
                                               "emailed": bool(getattr(args, "email_run", False))}, pretty=True)
     return run
+
+
+def photo_files(m: dict) -> list[str]:
+    """The portrait file names to try for a member: PHOTO_FILE, then "last-first-number.jpg" from the listed name, with the
+    nickname in quotes and the full given names as other guesses."""
+    if not m.get("page"):
+        return []
+    if m["page"] in PHOTO_FILE:
+        return [PHOTO_FILE[m["page"]]]
+    slug = lambda x: re.sub(r"[^a-z0-9]+", "-", fold(x).lower().replace("'", "")).strip("-")
+    dash = lambda x: re.sub(r"[^a-z0-9]+", "-", fold(x).lower()).strip("-")          # "O'Steen" -> "o-steen"
+    name = re.sub(r",?\s+(Jr\.?|Sr\.?|II|III|IV)$", "", m["name"].strip())
+    nick = re.search(r'"([^"]+)"', name)
+    plain = re.sub(r'\s*"[^"]+"\s*', " ", name).split()
+    given = plain[:-len(m["last"].split())] if plain[-len(m["last"].split()):] == m["last"].split() else plain[:-1]
+    firsts = [given[0]] if given else []
+    if nick:
+        firsts.append(nick.group(1))
+    if len(given) > 1:
+        firsts.append(" ".join(given))
+    out = []
+    for f in firsts:
+        for x in (f"{slug(m['last'])}-{slug(f)}-{m['page']}.jpg", f"{dash(m['last'])}-{dash(f)}-{m['page']}.jpg"):
+            if x not in out:
+                out.append(x)
+    return out
+
+
+def update_photos(run: Run, members: dict) -> None:
+    """Each current member's official portrait, the one their page on the General Assembly's website shows. A member whose
+    portrait file is not found is tried again after a month (add the file name to PHOTO_FILE to fix it sooner)."""
+    from PIL import Image, ImageOps
+    month = (run.today - dt.timedelta(days=30)).isoformat()
+    photos = run.dir / "photos"
+    photos.mkdir(parents=True, exist_ok=True)
+    for m in sorted(members.values(), key=lambda m: m["id"]):
+        if not m.get("current") or run.out_of_time():
+            continue
+        have = (photos / f"{m['id']}.jpg").exists()
+        if have and m.get("photo_saved") and m.get("photo_saved") == m.get("photo_src"):
+            continue
+        if not have and (m.get("photo_missing") or "") > month:
+            continue
+        files = [m["photo_src"].rsplit("/", 1)[-1]] if m.get("photo_src") and m["photo_src"].endswith(f"-{m.get('page')}.jpg") else []
+        files += [f for f in photo_files(m) if f not in files]
+        for f in files:
+            wait = run.last_request + DELAY - time.monotonic()
+            if wait > 0:
+                time.sleep(wait)
+            try:
+                raw = fetch(PORTRAITS + f + PORTRAIT_SIZE, timeout=120, tries=2, binary=True)
+            except FetchError as e:
+                if "HTTP 404" not in str(e):
+                    print(f"  photo for {m['name']} could not be read ({e})", flush=True)
+                    break
+                continue
+            finally:
+                run.last_request = time.monotonic()
+            try:
+                img = ImageOps.fit(ImageOps.exif_transpose(Image.open(io.BytesIO(raw))).convert("RGB"), PHOTO_SIZE, Image.LANCZOS,
+                                   centering=(0.5, 0.25))
+            except Exception as e:      # not a picture: try the next name
+                print(f"  photo for {m['name']} could not be read ({type(e).__name__})", flush=True)
+                continue
+            out = io.BytesIO()
+            img.save(out, "JPEG", quality=82, optimize=True, progressive=True)
+            (photos / f"{m['id']}.jpg").write_bytes(out.getvalue())
+            m["photo_src"] = m["photo_saved"] = PORTRAITS + f
+            m.pop("photo_missing", None)
+            break
+        else:
+            if not have:
+                m["photo_missing"] = run.today.isoformat()
+                print(f"  Georgia: no portrait found for {m['name']} ({m['ch'].upper()}D{m['d']}, member {m.get('page')}); "
+                      f"tried {', '.join(files)}", flush=True)
 
 
 def notice(today: dt.date, terms: dict, read: list, stuck: list) -> str:

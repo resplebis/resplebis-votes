@@ -305,8 +305,10 @@ Differences worth knowing:
 - State law requires a roll call on each section of the yearly budget bill, so that bill has hundreds
   of votes (H. 4025 has more than 380). A highlight on it makes a very long card.
 - "Motion to table" an amendment means a Yea was a vote to set the amendment aside.
-- **No photos.** The General Assembly's website asks automated readers to stay out of its photo folder
-  and its vote history pages, so this page shows initials and reads the Journals instead.
+- **Photos** are the General Assembly's official portraits (/images/members/current/{member}.jpg). Its
+  robots.txt asks automated readers to stay out of /images/ and its vote history pages; the publisher
+  decided to use the portraits anyway (read once each, and again only when the member list points to a
+  new version). Nothing else in the closed folders is read, and votes still come from the Journals.
 - Party is as the General Assembly lists it today. Its list of last session's members gives no party,
   so none is shown for members who have left.
 - Representatives take office the Monday after the November election, so new members show as "Not in
@@ -346,8 +348,11 @@ Differences worth knowing:
   as "Block vote on N bills".
 - A bill needs a majority of all the seats (91 in the House, 29 in the Senate), and some need
   two-thirds, so a bill can fail with more Yeas than Nays. The page says so on those votes.
-- **No photos**, and no office or phone for senators: there is no open official list of them. Each
-  member's card links to the official page.
+- Photos are the official portraits the member pages show (/api/images/default-source/portraits/,
+  named "last-first-member number.jpg"; they load without the data service's key). A portrait whose
+  file name does not follow that pattern goes in PHOTO_FILE in pipeline/state_ga.py. No office or
+  phone for senators: there is no open official list of them. Each member's card links to the
+  official page.
 
 **Florida** (https://votes.resplebis.com/states/florida) has its own
 https://github.com/resplebis/resplebis-votes/blob/main/states/fl/highlights.yml and

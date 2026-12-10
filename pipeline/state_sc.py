@@ -2,7 +2,9 @@
 
 Official source: www.scstatehouse.gov, the General Assembly's website (no key needed). Its robots.txt asks
 automated readers to stay out of some folders, among them /images/ (the members' photos) and /votehistory
-(its vote pages). This connector never opens those (OFF_LIMITS). It reads, two seconds apart:
+(its vote pages). This connector never opens those (OFF_LIMITS), with one exception the publisher decided on:
+each current member's official portrait, /images/members/current/{member}.jpg, the one the member lists show,
+read once and again only when the list points to a new version (PORTRAIT). It reads, two seconds apart:
 
   Journals  /sess126_2025-2026/hj25/20250226.htm: each chamber's official daily Journal. State law (S.C. Code
             sec. 2-7-125) defines a recorded roll call vote as one recorded in the Journals by yeas and nays
@@ -20,6 +22,7 @@ from __future__ import annotations
 
 import datetime as dt
 import html as htmlmod
+import io
 import re
 import time
 import unicodedata
@@ -29,6 +32,8 @@ from common import FetchError, fetch, read_json, write_json
 
 SITE = "https://www.scstatehouse.gov"
 TIGER = "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Legislative/MapServer"
+PORTRAIT = re.compile(r"/images/members/current/\d+\.jpg(\?v=\d+)?")          # the one exception to OFF_LIMITS (see above)
+PHOTO_SIZE = (208, 256)
 OFF_LIMITS = re.compile(r"/(images/|jpeg/|gif/|dashboard/|sys/|query|votehistory|pdfvotehistory)", re.I)          # robots.txt
 
 CONFIG = {
@@ -54,6 +59,7 @@ CONFIG = {
         ["Hilton Head and Beaufort", [-81.10, 32.05, -80.40, 32.65]],
     ],
     "words": {"X": "No vote recorded", "A": "Abstained"},
+    "credit": {"h": "South Carolina General Assembly", "s": "South Carolina General Assembly"},          # under each official portrait
     "tally": [["X", "no vote recorded"], ["A", "abstained"]],
     "page": {"VOTE": "roll call"},
     "links": {
@@ -70,8 +76,8 @@ CONFIG = {
         "sources": "Roll call votes: the official daily <a href=\"https://www.scstatehouse.gov/sessphp/journals.php\" rel=\"noopener\">House and Senate "
                    "Journals</a>, which print the totals and the name of every member who voted. Bills and members: the <a "
                    "href=\"https://www.scstatehouse.gov/\" rel=\"noopener\">South Carolina General Assembly</a>’s official website. District map: the U.S. "
-                   "Census Bureau’s copy of South Carolina’s House and Senate districts. Address lookup: the U.S. Census Bureau geocoder. Members’ photos "
-                   "are not shown because the General Assembly’s website asks automated readers not to copy its images.",
+                   "Census Bureau’s copy of South Carolina’s House and Senate districts. Address lookup: the U.S. Census Bureau geocoder. Members’ photos: "
+                   "the General Assembly’s official portraits.",
         "districts_title": "House and Senate districts",
         "districts": "South Carolina has 124 House districts and 46 Senate districts. They are drawn separately, so a House district and the Senate "
                      "district with the same number are different places. Your address has one representative and one senator. Use the House and "
@@ -632,8 +638,9 @@ def parse_member_list(page: str, ch: str) -> list[dict]:
             continue
         get = lambda k: text_of((re.search(rf'<div id="{k}">(.*?)</div>', blk, re.S) or [0, ""])[1])  # noqa: E731
         name = text_of(n.group(1))[len(TITLE[ch]) + 1:]
+        pic = re.search(r'<img[^>]*class="memberpic"[^>]*src="(/images/members/current/%s\.jpg(?:\?v=\d+)?)"' % d.group(1), blk)
         out.append({"pid": d.group(1), "name": name, "last": surname(name), "d": str(int(d.group(2))), "party": n.group(2) or "",
-                    "phone": get("phone"), "address": get("address")})
+                    "phone": get("phone"), "address": get("address"), "photo": SITE + pic.group(1) if pic else ""})
     return out
 
 
@@ -748,6 +755,8 @@ def update_members(run: Run) -> dict:
             m.pop("left", None)
             m.update({"pid": r["pid"], "name": r["name"], "last": r["last"], "d": r["d"], "party": r["party"], "current": True, "last_seen": today,
                       "url": f"{SITE}/member.php?code={r['pid']}"})
+            if r.get("photo"):
+                m["photo_src"] = r["photo"]
             if office_lines(r["address"]):
                 m["office"] = office_lines(r["address"])
             if re.fullmatch(r"\(\d{3}\) ?\d{3}-\d{4}", r["phone"]):
@@ -1399,6 +1408,37 @@ def compare(key: str, acts: list, saved: dict, path_of) -> None:
 
 # ---------------------------------------------------------------- entry point
 
+def update_photos(run: Run, members: dict) -> None:
+    """Each current member's official portrait, the one the member lists show, saved again when the list points to a new
+    version. Only addresses matching PORTRAIT are read (see the note at the top)."""
+    from PIL import Image, ImageOps
+    photos = run.dir / "photos"
+    photos.mkdir(parents=True, exist_ok=True)
+    for m in sorted(members.values(), key=lambda m: m["id"]):
+        src = m.get("photo_src", "")
+        if not m.get("current") or not src or run.out_of_time():
+            continue
+        if m.get("photo_saved") == src and (photos / f"{m['id']}.jpg").exists():
+            continue
+        if not PORTRAIT.fullmatch(src[len(SITE):]):
+            continue
+        wait = run.last_request + DELAY - time.monotonic()
+        if wait > 0:
+            time.sleep(wait)
+        try:
+            raw = fetch(src, timeout=90, tries=2, binary=True)
+            img = ImageOps.fit(ImageOps.exif_transpose(Image.open(io.BytesIO(raw))).convert("RGB"), PHOTO_SIZE, Image.LANCZOS,
+                               centering=(0.5, 0.25))
+            out = io.BytesIO()
+            img.save(out, "JPEG", quality=82, optimize=True, progressive=True)
+            (photos / f"{m['id']}.jpg").write_bytes(out.getvalue())
+            m["photo_saved"] = src
+        except Exception as e:      # a missing portrait never stops the update
+            print(f"  photo for {m['name']} could not be read ({type(e).__name__})", flush=True)
+        finally:
+            run.last_request = time.monotonic()
+
+
 def update(data, today: dt.date, args) -> Run:
     run = Run(data, today, args)
     run.dir.mkdir(parents=True, exist_ok=True)
@@ -1420,6 +1460,8 @@ def update(data, today: dt.date, args) -> Run:
                 update_votes(run, yr, members, meta)
             run.failures = 0
             update_details(run, members)
+            if not args.skip_photos:
+                update_photos(run, members)
         meta["notice"] = notice(today, meta, any(f"{serving_session(today)}rs" in (m.get("terms") or {}) for m in members.values() if m["ch"] == "h"))
     finally:
         save_members(run, members)
