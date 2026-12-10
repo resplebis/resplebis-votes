@@ -83,10 +83,11 @@ CONFIG = {
                      "Senate buttons above the map to switch maps. Near a district line, check the Legislature’s "
                      "<a href=\"https://malegislature.gov/Search/FindMyLegislator\" rel=\"noopener\">Find My Legislator</a>.",
         "terms": "<b>Yea / Nay:</b> yes or no. <b>Not voting:</b> the member did not vote; most tally sheets do not say whether they "
-                 "were absent. <b>Present:</b> the member answered “present” instead of voting. <b>Not in office:</b> the member was not serving when the vote happened. <b>Passage (engrossment):</b> a chamber "
+                 "were absent. A senator a Senate tally sheet does not name is shown as not voting; the Senate President, who presides, "
+                 "often does not vote. <b>Present:</b> the member answered “present” instead of voting. <b>Not in office:</b> the member was not serving when the vote happened. <b>Passage (engrossment):</b> a chamber "
                  "approves a bill and sends it on; most bills need a majority of the members voting. <b>Enactment:</b> each chamber’s final "
-                 "vote on the bill both have agreed to, after which it goes to the governor. Taking land protected for conservation "
-                 "(art. 97) and overriding a governor’s veto take two-thirds. <b>Consolidated amendment:</b> several members’ amendments "
+                 "vote on the bill both have agreed to, after which it goes to the governor. State borrowing (a “state loan”), taking land "
+                 "protected for conservation (art. 97) and overriding a governor’s veto take a two-thirds vote. <b>Consolidated amendment:</b> several members’ amendments "
                  "combined into one. <b>Conference report:</b> the version a committee of both chambers wrote to settle their "
                  "differences.",
         "listed": "Every recorded floor roll call on a bill, resolution or order in the House and Senate since January 2025: passage, "
@@ -803,6 +804,18 @@ def vote_amendment(q: str, said: str = "") -> str:
     return amendment_no(said)
 
 
+def history_step(q: str, said: str) -> str:
+    """When the tally sheet's heading and the bill's history disagree about what a roll call was on, the history's words:
+    a sheet headed "On acceptance of conference report" that the history records as "Enacted - 127 YEAS to 23 NAYS", or a
+    Senate sheet headed "passing the bill to be engrossed" recorded as "Report accepted, as amended"."""
+    t, h = fold(q), fold(said)
+    if "conference" in t and re.match(r"\s*enacted\b", h):
+        return "Enactment"
+    if "acceptance" not in t and re.match(r"\s*report accepted\b", h):
+        return "Acceptance of the report"
+    return ""
+
+
 def step(q: str, extra: str, said: str = "") -> str:
     """What a roll call was on, in a few words, from the sheet's question and the bill's history entry for it."""
     t, h = fold(q), fold(said)
@@ -829,6 +842,10 @@ def step(q: str, extra: str, said: str = "") -> str:
         return "Ruling of the chair"
     if "land taking" in t:
         return "Enactment (land taking)"
+    if "state loan" in t:
+        return "Enactment (state borrowing)"
+    if "enacted (2/3)" in t:
+        return "Enactment (two-thirds vote)"
     if "enact" in t:
         return "Enactment"
     if "engross" in t:
@@ -1010,7 +1027,8 @@ def update_votes(run: Run, court: int, sheets: dict, bills: dict, members: dict,
             said = r["text"] if r else ""
             a_no = vote_amendment(s["q"], said)
             amd = (b.get("amendments") or {}).get(f"{ch}{a_no}") if a_no else None
-            act = step(s["q"], s.get("extra", ""), said)
+            over = history_step(s["q"], said)
+            act = over or step(s["q"], s.get("extra", ""), said)
             v = {"id": vid, "ch": ch, "session": session, "seq": n, "date": date, "time": s.get("time", ""), "bill": s["bill"], "bills": [],
                  "q": s["q"].rstrip() + ("" if re.search(r"[.?!]$", s["q"].strip()) else "."),
                  "act": act, "res": result_of(r["text"]) if r else "",
@@ -1018,19 +1036,30 @@ def update_votes(run: Run, court: int, sheets: dict, bills: dict, members: dict,
                          "X": sum(c == "X" for c in pos.values()), "E": 0, "A": sum(c == "A" for c in pos.values())},
                  "src": s["src"], "pos": pos, "d": dist}
             notes = []
+            if over:
+                notes.append(f"The tally sheet’s heading reads “{s['q'].rstrip('.')}”; the bill’s official history records this roll call "
+                             f"as “{REF.split(said)[0].strip(' -–(')}”.")
             if amd and amd.get("title"):
                 who = amd.get("sponsor", "")
                 notes.append(f"Amendment {a_no}: “{amd['title'].rstrip('.')}”" + (f", offered by {who}" if who else "") + ("" if who.endswith(".") else "."))
             if r and r["printed"] and r["printed"] != [v["tot"]["Y"], v["tot"]["N"]]:
                 v["printed"] = r["printed"] + [0]
             if after:
-                notes.append(f"The House’s tally sheet marks {len(after)} of these votes “after vote” (*); the official totals count them.")
+                notes.append(f"The House’s tally sheet marks {len(after)} of these votes “after vote” (*); the official totals count "
+                             + ("it." if len(after) == 1 else "them."))
+            if not v["res"] and re.search(r"\bsustaining the ruling of the chair\b|\bdecision of the chair stand\b", fold(s["q"])) \
+                    and 3 * v["tot"]["Y"] >= 2 * (v["tot"]["Y"] + v["tot"]["N"]) > 0:
+                v["res"] = "Sustained"           # two-thirds or more voted to sustain: the ruling stood under any rule
+                notes.append(f"The result is shown from the tally: {v['tot']['Y']} of the {v['tot']['Y'] + v['tot']['N']} "
+                             f"{'senators' if ch == 's' else 'representatives'} voting voted to sustain the ruling.")
             if unnumbered:
                 notes.append("The bill’s official history records this vote without its roll call number; the date is that of the Senate "
                              "roll calls just before and after it" + (f", and the result is the history’s entry “{r['text']}”." if r else
-                                                                       ", and the result is not shown."))
+                                                                       "." if v["res"] else ", and the result is not shown."))
             elif r is None:
-                notes.append("The bill’s official history does not record this roll call’s result yet; it is added automatically once it does.")
+                recent = (run.today - dt.date.fromisoformat(date)).days <= 30
+                notes.append("The bill’s official history does not record this roll call’s result"
+                             + (" yet; it is added automatically once it does." if recent else "."))
             if notes:
                 v["note"] = " ".join(notes)
             path = vdir / f"{vid}.json"

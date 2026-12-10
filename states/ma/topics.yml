@@ -95,14 +95,12 @@
     - sewage
     - biosolids
     - coastal
-    - resilien
     - climate
     - greenhouse
     - geoengineering
     - wildlife
     - endangered species
     - threatened species
-    - narragansett bay
     - natural resources
     - drinking water
     - water quality
@@ -269,7 +267,7 @@
     - search warrant
     - public safety
     - terroris
-  exclude: [relief of, relief/, pension]
+  exclude: [relief of, relief/, pension, general court]
 
 - id: labor
   name: Labor & jobs
