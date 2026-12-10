@@ -1,0 +1,3752 @@
+{
+ "checked": "2026-12-10",
+ "members": [
+  {
+   "id": "h-aaron-holley",
+   "ch": "h",
+   "name": "Aaron Holley",
+   "last": "Holley",
+   "first": "Aaron",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "22",
+   "current": true,
+   "terms": [
+    {
+     "d": "22",
+     "from": "2026-07-28",
+     "to": null
+    }
+   ],
+   "since": "2026-07-28",
+   "since_exact": true,
+   "roster_key": "Delegate Holley",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Holley",
+   "email": "aaron.holley@wvhouse.gov",
+   "phone": "(304) 340-3277",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-adam-burkhammer",
+   "ch": "h",
+   "name": "Adam Burkhammer",
+   "last": "Burkhammer",
+   "first": "Adam",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "64",
+   "current": true,
+   "terms": [
+    {
+     "d": "64",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Burkhammer",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Burkhammer",
+   "email": "adam.burkhammer@wvhouse.gov",
+   "phone": "(304) 340-3123",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-adam-vance",
+   "ch": "h",
+   "name": "Adam Vance",
+   "last": "Vance",
+   "first": "Adam",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "35",
+   "current": true,
+   "terms": [
+    {
+     "d": "35",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Vance",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Vance",
+   "email": "adam.vance@wvhouse.gov",
+   "phone": "(304) 340-3163",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-andy-shamblin",
+   "ch": "h",
+   "name": "Andy Shamblin",
+   "last": "Shamblin",
+   "first": "Andy",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "59",
+   "current": true,
+   "terms": [
+    {
+     "d": "59",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Shamblin",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Shamblin",
+   "email": "andy.shamblin@wvhouse.gov",
+   "phone": "(304) 340-3392",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-anitra-hamilton",
+   "ch": "h",
+   "name": "Anitra Hamilton",
+   "last": "Hamilton",
+   "first": "Anitra",
+   "initial": "",
+   "party": "D",
+   "county": "",
+   "d": "81",
+   "current": true,
+   "terms": [
+    {
+     "d": "81",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Hamilton",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Hamilton",
+   "email": "anitra.hamilton@wvhouse.gov",
+   "phone": "(304) 340-3900",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-betsy-kelly",
+   "ch": "h",
+   "name": "Betsy Kelly",
+   "last": "Kelly",
+   "first": "Betsy",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "9",
+   "current": true,
+   "terms": [
+    {
+     "d": "9",
+     "from": "2026-02-19",
+     "to": null
+    }
+   ],
+   "since": "2026-02-18",
+   "since_exact": true,
+   "roster_key": "Delegate Kelly",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Kelly",
+   "email": "betsy.kelly@wvhouse.gov",
+   "phone": "(304) 340-3195",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-bill-bell",
+   "ch": "h",
+   "name": "Bill Bell",
+   "last": "Bell",
+   "first": "Bill",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "8",
+   "current": true,
+   "terms": [
+    {
+     "d": "8",
+     "from": "2025-07-14",
+     "to": null
+    }
+   ],
+   "since": "2025-07-14",
+   "since_exact": true,
+   "roster_key": "Delegate Bell",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Bell",
+   "email": "bill.bell@wvhouse.gov",
+   "phone": "(304) 340-3226",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-bill-flanigan",
+   "ch": "h",
+   "name": "Bill Flanigan",
+   "last": "Flanigan",
+   "first": "Bill",
+   "party": "R",
+   "county": "Ohio",
+   "d": "4",
+   "current": false,
+   "terms": [
+    {
+     "d": "4",
+     "from": "2024-12-01",
+     "to": "2026-07-22"
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "left": "2026-07-22",
+   "url": "",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-bill-ridenour",
+   "ch": "h",
+   "name": "Bill Ridenour",
+   "last": "Ridenour",
+   "first": "Bill",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "100",
+   "current": true,
+   "terms": [
+    {
+     "d": "100",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Ridenour",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Ridenour",
+   "email": "bill.ridenour@wvhouse.gov",
+   "phone": "(304) 340-3248",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-bob-fehrenbacher",
+   "ch": "h",
+   "name": "Bob Fehrenbacher",
+   "last": "Fehrenbacher",
+   "first": "Bob",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "11",
+   "current": true,
+   "terms": [
+    {
+     "d": "11",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Fehrenbacher",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Fehrenbacher",
+   "email": "bob.fehrenbacher@wvhouse.gov",
+   "phone": "(304) 340-3137",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-brandon-steele",
+   "ch": "h",
+   "name": "Brandon Steele",
+   "last": "Steele",
+   "first": "Brandon",
+   "party": "R",
+   "county": "Raleigh",
+   "d": "42",
+   "current": false,
+   "terms": [
+    {
+     "d": "42",
+     "from": "2024-12-01",
+     "to": "2025-12-31"
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "left": "2025-12-31",
+   "url": "",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-bryan-smith",
+   "ch": "h",
+   "name": "Bryan Smith",
+   "last": "Smith",
+   "first": "Bryan",
+   "initial": "B",
+   "party": "R",
+   "county": "",
+   "d": "73",
+   "current": true,
+   "terms": [
+    {
+     "d": "73",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Smith, B.",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Smith,%20B.",
+   "email": "bryan.smith@wvhouse.gov",
+   "phone": "(304) 340-3139",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-bryan-ward",
+   "ch": "h",
+   "name": "Bryan Ward",
+   "last": "Ward",
+   "first": "Bryan",
+   "initial": "B",
+   "party": "R",
+   "county": "",
+   "d": "86",
+   "current": true,
+   "terms": [
+    {
+     "d": "86",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Ward, B.",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Ward,%20B.",
+   "email": "bryan.ward@wvhouse.gov",
+   "phone": "(304) 340-3154",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-carl-bill-roop",
+   "ch": "h",
+   "name": "Carl \"Bill\" Roop",
+   "last": "Roop",
+   "first": "Carl",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "44",
+   "current": true,
+   "terms": [
+    {
+     "d": "44",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Roop",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Roop",
+   "email": "bill.roop@wvhouse.gov",
+   "phone": "(304) 340-3180",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-carl-martin",
+   "ch": "h",
+   "name": "Carl Martin",
+   "last": "Martin",
+   "first": "Carl",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "65",
+   "current": true,
+   "terms": [
+    {
+     "d": "65",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Martin",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Martin",
+   "email": "carl.martin@wvhouse.gov",
+   "phone": "(304) 340-3167",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-charles-sheedy",
+   "ch": "h",
+   "name": "Charles Sheedy",
+   "last": "Sheedy",
+   "first": "Charles",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "7",
+   "current": true,
+   "terms": [
+    {
+     "d": "7",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Sheedy",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Sheedy",
+   "email": "charles.sheedy@wvhouse.gov",
+   "phone": "(304) 340-3111",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-chris-phillips",
+   "ch": "h",
+   "name": "Chris Phillips",
+   "last": "Phillips",
+   "first": "Chris",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "68",
+   "current": true,
+   "terms": [
+    {
+     "d": "68",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Phillips",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Phillips",
+   "email": "chris.phillips@wvhouse.gov",
+   "phone": "(304) 340-3192",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-christopher-w-toney",
+   "ch": "h",
+   "name": "Christopher W. Toney",
+   "last": "Toney",
+   "first": "Christopher",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "43",
+   "current": true,
+   "terms": [
+    {
+     "d": "43",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Toney",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Toney",
+   "email": "chris.toney@wvhouse.gov",
+   "phone": "(304) 340-3265",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-chuck-horst",
+   "ch": "h",
+   "name": "Chuck Horst",
+   "last": "Horst",
+   "first": "Chuck",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "95",
+   "current": true,
+   "terms": [
+    {
+     "d": "95",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Horst",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Horst",
+   "email": "charles.horst@wvhouse.gov",
+   "phone": "(304) 340-3148",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-clay-riley",
+   "ch": "h",
+   "name": "Clay Riley",
+   "last": "Riley",
+   "first": "Clay",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "72",
+   "current": true,
+   "terms": [
+    {
+     "d": "72",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Riley",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Riley",
+   "email": "clay.riley@wvhouse.gov",
+   "phone": "(304) 340-3144",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-d-rolland-jennings",
+   "ch": "h",
+   "name": "D. Rolland Jennings",
+   "last": "Jennings",
+   "first": "D.",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "84",
+   "current": true,
+   "terms": [
+    {
+     "d": "84",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Jennings",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Jennings",
+   "email": "buck.jennings@wvhouse.gov",
+   "phone": "(304) 340-3396",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-dana-ferrell",
+   "ch": "h",
+   "name": "Dana Ferrell",
+   "last": "Ferrell",
+   "first": "Dana",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "60",
+   "current": true,
+   "terms": [
+    {
+     "d": "60",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Ferrell",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Ferrell",
+   "email": "dana.ferrell@wvhouse.gov",
+   "phone": "(304) 340-3194",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-daniel-linville",
+   "ch": "h",
+   "name": "Daniel Linville",
+   "last": "Linville",
+   "first": "Daniel",
+   "party": "R",
+   "county": "Cabell",
+   "d": "22",
+   "current": false,
+   "terms": [
+    {
+     "d": "22",
+     "from": "2024-12-01",
+     "to": "2026-07-27"
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "left": "2026-07-27",
+   "url": "",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-dave-foggin",
+   "ch": "h",
+   "name": "Dave Foggin",
+   "last": "Foggin",
+   "first": "Dave",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "14",
+   "current": true,
+   "terms": [
+    {
+     "d": "14",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Foggin",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Foggin",
+   "email": "dave.foggin@wvhouse.gov",
+   "phone": "(304) 340-3136",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-david-cannon",
+   "ch": "h",
+   "name": "David Cannon",
+   "last": "Cannon",
+   "first": "David",
+   "initial": "D",
+   "party": "R",
+   "county": "",
+   "d": "89",
+   "current": true,
+   "terms": [
+    {
+     "d": "89",
+     "from": "2025-02-12",
+     "to": null
+    }
+   ],
+   "since": "2025-02-12",
+   "since_exact": true,
+   "roster_key": "Delegate Cannon, D.",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Cannon,%20D.",
+   "email": "david.cannon@wvhouse.gov",
+   "phone": "(304) 340-3157",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-david-elliott-pritt",
+   "ch": "h",
+   "name": "David Elliott Pritt",
+   "last": "Pritt",
+   "first": "David",
+   "party": "R",
+   "county": "Fayette",
+   "d": "50",
+   "current": false,
+   "terms": [
+    {
+     "d": "50",
+     "from": "2024-12-01",
+     "to": "2026-08-25"
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "left": "2026-08-25",
+   "url": "",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-david-green",
+   "ch": "h",
+   "name": "David Green",
+   "last": "Green",
+   "first": "David",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "36",
+   "current": true,
+   "terms": [
+    {
+     "d": "36",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Green",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Green",
+   "email": "david.green@wvhouse.gov",
+   "phone": "(304) 340-3165",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-david-kelly",
+   "ch": "h",
+   "name": "David Kelly",
+   "last": "Kelly",
+   "first": "David",
+   "party": "R",
+   "county": "Tyler",
+   "d": "8",
+   "current": false,
+   "terms": [
+    {
+     "d": "8",
+     "from": "2024-12-01",
+     "to": "2025-06-30"
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "left": "2025-06-30",
+   "url": "",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-david-mccormick",
+   "ch": "h",
+   "name": "David McCormick",
+   "last": "McCormick",
+   "first": "David",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "82",
+   "current": true,
+   "terms": [
+    {
+     "d": "82",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate McCormick",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20McCormick",
+   "email": "david.mccormick@wvhouse.gov",
+   "phone": "(304) 340-3127",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-dean-jeffries",
+   "ch": "h",
+   "name": "Dean Jeffries",
+   "last": "Jeffries",
+   "first": "Dean",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "61",
+   "current": true,
+   "terms": [
+    {
+     "d": "61",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Jeffries",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Jeffries",
+   "email": "dean.jeffries@wvhouse.gov",
+   "phone": "(304) 340-3149",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-donald-lee-bennett",
+   "ch": "h",
+   "name": "Donald Lee Bennett",
+   "last": "Bennett",
+   "first": "Donald",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "94",
+   "current": true,
+   "terms": [
+    {
+     "d": "94",
+     "from": "2026-03-23",
+     "to": null
+    }
+   ],
+   "since": "2026-03-23",
+   "since_exact": true,
+   "roster_key": "Delegate Bennett",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Bennett",
+   "email": "donaldlee.bennett@wvhouse.gov",
+   "phone": "(304) 340-3122",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-doug-smith",
+   "ch": "h",
+   "name": "Doug Smith",
+   "last": "Smith",
+   "first": "Doug",
+   "initial": "D",
+   "party": "R",
+   "county": "",
+   "d": "39",
+   "current": true,
+   "terms": [
+    {
+     "d": "39",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Smith, D.",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Smith,%20D.",
+   "email": "doug.smith@wvhouse.gov",
+   "phone": "(304) 340-3187",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-elias-coop-gonzalez",
+   "ch": "h",
+   "name": "Elias Coop-Gonzalez",
+   "last": "Coop-Gonzalez",
+   "first": "Elias",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "67",
+   "current": true,
+   "terms": [
+    {
+     "d": "67",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Coop-Gonzalez",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Coop-Gonzalez",
+   "email": "elias.coop-gonzalez@wvhouse.gov",
+   "phone": "(304) 340-3145",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-eric-brooks",
+   "ch": "h",
+   "name": "Eric Brooks",
+   "last": "Brooks",
+   "first": "Eric",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "45",
+   "current": true,
+   "terms": [
+    {
+     "d": "45",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Brooks",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Brooks",
+   "email": "eric.brooks@wvhouse.gov",
+   "phone": "(304) 340-3197",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-erica-moore",
+   "ch": "h",
+   "name": "Erica Moore",
+   "last": "Moore",
+   "first": "Erica",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "15",
+   "current": true,
+   "terms": [
+    {
+     "d": "15",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Moore",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Moore",
+   "email": "erica.moore@wvhouse.gov",
+   "phone": "(304) 340-3185",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-evan-hansen",
+   "ch": "h",
+   "name": "Evan Hansen",
+   "last": "Hansen",
+   "first": "Evan",
+   "initial": "",
+   "party": "D",
+   "county": "",
+   "d": "79",
+   "current": true,
+   "terms": [
+    {
+     "d": "79",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Hansen",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Hansen",
+   "email": "evan.hansen@wvhouse.gov",
+   "phone": "(304) 340-3125",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-evan-worrell",
+   "ch": "h",
+   "name": "Evan Worrell",
+   "last": "Worrell",
+   "first": "Evan",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "23",
+   "current": true,
+   "terms": [
+    {
+     "d": "23",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Worrell",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Worrell",
+   "email": "evan.worrell@wvhouse.gov",
+   "phone": "(304) 340-3269",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-gary-g-howell",
+   "ch": "h",
+   "name": "Gary G. Howell",
+   "last": "Howell",
+   "first": "Gary",
+   "initial": "G",
+   "party": "R",
+   "county": "",
+   "d": "87",
+   "current": true,
+   "terms": [
+    {
+     "d": "87",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Howell, G.",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Howell,%20G.",
+   "email": "gary.howell@wvhouse.gov",
+   "phone": "(304) 340-3191",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-geno-chiarelli",
+   "ch": "h",
+   "name": "Geno Chiarelli",
+   "last": "Chiarelli",
+   "first": "Geno",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "78",
+   "current": true,
+   "terms": [
+    {
+     "d": "78",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Chiarelli",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Chiarelli",
+   "email": "geno.chiarelli@wvhouse.gov",
+   "phone": "(304) 340-3158",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-george-miller",
+   "ch": "h",
+   "name": "George Miller",
+   "last": "Miller",
+   "first": "George",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "90",
+   "current": true,
+   "terms": [
+    {
+     "d": "90",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Miller",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Miller",
+   "email": "george.miller@wvhouse.gov",
+   "phone": "(304) 340-3177",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-george-street",
+   "ch": "h",
+   "name": "George Street",
+   "last": "Street",
+   "first": "George",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "83",
+   "current": true,
+   "terms": [
+    {
+     "d": "83",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Street",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Street",
+   "email": "george.street@wvhouse.gov",
+   "phone": "(304) 340-3160",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-gregory-a-watt",
+   "ch": "h",
+   "name": "Gregory A. Watt",
+   "last": "Watt",
+   "first": "Gregory",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "48",
+   "current": true,
+   "terms": [
+    {
+     "d": "48",
+     "from": "2025-10-15",
+     "to": null
+    }
+   ],
+   "since": "2025-10-15",
+   "since_exact": true,
+   "roster_key": "Delegate Watt",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Watt",
+   "email": "gregory.watt@wvhouse.gov",
+   "phone": "(304) 340-3916",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-guy-ward",
+   "ch": "h",
+   "name": "Guy Ward",
+   "last": "Ward",
+   "first": "Guy",
+   "initial": "G",
+   "party": "R",
+   "county": "",
+   "d": "74",
+   "current": true,
+   "terms": [
+    {
+     "d": "74",
+     "from": "2026-01-29",
+     "to": null
+    }
+   ],
+   "since": "2026-01-29",
+   "since_exact": true,
+   "roster_key": "Delegate Ward, G.",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Ward,%20G.",
+   "email": "guy.ward@wvhouse.gov",
+   "phone": "(304) 340-3249",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-henry-dillon",
+   "ch": "h",
+   "name": "Henry Dillon",
+   "last": "Dillon",
+   "first": "Henry",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "29",
+   "current": true,
+   "terms": [
+    {
+     "d": "29",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Dillon",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Dillon",
+   "email": "henry.dillon@wvhouse.gov",
+   "phone": "(304) 340-3155",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-hollis-lewis",
+   "ch": "h",
+   "name": "Hollis Lewis",
+   "last": "Lewis",
+   "first": "Hollis",
+   "initial": "",
+   "party": "D",
+   "county": "",
+   "d": "57",
+   "current": true,
+   "terms": [
+    {
+     "d": "57",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Lewis",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Lewis",
+   "email": "hollis.lewis@wvhouse.gov",
+   "phone": "(304) 340-3183",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-ian-t-masters",
+   "ch": "h",
+   "name": "Ian T. Masters",
+   "last": "Masters",
+   "first": "Ian",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "91",
+   "current": true,
+   "terms": [
+    {
+     "d": "91",
+     "from": "2025-01-24",
+     "to": null
+    }
+   ],
+   "since": "2025-01-24",
+   "since_exact": true,
+   "roster_key": "Delegate Masters",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Masters",
+   "email": "ian.masters@wvhouse.gov",
+   "phone": "(304) 340-3147",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-james-robert-jb-akers-ii",
+   "ch": "h",
+   "name": "James Robert \"JB\" Akers II",
+   "last": "Akers",
+   "first": "James",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "55",
+   "current": true,
+   "terms": [
+    {
+     "d": "55",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Akers",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Akers",
+   "email": "jb.akers@wvhouse.gov",
+   "phone": "(304) 340-3340",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-jarred-cannon",
+   "ch": "h",
+   "name": "Jarred Cannon",
+   "last": "Cannon",
+   "first": "Jarred",
+   "initial": "J",
+   "party": "R",
+   "county": "",
+   "d": "21",
+   "current": true,
+   "terms": [
+    {
+     "d": "21",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Cannon, J.",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Cannon,%20J.",
+   "email": "jarred.cannon@wvhouse.gov",
+   "phone": "(304) 340-3113",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-jeff-campbell",
+   "ch": "h",
+   "name": "Jeff Campbell",
+   "last": "Campbell",
+   "first": "Jeff",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "46",
+   "current": true,
+   "terms": [
+    {
+     "d": "46",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Campbell",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Campbell",
+   "email": "jeff.campbell@wvhouse.gov",
+   "phone": "(304) 340-3131",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-jeff-eldridge",
+   "ch": "h",
+   "name": "Jeff Eldridge",
+   "last": "Eldridge",
+   "first": "Jeff",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "30",
+   "current": true,
+   "terms": [
+    {
+     "d": "30",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Eldridge",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Eldridge",
+   "email": "jeff.eldridge@wvhouse.gov",
+   "phone": "(304) 340-3152",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-jeffrey-stephens",
+   "ch": "h",
+   "name": "Jeffrey Stephens",
+   "last": "Stephens",
+   "first": "Jeffrey",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "6",
+   "current": true,
+   "terms": [
+    {
+     "d": "6",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Stephens",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Stephens",
+   "email": "jeffrey.stephens@wvhouse.gov",
+   "phone": "(304) 340-3151",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-jim-butler",
+   "ch": "h",
+   "name": "Jim Butler",
+   "last": "Butler",
+   "first": "Jim",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "18",
+   "current": true,
+   "terms": [
+    {
+     "d": "18",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Butler",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Butler",
+   "email": "jim.butler@wvhouse.gov",
+   "phone": "(304) 340-3199",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-jimmy-willis",
+   "ch": "h",
+   "name": "Jimmy Willis",
+   "last": "Willis",
+   "first": "Jimmy",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "3",
+   "current": true,
+   "terms": [
+    {
+     "d": "3",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Willis",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Willis",
+   "email": "jimmy.willis@wvhouse.gov",
+   "phone": "(304) 340-3367",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-joe-ellington",
+   "ch": "h",
+   "name": "Joe Ellington",
+   "last": "Ellington",
+   "first": "Joe",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "38",
+   "current": true,
+   "terms": [
+    {
+     "d": "38",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Ellington",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Ellington",
+   "email": "joe.ellington@wvhouse.gov",
+   "phone": "(304) 340-3172",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-joe-funkhouser",
+   "ch": "h",
+   "name": "Joe Funkhouser",
+   "last": "Funkhouser",
+   "first": "Joe",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "98",
+   "current": true,
+   "terms": [
+    {
+     "d": "98",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Funkhouser",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Funkhouser",
+   "email": "joe.funkhouser@wvhouse.gov",
+   "phone": "(304) 340-3130",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-joe-parsons",
+   "ch": "h",
+   "name": "Joe Parsons",
+   "last": "Parsons",
+   "first": "Joe",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "16",
+   "current": true,
+   "terms": [
+    {
+     "d": "16",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Parsons",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Parsons",
+   "email": "happyjoe.parsons@wvhouse.gov",
+   "phone": "(304) 340-3140",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-joe-statler",
+   "ch": "h",
+   "name": "Joe Statler",
+   "last": "Statler",
+   "first": "Joe",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "77",
+   "current": true,
+   "terms": [
+    {
+     "d": "77",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Statler",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Statler",
+   "email": "joe.statler@wvhouse.gov",
+   "phone": "(304) 340-3265",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-john-jordan",
+   "ch": "h",
+   "name": "John Jordan",
+   "last": "Jordan",
+   "first": "John",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "42",
+   "current": true,
+   "terms": [
+    {
+     "d": "42",
+     "from": "2026-01-13",
+     "to": null
+    }
+   ],
+   "since": "2026-01-13",
+   "since_exact": true,
+   "roster_key": "Delegate Jordan",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Jordan",
+   "email": "john.jordan@wvhouse.gov",
+   "phone": "(304) 340-3162",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-john-paul-hott",
+   "ch": "h",
+   "name": "John Paul Hott",
+   "last": "Hott",
+   "first": "John",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "85",
+   "current": true,
+   "terms": [
+    {
+     "d": "85",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Hott",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Hott",
+   "email": "johnpaul.hott@wvhouse.gov",
+   "phone": "(304) 340-3399",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-john-williams",
+   "ch": "h",
+   "name": "John Williams",
+   "last": "Williams",
+   "first": "John",
+   "initial": "",
+   "party": "D",
+   "county": "",
+   "d": "80",
+   "current": true,
+   "terms": [
+    {
+     "d": "80",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Williams",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Williams",
+   "email": "john.williams@wvhouse.gov",
+   "phone": "(304) 340-3173",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-jonathan-kyle",
+   "ch": "h",
+   "name": "Jonathan Kyle",
+   "last": "Kyle",
+   "first": "Jonathan",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "66",
+   "current": true,
+   "terms": [
+    {
+     "d": "66",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Kyle",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Kyle",
+   "email": "jonathan.kyle@wvhouse.gov",
+   "phone": "(304) 340-3178",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-jonathan-pinson",
+   "ch": "h",
+   "name": "Jonathan Pinson",
+   "last": "Pinson",
+   "first": "Jonathan",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "17",
+   "current": true,
+   "terms": [
+    {
+     "d": "17",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Pinson",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Pinson",
+   "email": "jonathan.pinson@wvhouse.gov",
+   "phone": "(304) 340-3146",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-jordan-bridges",
+   "ch": "h",
+   "name": "Jordan Bridges",
+   "last": "Bridges",
+   "first": "Jordan",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "33",
+   "current": true,
+   "terms": [
+    {
+     "d": "33",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Bridges",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Bridges",
+   "email": "jordan.bridges@wvhouse.gov",
+   "phone": "(304) 340-3297",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-jordan-maynor",
+   "ch": "h",
+   "name": "Jordan Maynor",
+   "last": "Maynor",
+   "first": "Jordan",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "41",
+   "current": true,
+   "terms": [
+    {
+     "d": "41",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Maynor",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Maynor",
+   "email": "jordan.maynor@wvhouse.gov",
+   "phone": "(304) 340-3164",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-josh-holstein",
+   "ch": "h",
+   "name": "Josh Holstein",
+   "last": "Holstein",
+   "first": "Josh",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "32",
+   "current": true,
+   "terms": [
+    {
+     "d": "32",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Holstein",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Holstein",
+   "email": "josh.holstein@wvhouse.gov",
+   "phone": "(304) 340-3184",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-kathie-hess-crouse",
+   "ch": "h",
+   "name": "Kathie Hess Crouse",
+   "last": "Crouse",
+   "first": "Kathie",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "19",
+   "current": true,
+   "terms": [
+    {
+     "d": "19",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Crouse",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Crouse",
+   "email": "kathie.crouse@wvhouse.gov",
+   "phone": "(304) 340-3118",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-kayla-young",
+   "ch": "h",
+   "name": "Kayla Young",
+   "last": "Young",
+   "first": "Kayla",
+   "initial": "",
+   "party": "D",
+   "county": "",
+   "d": "56",
+   "current": true,
+   "terms": [
+    {
+     "d": "56",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Young",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Young",
+   "email": "kayla.young@wvhouse.gov",
+   "phone": "(304) 340-3362",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-keith-marple",
+   "ch": "h",
+   "name": "Keith Marple",
+   "last": "Marple",
+   "first": "Keith",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "69",
+   "current": true,
+   "terms": [
+    {
+     "d": "69",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Marple",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Marple",
+   "email": "keith.marple@wvhouse.gov",
+   "phone": "(304) 340-3141",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-larry-d-kump",
+   "ch": "h",
+   "name": "Larry D. Kump",
+   "last": "Kump",
+   "first": "Larry",
+   "party": "R",
+   "county": "Berkeley",
+   "d": "94",
+   "current": false,
+   "terms": [
+    {
+     "d": "94",
+     "from": "2024-12-01",
+     "to": "2026-02-28"
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "left": "2026-02-28",
+   "url": "",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-laura-kimble",
+   "ch": "h",
+   "name": "Laura Kimble",
+   "last": "Kimble",
+   "first": "Laura",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "71",
+   "current": true,
+   "terms": [
+    {
+     "d": "71",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Kimble",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Kimble",
+   "email": "laura.kimble@wvhouse.gov",
+   "phone": "(304) 340-3102",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-lisa-white",
+   "ch": "h",
+   "name": "Lisa White",
+   "last": "White",
+   "first": "Lisa",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "96",
+   "current": true,
+   "terms": [
+    {
+     "d": "96",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate White",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20White",
+   "email": "lisa.white@wvhouse.gov",
+   "phone": "(304) 340-3274",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-lori-dittman",
+   "ch": "h",
+   "name": "Lori Dittman",
+   "last": "Dittman",
+   "first": "Lori",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "63",
+   "current": true,
+   "terms": [
+    {
+     "d": "63",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Dittman",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Dittman",
+   "email": "lori.dittman@wvhouse.gov",
+   "phone": "(304) 340-3142",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-margitta-mazzocchi",
+   "ch": "h",
+   "name": "Margitta Mazzocchi",
+   "last": "Mazzocchi",
+   "first": "Margitta",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "31",
+   "current": true,
+   "terms": [
+    {
+     "d": "31",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Mazzocchi",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Mazzocchi",
+   "email": "margitta.mazzocchi@wvhouse.gov",
+   "phone": "(304) 340-3174",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-mark-dean",
+   "ch": "h",
+   "name": "Mark Dean",
+   "last": "Dean",
+   "first": "Mark",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "34",
+   "current": true,
+   "terms": [
+    {
+     "d": "34",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Dean",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Dean",
+   "email": "mark.dean@wvhouse.gov",
+   "phone": "(304) 340-3304",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-mark-zatezalo",
+   "ch": "h",
+   "name": "Mark Zatezalo",
+   "last": "Zatezalo",
+   "first": "Mark",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "2",
+   "current": true,
+   "terms": [
+    {
+     "d": "2",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Zatezalo",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Zatezalo",
+   "email": "mark.zatezalo@wvhouse.gov",
+   "phone": "(304) 340-3101",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-marshall-w-clay",
+   "ch": "h",
+   "name": "Marshall W. Clay",
+   "last": "Clay",
+   "first": "Marshall",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "51",
+   "current": true,
+   "terms": [
+    {
+     "d": "51",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Clay",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Clay",
+   "email": "marshall.clay@wvhouse.gov",
+   "phone": "(304) 340-3170",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-marty-gearheart",
+   "ch": "h",
+   "name": "Marty Gearheart",
+   "last": "Gearheart",
+   "first": "Marty",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "37",
+   "current": true,
+   "terms": [
+    {
+     "d": "37",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Gearheart",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Gearheart",
+   "email": "marty.gearheart@wvhouse.gov",
+   "phone": "(304) 340-3179",
+   "role": "Majority Whip",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-matthew-rohrbach",
+   "ch": "h",
+   "name": "Matthew Rohrbach",
+   "last": "Rohrbach",
+   "first": "Matthew",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "26",
+   "current": true,
+   "terms": [
+    {
+     "d": "26",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Rohrbach",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Rohrbach",
+   "email": "matthew.rohrbach@wvhouse.gov",
+   "phone": "(304) 340-3221",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-michael-amos",
+   "ch": "h",
+   "name": "Michael Amos",
+   "last": "Amos",
+   "first": "Michael",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "27",
+   "current": true,
+   "terms": [
+    {
+     "d": "27",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Amos",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Amos",
+   "email": "michael.amos@wvhouse.gov",
+   "phone": "(304) 340-3355",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-michael-devault",
+   "ch": "h",
+   "name": "Michael DeVault",
+   "last": "Devault",
+   "first": "Michael",
+   "party": "R",
+   "county": "Marion",
+   "d": "74",
+   "current": false,
+   "terms": [
+    {
+     "d": "74",
+     "from": "2024-12-01",
+     "to": "2026-01-12"
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "left": "2026-01-12",
+   "url": "",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-michael-hite",
+   "ch": "h",
+   "name": "Michael Hite",
+   "last": "Hite",
+   "first": "Michael",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "92",
+   "current": true,
+   "terms": [
+    {
+     "d": "92",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Hite",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Hite",
+   "email": "michael.hite@wvhouse.gov",
+   "phone": "(304) 340-3269",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-michael-hornby",
+   "ch": "h",
+   "name": "Michael Hornby",
+   "last": "Hornby",
+   "first": "Michael",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "93",
+   "current": true,
+   "terms": [
+    {
+     "d": "93",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Hornby",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Hornby",
+   "email": "michael.hornby@wvhouse.gov",
+   "phone": "(304) 340-3138",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-mickey-petitto",
+   "ch": "h",
+   "name": "Mickey Petitto",
+   "last": "Petitto",
+   "first": "Mickey",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "70",
+   "current": true,
+   "terms": [
+    {
+     "d": "70",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Petitto",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Petitto",
+   "email": "mickey.petitto@wvhouse.gov",
+   "phone": "(304) 340-3171",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-mike-pushkin",
+   "ch": "h",
+   "name": "Mike Pushkin",
+   "last": "Pushkin",
+   "first": "Mike",
+   "initial": "",
+   "party": "D",
+   "county": "",
+   "d": "54",
+   "current": true,
+   "terms": [
+    {
+     "d": "54",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Pushkin",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Pushkin",
+   "email": "mike.pushkin@wvhouse.gov",
+   "phone": "(304) 340-3106",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-pat-mcgeehan",
+   "ch": "h",
+   "name": "Pat McGeehan",
+   "last": "McGeehan",
+   "first": "Pat",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "1",
+   "current": true,
+   "terms": [
+    {
+     "d": "1",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate McGeehan",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20McGeehan",
+   "email": "pat.mcgeehan@wvhouse.gov",
+   "phone": "(304) 340-3220",
+   "role": "Majority Leader",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-patrick-lucas",
+   "ch": "h",
+   "name": "Patrick Lucas",
+   "last": "Lucas",
+   "first": "Patrick",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "24",
+   "current": true,
+   "terms": [
+    {
+     "d": "24",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Lucas",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Lucas",
+   "email": "patrick.lucas@wvhouse.gov",
+   "phone": "(304) 340-3280",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-phil-mallow",
+   "ch": "h",
+   "name": "Phil Mallow",
+   "last": "Mallow",
+   "first": "Phil",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "75",
+   "current": true,
+   "terms": [
+    {
+     "d": "75",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Mallow",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Mallow",
+   "email": "phil.mallow@wvhouse.gov",
+   "phone": "(304) 340-3331",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-ray-canterbury",
+   "ch": "h",
+   "name": "Ray Canterbury",
+   "last": "Canterbury",
+   "first": "Ray",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "47",
+   "current": true,
+   "terms": [
+    {
+     "d": "47",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Canterbury",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Canterbury",
+   "email": "ray.canterbury@wvhouse.gov",
+   "phone": "(304) 340-3129",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-rick-garcia",
+   "ch": "h",
+   "name": "Rick Garcia",
+   "last": "Garcia",
+   "first": "Rick",
+   "initial": "",
+   "party": "D",
+   "county": "",
+   "d": "76",
+   "current": true,
+   "terms": [
+    {
+     "d": "76",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Garcia",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Garcia",
+   "email": "rick.garcia@wvhouse.gov",
+   "phone": "(304) 340-3124",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-rick-hillenbrand",
+   "ch": "h",
+   "name": "Rick Hillenbrand",
+   "last": "Hillenbrand",
+   "first": "Rick",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "88",
+   "current": true,
+   "terms": [
+    {
+     "d": "88",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Hillenbrand",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Hillenbrand",
+   "email": "rick.hillenbrand@wvhouse.gov",
+   "phone": "(304) 340-3176",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-roger-hanshaw",
+   "ch": "h",
+   "name": "Roger Hanshaw",
+   "last": "Hanshaw",
+   "first": "Roger",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "62",
+   "current": true,
+   "terms": [
+    {
+     "d": "62",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Speaker Hanshaw",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Speaker%20Hanshaw",
+   "email": "roger.hanshaw@wvhouse.gov",
+   "phone": "(304) 340-3210",
+   "role": "Speaker",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-roy-cooper",
+   "ch": "h",
+   "name": "Roy Cooper",
+   "last": "Cooper",
+   "first": "Roy",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "40",
+   "current": true,
+   "terms": [
+    {
+     "d": "40",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Cooper",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Cooper",
+   "email": "roy.cooper@wvhouse.gov",
+   "phone": "(304) 340-3119",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-ryan-browning",
+   "ch": "h",
+   "name": "Ryan Browning",
+   "last": "Browning",
+   "first": "Ryan",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "28",
+   "current": true,
+   "terms": [
+    {
+     "d": "28",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Browning",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Browning",
+   "email": "ryan.browning@wvhouse.gov",
+   "phone": "(304) 340-3126",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-s-chris-anders",
+   "ch": "h",
+   "name": "S. Chris Anders",
+   "last": "Anders",
+   "first": "S.",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "97",
+   "current": true,
+   "terms": [
+    {
+     "d": "97",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Anders",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Anders",
+   "email": "chris.anders@wvhouse.gov",
+   "phone": "(304) 340-3350",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-sarah-drennan",
+   "ch": "h",
+   "name": "Sarah Drennan",
+   "last": "Drennan",
+   "first": "Sarah",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "20",
+   "current": true,
+   "terms": [
+    {
+     "d": "20",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Drennan",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Drennan",
+   "email": "sarah.drennan@wvhouse.gov",
+   "phone": "(304) 340-3121",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-scot-c-heckert",
+   "ch": "h",
+   "name": "Scot C. Heckert",
+   "last": "Heckert",
+   "first": "Scot",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "13",
+   "current": true,
+   "terms": [
+    {
+     "d": "13",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Heckert",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Heckert",
+   "email": "scot.heckert@wvhouse.gov",
+   "phone": "(304) 340-3394",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-sean-hornbuckle",
+   "ch": "h",
+   "name": "Sean Hornbuckle",
+   "last": "Hornbuckle",
+   "first": "Sean",
+   "initial": "",
+   "party": "D",
+   "county": "",
+   "d": "25",
+   "current": true,
+   "terms": [
+    {
+     "d": "25",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Hornbuckle",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Hornbuckle",
+   "email": "sean.hornbuckle@wvhouse.gov",
+   "phone": "(304) 340-3395",
+   "role": "Minority Leader",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-shane-stack",
+   "ch": "h",
+   "name": "Shane Stack",
+   "last": "Stack",
+   "first": "Shane",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "4",
+   "current": true,
+   "terms": [
+    {
+     "d": "4",
+     "from": "2026-07-23",
+     "to": null
+    }
+   ],
+   "since": "2026-07-23",
+   "since_exact": true,
+   "roster_key": "Delegate Stack",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Stack",
+   "email": "shane.stack@wvhouse.gov",
+   "phone": "(304) 340-3378",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-shawn-fluharty",
+   "ch": "h",
+   "name": "Shawn Fluharty",
+   "last": "Fluharty",
+   "first": "Shawn",
+   "initial": "",
+   "party": "D",
+   "county": "",
+   "d": "5",
+   "current": true,
+   "terms": [
+    {
+     "d": "5",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Fluharty",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Fluharty",
+   "email": "shawn.fluharty@wvhouse.gov",
+   "phone": "(304) 340-3270",
+   "role": "Minority Whip",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-stanley-adkins",
+   "ch": "h",
+   "name": "Stanley Adkins",
+   "last": "Adkins",
+   "first": "Stanley",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "49",
+   "current": true,
+   "terms": [
+    {
+     "d": "49",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Adkins",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Adkins",
+   "email": "stanley.adkins@wvhouse.gov",
+   "phone": "(304) 340-3352",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-thomas-c-clark",
+   "ch": "h",
+   "name": "Thomas C. Clark",
+   "last": "Clark",
+   "first": "Thomas",
+   "party": "R",
+   "county": "Webster",
+   "d": "48",
+   "current": false,
+   "terms": [
+    {
+     "d": "48",
+     "from": "2024-12-01",
+     "to": "2025-09-30"
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "left": "2025-09-30",
+   "url": "",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-trenton-barnhart",
+   "ch": "h",
+   "name": "Trenton Barnhart",
+   "last": "Barnhart",
+   "first": "Trenton",
+   "party": "R",
+   "county": "Pleasants",
+   "d": "9",
+   "current": false,
+   "terms": [
+    {
+     "d": "9",
+     "from": "2024-12-01",
+     "to": "2026-01-28"
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "left": "2026-01-28",
+   "url": "",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-tresa-howell",
+   "ch": "h",
+   "name": "Tresa Howell",
+   "last": "Howell",
+   "first": "Tresa",
+   "initial": "T",
+   "party": "R",
+   "county": "",
+   "d": "52",
+   "current": true,
+   "terms": [
+    {
+     "d": "52",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Howell, T.",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Howell,%20T.",
+   "email": "tresa.howell@wvhouse.gov",
+   "phone": "(304) 340-3287",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-tristan-leavitt",
+   "ch": "h",
+   "name": "Tristan Leavitt",
+   "last": "Leavitt",
+   "first": "Tristan",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "53",
+   "current": true,
+   "terms": [
+    {
+     "d": "53",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Leavitt",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Leavitt",
+   "email": "tristan.leavitt@wvhouse.gov",
+   "phone": "(304) 340-3156",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-vernon-criss",
+   "ch": "h",
+   "name": "Vernon Criss",
+   "last": "Criss",
+   "first": "Vernon",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "12",
+   "current": true,
+   "terms": [
+    {
+     "d": "12",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Criss",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Criss",
+   "email": "vernon.criss@wvhouse.gov",
+   "phone": "(304) 340-3230",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-walter-hall",
+   "ch": "h",
+   "name": "Walter Hall",
+   "last": "Hall",
+   "first": "Walter",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "58",
+   "current": true,
+   "terms": [
+    {
+     "d": "58",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Hall",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Hall",
+   "email": "walter.hall@wvhouse.gov",
+   "phone": "(304) 340-3181",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-wayne-clark",
+   "ch": "h",
+   "name": "Wayne Clark",
+   "last": "Clark",
+   "first": "Wayne",
+   "initial": "W",
+   "party": "R",
+   "county": "",
+   "d": "99",
+   "current": true,
+   "terms": [
+    {
+     "d": "99",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Clark, W.",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Clark,%20W.",
+   "email": "wayne.clark@wvhouse.gov",
+   "phone": "(304) 340-3366",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-william-anderson",
+   "ch": "h",
+   "name": "William Anderson",
+   "last": "Anderson",
+   "first": "William",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "10",
+   "current": true,
+   "terms": [
+    {
+     "d": "10",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Delegate Anderson",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Anderson",
+   "email": "bill.anderson@wvhouse.gov",
+   "phone": "(304) 340-3101",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-william-j-vest",
+   "ch": "h",
+   "name": "William J. Vest",
+   "last": "Vest",
+   "first": "William",
+   "initial": "",
+   "party": "R",
+   "county": "",
+   "d": "50",
+   "current": true,
+   "terms": [
+    {
+     "d": "50",
+     "from": "2026-08-26",
+     "to": null
+    }
+   ],
+   "since": "2026-08-26",
+   "since_exact": true,
+   "roster_key": "Delegate Vest",
+   "url": "https://www.wvlegislature.gov/House/lawmaker.cfm?member=Delegate%20Vest",
+   "email": "william.vest@wvhouse.gov",
+   "phone": "(304) 340-3337",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "s-amy-grady",
+   "ch": "s",
+   "name": "Amy Grady",
+   "last": "Grady",
+   "first": "Amy",
+   "initial": "",
+   "party": "R",
+   "county": "Mason",
+   "d": "4",
+   "current": true,
+   "terms": [
+    {
+     "d": "4",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Senator Grady",
+   "url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Grady",
+   "email": "amy.grady@wvsenate.gov",
+   "phone": "(304) 357-7855",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "s-anne-b-charnock",
+   "ch": "s",
+   "name": "Anne B. Charnock",
+   "last": "Charnock",
+   "first": "Anne",
+   "initial": "",
+   "party": "R",
+   "county": "Kanawha",
+   "d": "17",
+   "current": true,
+   "terms": [
+    {
+     "d": "17",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Senator Charnock",
+   "url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Charnock",
+   "email": "anne.charnock@wvsenate.gov",
+   "phone": "(304) 357-7854",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "s-ben-queen",
+   "ch": "s",
+   "name": "Ben Queen",
+   "last": "Queen",
+   "first": "Ben",
+   "initial": "",
+   "party": "R",
+   "county": "Harrison",
+   "d": "12",
+   "current": true,
+   "terms": [
+    {
+     "d": "12",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Senator Queen",
+   "url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Queen",
+   "email": "ben.queen@wvsenate.gov",
+   "phone": "(304) 357-7904",
+   "role": "Majority Whip",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "s-bill-hamilton",
+   "ch": "s",
+   "name": "Bill Hamilton",
+   "last": "Hamilton",
+   "first": "Bill",
+   "initial": "",
+   "party": "R",
+   "county": "Upshur",
+   "d": "11",
+   "current": true,
+   "terms": [
+    {
+     "d": "11",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Senator Hamilton",
+   "url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Hamilton",
+   "email": "bill.hamilton@wvsenate.gov",
+   "phone": "(304) 357-7906",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "s-brian-helton",
+   "ch": "s",
+   "name": "Brian Helton",
+   "last": "Helton",
+   "first": "Brian",
+   "initial": "",
+   "party": "R",
+   "county": "Fayette",
+   "d": "9",
+   "current": true,
+   "terms": [
+    {
+     "d": "9",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Senator Helton",
+   "url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Helton",
+   "email": "brian.helton@wvsenate.gov",
+   "phone": "(304) 357-7807",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "s-charles-h-clements",
+   "ch": "s",
+   "name": "Charles H. Clements",
+   "last": "Clements",
+   "first": "Charles",
+   "initial": "",
+   "party": "R",
+   "county": "Wetzel",
+   "d": "2",
+   "current": true,
+   "terms": [
+    {
+     "d": "2",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Senator Clements",
+   "url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Clements",
+   "email": "charles.clements@wvsenate.gov",
+   "phone": "(304) 357-7827",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "s-chris-rose",
+   "ch": "s",
+   "name": "Chris Rose",
+   "last": "Rose",
+   "first": "Chris",
+   "initial": "",
+   "party": "R",
+   "county": "Monongalia",
+   "d": "2",
+   "current": true,
+   "terms": [
+    {
+     "d": "2",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Senator Rose",
+   "url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Rose",
+   "email": "chris.rose@wvsenate.gov",
+   "phone": "(304) 357-7902",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "s-craig-a-hart",
+   "ch": "s",
+   "name": "Craig A. Hart",
+   "last": "Hart",
+   "first": "Craig",
+   "initial": "",
+   "party": "R",
+   "county": "Mingo",
+   "d": "6",
+   "current": true,
+   "terms": [
+    {
+     "d": "6",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Senator Hart",
+   "url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Hart",
+   "email": "craig.hart@wvsenate.gov",
+   "phone": "(304) 357-7843",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "s-darren-thorne",
+   "ch": "s",
+   "name": "Darren Thorne",
+   "last": "Thorne",
+   "first": "Darren",
+   "initial": "",
+   "party": "R",
+   "county": "Hampshire",
+   "d": "15",
+   "current": true,
+   "terms": [
+    {
+     "d": "15",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Senator Thorne",
+   "url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Thorne",
+   "email": "darren.thorne@wvsenate.gov",
+   "phone": "(304) 357-7980",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "s-donna-j-boley",
+   "ch": "s",
+   "name": "Donna J. Boley",
+   "last": "Boley",
+   "first": "Donna",
+   "party": "R",
+   "county": "Pleasants",
+   "d": "3",
+   "current": false,
+   "terms": [
+    {
+     "d": "3",
+     "from": "2024-12-01",
+     "to": "2026-01-08"
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "left": "2026-01-08",
+   "url": "",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "s-eric-tarr",
+   "ch": "s",
+   "name": "Eric Tarr",
+   "last": "Tarr",
+   "first": "Eric",
+   "initial": "",
+   "party": "R",
+   "county": "Putnam",
+   "d": "4",
+   "current": true,
+   "terms": [
+    {
+     "d": "4",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Senator Tarr",
+   "url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Tarr",
+   "email": "eric.tarr@wvsenate.gov",
+   "phone": "(304) 357-7901",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "s-glenn-jeffries",
+   "ch": "s",
+   "name": "Glenn Jeffries",
+   "last": "Jeffries",
+   "first": "Glenn",
+   "initial": "",
+   "party": "R",
+   "county": "Putnam",
+   "d": "8",
+   "current": true,
+   "terms": [
+    {
+     "d": "8",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Senator Jeffries",
+   "url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Jeffries",
+   "email": "glenn.jeffries@wvsenate.gov",
+   "phone": "(304) 357-7866",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "s-jack-woodrum",
+   "ch": "s",
+   "name": "Jack Woodrum",
+   "last": "Woodrum",
+   "first": "Jack",
+   "initial": "",
+   "party": "R",
+   "county": "Summers",
+   "d": "10",
+   "current": true,
+   "terms": [
+    {
+     "d": "10",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Senator Woodrum",
+   "url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Woodrum",
+   "email": "jack.woodrum@wvsenate.gov",
+   "phone": "(304) 357-7849",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "s-jason-barrett",
+   "ch": "s",
+   "name": "Jason Barrett",
+   "last": "Barrett",
+   "first": "Jason",
+   "initial": "",
+   "party": "R",
+   "county": "Berkeley",
+   "d": "16",
+   "current": true,
+   "terms": [
+    {
+     "d": "16",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Senator Barrett",
+   "url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Barrett",
+   "email": "jason.barrett@wvsenate.gov",
+   "phone": "(304) 357-7933",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "s-jay-taylor",
+   "ch": "s",
+   "name": "Jay Taylor",
+   "last": "Taylor",
+   "first": "Jay",
+   "initial": "",
+   "party": "R",
+   "county": "Taylor",
+   "d": "14",
+   "current": true,
+   "terms": [
+    {
+     "d": "14",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Senator Taylor",
+   "url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Taylor",
+   "email": "jay.taylor@wvsenate.gov",
+   "phone": "(304) 357-7914",
+   "role": "President Pro Tempore",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "s-joey-garcia",
+   "ch": "s",
+   "name": "Joey Garcia",
+   "last": "Garcia",
+   "first": "Joey",
+   "initial": "",
+   "party": "D",
+   "county": "Marion",
+   "d": "13",
+   "current": true,
+   "terms": [
+    {
+     "d": "13",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Senator Garcia",
+   "url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Garcia",
+   "email": "joey.garcia@wvsenate.gov",
+   "phone": "(304) 357-7961",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "s-laura-wakim-chapman",
+   "ch": "s",
+   "name": "Laura Wakim Chapman",
+   "last": "Chapman",
+   "first": "Laura",
+   "initial": "",
+   "party": "R",
+   "county": "Ohio",
+   "d": "1",
+   "current": true,
+   "terms": [
+    {
+     "d": "1",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Senator Chapman",
+   "url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Chapman",
+   "email": "laura.chapman@wvsenate.gov",
+   "phone": "(304) 357-7918",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "s-mark-r-maynard",
+   "ch": "s",
+   "name": "Mark R. Maynard",
+   "last": "Maynard",
+   "first": "Mark",
+   "initial": "M",
+   "party": "R",
+   "county": "Wayne",
+   "d": "6",
+   "current": true,
+   "terms": [
+    {
+     "d": "6",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Senator Maynard, M.",
+   "url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Maynard,%20M.",
+   "email": "mark.maynard@wvsenate.gov",
+   "phone": "(304) 357-7808",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "s-mike-azinger",
+   "ch": "s",
+   "name": "Mike Azinger",
+   "last": "Azinger",
+   "first": "Mike",
+   "initial": "",
+   "party": "R",
+   "county": "Wood",
+   "d": "3",
+   "current": true,
+   "terms": [
+    {
+     "d": "3",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Senator Azinger",
+   "url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Azinger",
+   "email": "mike.azinger@wvsenate.gov",
+   "phone": "(304) 357-7970",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "s-mike-oliverio",
+   "ch": "s",
+   "name": "Mike Oliverio",
+   "last": "Oliverio",
+   "first": "Mike",
+   "initial": "",
+   "party": "R",
+   "county": "Monongalia",
+   "d": "13",
+   "current": true,
+   "terms": [
+    {
+     "d": "13",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Senator Oliverio",
+   "url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Oliverio",
+   "email": "mike.oliverio@wvsenate.gov",
+   "phone": "(304) 357-7919",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "s-mike-stuart",
+   "ch": "s",
+   "name": "Mike Stuart",
+   "last": "Stuart",
+   "first": "Mike",
+   "party": "R",
+   "county": "Kanawha",
+   "d": "7",
+   "current": false,
+   "terms": [
+    {
+     "d": "7",
+     "from": "2024-12-01",
+     "to": "2025-10-30"
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "left": "2025-10-30",
+   "url": "",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "s-mike-woelfel",
+   "ch": "s",
+   "name": "Mike Woelfel",
+   "last": "Woelfel",
+   "first": "Mike",
+   "initial": "",
+   "party": "D",
+   "county": "Cabell",
+   "d": "5",
+   "current": true,
+   "terms": [
+    {
+     "d": "5",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Senator Woelfel",
+   "url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Woelfel",
+   "email": "mike.woelfel@wvsenate.gov",
+   "phone": "(304) 357-7956",
+   "role": "Minority Leader",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "s-patricia-rucker",
+   "ch": "s",
+   "name": "Patricia Rucker",
+   "last": "Rucker",
+   "first": "Patricia",
+   "initial": "",
+   "party": "R",
+   "county": "Jefferson",
+   "d": "16",
+   "current": true,
+   "terms": [
+    {
+     "d": "16",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Senator Rucker",
+   "url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Rucker",
+   "email": "patricia.rucker@wvsenate.gov",
+   "phone": "(304) 357-7957",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "s-patrick-martin",
+   "ch": "s",
+   "name": "Patrick Martin",
+   "last": "Martin",
+   "first": "Patrick",
+   "initial": "",
+   "party": "R",
+   "county": "Lewis",
+   "d": "12",
+   "current": true,
+   "terms": [
+    {
+     "d": "12",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Senator Martin",
+   "url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Martin",
+   "email": "patrick.martin@wvsenate.gov",
+   "phone": "(304) 357-7845",
+   "role": "Majority Leader",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "s-randy-e-smith",
+   "ch": "s",
+   "name": "Randy E. Smith",
+   "last": "Smith",
+   "first": "Randy",
+   "initial": "",
+   "party": "R",
+   "county": "Preston",
+   "d": "14",
+   "current": true,
+   "terms": [
+    {
+     "d": "14",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "President Smith",
+   "url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=President%20Smith",
+   "email": "randy.smith@wvsenate.gov",
+   "phone": "(304) 357-7995",
+   "role": "Senate President",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "s-robbie-morris",
+   "ch": "s",
+   "name": "Robbie Morris",
+   "last": "Morris",
+   "first": "Robbie",
+   "initial": "",
+   "party": "R",
+   "county": "Randolph",
+   "d": "11",
+   "current": true,
+   "terms": [
+    {
+     "d": "11",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Senator Morris",
+   "url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Morris",
+   "email": "robbie.morris@wvsenate.gov",
+   "phone": "(304) 357-7973",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "s-rollan-a-roberts",
+   "ch": "s",
+   "name": "Rollan A. Roberts",
+   "last": "Roberts",
+   "first": "Rollan",
+   "initial": "",
+   "party": "R",
+   "county": "Raleigh",
+   "d": "9",
+   "current": true,
+   "terms": [
+    {
+     "d": "9",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Senator Roberts",
+   "url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Roberts",
+   "email": "rollan.roberts@wvsenate.gov",
+   "phone": "(304) 357-7831",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "s-rupie-phillips",
+   "ch": "s",
+   "name": "Rupie Phillips",
+   "last": "Phillips",
+   "first": "Rupie",
+   "initial": "",
+   "party": "R",
+   "county": "Logan",
+   "d": "7",
+   "current": true,
+   "terms": [
+    {
+     "d": "7",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Senator Phillips",
+   "url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Phillips",
+   "email": "rupie.phillips@wvsenate.gov",
+   "phone": "(304) 357-7857",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "s-ryan-weld",
+   "ch": "s",
+   "name": "Ryan Weld",
+   "last": "Weld",
+   "first": "Ryan",
+   "initial": "",
+   "party": "R",
+   "county": "Brooke",
+   "d": "1",
+   "current": true,
+   "terms": [
+    {
+     "d": "1",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Senator Weld",
+   "url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Weld",
+   "email": "ryan.weld@wvsenate.gov",
+   "phone": "(304) 357-7984",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "s-scott-fuller",
+   "ch": "s",
+   "name": "Scott Fuller",
+   "last": "Fuller",
+   "first": "Scott",
+   "initial": "",
+   "party": "R",
+   "county": "Wayne",
+   "d": "5",
+   "current": true,
+   "terms": [
+    {
+     "d": "5",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Senator Fuller",
+   "url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Fuller",
+   "email": "scott.fuller@wvsenate.gov",
+   "phone": "(304) 357-7937",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "s-t-kevan-bartlett",
+   "ch": "s",
+   "name": "T. Kevan Bartlett",
+   "last": "Bartlett",
+   "first": "T.",
+   "initial": "",
+   "party": "R",
+   "county": "Kanawha",
+   "d": "8",
+   "current": true,
+   "terms": [
+    {
+     "d": "8",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Senator Bartlett",
+   "url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Bartlett",
+   "email": "kevan.bartlett@wvsenate.gov",
+   "phone": "(304) 357-7841",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "s-tom-takubo",
+   "ch": "s",
+   "name": "Tom Takubo",
+   "last": "Takubo",
+   "first": "Tom",
+   "initial": "",
+   "party": "R",
+   "county": "Kanawha",
+   "d": "17",
+   "current": true,
+   "terms": [
+    {
+     "d": "17",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Senator Takubo",
+   "url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Takubo",
+   "email": "tom.takubo@wvsenate.gov",
+   "phone": "(304) 357-7990",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "s-tom-willis",
+   "ch": "s",
+   "name": "Tom Willis",
+   "last": "Willis",
+   "first": "Tom",
+   "initial": "",
+   "party": "R",
+   "county": "Berkeley",
+   "d": "15",
+   "current": true,
+   "terms": [
+    {
+     "d": "15",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Senator Willis",
+   "url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Willis",
+   "email": "tom.willis@wvsenate.gov",
+   "phone": "(304) 357-7867",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "s-trenton-barnhart",
+   "ch": "s",
+   "name": "Trenton Barnhart",
+   "last": "Barnhart",
+   "first": "Trenton",
+   "initial": "",
+   "party": "R",
+   "county": "Pleasants",
+   "d": "3",
+   "current": true,
+   "terms": [
+    {
+     "d": "3",
+     "from": "2026-01-29",
+     "to": null
+    }
+   ],
+   "since": "2026-01-28",
+   "since_exact": true,
+   "roster_key": "Senator Barnhart",
+   "url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Barnhart",
+   "email": "trenton.barnhart@wvsenate.gov",
+   "phone": "(304) 357-7905",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "s-vince-deeds",
+   "ch": "s",
+   "name": "Vince Deeds",
+   "last": "Deeds",
+   "first": "Vince",
+   "initial": "",
+   "party": "R",
+   "county": "Greenbrier",
+   "d": "10",
+   "current": true,
+   "terms": [
+    {
+     "d": "10",
+     "from": "2024-12-01",
+     "to": null
+    }
+   ],
+   "since": "2024-12-01",
+   "since_exact": false,
+   "roster_key": "Senator Deeds",
+   "url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Deeds",
+   "email": "vince.deeds@wvsenate.gov",
+   "phone": "(304) 357-7959",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "s-zack-maynard",
+   "ch": "s",
+   "name": "Zack Maynard",
+   "last": "Maynard",
+   "first": "Zack",
+   "initial": "Z",
+   "party": "R",
+   "county": "Lincoln",
+   "d": "7",
+   "current": true,
+   "terms": [
+    {
+     "d": "7",
+     "from": "2025-10-31",
+     "to": null
+    }
+   ],
+   "since": "2025-10-31",
+   "since_exact": true,
+   "roster_key": "Senator Maynard, Z.",
+   "url": "https://www.wvlegislature.gov/Senate1/lawmaker.cfm?member=Senator%20Maynard,%20Z.",
+   "email": "zack.maynard@wvsenate.gov",
+   "phone": "(304) 357-7939",
+   "first_seen": "2026-12-10"
+  }
+ ]
+}
