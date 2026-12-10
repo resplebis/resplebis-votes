@@ -24,6 +24,12 @@
 #   added      (required) the date you added it, YYYY-MM-DD
 #   hide       (optional) set to true to take a highlight off the page without deleting it
 
+- headline: U.S.-Saudi Arabia nuclear cooperation agreement
+  short: Saudi nuclear agreement
+  track: [S.J.Res. 221]
+  congress: 119
+  added: 2026-12-09
+
 - headline: Epstein Files Transparency Act II
   short: Epstein Files II
   track: [H.R. 185]
