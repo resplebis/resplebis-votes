@@ -1640,7 +1640,12 @@
    "since": "2025-01-08",
    "since_exact": false,
    "leader": null,
-   "role": ""
+   "role": "",
+   "email": "klogan@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "photo_src": "https://legislature.vermont.gov/Documents/Legislators/Logan,Kate.jpg",
+   "details_read": "2026-12-10",
+   "photo_saved": "https://legislature.vermont.gov/Documents/Legislators/Logan,Kate.jpg"
   },
   {
    "id": "h-abbey-duke",
@@ -1680,7 +1685,12 @@
    "since": "2025-01-08",
    "since_exact": false,
    "leader": null,
-   "role": ""
+   "role": "",
+   "email": "aduke@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "photo_src": "https://legislature.vermont.gov/Documents/Legislators/Duke,%20Abbey%20001.jpg",
+   "details_read": "2026-12-10",
+   "photo_saved": "https://legislature.vermont.gov/Documents/Legislators/Duke,%20Abbey%20001.jpg"
   },
   {
    "id": "h-carol-ode",
@@ -1720,7 +1730,12 @@
    "since": "2025-01-08",
    "since_exact": false,
    "leader": null,
-   "role": ""
+   "role": "",
+   "email": "COde@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "photo_src": "https://legislature.vermont.gov/Documents/Legislators/Ode,Carol.jpg",
+   "details_read": "2026-12-10",
+   "photo_saved": "https://legislature.vermont.gov/Documents/Legislators/Ode,Carol.jpg"
   },
   {
    "id": "h-robert-hooper",
@@ -1801,7 +1816,12 @@
    "since": "2026-04-16",
    "since_exact": true,
    "leader": null,
-   "role": ""
+   "role": "",
+   "email": "Kevin.Scully@vtleg.gov",
+   "phone": "(802) 828-2228",
+   "photo_src": "https://legislature.vermont.gov/images/profile.png",
+   "details_read": "2026-12-10",
+   "photo_saved": "https://legislature.vermont.gov/images/profile.png"
   },
   {
    "id": "h-sarah-sarita-austin",
@@ -1884,7 +1904,12 @@
    "since": "2025-01-08",
    "since_exact": false,
    "leader": null,
-   "role": ""
+   "role": "",
+   "email": "wcritchlow@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "photo_src": "https://legislature.vermont.gov/Documents/Legislators/Critchlow,Wendy.jpg",
+   "details_read": "2026-12-10",
+   "photo_saved": "https://legislature.vermont.gov/Documents/Legislators/Critchlow,Wendy.jpg"
   },
   {
    "id": "h-angela-arsenault",
@@ -1967,7 +1992,12 @@
    "since": "2025-01-08",
    "since_exact": false,
    "leader": null,
-   "role": ""
+   "role": "",
+   "email": "ebrady@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "photo_src": "https://legislature.vermont.gov/Documents/Legislators/Brady,%20Erin.jpg",
+   "details_read": "2026-12-10",
+   "photo_saved": "https://legislature.vermont.gov/Documents/Legislators/Brady,%20Erin.jpg"
   },
   {
    "id": "h-doug-bishop",
