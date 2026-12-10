@@ -4,14 +4,14 @@
  "sessions": {
   "2026rs": {
    "votes": 3029,
-   "checked": "2026-12-09"
+   "checked": "2026-12-10"
   },
   "2026s1": {
    "votes": 31,
-   "checked": "2026-12-09"
+   "checked": "2026-12-10"
   }
  },
- "last_checked": "2026-12-09T22:29:42+00:00",
+ "last_checked": "2026-12-10T00:19:36+00:00",
  "problems": [
   "member list for the Senate could not be read (https://apps.senate.virginia.gov/Senator/index.php failed after 4 tries (URLError)); kept the saved list"
  ]

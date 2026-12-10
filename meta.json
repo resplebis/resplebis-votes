@@ -1,12 +1,15 @@
 {
- "last_checked": "2026-12-09T22:25:45+00:00",
+ "last_checked": "2026-12-10T00:15:32+00:00",
  "sessions": [
   "119-1",
   "119-2"
  ],
- "vote_files": 1663,
- "new_or_updated": 0,
- "congress_api_calls": 14,
- "problems": [],
+ "vote_files": 1666,
+ "new_or_updated": 7,
+ "congress_api_calls": 26,
+ "problems": [
+  "Senate votes 119-1: HTTP 403 for https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_1.xml",
+  "Senate votes 119-2: HTTP 403 for https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.xml"
+ ],
  "latest_vote": "2026-12-09"
 }

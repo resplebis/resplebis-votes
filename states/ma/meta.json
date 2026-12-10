@@ -206,9 +206,7 @@
   "sWorcester and Hampshire": "Worcester and Hampshire District",
   "sWorcester and Middlesex": "Worcester and Middlesex District"
  },
- "last_checked": "2026-12-10T00:13:42+00:00",
- "problems": [
-  "the House tally sheet for roll call 276 could not be read (not saved yet); tried again on the next run"
- ],
+ "last_checked": "2026-12-10T00:16:31+00:00",
+ "problems": [],
  "roster_ok": "2026-12-09"
 }
