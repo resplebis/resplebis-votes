@@ -221,6 +221,17 @@ New Hampshire sources (no key; gc.nh.gov, 12 seconds between requests, as its ro
 | Bills | `/bill_status/legacy/bs2016/results.aspx?txtsessionyear={year}` (every bill of a year: title, General Court status, House and Senate status, chapter of law), read daily during the year. A bill kept in committee into the next year is listed under that year. Kept in `bills/{session}.json`. |
 | Map, lookup | Census TIGERweb House and Senate layers, `make_state_map.py NH --separate`. The Census Bureau draws the 164 House districts that are not floterial; the 39 floterial districts and the districts under each come from RSA 662:5 (`/rsa/html/LXIII/662/662-5.htm`), read monthly, and reach the page as `CFG.over`. Census geocoder |
 
+West Virginia sources (no key; www.wvlegislature.gov only, one page at a time, 3 seconds apart, staying out of the folders its robots.txt closes):
+
+| What | Source |
+|---|---|
+| House votes | `/legisdocs/{2025}/RS/votes/house/{00036}.pdf`: each House roll call by number (bill, question, date and time, totals, result, each delegate's vote: Yea, Nay, Not voting, Excused). Read by number until three in a row past the last known are missing. Ids: `2025rs-h-36`; extraordinary sessions are `2025s1` and so on (`1X` in the Legislature's addresses). |
+| Senate votes | `/legisdocs/{2025}/RS/votes/senate/{03-12}-{0036}.pdf`: each Senate roll call, filed under its date (bill, totals, each senator's vote). Dates come from the list of roll calls below, then the days around them for numbers it leaves out. Ids: `2025rs-s-36`. |
+| What each vote was | `/Bill_Status/votes.cfm?year=2025&sessiontype=RS&btype=bill` ("Passed House", "Effective from passage", "Amendment rejected"); the bill's history (`/Bill_Status/Bills_history.cfm`) for a Senate roll call the list leaves out. Kept in `rollcalls/{session}.json`. |
+| Bills | `/Bill_Status/Bills_all_bills.cfm` and `/Bill_Status/res_list.cfm` (title, status). Kept in `bills/{session}.json`. |
+| Members | `/House/roster.cfm` and `/Senate1/roster.cfm` (the members serving now: district, party, county, email, phone, leadership), linked to `/House/lawmaker.cfm?member=…` and `/Senate1/lawmaker.cfm?member=…`. Members who left and appointees' first days: `PAST` and `JOINED` in `state_wv.py`, from the 2025-2026 Manual and Membership Directories. |
+| Map, lookup | Census TIGERweb House and Senate layers, `make_state_map.py WV --separate`; Census geocoder |
+
 Adding a state: write `pipeline/state_<st>.py` with a `CONFIG` and `update()` like Maryland's
 or Virginia's (plus `parse_bill`, `bill_label`, and optionally `bill_url`, `area_key`,
 `public_config`, `KEY_STEP`, `AMEND`), add it to `pipeline/state_connectors.py`, run

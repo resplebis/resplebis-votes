@@ -638,6 +638,49 @@ Differences worth knowing:
 - gc.nh.gov asks automated readers to wait 11 seconds between requests; the update waits 12, so a busy week
   can take a few days to catch up.
 
+**West Virginia** (https://votes.resplebis.com/states/west-virginia) has its own
+https://github.com/resplebis/resplebis-votes/blob/main/states/wv/highlights.yml and
+https://github.com/resplebis/resplebis-votes/blob/main/states/wv/topics.yml (same topic ids).
+Differences worth knowing:
+
+- The 100 House districts elect one delegate each; the 17 Senate districts elect two senators each, with
+  overlapping four-year terms. The House and Senate districts are drawn separately.
+- Bills are numbered by session: 2025's House bills run from HB 2001 and 2026's from HB 4001. Write them
+  like `track: [HB 2024]` with `session: 2025`; an extraordinary session is `2025s1`, `2026s2` and so
+  on. Resolutions work too: `HR 2`, `HCR 13`, `SCR 3`, `HJR 7`, `SJR 9`. A single roll call is written
+  like `votes: [House 2025 #36]`: the year and the number printed on the record ("RCS# 36"; numbers start
+  again each session in each chamber).
+- Votes come from the roll call records the Legislature posts as PDFs, which list every member's vote:
+  Yea, Nay, Not voting (absent or did not vote; the House record lists them together) or Excused. The
+  Legislature's list of roll calls on bills says what most votes were on; it leaves some out, so the
+  House's records are read by number and the Senate's by date.
+- A vote is shown only when every name on it matches one member serving that day, every member serving
+  that day is on it once, and each group adds up to the totals printed on it. Anything else is held back
+  and listed at the bottom of the page.
+- Where the Legislature's list and the roll call record disagree about the outcome, the page follows the
+  record and prints a line in the update's log.
+- Every vote was also compared, name by name, with the House and Senate Journals. Where a Journal and the
+  roll call record disagree about how a member voted (five roll calls in 2025-2026), the vote is held back
+  with the reason (pipeline/state_wv.py, DISAGREE). Where only the Journal's own lists and counts disagree
+  with each other and its yea and nay counts match the record, the vote is shown as the record has it.
+- Votes to make a bill effective from passage say they need two-thirds of the members elected (67 of 100,
+  23 of 34); votes to dispense with the constitutional rule say they need four-fifths of those present.
+- Not listed: votes by voice, roll calls not tied to a bill (quorum calls, rulings of the chair) and
+  committee votes.
+- No photos (the Legislature does not say its photos may be reused), so members are shown with initials.
+  Email addresses and phone numbers are the Legislature's.
+- **Seat changes:** the Legislature's rosters show only the members serving now. Members who left during
+  2025-2026 are written in pipeline/state_wv.py (PAST), and the first day of members appointed to fill a
+  seat in JOINED: the day they took the oath, from the Clerk's announcements in the Journals where there
+  is one, otherwise the 2025-2026 Manual, the Membership Directories and the Legislature's announcements.
+  A member sworn in after that day's roll calls is counted from the next day they sat (FIRST_VOTE). A member who appears on the roster later is counted from the first day the update sees
+  them, and the update reports it until the day they took office is added.
+- Members elected Nov. 3, 2026 took office Dec. 1, 2026; the 2027 regular session opens Jan. 13, 2027.
+  The page shows the new members once the Legislature's rosters list them; the 2025-2026 votes stay on
+  the page with the members who cast them.
+- The update reads only www.wvlegislature.gov, one page at a time, and stays out of the folders its
+  robots.txt closes.
+
 ## 4. Run an update right now
 
 Go to https://github.com/resplebis/resplebis-votes/actions/workflows/update.yml, click

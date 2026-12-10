@@ -1,0 +1,38 @@
+# WEST VIRGINIA EDITOR'S HIGHLIGHTS (votes.resplebis.com/states/west-virginia)
+#
+# Works like the Congress highlights.yml. These lead the West Virginia page, newest first. Each
+# highlight follows a bill through every floor roll call on it, in both chambers. When a new
+# roll call happens on a tracked bill, it is added automatically the next morning.
+#
+# How to edit on GitHub.com: open this file, click the pencil icon, make the change, then
+# click "Commit changes". The site updates within a few minutes. Full instructions: EDITING.md
+#
+# Fields:
+#   headline   (required) what readers see as the card title
+#   short      (optional) a short name used in vote lists
+#   topic      (optional) one topic id from states/wv/topics.yml, e.g. ice, budget, energy
+#   track      (required) the bill number(s), e.g. HB 2024 or SB 1. Resolutions and constitutional
+#              amendments work too: HR 2, HCR 13, SCR 3, HJR 7, SJR 9. West Virginia numbers its
+#              bills by session: 2025's House bills run from HB 2001 and 2026's from HB 4001.
+#   session    (optional) the session the bill belongs to: a year like 2025 for that year's regular
+#              session, or 2027s1 for the first extraordinary session of 2027. Defaults to the
+#              year in "added".
+#   votes      (optional) single roll calls not tied to a tracked bill, e.g. [House 2025 #36]: the
+#              year and the roll call number printed on the record ("RCS# 36"; numbers start again
+#              each session in each chamber)
+#   summary    (optional) your plain-English summary. Shown as "Res Plebis summary".
+#   note       (optional) a short factual note shown under the summary
+#   added      (required) the date you added it, YYYY-MM-DD
+#   hide       (optional) set to true to take a highlight off the page without deleting it
+#
+# Only roll call votes appear. Some votes are taken by voice; a bill passed that way shows no
+# votes here until a roll call is taken on it.
+#
+# Example (delete the # signs to use it):
+#
+# - headline: Updating the terms used in the state personal income tax law
+#   short: Income tax terms
+#   topic: budget
+#   track: [HB 2024]
+#   session: 2025
+#   added: 2026-12-10

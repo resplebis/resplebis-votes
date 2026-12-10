@@ -26,7 +26,8 @@ import state_me  # noqa: E402
 import state_sc  # noqa: E402
 import state_va  # noqa: E402
 import state_vt  # noqa: E402
+import state_wv  # noqa: E402
 
 CONNECTORS = {"MD": state_md, "VA": state_va, "DC": state_dc, "DE": state_de, "NJ": state_nj, "PA": state_pa, "NY": state_ny,
               "NC": state_nc, "SC": state_sc, "GA": state_ga, "FL": state_fl, "CT": state_ct, "RI": state_ri, "MA": state_ma,
-              "ME": state_me, "VT": state_vt, "NH": state_nh}
+              "ME": state_me, "VT": state_vt, "NH": state_nh, "WV": state_wv}
