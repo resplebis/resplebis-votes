@@ -854,7 +854,10 @@
    "since": "2025-01-08",
    "since_exact": false,
    "leader": null,
-   "role": ""
+   "role": "",
+   "email": "dpowers@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "details_read": "2026-12-10"
   },
   {
    "id": "h-michael-mike-southworth",
@@ -894,7 +897,10 @@
    "since": "2025-01-08",
    "since_exact": false,
    "leader": null,
-   "role": ""
+   "role": "",
+   "email": "msouthworth@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "details_read": "2026-12-10"
   },
   {
    "id": "h-beth-quimby",
@@ -934,7 +940,10 @@
    "since": "2025-01-08",
    "since_exact": false,
    "leader": null,
-   "role": ""
+   "role": "",
+   "email": "bquimby@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "details_read": "2026-12-10"
   },
   {
    "id": "h-martha-feltus",
@@ -974,7 +983,10 @@
    "since": "2025-01-08",
    "since_exact": false,
    "leader": null,
-   "role": ""
+   "role": "",
+   "email": "mfeltus@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "details_read": "2026-12-10"
   },
   {
    "id": "h-deborah-debbie-dolgin",
@@ -1014,7 +1026,10 @@
    "since": "2025-01-08",
    "since_exact": false,
    "leader": null,
-   "role": ""
+   "role": "",
+   "email": "ddolgin@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "details_read": "2026-12-10"
   },
   {
    "id": "h-r-scott-campbell",
@@ -1054,7 +1069,10 @@
    "since": "2025-01-08",
    "since_exact": false,
    "leader": null,
-   "role": ""
+   "role": "",
+   "email": "scampbell@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "details_read": "2026-12-10"
   },
   {
    "id": "h-gregory-greg-burtt",
