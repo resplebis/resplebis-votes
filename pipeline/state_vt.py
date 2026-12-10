@@ -66,6 +66,7 @@ CONFIG = {
         ["Northeast Kingdom", [-72.45, 44.30, -71.46, 45.02]],
     ],
     "words": {"X": "Absent or not voting", "A": "Abstained"},
+    "credit": {"h": "Vermont House of Representatives", "s": "Vermont Senate"},          # under each official portrait
     "tally": [["X", "absent or not voting"], ["A", "abstained"]],
     "links": {
         "official": SITE + "/",
@@ -115,7 +116,8 @@ BUDGET_MINUTES = 20                   # Vermont's share of the daily job; the re
 JOB_MINUTES = 95                      # and never past this long after the state update started (the GitHub job stops at 2 hours)
 PROCESS_START = time.monotonic()
 MAX_FAILURES = 4                      # consecutive failed requests before the site is left alone for the day
-DETAILS_PER_RUN = 6                   # members' own pages (email, phone) read again per run, oldest first (about monthly)
+DETAILS_PER_RUN = 6                   # members' own pages (email, phone, portrait) read again per run, oldest first (about monthly)
+PHOTO_SIZE = (208, 256)
 BILLS_PER_RUN = 12                    # bill pages read again per run, oldest first
 JOURNALS_PER_RUN = 12                 # Journals read again per run when the Legislature has posted a corrected copy
 MONTHS = ["Jan.", "Feb.", "March", "April", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."]
@@ -418,10 +420,11 @@ def update_members(run: Run, meta: dict) -> tuple[dict, list]:
 
 
 def update_details(run: Run, members: dict, now: int) -> None:
-    """Email and phone from each current member's own page: new members first, then the oldest-read, a few per run."""
+    """Email, phone and portrait address from each current member's own page: new members first, then those whose portrait
+    address is not known yet, then the oldest-read, a few per run. The portrait itself is saved by update_photos."""
     month = (run.today - dt.timedelta(days=30)).isoformat()
-    due = sorted((m for m in members.values() if m.get("current") and (m.get("details_read") or "") < month),
-                 key=lambda m: m.get("details_read") or "")
+    due = sorted((m for m in members.values() if m.get("current") and ((m.get("details_read") or "") < month or "photo_src" not in m)),
+                 key=lambda m: (bool(m.get("details_read")), "photo_src" in m, m.get("details_read") or ""))
     for m in due[:DETAILS_PER_RUN if getattr(run.args, "max_details", None) is None else run.args.max_details]:
         if run.out_of_time():
             break
@@ -435,7 +438,38 @@ def update_details(run: Run, members: dict, now: int) -> None:
         phone = re.search(r"Phone\s+(\(?\d{3}\)?[\s.-]*\d{3}[\s.-]*\d{4})", t)
         m["email"] = email.group(1) if email else ""
         m["phone"] = phone_of(phone.group(1)) if phone else ""
+        img = re.search(r'<img[^>]*class="profile-photo"[^>]*src="([^"]+)"', page) or re.search(r'<img[^>]*src="([^"]+)"[^>]*class="profile-photo"', page)
+        m["photo_src"] = (SITE + img.group(1).strip().replace(" ", "%20")) if img and img.group(1).strip().startswith("/") else ""
         m["details_read"] = run.today.isoformat()
+
+
+def update_photos(run: Run, members: dict) -> None:
+    """Each current member's official portrait (its address read from their own page), saved again when it changes."""
+    for m in sorted(members.values(), key=lambda m: m["id"]):
+        src = m.get("photo_src", "")
+        if not m.get("current") or not src or run.out_of_time():
+            continue
+        if m.get("photo_saved") != src or not (run.dir / "photos" / f"{m['id']}.jpg").exists():
+            if save_photo(run, m, src):
+                m["photo_saved"] = src
+
+
+def save_photo(run: Run, m: dict, url: str) -> bool:
+    """The official portrait, cropped to the page's size. False if it could not be read (tried again on the next run)."""
+    from PIL import Image, ImageOps
+    photos = run.dir / "photos"
+    photos.mkdir(parents=True, exist_ok=True)
+    try:
+        raw = run.get(url, binary=True)
+        img = ImageOps.fit(ImageOps.exif_transpose(Image.open(io.BytesIO(raw))).convert("RGB"), PHOTO_SIZE, Image.LANCZOS,
+                           centering=(0.5, 0.25))
+        out = io.BytesIO()
+        img.save(out, "JPEG", quality=82, optimize=True, progressive=True)
+        (photos / f"{m['id']}.jpg").write_bytes(out.getvalue())
+        return True
+    except Exception as e:      # a missing portrait never stops the update
+        print(f"  photo for {m['name']} could not be read ({type(e).__name__})", flush=True)
+        return False
 
 
 def set_terms(members: dict, listed: list, now: int, first_named: dict) -> None:
@@ -1158,6 +1192,8 @@ def update(data, today: dt.date, args) -> Run:
                         and not any(h["session"] == session_of(first) for h in (meta.get("held") or {}).values()):
                     meta.setdefault("done", {})[str(first)] = today.isoformat()          # a past biennium's record is complete
             update_details(run, members, now)
+            if not args.skip_photos:
+                update_photos(run, members)
     except FetchError as e:
         run.problem(f"the Legislature’s website could not be read ({e}); kept the saved votes")
     finally:

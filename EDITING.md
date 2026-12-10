@@ -499,8 +499,8 @@ Differences worth knowing:
   recorded). Committee votes are not included.
 - A roll call on a bill the Senate or House then reprinted under a new number ("Reprinted as amended, see
   S18") is shown under the number on the tally sheet; its result comes from the new number's history.
-- No member photos: the Legislature's terms of use do not allow its photos to be used without its written
-  consent. Member cards show initials. Phone numbers and State House rooms are the Legislature's.
+- Photos are the official portraits on each member's profile page (/Legislators/Profile/400/{code}.jpg).
+  Phone numbers and State House rooms are the Legislature's.
 - **Seat changes:** the data service lists everyone who served, without dates, so the dates each member's
   service began or ended are written in pipeline/state_ma.py (CHANGES), from the House and Senate
   Journals. After a resignation or special election, votes naming the new member are held back ("matches
@@ -596,8 +596,9 @@ Differences worth knowing:
   passed over a veto), a veto, or the last recorded action.
 - Not listed: votes taken by voice (most votes in Vermont; no names are recorded), the Senate's votes on
   the governor's nominees, and committee votes.
-- Members show initials instead of photos until the Legislature answers a request to use its portraits.
-  Phone numbers and email addresses are from each member's page on the Legislature's website.
+- Photos are the Legislature's official portraits: their addresses are read from each member's page
+  (a few pages a day, about monthly), the portraits saved in states/vt/photos. Phone numbers and email
+  addresses are from the same pages.
 - **Seat changes:** the Legislature's member lists give the day a member left ("Resigned June 19,
   2025"). A member appointed to fill a seat is counted from the first roll call that names them, so no
   earlier vote leaves the page; the day they took the oath is written in pipeline/state_vt.py (CHANGES)
@@ -630,8 +631,10 @@ Differences worth knowing:
 - Not listed: votes by voice or by division (a count without names), roll calls not tied to a bill (the
   House rules, for example), and committee votes. Leadership posts are not shown: the General Court's
   member files do not list them. Each vote names the member who presided.
-- Members show initials, not photos. Phone numbers and email addresses are from the General Court's member
-  file.
+- Photos are the General Court's official portraits (/house/images/memberpics/{member}.jpg for
+  representatives, /senate/images/senators/{district}.jpg for senators); a representative with no
+  portrait there yet is tried again after a month. Phone numbers and email addresses are from the
+  General Court's member file.
 - Seat changes need no editing: a member is counted from the first roll call that lists them to the last.
 - The General Court elected Nov. 3, 2026 took office Dec. 2, 2026. Until its member lists change, the page
   shows the 2025-2026 members, with a note; the 2025-2026 votes stay with the members who cast them.
@@ -667,8 +670,8 @@ Differences worth knowing:
   23 of 34); votes to dispense with the constitutional rule say they need four-fifths of those present.
 - Not listed: votes by voice, roll calls not tied to a bill (quorum calls, rulings of the chair) and
   committee votes.
-- No photos (the Legislature does not say its photos may be reused), so members are shown with initials.
-  Email addresses and phone numbers are the Legislature's.
+- Photos are the Legislature's official portraits, from the House and Senate rosters. Email addresses
+  and phone numbers are the Legislature's.
 - **Seat changes:** the Legislature's rosters show only the members serving now. Members who left during
   2025-2026 are written in pipeline/state_wv.py (PAST), and the first day of members appointed to fill a
   seat in JOINED: the day they took the oath, from the Clerk's announcements in the Journals where there
@@ -707,8 +710,9 @@ Differences worth knowing:
 - Every vote was checked member by member against the House and Senate Journals before the page opened.
   Where a bill's vote page and the Journal disagree, the vote is held back with the reason
   (pipeline/state_oh.py, DISAGREE).
-- No photos (the Legislature's pages are marked All Rights Reserved), so members are shown with
-  initials. Each member links to their House or Senate page for contact details.
+- Photos are the official portraits from the House and Senate member directories (ohiohouse.gov,
+  ohiosenate.gov, read once a week), matched by district and checked against the member's last name.
+  Each member links to their House or Senate page for contact details.
 - **Seat changes:** members who joined or left during the 136th General Assembly are written in
   pipeline/state_oh.py (CHANGES), from the resolutions that filled each seat and the members'
   resignations. When the Legislature's member list stops showing a member, or shows a new one, the update

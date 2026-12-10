@@ -72,6 +72,7 @@ CONFIG = {
         ["North Country", [-71.85, 44.00, -70.95, 45.31]],
     ],
     "words": {"X": "Not voting", "E": "Excused", "A": "Presiding"},
+    "credit": {"h": "New Hampshire House of Representatives", "s": "New Hampshire Senate"},          # under each official portrait
     "tally": [["X", "not voting"], ["E", "excused"], ["A", "presiding"]],
     "links": {
         "official": SITE + "/",
@@ -118,6 +119,7 @@ PARTY = {"Republican": "R", "Democrat": "D", "Democratic": "D", "Independent": "
 VOTE = {"Yea": "Y", "Nay": "N", "Not Voting": "X", "Excused": "E", "Presiding": "A",
         "Not Voting/Not Excused": "X", "Not Voting/Excused": "E"}
 COUNTIES = ["Belknap", "Carroll", "Cheshire", "Coos", "Grafton", "Hillsborough", "Merrimack", "Rockingham", "Strafford", "Sullivan"]
+PHOTO_SIZE = (208, 256)
 DELAY = 12.0                          # seconds between requests (robots.txt: Crawl-delay 11)
 BUDGET_MINUTES = 20                   # New Hampshire's share of the daily job; the rest is read on the next run
 JOB_MINUTES = 95
@@ -747,6 +749,9 @@ def update_members(run: Run, rcs_by_year: dict, meta: dict) -> dict:
         else:
             m["url"] = f"{SITE}/house/members/"
         old = saved.get(m["id"]) or {}
+        for k in ("photo_src", "photo_saved", "photo_missing"):
+            if old.get(k):
+                m[k] = old[k]
         det = details.get((m["ch"], fold(m["last"]), fold(m["first"])))
         if det and m["current"]:
             email = squeeze(det.get("WorkEmail"))
@@ -963,6 +968,58 @@ def update_votes(run: Run, year: int, doc: dict, ties: dict, bills_by: dict, mem
 
 # ---------------------------------------------------------------- the run
 
+def update_photos(run: Run, members: dict) -> None:
+    """Each current member's official portrait: the one on their House page (/house/images/memberpics/{member}.jpg) or on
+    the Senate roster (/senate/images/senators/{district}.jpg). Saved again when its address changes; a member with no
+    portrait yet is tried again after a month."""
+    month = (run.today - dt.timedelta(days=30)).isoformat()
+    for m in sorted(members.values(), key=lambda m: m["id"]):
+        if not m.get("current") or run.out_of_time():
+            continue
+        if m["ch"] == "h":
+            if not m.get("link"):
+                continue
+            src = f"{SITE}/house/images/memberpics/{m['link']}.jpg"
+        else:
+            src = f"{SITE}/senate/images/senators/{int(m['d']):02d}.jpg"
+        m["photo_src"] = src
+        have = (run.dir / "photos" / f"{m['id']}.jpg").exists()
+        if have and m.get("photo_saved") == src:
+            continue
+        if not have and (m.get("photo_missing") or "") > month:
+            continue
+        got = save_photo(run, m, src)
+        if got:
+            m["photo_saved"] = src
+            m.pop("photo_missing", None)
+        elif got is None:
+            m["photo_missing"] = run.today.isoformat()
+
+
+def save_photo(run: Run, m: dict, url: str):
+    """The official portrait, cropped to the page's size. True if saved, None if the General Court has none, False if it
+    could not be read (tried again on the next run)."""
+    from PIL import Image, ImageOps
+    photos = run.dir / "photos"
+    photos.mkdir(parents=True, exist_ok=True)
+    try:
+        raw = run.get(url, binary=True)
+        img = ImageOps.fit(ImageOps.exif_transpose(Image.open(io.BytesIO(raw))).convert("RGB"), PHOTO_SIZE, Image.LANCZOS,
+                           centering=(0.5, 0.25))
+        out = io.BytesIO()
+        img.save(out, "JPEG", quality=82, optimize=True, progressive=True)
+        (photos / f"{m['id']}.jpg").write_bytes(out.getvalue())
+        return True
+    except FetchError as e:
+        if "HTTP 404" in str(e):
+            return None
+        print(f"  photo for {m['name']} could not be read ({e})", flush=True)
+        return False
+    except Exception as e:      # a missing portrait never stops the update
+        print(f"  photo for {m['name']} could not be read ({type(e).__name__})", flush=True)
+        return False
+
+
 def update(data, today: dt.date, args) -> Run:
     run = Run(data, today, args)
     run.dir.mkdir(parents=True, exist_ok=True)
@@ -999,6 +1056,8 @@ def update(data, today: dt.date, args) -> Run:
         for y in years:
             update_votes(run, y, rcs[y], tie_bills(run, y, rcs[y], docket, bills_by, meta), bills_by, members, meta)
         meta["districts"] = districts
+        if not args.skip_photos:
+            update_photos(run, members)
     except FetchError as e:
         run.problem(f"the General Court's website could not be read ({e}); kept the saved votes")
     finally:

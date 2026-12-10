@@ -33,6 +33,7 @@ import re
 import ssl
 import time
 import unicodedata
+import urllib.parse
 from pathlib import Path
 
 from common import FetchError, fetch, read_json, write_json
@@ -70,6 +71,7 @@ CONFIG = {
         ["Youngstown", [-80.85, 40.95, -80.52, 41.25]],
     ],
     "words": {"X": "Not voting"},
+    "credit": {"h": "Ohio House of Representatives", "s": "Ohio Senate"},          # under each official portrait
     "tally": [["X", "not voting"]],
     "links": {
         "official": SITE + "/",
@@ -112,6 +114,8 @@ ROLES = {"position_h_speaker_1": "Speaker", "position_h_speaker_pro_temp_1": "Sp
          "position_s_maj_flr_leader_1": "Majority Floor Leader", "position_s_min_leader_1": "Minority Leader",
          "position_s_maj_whip_1": "Majority Whip", "position_s_min_whip_1": "Minority Whip"}
 DELAY = 3.5
+PHOTO_SIZE = (208, 256)
+DIRECTORY = {"h": "https://ohiohouse.gov/members/directory", "s": "https://ohiosenate.gov/members/directory"}
 BUDGET_MINUTES = 20
 JOB_MINUTES = 95
 PROCESS_START = time.monotonic()
@@ -441,6 +445,9 @@ def update_members(run: Run, ga: int, meta: dict, links: dict) -> dict:
         if not current:
             m["left"] = terms[-1]["to"]
         m["first_seen"] = old.get("first_seen") or run.today.isoformat()
+        for k in ("photo_src", "photo_saved"):
+            if old.get(k):
+                m[k] = old[k]
         members[lpid] = m
     return members
 
@@ -673,6 +680,8 @@ def update(data, today: dt.date, args) -> Run:
                 rpath.parent.mkdir(parents=True, exist_ok=True)
                 write_json(rpath, raw)
             update_votes(run, ga, raw, titles or {i: r.get("title", "") for i, r in raw.items() if not i.startswith("_")}, members, meta)
+        if members and not args.skip_photos:
+            update_photos(run, members, meta)
     except FetchError as e:
         run.problem(f"the Legislature's website could not be read ({e}); kept the saved votes")
     finally:
@@ -695,6 +704,66 @@ def update(data, today: dt.date, args) -> Run:
     print(f"Ohio members: {sum(m['ch'] == 'h' for m in cur)} representatives, {sum(m['ch'] == 's' for m in cur)} senators, "
           f"{sum(1 for m in members.values() if not m.get('current'))} former; {run.requests} requests", flush=True)
     return run
+
+
+def directory_photos(page: str, base: str) -> dict:
+    """A House or Senate member directory -> {district: (name, portrait address)}."""
+    out = {}
+    for block in page.split('class="media-container')[1:]:
+        name = re.search(r'media-overlay-caption-text-line-1">\s*([^<]+?)\s*<', block)
+        dist = re.search(r"District\s+(\d+)", block)
+        img = re.search(r"background-image:url\(([^)]+?\.jpe?g)\)", block, re.I)
+        if name and dist and img:
+            out[str(int(dist.group(1)))] = (squeeze(htmllib.unescape(name.group(1))), urllib.parse.urljoin(base, img.group(1).strip("'\" ")))
+    return out
+
+
+def update_photos(run: Run, members: dict, meta: dict) -> None:
+    """Each current member's official portrait from the House and Senate member directories (read once a week), saved
+    again when its address changes. A directory entry is used only when its district and last name match the member."""
+    week = (run.today - dt.timedelta(days=7)).isoformat()
+    cur = [m for m in members.values() if m.get("current")]
+    missing = any(not (run.dir / "photos" / f"{m['id']}.jpg").exists() for m in cur)
+    if not missing and (meta.get("photos_checked") or "") > week:
+        return
+    for ch, url in DIRECTORY.items():
+        try:
+            found = directory_photos(run.get(url), url)
+        except FetchError as e:
+            print(f"  Ohio {CODE[ch]} directory could not be read ({e}); portraits tried again on the next run", flush=True)
+            continue
+        for m in cur:
+            if m["ch"] != ch or m["d"] not in found:
+                continue
+            name, src = found[m["d"]]
+            if re.sub(r"[^a-z]", "", fold(m["last"])) not in re.sub(r"[^a-z]", "", fold(name)):
+                print(f"  Ohio {CODE[ch]} directory lists {name} for District {m['d']}, not {m['name']}; portrait not changed", flush=True)
+                continue
+            m["photo_src"] = src
+    for m in sorted(cur, key=lambda m: m["id"]):
+        src = m.get("photo_src", "")
+        if src and (m.get("photo_saved") != src or not (run.dir / "photos" / f"{m['id']}.jpg").exists()):
+            if save_photo(run, m, src):
+                m["photo_saved"] = src
+    meta["photos_checked"] = run.today.isoformat()
+
+
+def save_photo(run: Run, m: dict, url: str) -> bool:
+    """The official portrait, cropped to the page's size. False if it could not be read (tried again on the next run)."""
+    from PIL import Image, ImageOps
+    photos = run.dir / "photos"
+    photos.mkdir(parents=True, exist_ok=True)
+    try:
+        raw = run.get(url, binary=True)
+        img = ImageOps.fit(ImageOps.exif_transpose(Image.open(io.BytesIO(raw))).convert("RGB"), PHOTO_SIZE, Image.LANCZOS,
+                           centering=(0.5, 0.25))
+        out = io.BytesIO()
+        img.save(out, "JPEG", quality=82, optimize=True, progressive=True)
+        (photos / f"{m['id']}.jpg").write_bytes(out.getvalue())
+        return True
+    except Exception as e:      # a missing portrait never stops the update
+        print(f"  photo for {m['name']} could not be read ({type(e).__name__})", flush=True)
+        return False
 
 
 def public_config(meta: dict) -> dict:

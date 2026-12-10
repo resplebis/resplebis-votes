@@ -61,6 +61,7 @@ CONFIG = {
         ["Berkshires", [-73.51, 42.04, -72.95, 42.75]],
     ],
     "words": {"X": "Not voting", "A": "Present"},
+    "credit": {"h": "Massachusetts House of Representatives", "s": "Massachusetts Senate"},          # under each official portrait
     "tally": [["X", "not voting"], ["A", "present"]],
     "links": {
         "official": SITE + "/",
@@ -101,6 +102,8 @@ CONFIG = {
 CODE = {"h": "House", "s": "Senate"}
 SEATS = {"h": 160, "s": 40}
 PARTY = {"Democrat": "D", "Democratic": "D", "Republican": "R", "Unenrolled": "Unenrolled", "Independent": "I"}
+PHOTO_SIZE = (208, 256)
+PHOTO = "https://malegislature.gov/Legislators/Profile/400/{code}.jpg"          # the portrait on each member's profile page, 400 pixels wide
 DELAY = {"site": 1.0}                 # seconds between requests (robots.txt asks for no pause; the server is slow anyway)
 BUDGET_MINUTES = 40                   # Massachusetts' share of the daily job; the rest is read on the next run
 JOB_MINUTES = 95                      # and never past this long after the state update started (the GitHub job stops at 2 hours)
@@ -452,6 +455,36 @@ def check_roster(run: Run, members: dict, meta: dict, now: int) -> None:
                     + " (pipeline/state_ma.py)")
     else:
         meta["roster_ok"] = run.today.isoformat()
+
+
+def update_photos(run: Run, members: dict) -> None:
+    """Each current member's official portrait from their profile page, saved again when its address changes."""
+    for m in sorted(members.values(), key=lambda m: m["id"]):
+        if not m.get("current") or not m.get("code") or run.out_of_time():
+            continue
+        src = PHOTO.format(code=urllib.parse.quote(m["code"]))
+        m["photo_src"] = src
+        if m.get("photo_saved") != src or not (run.dir / "photos" / f"{m['id']}.jpg").exists():
+            if save_photo(run, m, src):
+                m["photo_saved"] = src
+
+
+def save_photo(run: Run, m: dict, url: str) -> bool:
+    """The official portrait, cropped to the page's size. False if it could not be read (tried again on the next run)."""
+    from PIL import Image, ImageOps
+    photos = run.dir / "photos"
+    photos.mkdir(parents=True, exist_ok=True)
+    try:
+        raw = run.get(url, binary=True)
+        img = ImageOps.fit(ImageOps.exif_transpose(Image.open(io.BytesIO(raw))).convert("RGB"), PHOTO_SIZE, Image.LANCZOS,
+                           centering=(0.5, 0.25))
+        out = io.BytesIO()
+        img.save(out, "JPEG", quality=82, optimize=True, progressive=True)
+        (photos / f"{m['id']}.jpg").write_bytes(out.getvalue())
+        return True
+    except Exception as e:      # a missing portrait never stops the update
+        print(f"  photo for {m['name']} could not be read ({type(e).__name__})", flush=True)
+        return False
 
 
 def save_members(run: Run, members: dict) -> None:
@@ -1100,6 +1133,8 @@ def update(data, today: dt.date, args) -> Run:
                 update_votes(run, court, sheets, bills, members, meta)
                 if court < now and today.isoformat() > (dt.date.fromisoformat(court_end(court)) + dt.timedelta(days=60)).isoformat():
                     meta.setdefault("done", {})[str(court)] = today.isoformat()          # a past General Court's record is complete
+        if not args.skip_photos:
+            update_photos(run, members)
     except FetchError as e:
         run.problem(f"the Legislature’s website could not be read ({e}); kept the saved votes")
     finally:

@@ -31,6 +31,7 @@ import logging
 import re
 import time
 import unicodedata
+import urllib.parse
 
 from common import FetchError, fetch, read_json, write_json
 
@@ -70,6 +71,7 @@ CONFIG = {
         ["Beckley", [-81.35, 37.68, -81.05, 37.88]],
     ],
     "words": {"X": "Not voting", "E": "Excused"},
+    "credit": {"h": "West Virginia House of Delegates", "s": "West Virginia Senate"},          # under each official portrait
     "tally": [["X", "not voting"], ["E", "excused"]],
     "links": {
         "official": SITE + "/",
@@ -110,6 +112,7 @@ SEATS = {"h": 100, "s": 34}
 PER_DISTRICT = {"h": 1, "s": 2}
 PARTY = {"Republican": "R", "Democrat": "D", "Democratic": "D", "Independent": "I", "Libertarian": "L"}
 DELAY = 3.0                           # seconds between requests (robots.txt sets no crawl delay)
+PHOTO_SIZE = (208, 256)
 BUDGET_MINUTES = 20                   # West Virginia's share of the daily job; the rest is read on the next run
 JOB_MINUTES = 95
 PROCESS_START = time.monotonic()
@@ -672,10 +675,12 @@ def parse_roster(page: str, ch: str) -> tuple[list, dict]:
         if not dist:
             continue
         email = re.search(r"mailto:\s*([\w.'-]+@wv(?:house|senate)\.gov)", row, re.I)
+        img = re.search(r'<img src="([^"]*images/members/[^"]+)"', tds[0], re.I)
         phone = re.search(r"\(\d{3}\) \d{3}-\d{4}", cell(row))
         out.append({"key": htmllib.unescape(key.group(1)).strip(), "name": name, "party": cell(tds[1]),
                     "d": str(int(dist.group(1))), "county": cell(dist.group(2) or "") if ch == "s" else "",
-                    "email": email.group(1).strip() if email else "", "phone": phone.group(0) if phone else ""})
+                    "email": email.group(1).strip() if email else "", "phone": phone.group(0) if phone else "",
+                    "photo": urllib.parse.urljoin(ROSTER[ch], img.group(1).strip()) if img else ""})
     roles = {}
     for title, links in re.findall(r"<strong>([^<:]+):?\s*</strong>(.*?)<br", page, re.S):
         t = squeeze(title)
@@ -739,7 +744,8 @@ def update_members(run: Run, meta: dict) -> dict:
                             "terms": [{"d": r["d"], "from": FIRST_VOTE.get((ch, r["d"], last), start), "to": None}], "since": start,
                             "since_exact": (ch, r["d"], last) in JOINED,          # only a date the Manual or a press release gives
                             "roster_key": r["key"], "url": MEMBER_PAGE[ch].format(key=r["key"].replace(" ", "%20")),
-                            "email": r["email"], "phone": r["phone"]}
+                            "email": r["email"], "phone": r["phone"], "photo_src": r["photo"],
+                            "photo_saved": (prev or {}).get("photo_saved", "")}
             role = roles.get(r["key"]) or {"President": "Senate President", "Speaker": "Speaker"}.get(r["key"].split()[0])
             if role:
                 members[mid]["role"] = role
@@ -1007,6 +1013,8 @@ def update(data, today: dt.date, args) -> Run:
                 need = {parse_bill(rc["bill_text"]) for ch in ("h", "s") for rc in doc[ch].values()} - {None}
                 bills = update_bills(run, y, kind, meta, need)
                 update_votes(run, y, kind, doc, index, bills, members, meta)
+        if not args.skip_photos:
+            update_photos(run, members)
     except FetchError as e:
         run.problem(f"the Legislature's website could not be read ({e}); kept the saved votes")
     finally:
@@ -1018,6 +1026,35 @@ def update(data, today: dt.date, args) -> Run:
     print(f"West Virginia members: {sum(m['ch'] == 'h' for m in cur)} delegates, {sum(m['ch'] == 's' for m in cur)} senators, "
           f"{sum(1 for m in members.values() if not m.get('current'))} former; {run.requests} requests", flush=True)
     return run
+
+
+def update_photos(run: Run, members: dict) -> None:
+    """Each current member's official portrait from the roster, saved again when its address changes."""
+    for m in sorted(members.values(), key=lambda m: m["id"]):
+        src = m.get("photo_src", "")
+        if not m.get("current") or not src or run.out_of_time():
+            continue
+        if m.get("photo_saved") != src or not (run.dir / "photos" / f"{m['id']}.jpg").exists():
+            if save_photo(run, m, src):
+                m["photo_saved"] = src
+
+
+def save_photo(run: Run, m: dict, url: str) -> bool:
+    """The official portrait, cropped to the page's size. False if it could not be read (tried again on the next run)."""
+    from PIL import Image, ImageOps
+    photos = run.dir / "photos"
+    photos.mkdir(parents=True, exist_ok=True)
+    try:
+        raw = run.get(url, binary=True)
+        img = ImageOps.fit(ImageOps.exif_transpose(Image.open(io.BytesIO(raw))).convert("RGB"), PHOTO_SIZE, Image.LANCZOS,
+                           centering=(0.5, 0.25))
+        out = io.BytesIO()
+        img.save(out, "JPEG", quality=82, optimize=True, progressive=True)
+        (photos / f"{m['id']}.jpg").write_bytes(out.getvalue())
+        return True
+    except Exception as e:      # a missing portrait never stops the update
+        print(f"  photo for {m['name']} could not be read ({type(e).__name__})", flush=True)
+        return False
 
 
 def public_config(meta: dict) -> dict:
