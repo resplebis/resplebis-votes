@@ -412,8 +412,9 @@ Differences worth knowing:
 - Each vote shows the bill's **Statement of Purpose**, the General Assembly's own description. It is
   written for the bill as printed, so when an amendment was adopted on the floor the page says it may not
   describe the bill as passed.
-- **No photos.** The General Assembly's website asks automated readers not to copy its photos, so cards
-  show initials.
+- **Photos** come from the four caucus websites (House and Senate, Democratic and Republican), because the
+  General Assembly's own website asks automated readers not to copy its photos. They are read about once
+  a week (pipeline/ct_caucus.py) and used only when the caucus names the same member for that district.
 - **Contact:** Senate Democrats publish no email addresses, only an email form on their caucus website;
   their cards link to that form. No other party or caucus websites are linked.
 - **Seat changes:** the Legislator Database lists only who serves today, so the members who left and the

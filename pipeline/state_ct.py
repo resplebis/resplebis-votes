@@ -15,7 +15,9 @@ Official sources (no key needed):
     district, party, Capitol office, phone, email and committees. It also holds home addresses, which are neither used nor saved.
 
 The website's robots.txt closes the bill status pages, the member lists under /asp/menu/ and the official photos (/legpics/),
-so none of them are read; bill status pages and member lists are only linked.
+so none of them are read; bill status pages and member lists are only linked. Members' portraits come instead from the four
+legislative caucus websites (www.housedems.ct.gov, www.cthousegop.com, senatedems.ct.gov, ctsenaterepublicans.com; see
+ct_caucus.py), read about once a week, 3 seconds apart on each, and matched by chamber, district and last name.
 
 www.cga.ct.gov sends its certificate without the intermediate certificate that links it to GoDaddy's root. Browsers fetch it
 on their own; Python does not, so it is supplied from pipeline/certs/ (the site is still fully checked).
@@ -40,6 +42,7 @@ import time
 import unicodedata
 from pathlib import Path
 
+import ct_caucus
 from common import FetchError, fetch, read_json, write_json
 
 SITE = "https://www.cga.ct.gov"
@@ -71,6 +74,7 @@ CONFIG = {
         ["New London and Norwich", [-72.30, 41.30, -71.95, 41.60]],
     ],
     "words": {"X": "Absent, not voting"},
+    "credit": {"h": "Connecticut House Democratic and Republican caucuses", "s": "Connecticut Senate Democratic and Republican caucuses"},
     "tally": [["X", "absent and not voting"]],
     "links": {
         "official": SITE + "/",
@@ -87,8 +91,9 @@ CONFIG = {
                    "rel=\"noopener\">cga.ct.gov</a> with every member’s vote, and the official House and Senate Journals, which say what each "
                    "roll call was on. Bills and members: the General Assembly’s own data files, and its Legislator Database on the state’s "
                    "<a href=\"https://data.ct.gov/\" rel=\"noopener\">open data portal</a>. District map: the U.S. Census Bureau’s copy of "
-                   "Connecticut’s House and Senate districts. Address lookup: the U.S. Census Bureau geocoder. Members’ photos are not shown "
-                   "because the General Assembly’s website asks automated readers not to copy them.",
+                   "Connecticut’s House and Senate districts. Address lookup: the U.S. Census Bureau geocoder. Members’ photos: the official portraits on the House "
+                   "and Senate Democratic and Republican caucus websites (the General Assembly’s own website asks automated readers not to "
+                   "copy the photos it posts).",
         "districts_title": "House and Senate districts",
         "districts": "Connecticut has 151 House districts and 36 Senate districts. They are drawn separately, so a House district and the "
                      "Senate district with the same number are different places. Your address has one representative and one senator. Use "
@@ -114,6 +119,8 @@ CONFIG = {
 CODE = {"h": "House", "s": "Senate"}
 PARTY = {"Democrat": "D", "Democratic": "D", "Republican": "R", "Independent": "I", "Unaffiliated": "U"}
 DELAY = {"site": 1.0, "ftp": 1.0, "data": 1.0}          # seconds between requests (data.ct.gov's robots.txt asks for 1)
+PHOTO_SIZE = (208, 256)
+CAUCUS_DELAY = 3.2         # seconds between requests to each caucus website
 BUDGET_MINUTES = 40        # Connecticut's share of the daily job; the rest is read on the next run
 JOB_MINUTES = 95           # and never past this long after the state update started (the GitHub job stops at 2 hours)
 PROCESS_START = time.monotonic()
@@ -253,6 +260,7 @@ class Run:
         self.args = args
         self.problems: list[str] = []
         self.changed: list[str] = []
+        self.caucus_last: dict = {}
         self.ctx = ssl.create_default_context()
         if CERT.exists():
             self.ctx.load_verify_locations(cafile=str(CERT))
@@ -281,6 +289,20 @@ class Run:
             raise
         finally:
             self.last[kind] = time.monotonic()
+
+    def caucus_get(self, url: str, binary: bool = False):
+        """A page or portrait from a caucus website, 3.2 seconds after the last request to the same one. Never the General
+        Assembly's own website, whose robots.txt closes its photos."""
+        host = url.split("/")[2].lower()
+        if host.endswith("cga.ct.gov") or "/wp-admin/" in url or (host.endswith("cthousegop.com") and "/api/" in url):
+            raise FetchError(f"not read: {url}")
+        wait = self.caucus_last.get(host, -99.0) + CAUCUS_DELAY - time.monotonic()
+        if wait > 0:
+            time.sleep(wait)
+        try:
+            return fetch(url, timeout=60, tries=2, binary=binary)
+        finally:
+            self.caucus_last[host] = time.monotonic()
 
     def out_of_time(self) -> bool:
         now = time.monotonic()
@@ -1572,12 +1594,71 @@ def update(data, today: dt.date, args) -> Run:
                 saved = update_votes(run, y, members, meta, sessions or {})
                 journals = update_journals(run, y, meta)
                 apply_journals(run, y, saved, journals, members, meta)
+            if not args.skip_photos and not run.out_of_time():
+                update_photos(run, members, meta)
     except FetchError as e:
         run.problem(f"the General Assembly’s website could not be read ({e}); kept the saved votes")
     finally:
         save_members(run, members)
         finish(run, meta)
     return run
+
+
+def update_photos(run: Run, members: dict, meta: dict) -> None:
+    """Each current member's official portrait from their caucus website. The caucus pages are read about once a week (or
+    sooner when a member has no portrait yet); a portrait is used only when its chamber and district match and the caucus
+    names the same member (last name). Saved again when its address changes."""
+    cur = [m for m in members.values() if m.get("current")]
+    missing = [m for m in cur if not (run.dir / "photos" / f"{m['id']}.jpg").exists()]
+    week = (run.today - dt.timedelta(days=7)).isoformat()
+    if (meta.get("photos_checked") or "") <= week or (missing and (meta.get("photos_checked") or "") < run.today.isoformat()):
+        notes = []
+        try:
+            found = ct_caucus.photos(run.caucus_get, problems=notes)
+        except (FetchError, ValueError) as e:
+            print(f"  Connecticut: the caucus websites could not be read ({e}); portraits tried again on the next run", flush=True)
+            found = None
+        if found is not None:
+            for n in notes:
+                print(f"  Connecticut portraits: {n}", flush=True)
+            for m in cur:
+                e = found.get((m["ch"], str(m["d"])))
+                if not e:
+                    print(f"  Connecticut: no caucus portrait for {m['name']} ({CODE[m['ch']]} District {m['d']})", flush=True)
+                elif ct_caucus.norm(m["last"]) not in ct_caucus.norm(e["name"]):
+                    print(f"  Connecticut: the {e['source']} lists {e['name']} for {CODE[m['ch']]} District {m['d']}, not "
+                          f"{m['name']}; portrait not changed", flush=True)
+                else:
+                    m["photo_src"] = e["photo"]
+            meta["photos_checked"] = run.today.isoformat()
+    for m in sorted(cur, key=lambda m: m["id"]):
+        src = m.get("photo_src", "")
+        if src and not run.out_of_time() and (m.get("photo_saved") != src or not (run.dir / "photos" / f"{m['id']}.jpg").exists()):
+            if save_photo(run, m, src):
+                m["photo_saved"] = src
+
+
+def save_photo(run: Run, m: dict, url: str) -> bool:
+    """The official portrait, cropped to the page's size (a transparent background becomes white). False if it could not
+    be read (tried again on the next run)."""
+    from PIL import Image, ImageOps
+    photos = run.dir / "photos"
+    photos.mkdir(parents=True, exist_ok=True)
+    try:
+        img = ImageOps.exif_transpose(Image.open(io.BytesIO(run.caucus_get(url, binary=True))))
+        if img.mode in ("RGBA", "LA", "P"):
+            img = img.convert("RGBA")
+            back = Image.new("RGBA", img.size, (255, 255, 255, 255))
+            back.alpha_composite(img)
+            img = back
+        img = ImageOps.fit(img.convert("RGB"), PHOTO_SIZE, Image.LANCZOS, centering=(0.5, 0.25))
+        out = io.BytesIO()
+        img.save(out, "JPEG", quality=82, optimize=True, progressive=True)
+        (photos / f"{m['id']}.jpg").write_bytes(out.getvalue())
+        return True
+    except Exception as e:      # a missing portrait never stops the update
+        print(f"  photo for {m['name']} could not be read ({type(e).__name__})", flush=True)
+        return False
 
 
 def public_config(meta: dict) -> dict:
