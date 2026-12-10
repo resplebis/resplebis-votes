@@ -975,6 +975,7 @@ def update_photos(run: Run, members: dict) -> None:
     portrait yet is tried again after a month, at most RETRY_PHOTOS of them per run (oldest first)."""
     month = (run.today - dt.timedelta(days=30)).isoformat()
     retries = 0
+    roster = None          # the Senate roster's name for each district's portrait, read only when a senator needs one
     for m in sorted(members.values(), key=lambda m: (m.get("photo_missing") or "", m["id"])):
         if not m.get("current") or run.out_of_time():
             continue
@@ -990,6 +991,17 @@ def update_photos(run: Run, members: dict) -> None:
             continue
         if not have and (m.get("photo_missing") or "") > month:
             continue
+        if m["ch"] == "s":
+            # Senate portraits are filed by district: use one only when the roster names this senator for it.
+            if roster is None:
+                try:
+                    page = run.get(f"{SITE}/senate/members/senate_roster.aspx")
+                    roster = {str(int(d)): n for n, d in re.findall(r"<img alt=\"Senator ([^\"]+)\" src='/senate/images/senators/(\d+)\.jpg'", page)}
+                except FetchError as e:
+                    print(f"  the Senate roster could not be read ({e}); senators' portraits tried again on the next run", flush=True)
+                    roster = {}
+            if fold(m["last"]) not in fold(roster.get(m["d"], "")):
+                continue
         if not have and m.get("photo_missing"):
             if retries >= RETRY_PHOTOS:
                 continue
