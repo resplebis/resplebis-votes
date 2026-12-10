@@ -1,0 +1,41 @@
+# NEW HAMPSHIRE EDITOR'S HIGHLIGHTS (votes.resplebis.com/states/new-hampshire)
+#
+# Works like the Congress highlights.yml. These lead the New Hampshire page, newest first. Each
+# highlight follows a bill through every floor roll call on it, in both chambers. When a new
+# roll call happens on a tracked bill, it is added automatically the next morning.
+#
+# How to edit on GitHub.com: open this file, click the pencil icon, make the change, then
+# click "Commit changes". The site updates within a few minutes. Full instructions: EDITING.md
+#
+# Fields:
+#   headline   (required) what readers see as the card title
+#   short      (optional) a short name used in vote lists
+#   topic      (optional) one topic id from states/nh/topics.yml, e.g. ice, budget, energy
+#   track      (required) the bill number(s), e.g. HB 2 or SB 295. Resolutions and constitutional
+#              amendments work too: HR 6, HCR 2, HJR 1, CACR 1. Leave off the letters the General
+#              Court adds after some numbers (SB 20-FN is SB 20). New Hampshire numbers its bills
+#              by year: 2025's run from HB 1 and SB 1, and 2026's start again.
+#   session    (optional) the year the bill was filed for, e.g. 2025. A 2025 bill kept in committee
+#              into 2026 is listed by the General Court under 2026; use 2026 for it. Defaults to
+#              the year in "added".
+#   votes      (optional) single roll calls not tied to a tracked bill, e.g. [House 2025 #36]: the
+#              year and the roll call number on the General Court's roll call page (numbers start
+#              again each year in each chamber)
+#   summary    (optional) your plain-English summary. Shown as "Res Plebis summary".
+#   note       (optional) a short factual note shown under the summary
+#   added      (required) the date you added it, YYYY-MM-DD
+#   hide       (optional) set to true to take a highlight off the page without deleting it
+#
+# Only roll call votes appear. Many votes in the General Court are taken by voice or by a
+# division (a count without names); a bill passed that way shows no votes here until a roll
+# call is taken on it.
+#
+# Example (delete the # signs to use it):
+#
+# - headline: State budget for 2026 and 2027
+#   short: State budget
+#   topic: budget
+#   track: [HB 1, HB 2]
+#   session: 2025
+#   added: 2026-12-10
+#   summary: One to three plain-English sentences in Res Plebis's voice.

@@ -211,6 +211,16 @@ Vermont sources (no key; legislature.vermont.gov, 31 seconds between requests, a
 | Bills | `/bill/loadBillActs/2026/regular` (Act numbers, titles), `/bill/loadBillsVetoed/2026`, read once a day; `/bill/status/2026/H.454` (title, last recorded action), read when a bill first has a roll call and weekly until it is settled. Kept in `bills/{session}.json`. |
 | Map, lookup | Census TIGERweb House and Senate layers, `make_state_map.py VT --separate` (keys are the Census Bureau's district names; the Senate's differ slightly from the Legislature's, "Chittenden South East"); Census geocoder |
 
+New Hampshire sources (no key; gc.nh.gov, 12 seconds between requests, as its robots.txt asks for 11. The General Court's ODBC database login is not used):
+
+| What | Source |
+|---|---|
+| Votes | `/bill_status/legacy/bs2016/Roll_calls/billstatus_rcdetails.aspx?vs={n}&sy={year}&lb={H\|S}`: each roll call (numbered through the year in each chamber) with the date, question, totals and every member's name, party, county, district and vote (Yea, Nay, Not Voting, Excused, Presiding). `/dynamicdatadump/RollCallSummary.txt` (the current year's roll calls and their bills) says which numbers are new; past years are read until three numbers in a row list no one. Read pages are kept in `rollcalls/{year}.json`. Ids: `2025rs-h-36` (House roll call 36 of 2025). |
+| Which bill | The current year: `RollCallSummary.txt`. Earlier: `/dynamicdatadump/Docket.txt`, the docket entry with the same day and tally ("Inexpedient to Legislate: MF RC 167-190 02/20/2025 HJ 6 P. 29"); same-day ties are ordered by journal page or settled by the bill's own roll call list, `Roll_calls/Billstatus_billrollcalls.aspx?lsr={lsr}&sy={year}`. A roll call the docket records only as a division (DV) is matched when the journal page order agrees. |
+| Members | Everyone named on a roll call (district, party, first and last roll call). `/dynamicdatadump/legislators.txt` (current members) and `/downloads/members.txt` (UTF-16; email, phone, committees). Ids are kept in `meta.json` (`member_ids`). |
+| Bills | `/bill_status/legacy/bs2016/results.aspx?txtsessionyear={year}` (every bill of a year: title, General Court status, House and Senate status, chapter of law), read daily during the year. A bill kept in committee into the next year is listed under that year. Kept in `bills/{session}.json`. |
+| Map, lookup | Census TIGERweb House and Senate layers, `make_state_map.py NH --separate`. The Census Bureau draws the 164 House districts that are not floterial; the 39 floterial districts and the districts under each come from RSA 662:5 (`/rsa/html/LXIII/662/662-5.htm`), read monthly, and reach the page as `CFG.over`. Census geocoder |
+
 Adding a state: write `pipeline/state_<st>.py` with a `CONFIG` and `update()` like Maryland's
 or Virginia's (plus `parse_bill`, `bill_label`, and optionally `bill_url`, `area_key`,
 `public_config`, `KEY_STEP`, `AMEND`), add it to `pipeline/state_connectors.py`, run

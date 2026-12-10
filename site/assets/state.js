@@ -146,9 +146,14 @@
   // District of each voter on the day of the vote (members can change seats), from the vote record.
   const dOf = id => (CUR && CUR.d && CUR.d[id]) || (BY_MID[id] && BY_MID[id].d) || '';
   const nameOf = id => (BY_MID[id] && BY_MID[id].name) || id;
+  // New Hampshire: a floterial House district is laid over two or more others ("Belknap 08" over "Belknap 03" and
+  // "Belknap 04"). The map draws the others; each one also counts the floterial district's representatives.
+  const over = () => CFG.over || {};          // CFG arrives with the page's data
+  const inArea = (d, sd) => d === sd || (over()[d] || []).includes(sd);
+  const floatersOver = sd => Object.keys(over()).filter(f => over()[f].includes(sd));
   function unitVoters(sd) {
     if (!shading()) return [];
-    return Object.keys(CUR.pos).filter(id => SEP || WARDS || CUR.ch === 'h' ? dOf(id) === sd : num(dOf(id)) === num(sd));
+    return Object.keys(CUR.pos).filter(id => SEP ? inArea(dOf(id), sd) : WARDS || CUR.ch === 'h' ? dOf(id) === sd : num(dOf(id)) === num(sd));
   }
   function counts(sd) {
     const t = [0, 0, 0];
@@ -203,7 +208,7 @@
   function tipHtml(sd) {
     const label = '<b>' + (SEP ? esc(distName(S.layer + sd)) : WARDS ? esc(seatName(sd)) : 'District ' + esc(CUR && CUR.ch === 's' ? num(sd) : sd)) + '</b>';
     if (!shading()) {
-      const ms = CUR_MEM.filter(m => SEP ? m.ch === S.layer && m.d === sd : WARDS ? m.d === sd : m.ch === 'h' ? m.d === sd : num(m.d) === num(sd));
+      const ms = CUR_MEM.filter(m => SEP ? m.ch === S.layer && inArea(m.d, sd) : WARDS ? m.d === sd : m.ch === 'h' ? m.d === sd : num(m.d) === num(sd));
       return label + ms.map(m => esc(m.name) + (m.party ? ' (' + esc(m.party) + ')' : '')).join('<br>');
     }
     const ids = unitVoters(sd);
@@ -219,7 +224,7 @@
     const P = LD(), sw = w => ' stroke-width="' + (w * upp).toFixed(2) + '"';
     let sel = '';
     if (SEP) {
-      if (S.dist && S.dist[0] === S.layer && P[S.dist.slice(1)]) sel += '<path class="sel"' + sw(2.6) + ' d="' + P[S.dist.slice(1)] + '"/>';
+      if (S.dist && S.dist[0] === S.layer) (P[S.dist.slice(1)] ? [S.dist.slice(1)] : over()[S.dist.slice(1)] || []).forEach(sd => { if (P[sd]) sel += '<path class="sel"' + sw(2.6) + ' d="' + P[sd] + '"/>'; });
       if (S.you && P[S.you[S.layer]]) sel += '<path class="you"' + sw(1.8) + ' d="' + P[S.you[S.layer]] + '"/>';
     } else {
       if (S.dist) sel += SUBS.filter(sd => num(sd) === S.dist).map(sd => '<path class="sel"' + sw(2.6) + ' d="' + GEO.d[sd] + '"/>').join('');
@@ -228,7 +233,7 @@
     $('#g-sel').innerHTML = sel;
     $('#legend').innerHTML = shading() ? legendHtml() : '';
     $('#legend-note').textContent = !shading() ? (SEP && CUR ? 'This map shows ' + chWord(S.layer) + ' districts; the vote above was in the ' + chName(CUR.ch) + '. Switch to the ' + chWord(CUR.ch) + ' map to see it.' : '') :
-      (SEP ? 'Each district is shaded by its ' + memberWord(CUR.ch) + '’s vote.' : WARDS ? 'Each ward is shaded by its ward Councilmember’s vote.' : CUR.ch === 'h' ? 'Each district' + (SUBS.length > CFG.districts ? ' or subdistrict' : '') + ' is shaded by how its ' + memberWord('h') + 's voted.' : 'Each district is shaded by its senator’s vote.') + ' Only Yea and Nay votes count toward the shading.';
+      (SEP ? (CUR.ch === 'h' && Object.keys(over()).length ? 'Each district is shaded by how its ' + memberWord('h') + 's voted, counting the ' + memberWord('h') + 's of any floterial district laid over it.' : 'Each district is shaded by its ' + memberWord(CUR.ch) + '’s vote.') : WARDS ? 'Each ward is shaded by its ward Councilmember’s vote.' : CUR.ch === 'h' ? 'Each district' + (SUBS.length > CFG.districts ? ' or subdistrict' : '') + ' is shaded by how its ' + memberWord('h') + 's voted.' : 'Each district is shaded by its senator’s vote.') + ' Only Yea and Nay votes count toward the shading.';
     if (WARDS) renderCitywide();
     renderMapTable();
   }
@@ -377,17 +382,19 @@
   }
   // Separate layout (Virginia): one member per district; an address gives one House and one Senate district.
   function chamberBlock(ch, d, expanded) {
-    const ms = CUR_MEM.filter(m => m.ch === ch && m.d === d);
-    return '<div class="chamber-head"><h3>' + esc(chName(ch)) + '</h3><span>' + esc(distName(ch + d)) + '</span></div>' +
+    const ms = CUR_MEM.filter(m => m.ch === ch && inArea(m.d, d)), fl = ch === 'h' ? floatersOver(d) : [];
+    return '<div class="chamber-head"><h3>' + esc(chName(ch)) + '</h3><span>' + esc([distName(ch + d)].concat(fl.map(f => distName(ch + f))).join(' + ')) + '</span></div>' +
       (ms.length ? ms.map(m => card(m, expanded)).join('') : '<div class="vacant">' + esc(distName(ch + d)) + ' is vacant on the official list.</div>');
   }
   function districtSummary(ch, d) {
     if (!CUR || CUR.ch !== ch) return '';
-    const ids = Object.keys(CUR.pos).filter(id => dOf(id) === d);
+    const ids = Object.keys(CUR.pos).filter(id => ch === 'h' ? inArea(dOf(id), d) : dOf(id) === d);
     // A district with more than one member (Vermont): each vote with the member's name.
     const many = ids.length > 1, who = id => many ? esc(nameOf(id)) + ' ' : '';
-    return '<p class="del-summary">On the vote on the map (' + esc(chName(CUR.ch)) + ', ' + apDate(CUR.date, false) + '), ' + esc(distName(ch + d)) + '’s ' +
-      esc(memberWord(ch)) + (many ? 's' : '') + ': ' + (ids.map(id => who(id) + '<b>' + esc(WORD[CUR.pos[id]]) + '</b>').join(' · ') || 'no record') + '</p>';
+    const fl = ch === 'h' ? floatersOver(d) : [];
+    return '<p class="del-summary">On the vote on the map (' + esc(chName(CUR.ch)) + ', ' + apDate(CUR.date, false) + '), ' +
+      (fl.length ? 'the ' + esc(memberWord(ch)) + 's for ' + esc([distName(ch + d)].concat(fl.map(f => distName(ch + f))).join(' and ')) + ': '
+        : esc(distName(ch + d)) + '’s ' + esc(memberWord(ch)) + (many ? 's' : '') + ': ') + (ids.map(id => who(id) + '<b>' + esc(WORD[CUR.pos[id]]) + '</b>').join(' · ') || 'no record') + '</p>';
   }
   function renderPanelSep() {
     const p = $('#panel');
@@ -473,7 +480,8 @@
     renderPanel(); paintMap(); syncHash();
     if (scroll) $('#panel').scrollIntoView({behavior: smooth(), block: 'start'});
     // Recent votes, from the file for each district shown (Virginia: "h78" and "s14"; Maryland: "42").
-    const keys = SEP ? (sub ? ['s' + sub.s, 'h' + sub.h] : [n]) : WARDS ? [n, 'AL'] : [n];
+    let keys = SEP ? (sub ? ['s' + sub.s, 'h' + sub.h] : [n]) : WARDS ? [n, 'AL'] : [n];
+    if (SEP) keys = keys.concat(...keys.filter(k => k[0] === 'h').map(k => floatersOver(k.slice(1)).map(f => 'h' + f)));
     const want = JSON.stringify([S.dist, S.you]);
     for (const k of keys) {
       try { histData.set(k, await once(histCache, k, 'data/history/' + k + '.json')); if (JSON.stringify([S.dist, S.you]) === want) renderPanel(); } catch (e) { /* recent votes are optional */ }

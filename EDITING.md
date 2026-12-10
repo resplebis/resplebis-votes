@@ -606,6 +606,38 @@ Differences worth knowing:
 - The General Assembly elected Nov. 3, 2026 takes office Jan. 6, 2027. The page switches to its members
   once the Legislature lists them; the 2025-2026 votes stay on the page with the members who cast them.
 
+**New Hampshire** (https://votes.resplebis.com/states/new-hampshire) has its own
+https://github.com/resplebis/resplebis-votes/blob/main/states/nh/highlights.yml and
+https://github.com/resplebis/resplebis-votes/blob/main/states/nh/topics.yml (same topic ids).
+Differences worth knowing:
+
+- The House has 400 seats in 203 districts, known by county and number (Belknap 6); most elect several
+  representatives. 39 of them are floterial districts, laid over two or more smaller districts (Belknap 8
+  covers Belknap 3 and 4). The map draws the smaller districts; each is shaded by its own representatives
+  and those of any floterial district over it, and its panel lists both. The 24 Senate districts are drawn
+  separately.
+- Bills are numbered by year, like `track: [HB 2]` or `track: [SB 295]` with `session: 2025`. Leave off the
+  letters the General Court adds after some numbers (SB 20-FN is SB 20). A 2025 bill kept in committee into
+  2026 is listed under 2026, so use `session: 2026` for it. Resolutions and constitutional amendments work
+  too: `HR 6`, `HCR 2`, `HJR 1`, `CACR 1`.
+- A single roll call is written like `votes: [House 2025 #36]`: the year and the roll call number on the
+  General Court's roll call page (numbers start again each year in each chamber).
+- Votes come from the General Court's roll call pages, which list every member with their vote. A vote is
+  shown when every name matches one member and the Yeas and Nays add up to the printed totals; anything else
+  is held back and listed at the bottom of the page. Each vote says what the motion was (Ought to Pass,
+  Inexpedient to Legislate, Table, a floor amendment, Concur, a Committee of Conference report, a veto
+  override) and whether it was adopted, from the bill's docket.
+- Not listed: votes by voice or by division (a count without names), roll calls not tied to a bill (the
+  House rules, for example), and committee votes. Leadership posts are not shown: the General Court's
+  member files do not list them. Each vote names the member who presided.
+- Members show initials, not photos. Phone numbers and email addresses are from the General Court's member
+  file.
+- Seat changes need no editing: a member is counted from the first roll call that lists them to the last.
+- The General Court elected Nov. 3, 2026 took office Dec. 2, 2026. Until its member lists change, the page
+  shows the 2025-2026 members, with a note; the 2025-2026 votes stay with the members who cast them.
+- gc.nh.gov asks automated readers to wait 11 seconds between requests; the update waits 12, so a busy week
+  can take a few days to catch up.
+
 ## 4. Run an update right now
 
 Go to https://github.com/resplebis/resplebis-votes/actions/workflows/update.yml, click
