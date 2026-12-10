@@ -338,7 +338,10 @@
    "since": "2026-01-06",
    "since_exact": true,
    "leader": null,
-   "role": ""
+   "role": "",
+   "email": "Karen.Lueders@vtleg.gov",
+   "phone": "(802) 828-2228",
+   "details_read": "2026-12-10"
   },
   {
    "id": "h-jubilee-mcgill",
@@ -378,7 +381,10 @@
    "since": "2025-01-08",
    "since_exact": false,
    "leader": null,
-   "role": ""
+   "role": "",
+   "email": "jmcgill@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "details_read": "2026-12-10"
   },
   {
    "id": "h-james-jim-casey",
@@ -418,7 +424,10 @@
    "since": "2025-01-08",
    "since_exact": false,
    "leader": null,
-   "role": ""
+   "role": "",
+   "email": "jcasey@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "details_read": "2026-12-10"
   },
   {
    "id": "h-jonathan-cooper",
@@ -458,7 +467,10 @@
    "since": "2025-01-08",
    "since_exact": false,
    "leader": null,
-   "role": ""
+   "role": "",
+   "email": "jcooper@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "details_read": "2026-12-10"
   },
   {
    "id": "h-timothy-r-corcoran",
@@ -498,7 +510,10 @@
    "since": "2025-01-08",
    "since_exact": false,
    "leader": null,
-   "role": ""
+   "role": "",
+   "email": "tcorcoran@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "details_read": "2026-12-10"
   },
   {
    "id": "h-william-will-greer",
@@ -538,7 +553,10 @@
    "since": "2025-01-08",
    "since_exact": false,
    "leader": null,
-   "role": ""
+   "role": "",
+   "email": "wgreer@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "details_read": "2026-12-10"
   },
   {
    "id": "h-david-durfee",
