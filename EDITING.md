@@ -510,6 +510,59 @@ Differences worth knowing:
 - The members elected Nov. 3, 2026 take office as the 195th General Court on Jan. 6, 2027. The page
   switches to them once the data service lists them; the 2025-2026 votes stay on the page.
 
+**Maine** (https://votes.resplebis.com/states/maine) has its own
+https://github.com/resplebis/resplebis-votes/blob/main/states/me/highlights.yml and
+https://github.com/resplebis/resplebis-votes/blob/main/states/me/topics.yml (same topic ids).
+Differences worth knowing:
+
+- The 151 House and 35 Senate districts are drawn separately and numbered. The House also seats
+  non-voting representatives of Maine's tribal nations, who have no district and are not on the map.
+- A Legislature sits for two years and numbers its bills once for both: the 132nd Legislature is 2025
+  and 2026. Bills are known by their Legislative Document number, written like `track: [LD 210]`, with
+  `session: 2025` or `session: 2026` (either year of the 132nd). Orders and papers without an LD
+  number work too: `HP 130`, `SP 5`, `HO 8`, `HR 1`. A single roll call is written like
+  `votes: [House 2026 #600]`: the year and the roll call number on the Clerk's sheet (numbers run through
+  both years of a Legislature).
+- Votes come from the official data behind the Legislature's Bill Tracker, which records each roll call
+  and every member's vote. Each House vote links to the House Clerk's roll call sheet (a PDF); each
+  Senate vote links to the Legislature's roll call page.
+- A vote is shown only when every member it lists was serving that day, every member serving that day
+  is listed, and the members' votes add up to the recorded totals. Anything else is held back and listed
+  at the bottom of the page.
+- Each vote says what it was on (a committee report, passage to be engrossed, enactment, an amendment,
+  a veto override). When a motion needed more than a simple majority (an emergency law, a bond issue, a
+  veto override), the vote says how many yes votes it needed. Votes on an amendment show the amendment's
+  sponsor.
+- Where a bill ended up comes from the Legislature's records: the chapter of law it became (cited the
+  Maine way, "Public Law 2025, chapter 640", for both years of the 132nd), or, from the bill's official
+  history, a sustained veto, an accepted Ought Not to Pass report, a disagreement between the chambers,
+  or dying when the Legislature adjourned.
+- Every House vote was checked member by member against the Clerk's roll call sheet, and every Senate
+  vote through May 29, 2025 against the Senate's printed Legislative Record (published only that far).
+  Where the records disagree, the vote carries a note saying so; for the House the page follows the
+  Clerk's sheet. These are written in pipeline/state_me.py (CORRECTIONS).
+- Not listed: votes taken by voice (no names are recorded), the Senate's votes on the governor's nominees
+  (including motions to table them or send them to committee), and a few procedural roll calls not tied
+  to any bill or order (a motion to adjourn, to suspend a House rule), which the Legislature's vote data
+  leaves out (the House Clerk's sheets for them are at
+  https://legislature.maine.gov/house/house/Documents/RollCallPDF). Committee votes are not included.
+- Photos are the Legislature's official portraits, credited to the Maine House of Representatives and
+  the Maine Senate. Phone numbers and email addresses are the Legislature's.
+- **Seat changes:** the House's member list marks a representative who resigned or died, and the update
+  reads the date from that member's page. A member who arrives mid-term (after a special election) is
+  counted from the first member list or roll call that names them, so no earlier vote leaves the page, and
+  the update reports a problem until their first day is written in pipeline/state_me.py (CHANGES, with
+  `"leg": 133` for the 133rd Legislature). A senator who leaves, or any member who drops off the lists
+  without a date, is also reported: add their last day to CHANGES the same way; until then, votes that do
+  not list them are held back.
+- Leadership posts (Majority and Minority Leader) are shown once the House's list of current members
+  names both parties' leaders.
+- The 133rd Legislature, elected Nov. 3, 2026, took office Dec. 2, 2026; its first regular session
+  opens Jan. 6, 2027. The 2025-2026 votes stay on the page with the members who cast them.
+- legislature.maine.gov asks automated readers not to use its older bill status pages (LawMakerWeb), so
+  the update never reads them; the page only links readers to them. The Legislature's older address,
+  www.mainelegislature.org, asks AI tools not to read it, and the update never uses it.
+
 ## 4. Run an update right now
 
 Go to https://github.com/resplebis/resplebis-votes/actions/workflows/update.yml, click

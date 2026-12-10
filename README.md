@@ -191,6 +191,17 @@ Massachusetts sources (no key; malegislature.gov, whose robots.txt closes nothin
 | Members | `/api/GeneralCourts/194/LegislativeMembers` and `/…/LegislativeMembers/{code}` (name, branch, district, party, leadership post, email, room, phone). Service dates: `CHANGES` in `state_ma.py`, from the House and Senate Journals. `/Legislators/Members/House` and `/Senate` (the members serving now) are compared with it once a week. |
 | Map, lookup | Census TIGERweb 500K House and Senate layers, `make_state_map.py MA --separate --offset 0.0008` (keys are the Census Bureau's district names; `dnames` in the page settings gives the Legislature's); Census geocoder |
 
+Maine sources (no key; legislature.maine.gov, one request a second. Its robots.txt closes `/LawMakerWeb` and two bill search pages, which are never read, only linked; www.mainelegislature.org asks AI tools to stay out and is never used):
+
+| What | Source |
+|---|---|
+| Votes | `/backendLM/breeze/data/Rollcall?$filter=SessionID eq 16` (every roll call of the 132nd Legislature: chamber, number, date, motion, outcome, totals, votes required) and `/backendLM/breeze/data/RollcallDetail?$filter=RollcallID ge … and RollcallID le …` (each member's mark: Y, N, X not voting, E excused, Z restricted). Kept in `rollcalls/{session}.json`; a roll call's member votes are read once. Ids: `2025rs-h-254` (the 132nd Legislature is session `2025rs`). `LegislativeSession` gives each Legislature's SessionID. |
+| Bills, amendments | `/backendLM/breeze/data/LegislativeItem?$filter=LegislativeItemID eq …&$expand=Amendments` (LD and paper number, title, governor's action, chapter, amendments with filing number and sponsor). Kept in `bills/{session}.json`. Readers are linked to `/LawMakerWeb/summary.asp?ID=…`. |
+| Tally sheets | `/house/house/Documents/RollCallPDF?Legislature=132` lists the House Clerk's PDFs (`/house/Repository/Documents/132/RollCalls/…pdf`), linked from each House vote. Senate votes link to `/LawMakerWeb/rollcall.asp?ID=…&chamber=S&serialnumber=…`. |
+| Members | `/backendLM/breeze/data/Member` (member codes, one per chamber; name, town, party). `/house/house/MemberProfiles/List?sort=district&Legislature=132` and `=133` (who held each House seat; party, town, email, committees, photo), `/house/house/Home/ExportActiveMembers?format=csv` (phone, leadership post), `/senate/district-listing/9526` and `/DistrictN` (senators now: party, county, phone, email, photo). The 132nd Senate is `SENATE_132` in `state_me.py`, from the Senate Legislative Record of Dec. 4, 2024. A representative the House list marks "Resigned" or "Deceased": the date from `/house/MemberProfiles/Details/{id}?Legislature=132` ("Resigned: Nov 16, 2026"), read once. Arrivals mid-term and Senate changes: `CHANGES` in `state_me.py`. |
+| Bill outcomes | A chapter and law type from `LegislativeItem`; otherwise the last entries of the bill's official history, `/backendLM/breeze/data/Stamp?$filter=LegislativeItemID ge … and LegislativeItemID le …` (vetoes, bills that died), kept in `bills/{session}.json`. |
+| Map, lookup | Census TIGERweb House and Senate layers, `make_state_map.py ME --separate`; Census geocoder |
+
 Adding a state: write `pipeline/state_<st>.py` with a `CONFIG` and `update()` like Maryland's
 or Virginia's (plus `parse_bill`, `bill_label`, and optionally `bill_url`, `area_key`,
 `public_config`, `KEY_STEP`, `AMEND`), add it to `pipeline/state_connectors.py`, run

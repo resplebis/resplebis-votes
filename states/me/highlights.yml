@@ -1,0 +1,35 @@
+# MAINE EDITOR'S HIGHLIGHTS (votes.resplebis.com/states/maine)
+#
+# Works like the Congress highlights.yml. These lead the Maine page, newest first. Each
+# highlight follows a bill through every floor vote on it, in both chambers. When a new vote
+# happens on a tracked bill, it is added automatically the next morning.
+#
+# How to edit on GitHub.com: open this file, click the pencil icon, make the change, then
+# click "Commit changes". The site updates within a few minutes. Full instructions: EDITING.md
+#
+# Fields:
+#   headline   (required) what readers see as the card title
+#   short      (optional) a short name used in vote lists
+#   topic      (optional) one topic id from states/me/topics.yml, e.g. ice, budget, energy
+#   track      (required) the bill number(s), e.g. LD 210 (a Legislative Document number). Orders
+#              and papers without an LD number work too: HP 130, SP 5, HO 8, HR 1. Each Legislature
+#              numbers its bills once for its two years: the 132nd's (2025 and 2026) run from LD 1;
+#              the 133rd's start again in 2027.
+#   session    (optional) either year of the Legislature the numbers belong to: 2025 or 2026 for
+#              the 132nd, 2027 or 2028 for the 133rd. Defaults to the year in "added".
+#   votes      (optional) single roll calls not tied to a tracked bill, e.g. [House 2026 #600]: the year
+#              and the roll call number on the Clerk's sheet (numbers run through both years)
+#   summary    (optional) your plain-English summary. Shown as "Res Plebis summary".
+#   note       (optional) a short factual note shown under the summary
+#   added      (required) the date you added it, YYYY-MM-DD
+#   hide       (optional) set to true to take a highlight off the page without deleting it
+#
+# Example (delete the # signs to use it):
+#
+# - headline: Two-year state budget (2025)
+#   short: State budget
+#   topic: budget
+#   track: [LD 210]
+#   session: 2025
+#   added: 2026-12-10
+#   summary: One to three plain-English sentences in Res Plebis's voice.

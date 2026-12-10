@@ -138,7 +138,8 @@ def load_state_highlights(path: Path, st: str, mod, topic_ids: list[str], bills_
         for t in track:
             k = mod.parse_bill(str(t))
             if not k:
-                raise ConfigError(f'{where}: "{t}" is not a {mod.CONFIG["name"]} bill number this site understands. Examples: HB 1, SB 2, HJ 3.')
+                raise ConfigError(f'{where}: "{t}" is not a {mod.CONFIG["name"]} bill number this site understands. '
+                                  f'Examples: {getattr(mod, "BILL_EXAMPLES", "HB 1, SB 2, HJ 3")}.')
             # D.C. numbers carry their Council Period (B26-0123), so the number alone names the session.
             s_k = mod.session_of_bill(k) if hasattr(mod, "session_of_bill") else session
             keys.append(f"{s_k}:{k}")
@@ -150,7 +151,12 @@ def load_state_highlights(path: Path, st: str, mod, topic_ids: list[str], bills_
             m = VOTE_REF.match(str(v))
             if not m:
                 raise ConfigError(f'{where}: the vote "{v}" should look like  House 2027 #62  or  Senate 2027 #100')
-            sess = m.group(2).lower() if "s" in m.group(2).lower() else f"{m.group(2)}rs"
+            if hasattr(mod, "vote_session"):         # Maine: roll calls are numbered through both years of a Legislature
+                sess = mod.vote_session(m.group(2))
+                if not sess:
+                    raise ConfigError(f'{where}: the vote "{v}" should look like  House 2027 #62  or  Senate 2027 #100')
+            else:
+                sess = m.group(2).lower() if "s" in m.group(2).lower() else f"{m.group(2)}rs"
             votes.append(f"{sess}-{'h' if m.group(1).lower() == 'house' else 's'}-{int(m.group(3))}")
         if not keys and not votes:
             raise ConfigError(f"{where}: list at least one bill number under track: (or a roll call under votes:).")
@@ -284,7 +290,7 @@ def build_state(st: str, mod, data: Path, out: Path, site: Path, today: dt.date,
         sess, key = h["keys"][0].split(":") if h["keys"] else (None, None)
         b = bills_by_session.get(sess, {}).get(key, {}) if key else {}
         chambers = {index[i]["ch"] for i in steps}
-        passed_one = any(index[i]["sig"] and index[i]["res"] == "Passed" for i in steps)
+        passed_one = any(index[i]["sig"] and index[i]["res"] in ("Passed", "Prevailed") for i in steps)      # Maine: "Prevailed"
         bicameral = len(cfg["chambers"]) == 2
         waiting = ("s" if chambers == {"h"} else "h") if bicameral and len(chambers) == 1 and passed_one and not b.get("passed") and not b.get("over") else None
         editor.append({"kind": "editor", "id": h["id"], "headline": h["headline"], "short": h["short"], "topic": h["topic"],
