@@ -1,0 +1,3013 @@
+{
+ "checked": "2026-12-10",
+ "members": [
+  {
+   "id": "rep_abdullahi_munira_1",
+   "ch": "h",
+   "name": "Munira Abdullahi",
+   "last": "Abdullahi",
+   "first": "Munira",
+   "party": "D",
+   "d": "9",
+   "current": true,
+   "terms": [
+    {
+     "d": "9",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/munira-abdullahi",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_abrams_cindy_1",
+   "ch": "h",
+   "name": "Cindy Abrams",
+   "last": "Abrams",
+   "first": "Cindy",
+   "party": "R",
+   "d": "29",
+   "current": true,
+   "terms": [
+    {
+     "d": "29",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/cindy-abrams",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_arthur_sarah_1",
+   "ch": "h",
+   "name": "Sarah Fowler Arthur",
+   "last": "Fowler Arthur",
+   "first": "Sarah",
+   "party": "R",
+   "d": "99",
+   "current": true,
+   "terms": [
+    {
+     "d": "99",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/sarah-fowler-arthur",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_bailey_ashley_1",
+   "ch": "h",
+   "name": "Ashley Bryant Bailey",
+   "last": "Bryant Bailey",
+   "first": "Ashley",
+   "party": "D",
+   "d": "26",
+   "current": true,
+   "terms": [
+    {
+     "d": "26",
+     "from": "2025-10-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-10-01",
+   "since_exact": true,
+   "url": "https://ohiohouse.gov/members/ashley-bryant-bailey",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_baker_rachel_1",
+   "ch": "h",
+   "name": "Rachel B. Baker",
+   "last": "Baker",
+   "first": "Rachel",
+   "party": "D",
+   "d": "27",
+   "current": true,
+   "terms": [
+    {
+     "d": "27",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/rachel-b-baker",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_barhorst_tim_1",
+   "ch": "h",
+   "name": "Tim Barhorst",
+   "last": "Barhorst",
+   "first": "Tim",
+   "party": "R",
+   "d": "85",
+   "current": true,
+   "terms": [
+    {
+     "d": "85",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/tim-barhorst",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_bird_adam_1",
+   "ch": "h",
+   "name": "Adam C. Bird",
+   "last": "Bird",
+   "first": "Adam",
+   "party": "R",
+   "d": "63",
+   "current": true,
+   "terms": [
+    {
+     "d": "63",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/adam-c-bird",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_brennan_sean_1",
+   "ch": "h",
+   "name": "Sean P. Brennan",
+   "last": "Brennan",
+   "first": "Sean",
+   "party": "D",
+   "d": "14",
+   "current": true,
+   "terms": [
+    {
+     "d": "14",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/sean-p-brennan",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_brent_juanita_1",
+   "ch": "h",
+   "name": "Juanita O. Brent",
+   "last": "Brent",
+   "first": "Juanita",
+   "party": "D",
+   "d": "18",
+   "current": true,
+   "terms": [
+    {
+     "d": "18",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/juanita-o-brent",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_brewer_darnell_1",
+   "ch": "h",
+   "name": "Darnell T. Brewer",
+   "last": "Brewer",
+   "first": "Darnell",
+   "party": "D",
+   "d": "22",
+   "current": true,
+   "terms": [
+    {
+     "d": "22",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/darnell-t-brewer",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_brownlee_karen_1",
+   "ch": "h",
+   "name": "Karen Brownlee",
+   "last": "Brownlee",
+   "first": "Karen",
+   "party": "D",
+   "d": "28",
+   "current": true,
+   "terms": [
+    {
+     "d": "28",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/karen-brownlee",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_callender_jamie_1",
+   "ch": "h",
+   "name": "Jamie Callender",
+   "last": "Callender",
+   "first": "Jamie",
+   "party": "R",
+   "d": "57",
+   "current": true,
+   "terms": [
+    {
+     "d": "57",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/jamie-callender",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_claggett_thaddeus_1",
+   "ch": "h",
+   "name": "Thaddeus J. Claggett",
+   "last": "Claggett",
+   "first": "Thaddeus",
+   "party": "R",
+   "d": "68",
+   "current": true,
+   "terms": [
+    {
+     "d": "68",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/thaddeus-j-claggett",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_click_gary_1",
+   "ch": "h",
+   "name": "Gary Click",
+   "last": "Click",
+   "first": "Gary",
+   "party": "R",
+   "d": "88",
+   "current": true,
+   "terms": [
+    {
+     "d": "88",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/gary-click",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_cockley_christine_1",
+   "ch": "h",
+   "name": "Christine Cockley",
+   "last": "Cockley",
+   "first": "Christine",
+   "party": "D",
+   "d": "6",
+   "current": true,
+   "terms": [
+    {
+     "d": "6",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/christine-cockley",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_craig_meredith_1",
+   "ch": "h",
+   "name": "Meredith Craig",
+   "last": "Craig",
+   "first": "Meredith",
+   "party": "R",
+   "d": "77",
+   "current": true,
+   "terms": [
+    {
+     "d": "77",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/meredith-craig",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_creech_rodney_1",
+   "ch": "h",
+   "name": "Rodney Creech",
+   "last": "Creech",
+   "first": "Rodney",
+   "party": "R",
+   "d": "40",
+   "current": true,
+   "terms": [
+    {
+     "d": "40",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/rodney-creech",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_daniels_jack_1",
+   "ch": "h",
+   "name": "Jack K. Daniels",
+   "last": "Daniels",
+   "first": "Jack",
+   "party": "R",
+   "d": "32",
+   "current": true,
+   "terms": [
+    {
+     "d": "32",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/jack-k-daniels",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_dean_levi_1",
+   "ch": "h",
+   "name": "Levi Dean",
+   "last": "Dean",
+   "first": "Levi",
+   "party": "R",
+   "d": "71",
+   "current": true,
+   "terms": [
+    {
+     "d": "71",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/levi-dean",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_deeter_kellie_1",
+   "ch": "h",
+   "name": "Kellie Deeter",
+   "last": "Deeter",
+   "first": "Kellie",
+   "party": "R",
+   "d": "54",
+   "current": true,
+   "terms": [
+    {
+     "d": "54",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/kellie-deeter",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_demetriou_steve_1",
+   "ch": "h",
+   "name": "Steve Demetriou",
+   "last": "Demetriou",
+   "first": "Steve",
+   "party": "R",
+   "d": "35",
+   "current": true,
+   "terms": [
+    {
+     "d": "35",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/steve-demetriou",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_denson_sedrick_1",
+   "ch": "h",
+   "name": "Sedrick Denson",
+   "last": "Denson",
+   "first": "Sedrick",
+   "party": "D",
+   "d": "26",
+   "current": false,
+   "terms": [
+    {
+     "d": "26",
+     "from": "2025-01-01",
+     "to": "2025-08-08",
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members",
+   "left": "2025-08-08",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_dovilla_mike_1",
+   "ch": "h",
+   "name": "Michael D. Dovilla",
+   "last": "Dovilla",
+   "first": "Michael",
+   "party": "R",
+   "d": "17",
+   "current": true,
+   "terms": [
+    {
+     "d": "17",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/michael-d-dovilla",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_ferguson_ron_1",
+   "ch": "h",
+   "name": "Ron Ferguson",
+   "last": "Ferguson",
+   "first": "Ron",
+   "party": "R",
+   "d": "96",
+   "current": true,
+   "terms": [
+    {
+     "d": "96",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/ron-ferguson",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_fischer_tex_1",
+   "ch": "h",
+   "name": "Tex Fischer",
+   "last": "Fischer",
+   "first": "Tex",
+   "party": "R",
+   "d": "59",
+   "current": true,
+   "terms": [
+    {
+     "d": "59",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/tex-fischer",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_ghanbari_haraz_1",
+   "ch": "h",
+   "name": "Haraz N. Ghanbari",
+   "last": "Ghanbari",
+   "first": "Haraz",
+   "party": "R",
+   "d": "75",
+   "current": true,
+   "terms": [
+    {
+     "d": "75",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/haraz-n-ghanbari",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_glassburn_chris_1",
+   "ch": "h",
+   "name": "Chris Glassburn",
+   "last": "Glassburn",
+   "first": "Chris",
+   "party": "D",
+   "d": "15",
+   "current": true,
+   "terms": [
+    {
+     "d": "15",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/chris-glassburn",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_grim_michele_1",
+   "ch": "h",
+   "name": "Michele Grim",
+   "last": "Grim",
+   "first": "Michele",
+   "party": "D",
+   "d": "43",
+   "current": true,
+   "terms": [
+    {
+     "d": "43",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/michele-grim",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_gross_jennifer_1",
+   "ch": "h",
+   "name": "Jennifer Gross",
+   "last": "Gross",
+   "first": "Jennifer",
+   "party": "R",
+   "d": "45",
+   "current": true,
+   "terms": [
+    {
+     "d": "45",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/jennifer-gross",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_hall_derrick_1",
+   "ch": "h",
+   "name": "Derrick Hall",
+   "last": "Hall",
+   "first": "Derrick",
+   "party": "D",
+   "d": "34",
+   "current": true,
+   "terms": [
+    {
+     "d": "34",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/derrick-hall",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_hall_thomas_1",
+   "ch": "h",
+   "name": "Thomas Hall",
+   "last": "Hall",
+   "first": "Thomas",
+   "party": "R",
+   "d": "46",
+   "current": true,
+   "terms": [
+    {
+     "d": "46",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/thomas-hall",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_hiner_mark_1",
+   "ch": "h",
+   "name": "Mark Hiner",
+   "last": "Hiner",
+   "first": "Mark",
+   "party": "R",
+   "d": "98",
+   "current": true,
+   "terms": [
+    {
+     "d": "98",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/mark-hiner",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_holmes_adam_1",
+   "ch": "h",
+   "name": "Adam Holmes",
+   "last": "Holmes",
+   "first": "Adam",
+   "party": "R",
+   "d": "97",
+   "current": true,
+   "terms": [
+    {
+     "d": "97",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/adam-holmes",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_hoops_james_1",
+   "ch": "h",
+   "name": "James M. Hoops",
+   "last": "Hoops",
+   "first": "James",
+   "party": "R",
+   "d": "81",
+   "current": true,
+   "terms": [
+    {
+     "d": "81",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/james-m-hoops",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_huffman_matt_1",
+   "ch": "h",
+   "name": "Matt Huffman",
+   "last": "Huffman",
+   "first": "Matt",
+   "party": "R",
+   "d": "78",
+   "current": true,
+   "terms": [
+    {
+     "d": "78",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/matt-huffman",
+   "role": "Speaker",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_humphrey_latyna_1",
+   "ch": "h",
+   "name": "Latyna M. Humphrey",
+   "last": "Humphrey",
+   "first": "Latyna",
+   "party": "D",
+   "d": "2",
+   "current": true,
+   "terms": [
+    {
+     "d": "2",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/latyna-m-humphrey",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_hutson_sean_1",
+   "ch": "h",
+   "name": "Sean M. Hutson",
+   "last": "Hutson",
+   "first": "Sean",
+   "party": "R",
+   "d": "66",
+   "current": true,
+   "terms": [
+    {
+     "d": "66",
+     "from": "2026-09-30",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2026-09-30",
+   "since_exact": true,
+   "url": "https://ohiohouse.gov/members/sean-m-hutson",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_isaacsohn_dani_1",
+   "ch": "h",
+   "name": "Dani Isaacsohn",
+   "last": "Isaacsohn",
+   "first": "Dani",
+   "party": "D",
+   "d": "24",
+   "current": true,
+   "terms": [
+    {
+     "d": "24",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/dani-isaacsohn",
+   "role": "Minority Leader",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_jarrells_dontavius_1",
+   "ch": "h",
+   "name": "Dontavius L. Jarrells",
+   "last": "Jarrells",
+   "first": "Dontavius",
+   "party": "D",
+   "d": "1",
+   "current": true,
+   "terms": [
+    {
+     "d": "1",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/dontavius-l-jarrells",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_john_marilyn_1",
+   "ch": "h",
+   "name": "Marilyn John",
+   "last": "John",
+   "first": "Marilyn",
+   "party": "R",
+   "d": "76",
+   "current": true,
+   "terms": [
+    {
+     "d": "76",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/marilyn-john",
+   "role": "Majority Floor Leader",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_johnson_mark_1",
+   "ch": "h",
+   "name": "Mark Johnson",
+   "last": "Johnson",
+   "first": "Mark",
+   "party": "R",
+   "d": "92",
+   "current": true,
+   "terms": [
+    {
+     "d": "92",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/mark-johnson",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_jones_don_1",
+   "ch": "h",
+   "name": "Don Jones",
+   "last": "Jones",
+   "first": "Don",
+   "party": "R",
+   "d": "95",
+   "current": false,
+   "terms": [
+    {
+     "d": "95",
+     "from": "2025-01-01",
+     "to": "2025-05-31",
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members",
+   "left": "2025-05-31",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_king_angela_1",
+   "ch": "h",
+   "name": "Angela N. King",
+   "last": "King",
+   "first": "Angela",
+   "party": "R",
+   "d": "84",
+   "current": true,
+   "terms": [
+    {
+     "d": "84",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/angela-n-king",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_kishman_matthew_1",
+   "ch": "h",
+   "name": "Matthew Kishman",
+   "last": "Kishman",
+   "first": "Matthew",
+   "party": "R",
+   "d": "50",
+   "current": true,
+   "terms": [
+    {
+     "d": "50",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/matthew-kishman",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_klopfenstein_roy_1",
+   "ch": "h",
+   "name": "Roy Klopfenstein",
+   "last": "Klopfenstein",
+   "first": "Roy",
+   "party": "R",
+   "d": "82",
+   "current": true,
+   "terms": [
+    {
+     "d": "82",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/roy-klopfenstein",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_lampton_brian_1",
+   "ch": "h",
+   "name": "Brian Lampton",
+   "last": "Lampton",
+   "first": "Brian",
+   "party": "R",
+   "d": "70",
+   "current": true,
+   "terms": [
+    {
+     "d": "70",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/brian-lampton",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_lare_jeff_1",
+   "ch": "h",
+   "name": "Jeff LaRe",
+   "last": "LaRe",
+   "first": "Jeffrey",
+   "party": "R",
+   "d": "73",
+   "current": true,
+   "terms": [
+    {
+     "d": "73",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/jeff-lare",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_lawson_rowe_meredith_1",
+   "ch": "h",
+   "name": "Meredith R. Lawson-Rowe",
+   "last": "Lawson-Rowe",
+   "first": "Meredith",
+   "party": "D",
+   "d": "5",
+   "current": true,
+   "terms": [
+    {
+     "d": "5",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/meredith-r-lawson-rowe",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_lear_beth_1",
+   "ch": "h",
+   "name": "Beth Lear",
+   "last": "Lear",
+   "first": "Beth",
+   "party": "R",
+   "d": "61",
+   "current": true,
+   "terms": [
+    {
+     "d": "61",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/beth-lear",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_lett_crystal_1",
+   "ch": "h",
+   "name": "Crystal Lett",
+   "last": "Lett",
+   "first": "Crystal",
+   "party": "D",
+   "d": "11",
+   "current": true,
+   "terms": [
+    {
+     "d": "11",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/crystal-lett",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_lorenz_brian_1",
+   "ch": "h",
+   "name": "Brian Lorenz",
+   "last": "Lorenz",
+   "first": "Brian",
+   "party": "R",
+   "d": "60",
+   "current": true,
+   "terms": [
+    {
+     "d": "60",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/brian-lorenz",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_manning_gayle_1",
+   "ch": "h",
+   "name": "Gayle Manning",
+   "last": "Manning",
+   "first": "Gayle",
+   "party": "R",
+   "d": "52",
+   "current": true,
+   "terms": [
+    {
+     "d": "52",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/gayle-manning",
+   "role": "Speaker Pro Tempore",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_mathews_adam_1",
+   "ch": "h",
+   "name": "Adam Mathews",
+   "last": "Mathews",
+   "first": "Adam",
+   "party": "R",
+   "d": "56",
+   "current": true,
+   "terms": [
+    {
+     "d": "56",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/adam-mathews",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_mathews_ty_1",
+   "ch": "h",
+   "name": "Ty D. Mathews",
+   "last": "Mathews",
+   "first": "Ty",
+   "party": "R",
+   "d": "83",
+   "current": true,
+   "terms": [
+    {
+     "d": "83",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/ty-d-mathews",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_mcclain_riordan_1",
+   "ch": "h",
+   "name": "Riordan T. McClain",
+   "last": "McClain",
+   "first": "Riordan",
+   "party": "R",
+   "d": "87",
+   "current": true,
+   "terms": [
+    {
+     "d": "87",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/riordan-t-mcclain",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_mcnally_lauren_1",
+   "ch": "h",
+   "name": "Lauren McNally",
+   "last": "McNally",
+   "first": "Lauren",
+   "party": "D",
+   "d": "58",
+   "current": true,
+   "terms": [
+    {
+     "d": "58",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/lauren-mcnally",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_miller_joe_1",
+   "ch": "h",
+   "name": "Joseph A. Miller, III",
+   "last": "Miller",
+   "first": "Joseph",
+   "party": "D",
+   "d": "53",
+   "current": true,
+   "terms": [
+    {
+     "d": "53",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/joseph-a-miller-iii",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_miller_kevin_1",
+   "ch": "h",
+   "name": "Kevin D. Miller",
+   "last": "Miller",
+   "first": "Kevin",
+   "party": "R",
+   "d": "69",
+   "current": true,
+   "terms": [
+    {
+     "d": "69",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/kevin-d-miller",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_miller_melanie_1",
+   "ch": "h",
+   "name": "Melanie Miller",
+   "last": "Miller",
+   "first": "Melanie",
+   "party": "R",
+   "d": "67",
+   "current": true,
+   "terms": [
+    {
+     "d": "67",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/melanie-miller",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_mohamed_ismail_1",
+   "ch": "h",
+   "name": "Ismail Mohamed",
+   "last": "Mohamed",
+   "first": "Ismail",
+   "party": "D",
+   "d": "3",
+   "current": true,
+   "terms": [
+    {
+     "d": "3",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/ismail-mohamed",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_moore_ty_1",
+   "ch": "h",
+   "name": "Ty Moore",
+   "last": "Moore",
+   "first": "Ty",
+   "party": "R",
+   "d": "95",
+   "current": true,
+   "terms": [
+    {
+     "d": "95",
+     "from": "2025-06-18",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-06-18",
+   "since_exact": true,
+   "url": "https://ohiohouse.gov/members/ty-moore",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_mullins_diane_1",
+   "ch": "h",
+   "name": "Diane Mullins",
+   "last": "Mullins",
+   "first": "Diane",
+   "party": "R",
+   "d": "47",
+   "current": true,
+   "terms": [
+    {
+     "d": "47",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/diane-mullins",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_newman_johnathan_1",
+   "ch": "h",
+   "name": "Johnathan Newman",
+   "last": "Newman",
+   "first": "Johnathan",
+   "party": "R",
+   "d": "80",
+   "current": true,
+   "terms": [
+    {
+     "d": "80",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/johnathan-newman",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_odioso_mike_1",
+   "ch": "h",
+   "name": "Mike Odioso",
+   "last": "Odioso",
+   "first": "Mike",
+   "party": "R",
+   "d": "30",
+   "current": true,
+   "terms": [
+    {
+     "d": "30",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/mike-odioso",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_oelslager_scott_1",
+   "ch": "h",
+   "name": "Scott Oelslager",
+   "last": "Oelslager",
+   "first": "Scott",
+   "party": "R",
+   "d": "48",
+   "current": true,
+   "terms": [
+    {
+     "d": "48",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/scott-oelslager",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_peterson_bob_1",
+   "ch": "h",
+   "name": "Bob Peterson",
+   "last": "Peterson",
+   "first": "Bob",
+   "party": "R",
+   "d": "91",
+   "current": true,
+   "terms": [
+    {
+     "d": "91",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/bob-peterson",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_piccolantonio_beryl_1",
+   "ch": "h",
+   "name": "Beryl Brown Piccolantonio",
+   "last": "Piccolantonio",
+   "first": "Beryl",
+   "party": "D",
+   "d": "4",
+   "current": true,
+   "terms": [
+    {
+     "d": "4",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/beryl-brown-piccolantonio",
+   "role": "Minority Whip",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_pizzulli_justin_1",
+   "ch": "h",
+   "name": "Justin Pizzulli",
+   "last": "Pizzulli",
+   "first": "Justin",
+   "party": "R",
+   "d": "90",
+   "current": true,
+   "terms": [
+    {
+     "d": "90",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/justin-pizzulli",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_plummer_phil_1",
+   "ch": "h",
+   "name": "Phil Plummer",
+   "last": "Plummer",
+   "first": "Phil",
+   "party": "R",
+   "d": "39",
+   "current": true,
+   "terms": [
+    {
+     "d": "39",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/phil-plummer",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_rader_tristan_1",
+   "ch": "h",
+   "name": "Tristan Rader",
+   "last": "Rader",
+   "first": "Tristan",
+   "party": "D",
+   "d": "13",
+   "current": true,
+   "terms": [
+    {
+     "d": "13",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/tristan-rader",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_ray_sharon_1",
+   "ch": "h",
+   "name": "Sharon A. Ray",
+   "last": "Ray",
+   "first": "Sharon",
+   "party": "R",
+   "d": "66",
+   "current": false,
+   "terms": [
+    {
+     "d": "66",
+     "from": "2025-01-01",
+     "to": "2026-09-14",
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members",
+   "left": "2026-09-14",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_richardson_tracy_1",
+   "ch": "h",
+   "name": "Tracy M. Richardson",
+   "last": "Richardson",
+   "first": "Tracy",
+   "party": "R",
+   "d": "86",
+   "current": true,
+   "terms": [
+    {
+     "d": "86",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/tracy-m-richardson",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_ritter_kevin_1",
+   "ch": "h",
+   "name": "Kevin Ritter",
+   "last": "Ritter",
+   "first": "Kevin",
+   "party": "R",
+   "d": "94",
+   "current": true,
+   "terms": [
+    {
+     "d": "94",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/kevin-ritter",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_robb_blasdel_monica_1",
+   "ch": "h",
+   "name": "Monica Robb Blasdel",
+   "last": "Robb Blasdel",
+   "first": "Monica",
+   "party": "R",
+   "d": "79",
+   "current": true,
+   "terms": [
+    {
+     "d": "79",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/monica-robb-blasdel",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_robinson_phil_1",
+   "ch": "h",
+   "name": "Phillip M. Robinson, Jr.",
+   "last": "Robinson",
+   "first": "Phillip",
+   "party": "D",
+   "d": "19",
+   "current": true,
+   "terms": [
+    {
+     "d": "19",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/phillip-m-robinson-jr",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_roemer_bill_1",
+   "ch": "h",
+   "name": "Bill Roemer",
+   "last": "Roemer",
+   "first": "Bill",
+   "party": "R",
+   "d": "31",
+   "current": true,
+   "terms": [
+    {
+     "d": "31",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/bill-roemer",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_rogers_elgin_1",
+   "ch": "h",
+   "name": "Elgin Rogers, Jr.",
+   "last": "Rogers",
+   "first": "Elgin",
+   "party": "D",
+   "d": "42",
+   "current": true,
+   "terms": [
+    {
+     "d": "42",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/elgin-rogers-jr",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_russo_allison_1",
+   "ch": "h",
+   "name": "C. Allison Russo",
+   "last": "Russo",
+   "first": "C.",
+   "party": "D",
+   "d": "7",
+   "current": true,
+   "terms": [
+    {
+     "d": "7",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/c-allison-russo",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_salvo_jodi_1",
+   "ch": "h",
+   "name": "Jodi Salvo",
+   "last": "Salvo",
+   "first": "Jodi",
+   "party": "R",
+   "d": "51",
+   "current": true,
+   "terms": [
+    {
+     "d": "51",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/jodi-salvo",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_santucci_nick_1",
+   "ch": "h",
+   "name": "Nick Santucci",
+   "last": "Santucci",
+   "first": "Nick",
+   "party": "R",
+   "d": "64",
+   "current": true,
+   "terms": [
+    {
+     "d": "64",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/nick-santucci",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_schmidt_jean_1",
+   "ch": "h",
+   "name": "Jean Schmidt",
+   "last": "Schmidt",
+   "first": "Jean",
+   "party": "R",
+   "d": "62",
+   "current": true,
+   "terms": [
+    {
+     "d": "62",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/jean-schmidt",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_sigrist_mark_1",
+   "ch": "h",
+   "name": "Mark Sigrist",
+   "last": "Sigrist",
+   "first": "Mark",
+   "party": "D",
+   "d": "10",
+   "current": true,
+   "terms": [
+    {
+     "d": "10",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/mark-sigrist",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_sims_veronica_1",
+   "ch": "h",
+   "name": "Veronica R. Sims",
+   "last": "Sims",
+   "first": "Veronica",
+   "party": "D",
+   "d": "33",
+   "current": true,
+   "terms": [
+    {
+     "d": "33",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/veronica-r-sims",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_somani_anita_1",
+   "ch": "h",
+   "name": "Anita Somani",
+   "last": "Somani",
+   "first": "Anita",
+   "party": "D",
+   "d": "8",
+   "current": true,
+   "terms": [
+    {
+     "d": "8",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/anita-somani",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_stephens_jason_1",
+   "ch": "h",
+   "name": "Jason Stephens",
+   "last": "Stephens",
+   "first": "Jason",
+   "party": "R",
+   "d": "93",
+   "current": true,
+   "terms": [
+    {
+     "d": "93",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/jason-stephens",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_stewart_brian_1",
+   "ch": "h",
+   "name": "Brian Stewart",
+   "last": "Stewart",
+   "first": "Brian",
+   "party": "R",
+   "d": "12",
+   "current": true,
+   "terms": [
+    {
+     "d": "12",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/brian-stewart",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_stidham_caleb_1",
+   "ch": "h",
+   "name": "Caleb Stidham",
+   "last": "Stidham",
+   "first": "Caleb",
+   "party": "R",
+   "d": "89",
+   "current": true,
+   "terms": [
+    {
+     "d": "89",
+     "from": "2026-11-10",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2026-11-10",
+   "since_exact": true,
+   "url": "https://ohiohouse.gov/members/caleb-stidham",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_swearingen_douglas_1",
+   "ch": "h",
+   "name": "D. J. Swearingen",
+   "last": "Swearingen",
+   "first": "D.J.",
+   "party": "R",
+   "d": "89",
+   "current": false,
+   "terms": [
+    {
+     "d": "89",
+     "from": "2025-01-01",
+     "to": "2026-10-31",
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members",
+   "left": "2026-10-31",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_sweeney_bride_rose_1",
+   "ch": "h",
+   "name": "Bride Rose Sweeney",
+   "last": "Sweeney",
+   "first": "Bride Rose",
+   "party": "D",
+   "d": "16",
+   "current": true,
+   "terms": [
+    {
+     "d": "16",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/bride-rose-sweeney",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_synenberg_eric_1",
+   "ch": "h",
+   "name": "Eric Synenberg",
+   "last": "Synenberg",
+   "first": "Eric",
+   "party": "D",
+   "d": "21",
+   "current": true,
+   "terms": [
+    {
+     "d": "21",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/eric-synenberg",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_teska_michelle_1",
+   "ch": "h",
+   "name": "Michelle Teska",
+   "last": "Teska",
+   "first": "Michelle",
+   "party": "R",
+   "d": "55",
+   "current": true,
+   "terms": [
+    {
+     "d": "55",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/michelle-teska",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_thomas_cecil_1",
+   "ch": "h",
+   "name": "Cecil Thomas",
+   "last": "Thomas",
+   "first": "Cecil",
+   "party": "D",
+   "d": "25",
+   "current": true,
+   "terms": [
+    {
+     "d": "25",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/cecil-thomas",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_thomas_david_1",
+   "ch": "h",
+   "name": "David Thomas",
+   "last": "Thomas",
+   "first": "David",
+   "party": "R",
+   "d": "65",
+   "current": true,
+   "terms": [
+    {
+     "d": "65",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/david-thomas",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_thomas_jim_1",
+   "ch": "h",
+   "name": "Jim Thomas",
+   "last": "Thomas",
+   "first": "Jim",
+   "party": "R",
+   "d": "49",
+   "current": true,
+   "terms": [
+    {
+     "d": "49",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/jim-thomas",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_tims_desiree_1",
+   "ch": "h",
+   "name": "Desiree Tims",
+   "last": "Tims",
+   "first": "Desiree",
+   "party": "D",
+   "d": "38",
+   "current": true,
+   "terms": [
+    {
+     "d": "38",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/desiree-tims",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_troy_daniel_1",
+   "ch": "h",
+   "name": "Daniel P. Troy",
+   "last": "Troy",
+   "first": "Daniel",
+   "party": "D",
+   "d": "23",
+   "current": true,
+   "terms": [
+    {
+     "d": "23",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/daniel-p-troy",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_upchurch_terrence_1",
+   "ch": "h",
+   "name": "Terrence Upchurch",
+   "last": "Upchurch",
+   "first": "Terrence",
+   "party": "D",
+   "d": "20",
+   "current": true,
+   "terms": [
+    {
+     "d": "20",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/terrence-upchurch",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_white_andrea_1",
+   "ch": "h",
+   "name": "Andrea White",
+   "last": "White",
+   "first": "Andrea",
+   "party": "R",
+   "d": "36",
+   "current": true,
+   "terms": [
+    {
+     "d": "36",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/andrea-white",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_white_erika_1",
+   "ch": "h",
+   "name": "Erika White",
+   "last": "White",
+   "first": "Erika",
+   "party": "D",
+   "d": "41",
+   "current": true,
+   "terms": [
+    {
+     "d": "41",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/erika-white",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_williams_josh_1",
+   "ch": "h",
+   "name": "Josh Williams",
+   "last": "Williams",
+   "first": "Josh",
+   "party": "R",
+   "d": "44",
+   "current": true,
+   "terms": [
+    {
+     "d": "44",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/josh-williams",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_willis_bernard_1",
+   "ch": "h",
+   "name": "Bernard Willis",
+   "last": "Willis",
+   "first": "Bernard",
+   "party": "R",
+   "d": "74",
+   "current": true,
+   "terms": [
+    {
+     "d": "74",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/bernard-willis",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_workman_heidi_1",
+   "ch": "h",
+   "name": "Heidi Workman",
+   "last": "Workman",
+   "first": "Heidi",
+   "party": "R",
+   "d": "72",
+   "current": true,
+   "terms": [
+    {
+     "d": "72",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/heidi-workman",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "rep_young_tom_1",
+   "ch": "h",
+   "name": "Tom Young",
+   "last": "Young",
+   "first": "Tom",
+   "party": "R",
+   "d": "37",
+   "current": true,
+   "terms": [
+    {
+     "d": "37",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiohouse.gov/members/tom-young",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sen_antonio_nickie_1",
+   "ch": "s",
+   "name": "Nickie J. Antonio",
+   "last": "Antonio",
+   "first": "Nickie",
+   "party": "D",
+   "d": "23",
+   "current": true,
+   "terms": [
+    {
+     "d": "23",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiosenate.gov/members/nickie-j-antonio",
+   "role": "Minority Leader",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sen_blackshear_willis_1",
+   "ch": "s",
+   "name": "Willis E. Blackshear, Jr.",
+   "last": "Blackshear",
+   "first": "Willis",
+   "party": "D",
+   "d": "6",
+   "current": true,
+   "terms": [
+    {
+     "d": "6",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiosenate.gov/members/willis-e-blackshear-jr",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sen_blessing_louis_1",
+   "ch": "s",
+   "name": "Louis W. Blessing, III",
+   "last": "Blessing",
+   "first": "Louis",
+   "party": "R",
+   "d": "8",
+   "current": true,
+   "terms": [
+    {
+     "d": "8",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiosenate.gov/members/louis-w-blessing-iii",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sen_brenner_andrew_1",
+   "ch": "s",
+   "name": "Andrew O. Brenner",
+   "last": "Brenner",
+   "first": "Andrew",
+   "party": "R",
+   "d": "19",
+   "current": true,
+   "terms": [
+    {
+     "d": "19",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiosenate.gov/members/andrew-o-brenner",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sen_chavez_brian_1",
+   "ch": "s",
+   "name": "Brian M. Chavez",
+   "last": "Chavez",
+   "first": "Brian",
+   "party": "R",
+   "d": "30",
+   "current": true,
+   "terms": [
+    {
+     "d": "30",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiosenate.gov/members/brian-m-chavez",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sen_cirino_jerry_1",
+   "ch": "s",
+   "name": "Jerry C. Cirino",
+   "last": "Cirino",
+   "first": "Jerry",
+   "party": "R",
+   "d": "18",
+   "current": true,
+   "terms": [
+    {
+     "d": "18",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiosenate.gov/members/jerry-c-cirino",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sen_craig_hearcel_1",
+   "ch": "s",
+   "name": "Hearcel F. Craig",
+   "last": "Craig",
+   "first": "Hearcel",
+   "party": "D",
+   "d": "15",
+   "current": true,
+   "terms": [
+    {
+     "d": "15",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiosenate.gov/members/hearcel-f-craig",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sen_cutrona_al_1",
+   "ch": "s",
+   "name": "Al Cutrona",
+   "last": "Cutrona",
+   "first": "Al",
+   "party": "R",
+   "d": "33",
+   "current": true,
+   "terms": [
+    {
+     "d": "33",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiosenate.gov/members/al-cutrona",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sen_demora_william_1",
+   "ch": "s",
+   "name": "William P. DeMora",
+   "last": "DeMora",
+   "first": "William",
+   "party": "D",
+   "d": "25",
+   "current": true,
+   "terms": [
+    {
+     "d": "25",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiosenate.gov/members/william-p-demora",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sen_gavarone_theresa_1",
+   "ch": "s",
+   "name": "Theresa Gavarone",
+   "last": "Gavarone",
+   "first": "Theresa",
+   "party": "R",
+   "d": "2",
+   "current": true,
+   "terms": [
+    {
+     "d": "2",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiosenate.gov/members/theresa-gavarone",
+   "role": "Majority Floor Leader",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sen_hicks_hudson_paula_1",
+   "ch": "s",
+   "name": "Paula Hicks-Hudson",
+   "last": "Hicks-Hudson",
+   "first": "Paula",
+   "party": "D",
+   "d": "11",
+   "current": true,
+   "terms": [
+    {
+     "d": "11",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiosenate.gov/members/paula-hicks-hudson",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sen_huffman_stephen_1",
+   "ch": "s",
+   "name": "Stephen A. Huffman",
+   "last": "Huffman",
+   "first": "Stephen",
+   "party": "R",
+   "d": "5",
+   "current": true,
+   "terms": [
+    {
+     "d": "5",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiosenate.gov/members/stephen-a-huffman",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sen_ingram_catherine_1",
+   "ch": "s",
+   "name": "Catherine D. Ingram",
+   "last": "Ingram",
+   "first": "Catherine",
+   "party": "D",
+   "d": "9",
+   "current": true,
+   "terms": [
+    {
+     "d": "9",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiosenate.gov/members/catherine-d-ingram",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sen_johnson_terry_1",
+   "ch": "s",
+   "name": "Terry Johnson",
+   "last": "Johnson",
+   "first": "Terry",
+   "party": "R",
+   "d": "14",
+   "current": true,
+   "terms": [
+    {
+     "d": "14",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiosenate.gov/members/terry-johnson",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sen_koehler_kyle_1",
+   "ch": "s",
+   "name": "Kyle Koehler",
+   "last": "Koehler",
+   "first": "Kyle",
+   "party": "R",
+   "d": "10",
+   "current": true,
+   "terms": [
+    {
+     "d": "10",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiosenate.gov/members/kyle-koehler",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sen_landis_al_1",
+   "ch": "s",
+   "name": "Al Landis",
+   "last": "Landis",
+   "first": "Al",
+   "party": "R",
+   "d": "31",
+   "current": true,
+   "terms": [
+    {
+     "d": "31",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiosenate.gov/members/al-landis",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sen_lang_george_1",
+   "ch": "s",
+   "name": "George F. Lang",
+   "last": "Lang",
+   "first": "George",
+   "party": "R",
+   "d": "4",
+   "current": true,
+   "terms": [
+    {
+     "d": "4",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiosenate.gov/members/george-f-lang",
+   "role": "Majority Whip",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sen_liston_beth_1",
+   "ch": "s",
+   "name": "Beth Liston",
+   "last": "Liston",
+   "first": "Beth",
+   "party": "D",
+   "d": "16",
+   "current": true,
+   "terms": [
+    {
+     "d": "16",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiosenate.gov/members/beth-liston",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sen_manchester_susan_1",
+   "ch": "s",
+   "name": "Susan Manchester",
+   "last": "Manchester",
+   "first": "Susan",
+   "party": "R",
+   "d": "12",
+   "current": true,
+   "terms": [
+    {
+     "d": "12",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiosenate.gov/members/susan-manchester",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sen_manning_nathan_1",
+   "ch": "s",
+   "name": "Nathan H. Manning",
+   "last": "Manning",
+   "first": "Nathan",
+   "party": "R",
+   "d": "13",
+   "current": false,
+   "terms": [
+    {
+     "d": "13",
+     "from": "2025-01-01",
+     "to": "2026-07-31",
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiosenate.gov/senators",
+   "left": "2026-07-31",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sen_mccolley_robert_1",
+   "ch": "s",
+   "name": "Rob McColley",
+   "last": "McColley",
+   "first": "Rob",
+   "party": "R",
+   "d": "1",
+   "current": true,
+   "terms": [
+    {
+     "d": "1",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiosenate.gov/members/rob-mccolley",
+   "role": "Senate President",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sen_obrien_sandra_1",
+   "ch": "s",
+   "name": "Sandra O'Brien",
+   "last": "O'Brien",
+   "first": "Sandra",
+   "party": "R",
+   "d": "32",
+   "current": true,
+   "terms": [
+    {
+     "d": "32",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiosenate.gov/members/sandra-obrien",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sen_patton_thomas_1",
+   "ch": "s",
+   "name": "Thomas F. Patton",
+   "last": "Patton",
+   "first": "Thomas",
+   "party": "R",
+   "d": "24",
+   "current": true,
+   "terms": [
+    {
+     "d": "24",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiosenate.gov/members/thomas-f-patton",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sen_reineke_bill_1",
+   "ch": "s",
+   "name": "Bill Reineke",
+   "last": "Reineke",
+   "first": "Bill",
+   "party": "R",
+   "d": "26",
+   "current": true,
+   "terms": [
+    {
+     "d": "26",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiosenate.gov/members/bill-reineke",
+   "role": "President Pro Tempore",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sen_reynolds_michele_1",
+   "ch": "s",
+   "name": "Michele Reynolds",
+   "last": "Reynolds",
+   "first": "Michele",
+   "party": "R",
+   "d": "3",
+   "current": true,
+   "terms": [
+    {
+     "d": "3",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiosenate.gov/members/michele-reynolds",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sen_roegner_kristina_1",
+   "ch": "s",
+   "name": "Kristina D. Roegner",
+   "last": "Roegner",
+   "first": "Kristina",
+   "party": "R",
+   "d": "27",
+   "current": true,
+   "terms": [
+    {
+     "d": "27",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiosenate.gov/members/kristina-d-roegner",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sen_romanchuk_mark_1",
+   "ch": "s",
+   "name": "Mark Romanchuk",
+   "last": "Romanchuk",
+   "first": "Mark",
+   "party": "R",
+   "d": "22",
+   "current": true,
+   "terms": [
+    {
+     "d": "22",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiosenate.gov/members/mark-romanchuk",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sen_schaffer_tim_1",
+   "ch": "s",
+   "name": "Tim Schaffer",
+   "last": "Schaffer",
+   "first": "Tim",
+   "party": "R",
+   "d": "20",
+   "current": true,
+   "terms": [
+    {
+     "d": "20",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiosenate.gov/members/tim-schaffer",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sen_smith_kent_1",
+   "ch": "s",
+   "name": "Kent Smith",
+   "last": "Smith",
+   "first": "Kent",
+   "party": "D",
+   "d": "21",
+   "current": true,
+   "terms": [
+    {
+     "d": "21",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiosenate.gov/members/kent-smith",
+   "role": "Minority Whip",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sen_timken_jane_1",
+   "ch": "s",
+   "name": "Jane M. Timken",
+   "last": "Timken",
+   "first": "Jane",
+   "party": "R",
+   "d": "29",
+   "current": true,
+   "terms": [
+    {
+     "d": "29",
+     "from": "2025-01-29",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-29",
+   "since_exact": true,
+   "url": "https://ohiosenate.gov/members/jane-m-timken",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sen_weinstein_casey_1",
+   "ch": "s",
+   "name": "Casey Weinstein",
+   "last": "Weinstein",
+   "first": "Casey",
+   "party": "D",
+   "d": "28",
+   "current": true,
+   "terms": [
+    {
+     "d": "28",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiosenate.gov/members/casey-weinstein",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sen_wilkin_shane_1",
+   "ch": "s",
+   "name": "Shane Wilkin",
+   "last": "Wilkin",
+   "first": "Shane",
+   "party": "R",
+   "d": "17",
+   "current": true,
+   "terms": [
+    {
+     "d": "17",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiosenate.gov/members/shane-wilkin",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "sen_wilson_steve_1",
+   "ch": "s",
+   "name": "Steve Wilson",
+   "last": "Wilson",
+   "first": "Steve",
+   "party": "R",
+   "d": "7",
+   "current": true,
+   "terms": [
+    {
+     "d": "7",
+     "from": "2025-01-01",
+     "to": null,
+     "ga": 136
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "url": "https://ohiosenate.gov/members/steve-wilson",
+   "first_seen": "2026-12-10"
+  }
+ ]
+}
