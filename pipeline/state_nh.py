@@ -120,6 +120,7 @@ VOTE = {"Yea": "Y", "Nay": "N", "Not Voting": "X", "Excused": "E", "Presiding": 
         "Not Voting/Not Excused": "X", "Not Voting/Excused": "E"}
 COUNTIES = ["Belknap", "Carroll", "Cheshire", "Coos", "Grafton", "Hillsborough", "Merrimack", "Rockingham", "Strafford", "Sullivan"]
 PHOTO_SIZE = (208, 256)
+RETRY_PHOTOS = 30          # representatives with no portrait posted, asked again per run (each costs a 12-second request)
 DELAY = 12.0                          # seconds between requests (robots.txt: Crawl-delay 11)
 BUDGET_MINUTES = 20                   # New Hampshire's share of the daily job; the rest is read on the next run
 JOB_MINUTES = 95
@@ -971,9 +972,10 @@ def update_votes(run: Run, year: int, doc: dict, ties: dict, bills_by: dict, mem
 def update_photos(run: Run, members: dict) -> None:
     """Each current member's official portrait: the one on their House page (/house/images/memberpics/{member}.jpg) or on
     the Senate roster (/senate/images/senators/{district}.jpg). Saved again when its address changes; a member with no
-    portrait yet is tried again after a month."""
+    portrait yet is tried again after a month, at most RETRY_PHOTOS of them per run (oldest first)."""
     month = (run.today - dt.timedelta(days=30)).isoformat()
-    for m in sorted(members.values(), key=lambda m: m["id"]):
+    retries = 0
+    for m in sorted(members.values(), key=lambda m: (m.get("photo_missing") or "", m["id"])):
         if not m.get("current") or run.out_of_time():
             continue
         if m["ch"] == "h":
@@ -988,6 +990,10 @@ def update_photos(run: Run, members: dict) -> None:
             continue
         if not have and (m.get("photo_missing") or "") > month:
             continue
+        if not have and m.get("photo_missing"):
+            if retries >= RETRY_PHOTOS:
+                continue
+            retries += 1
         got = save_photo(run, m, src)
         if got:
             m["photo_saved"] = src
