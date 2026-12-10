@@ -1,0 +1,7592 @@
+{
+ "checked": "2026-12-10",
+ "members": [
+  {
+   "id": "h-amy-sheldon",
+   "pid": "24022",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Amy Sheldon",
+   "last": "Sheldon",
+   "first": "Amy",
+   "party": "D",
+   "dist": {
+    "2025": "Addison-1"
+   },
+   "dname": {
+    "2025": "Addison-1"
+   },
+   "town": {
+    "2025": "Middlebury"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/24022",
+   "terms": [
+    {
+     "d": "Addison-1",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Addison-1",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-robin-scheu",
+   "pid": "27154",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Robin Scheu",
+   "last": "Scheu",
+   "first": "Robin",
+   "party": "D",
+   "dist": {
+    "2025": "Addison-1"
+   },
+   "dname": {
+    "2025": "Addison-1"
+   },
+   "town": {
+    "2025": "Middlebury"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/27154",
+   "terms": [
+    {
+     "d": "Addison-1",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Addison-1",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-peter-conlon",
+   "pid": "27155",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Peter Conlon",
+   "last": "Conlon",
+   "first": "Peter",
+   "party": "D",
+   "dist": {
+    "2025": "Addison-2"
+   },
+   "dname": {
+    "2025": "Addison-2"
+   },
+   "town": {
+    "2025": "Cornwall"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/27155",
+   "terms": [
+    {
+     "d": "Addison-2",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Addison-2",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-matthew-birong",
+   "pid": "30938",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Matthew Birong",
+   "last": "Birong",
+   "first": "Matthew",
+   "party": "D",
+   "dist": {
+    "2025": "Addison-3"
+   },
+   "dname": {
+    "2025": "Addison-3"
+   },
+   "town": {
+    "2025": "Vergennes"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/30938",
+   "terms": [
+    {
+     "d": "Addison-3",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Addison-3",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-rob-north",
+   "pid": "40396",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Rob North",
+   "last": "North",
+   "first": "Rob",
+   "party": "R",
+   "dist": {
+    "2025": "Addison-3"
+   },
+   "dname": {
+    "2025": "Addison-3"
+   },
+   "town": {
+    "2025": "Ferrisburgh"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40396",
+   "terms": [
+    {
+     "d": "Addison-3",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Addison-3",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-herb-olson",
+   "pid": "40397",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Herb Olson",
+   "last": "Olson",
+   "first": "Herb",
+   "party": "D",
+   "dist": {
+    "2025": "Addison-4"
+   },
+   "dname": {
+    "2025": "Addison-4"
+   },
+   "town": {
+    "2025": "Starksboro"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40397",
+   "terms": [
+    {
+     "d": "Addison-4",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Addison-4",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-mari-cordes",
+   "pid": "30939",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Mari Cordes",
+   "last": "Cordes",
+   "first": "Mari",
+   "party": "D",
+   "dist": {
+    "2025": "Addison-4"
+   },
+   "dname": {
+    "2025": "Addison-4"
+   },
+   "town": {
+    "2025": "Bristol"
+   },
+   "ended": {
+    "2025": "2025-06-19"
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/30939",
+   "terms": [
+    {
+     "d": "Addison-4",
+     "from": "2025-01-08",
+     "to": "2025-06-19",
+     "leg": 2025
+    }
+   ],
+   "current": false,
+   "d": "Addison-4",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": "",
+   "left": "2025-06-19"
+  },
+  {
+   "id": "h-karen-lueders",
+   "pid": "41827",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Karen Lueders",
+   "last": "Lueders",
+   "first": "Karen",
+   "party": "D",
+   "dist": {
+    "2025": "Addison-4"
+   },
+   "dname": {
+    "2025": "Addison-4"
+   },
+   "town": {
+    "2025": "Lincoln"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/41827",
+   "terms": [
+    {
+     "d": "Addison-4",
+     "from": "2026-01-06",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Addison-4",
+   "since": "2026-01-06",
+   "since_exact": true,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-jubilee-mcgill",
+   "pid": "37355",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Jubilee McGill",
+   "last": "McGill",
+   "first": "Jubilee",
+   "party": "D",
+   "dist": {
+    "2025": "Addison-5"
+   },
+   "dname": {
+    "2025": "Addison-5"
+   },
+   "town": {
+    "2025": "Bridport"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37355",
+   "terms": [
+    {
+     "d": "Addison-5",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Addison-5",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-james-jim-casey",
+   "pid": "40398",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "James \"Jim\" Casey",
+   "last": "Casey",
+   "first": "James \"Jim\"",
+   "party": "R",
+   "dist": {
+    "2025": "Addison-Rutland"
+   },
+   "dname": {
+    "2025": "Addison-Rutland"
+   },
+   "town": {
+    "2025": "Hubbardton"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40398",
+   "terms": [
+    {
+     "d": "Addison-Rutland",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Addison-Rutland",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-jonathan-cooper",
+   "pid": "40399",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Jonathan Cooper",
+   "last": "Cooper",
+   "first": "Jonathan",
+   "party": "D",
+   "dist": {
+    "2025": "Bennington-1"
+   },
+   "dname": {
+    "2025": "Bennington-1"
+   },
+   "town": {
+    "2025": "Pownal"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40399",
+   "terms": [
+    {
+     "d": "Bennington-1",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Bennington-1",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-timothy-r-corcoran",
+   "pid": "14546",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Timothy R. Corcoran II",
+   "last": "Corcoran",
+   "first": "Timothy R.",
+   "party": "D",
+   "dist": {
+    "2025": "Bennington-2"
+   },
+   "dname": {
+    "2025": "Bennington-2"
+   },
+   "town": {
+    "2025": "Bennington"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/14546",
+   "terms": [
+    {
+     "d": "Bennington-2",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Bennington-2",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-william-will-greer",
+   "pid": "40400",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "William \"Will\" Greer",
+   "last": "Greer",
+   "first": "William \"Will\"",
+   "party": "D",
+   "dist": {
+    "2025": "Bennington-2"
+   },
+   "dname": {
+    "2025": "Bennington-2"
+   },
+   "town": {
+    "2025": "Bennington"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40400",
+   "terms": [
+    {
+     "d": "Bennington-2",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Bennington-2",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-david-durfee",
+   "pid": "30944",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "David Durfee",
+   "last": "Durfee",
+   "first": "David",
+   "party": "D",
+   "dist": {
+    "2025": "Bennington-3"
+   },
+   "dname": {
+    "2025": "Bennington-3"
+   },
+   "town": {
+    "2025": "Shaftsbury"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/30944",
+   "terms": [
+    {
+     "d": "Bennington-3",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Bennington-3",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-kathleen-james",
+   "pid": "30945",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Kathleen James",
+   "last": "James",
+   "first": "Kathleen",
+   "party": "D",
+   "dist": {
+    "2025": "Bennington-4"
+   },
+   "dname": {
+    "2025": "Bennington-4"
+   },
+   "town": {
+    "2025": "Manchester"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/30945",
+   "terms": [
+    {
+     "d": "Bennington-4",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Bennington-4",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-robert-hunter",
+   "pid": "40401",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Robert Hunter",
+   "last": "Hunter",
+   "first": "Robert",
+   "party": "D",
+   "dist": {
+    "2025": "Bennington-4"
+   },
+   "dname": {
+    "2025": "Bennington-4"
+   },
+   "town": {
+    "2025": "Manchester"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40401",
+   "terms": [
+    {
+     "d": "Bennington-4",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Bennington-4",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-mary-a-morrissey",
+   "pid": "14525",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Mary A. Morrissey",
+   "last": "Morrissey",
+   "first": "Mary A.",
+   "party": "R",
+   "dist": {
+    "2025": "Bennington-5"
+   },
+   "dname": {
+    "2025": "Bennington-5"
+   },
+   "town": {
+    "2025": "Bennington"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/14525",
+   "terms": [
+    {
+     "d": "Bennington-5",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Bennington-5",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-michael-nigro",
+   "pid": "34714",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Michael Nigro",
+   "last": "Nigro",
+   "first": "Michael",
+   "party": "D",
+   "dist": {
+    "2025": "Bennington-5"
+   },
+   "dname": {
+    "2025": "Bennington-5"
+   },
+   "town": {
+    "2025": "Bennington"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/34714",
+   "terms": [
+    {
+     "d": "Bennington-5",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Bennington-5",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-sandra-sandy-pinsonault",
+   "pid": "40402",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Sandra \"Sandy\" Pinsonault",
+   "last": "Pinsonault",
+   "first": "Sandra \"Sandy\"",
+   "party": "R",
+   "dist": {
+    "2025": "Bennington-Rutland"
+   },
+   "dname": {
+    "2025": "Bennington-Rutland"
+   },
+   "town": {
+    "2025": "Dorset"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40402",
+   "terms": [
+    {
+     "d": "Bennington-Rutland",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Bennington-Rutland",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-debra-powers",
+   "pid": "40403",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Debra Powers",
+   "last": "Powers",
+   "first": "Debra",
+   "party": "R",
+   "dist": {
+    "2025": "Caledonia-1"
+   },
+   "dname": {
+    "2025": "Caledonia-1"
+   },
+   "town": {
+    "2025": "Waterford"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40403",
+   "terms": [
+    {
+     "d": "Caledonia-1",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Caledonia-1",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-michael-mike-southworth",
+   "pid": "40404",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Michael \"Mike\" Southworth",
+   "last": "Southworth",
+   "first": "Michael \"Mike\"",
+   "party": "R",
+   "dist": {
+    "2025": "Caledonia-2"
+   },
+   "dname": {
+    "2025": "Caledonia-2"
+   },
+   "town": {
+    "2025": "Walden"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40404",
+   "terms": [
+    {
+     "d": "Caledonia-2",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Caledonia-2",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-beth-quimby",
+   "pid": "39966",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Beth Quimby",
+   "last": "Quimby",
+   "first": "Beth",
+   "party": "R",
+   "dist": {
+    "2025": "Caledonia-3"
+   },
+   "dname": {
+    "2025": "Caledonia-3"
+   },
+   "town": {
+    "2025": "Lyndon"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/39966",
+   "terms": [
+    {
+     "d": "Caledonia-3",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Caledonia-3",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-martha-feltus",
+   "pid": "20375",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Martha Feltus",
+   "last": "Feltus",
+   "first": "Martha",
+   "party": "R",
+   "dist": {
+    "2025": "Caledonia-3"
+   },
+   "dname": {
+    "2025": "Caledonia-3"
+   },
+   "town": {
+    "2025": "Lyndon"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/20375",
+   "terms": [
+    {
+     "d": "Caledonia-3",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Caledonia-3",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-deborah-debbie-dolgin",
+   "pid": "40405",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Deborah \"Debbie\" Dolgin",
+   "last": "Dolgin",
+   "first": "Deborah \"Debbie\"",
+   "party": "R",
+   "dist": {
+    "2025": "Caledonia-Essex"
+   },
+   "dname": {
+    "2025": "Caledonia-Essex"
+   },
+   "town": {
+    "2025": "St. Johnsbury"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40405",
+   "terms": [
+    {
+     "d": "Caledonia-Essex",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Caledonia-Essex",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-r-scott-campbell",
+   "pid": "30946",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "R. Scott Campbell",
+   "last": "Campbell",
+   "first": "R. Scott",
+   "party": "D",
+   "dist": {
+    "2025": "Caledonia-Essex"
+   },
+   "dname": {
+    "2025": "Caledonia-Essex"
+   },
+   "town": {
+    "2025": "St. Johnsbury"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/30946",
+   "terms": [
+    {
+     "d": "Caledonia-Essex",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Caledonia-Essex",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-gregory-greg-burtt",
+   "pid": "40406",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Gregory \"Greg\" Burtt",
+   "last": "Burtt",
+   "first": "Gregory \"Greg\"",
+   "party": "R",
+   "dist": {
+    "2025": "Caledonia-Washington"
+   },
+   "dname": {
+    "2025": "Caledonia-Washington"
+   },
+   "town": {
+    "2025": "Cabot"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40406",
+   "terms": [
+    {
+     "d": "Caledonia-Washington",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Caledonia-Washington",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-jana-brown",
+   "pid": "34716",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Jana Brown",
+   "last": "Brown",
+   "first": "Jana",
+   "party": "D",
+   "dist": {
+    "2025": "Chittenden-1"
+   },
+   "dname": {
+    "2025": "Chittenden-1"
+   },
+   "town": {
+    "2025": "Richmond"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/34716",
+   "terms": [
+    {
+     "d": "Chittenden-1",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-1",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-kate-nugent",
+   "pid": "37397",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Kate Nugent",
+   "last": "Nugent",
+   "first": "Kate",
+   "party": "D",
+   "dist": {
+    "2025": "Chittenden-10"
+   },
+   "dname": {
+    "2025": "Chittenden-10"
+   },
+   "town": {
+    "2025": "South Burlington"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37397",
+   "terms": [
+    {
+     "d": "Chittenden-10",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-10",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-brian-minier",
+   "pid": "37396",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Brian Minier",
+   "last": "Minier",
+   "first": "Brian",
+   "party": "D",
+   "dist": {
+    "2025": "Chittenden-11"
+   },
+   "dname": {
+    "2025": "Chittenden-11"
+   },
+   "town": {
+    "2025": "South Burlington"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37396",
+   "terms": [
+    {
+     "d": "Chittenden-11",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-11",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-martin-lalonde",
+   "pid": "24010",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Martin LaLonde",
+   "last": "LaLonde",
+   "first": "Martin",
+   "party": "D",
+   "dist": {
+    "2025": "Chittenden-12"
+   },
+   "dname": {
+    "2025": "Chittenden-12"
+   },
+   "town": {
+    "2025": "South Burlington"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/24010",
+   "terms": [
+    {
+     "d": "Chittenden-12",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-12",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-bram-kleppner",
+   "pid": "40409",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Bram Kleppner",
+   "last": "Kleppner",
+   "first": "Bram",
+   "party": "D",
+   "dist": {
+    "2025": "Chittenden-13"
+   },
+   "dname": {
+    "2025": "Chittenden-13"
+   },
+   "town": {
+    "2025": "Burlington"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40409",
+   "terms": [
+    {
+     "d": "Chittenden-13",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-13",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-tiffany-bluemle",
+   "pid": "34720",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Tiffany Bluemle",
+   "last": "Bluemle",
+   "first": "Tiffany",
+   "party": "D",
+   "dist": {
+    "2025": "Chittenden-13"
+   },
+   "dname": {
+    "2025": "Chittenden-13"
+   },
+   "town": {
+    "2025": "Burlington"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/34720",
+   "terms": [
+    {
+     "d": "Chittenden-13",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-13",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-barbara-rachelson",
+   "pid": "20377",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Barbara Rachelson",
+   "last": "Rachelson",
+   "first": "Barbara",
+   "party": "D",
+   "dist": {
+    "2025": "Chittenden-14"
+   },
+   "dname": {
+    "2025": "Chittenden-14"
+   },
+   "town": {
+    "2025": "Burlington"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/20377",
+   "terms": [
+    {
+     "d": "Chittenden-14",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-14",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-mary-katherine-stone",
+   "pid": "37395",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Mary-Katherine Stone",
+   "last": "Stone",
+   "first": "Mary-Katherine",
+   "party": "D",
+   "dist": {
+    "2025": "Chittenden-14"
+   },
+   "dname": {
+    "2025": "Chittenden-14"
+   },
+   "town": {
+    "2025": "Burlington"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37395",
+   "terms": [
+    {
+     "d": "Chittenden-14",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-14",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-brian-cina",
+   "pid": "27162",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Brian Cina",
+   "last": "Cina",
+   "first": "Brian",
+   "party": "Progressive/Democrat",
+   "dist": {
+    "2025": "Chittenden-15"
+   },
+   "dname": {
+    "2025": "Chittenden-15"
+   },
+   "town": {
+    "2025": "Burlington"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/27162",
+   "terms": [
+    {
+     "d": "Chittenden-15",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-15",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-troy-headrick",
+   "pid": "37392",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Troy Headrick",
+   "last": "Headrick",
+   "first": "Troy",
+   "party": "I",
+   "dist": {
+    "2025": "Chittenden-15"
+   },
+   "dname": {
+    "2025": "Chittenden-15"
+   },
+   "town": {
+    "2025": "Burlington"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37392",
+   "terms": [
+    {
+     "d": "Chittenden-15",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-15",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-jill-krowinski",
+   "pid": "19342",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Jill Krowinski",
+   "last": "Krowinski",
+   "first": "Jill",
+   "party": "D",
+   "dist": {
+    "2025": "Chittenden-16"
+   },
+   "dname": {
+    "2025": "Chittenden-16"
+   },
+   "town": {
+    "2025": "Burlington"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/19342",
+   "terms": [
+    {
+     "d": "Chittenden-16",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-16",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": "h",
+   "role": "Speaker of the House"
+  },
+  {
+   "id": "h-kate-logan",
+   "pid": "37405",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Kate Logan",
+   "last": "Logan",
+   "first": "Kate",
+   "party": "Progressive/Democrat",
+   "dist": {
+    "2025": "Chittenden-16"
+   },
+   "dname": {
+    "2025": "Chittenden-16"
+   },
+   "town": {
+    "2025": "Burlington"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37405",
+   "terms": [
+    {
+     "d": "Chittenden-16",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-16",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-abbey-duke",
+   "pid": "40324",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Abbey Duke",
+   "last": "Duke",
+   "first": "Abbey",
+   "party": "D",
+   "dist": {
+    "2025": "Chittenden-17"
+   },
+   "dname": {
+    "2025": "Chittenden-17"
+   },
+   "town": {
+    "2025": "Burlington"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40324",
+   "terms": [
+    {
+     "d": "Chittenden-17",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-17",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-carol-ode",
+   "pid": "27161",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Carol Ode",
+   "last": "Ode",
+   "first": "Carol",
+   "party": "D",
+   "dist": {
+    "2025": "Chittenden-18"
+   },
+   "dname": {
+    "2025": "Chittenden-18"
+   },
+   "town": {
+    "2025": "Burlington"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/27161",
+   "terms": [
+    {
+     "d": "Chittenden-18",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-18",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-robert-hooper",
+   "pid": "30948",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Robert Hooper",
+   "last": "Hooper",
+   "first": "Robert",
+   "party": "D",
+   "dist": {
+    "2025": "Chittenden-18"
+   },
+   "dname": {
+    "2025": "Chittenden-18"
+   },
+   "town": {
+    "2025": "Burlington"
+   },
+   "ended": {
+    "2025": "2026-03-16"
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/30948",
+   "terms": [
+    {
+     "d": "Chittenden-18",
+     "from": "2025-01-08",
+     "to": "2026-03-16",
+     "leg": 2025
+    }
+   ],
+   "current": false,
+   "d": "Chittenden-18",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": "",
+   "left": "2026-03-16"
+  },
+  {
+   "id": "h-kevin-scully",
+   "pid": "43533",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Kevin Scully",
+   "last": "Scully",
+   "first": "Kevin",
+   "party": "D",
+   "dist": {
+    "2025": "Chittenden-18"
+   },
+   "dname": {
+    "2025": "Chittenden-18"
+   },
+   "town": {
+    "2025": "Burlington"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/43533",
+   "terms": [
+    {
+     "d": "Chittenden-18",
+     "from": "2026-04-16",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-18",
+   "since": "2026-04-16",
+   "since_exact": true,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-sarah-sarita-austin",
+   "pid": "30952",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Sarah \"Sarita\" Austin",
+   "last": "Austin",
+   "first": "Sarah \"Sarita\"",
+   "party": "D",
+   "dist": {
+    "2025": "Chittenden-19"
+   },
+   "dname": {
+    "2025": "Chittenden-19"
+   },
+   "town": {
+    "2025": "Colchester"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/30952",
+   "terms": [
+    {
+     "d": "Chittenden-19",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-19",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": "",
+   "email": "saustin@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "details_read": "2026-12-10"
+  },
+  {
+   "id": "h-wendy-critchlow",
+   "pid": "40410",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Wendy Critchlow",
+   "last": "Critchlow",
+   "first": "Wendy",
+   "party": "D",
+   "dist": {
+    "2025": "Chittenden-19"
+   },
+   "dname": {
+    "2025": "Chittenden-19"
+   },
+   "town": {
+    "2025": "Colchester"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40410",
+   "terms": [
+    {
+     "d": "Chittenden-19",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-19",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-angela-arsenault",
+   "pid": "37362",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Angela Arsenault",
+   "last": "Arsenault",
+   "first": "Angela",
+   "party": "D",
+   "dist": {
+    "2025": "Chittenden-2"
+   },
+   "dname": {
+    "2025": "Chittenden-2"
+   },
+   "town": {
+    "2025": "Williston"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37362",
+   "terms": [
+    {
+     "d": "Chittenden-2",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-2",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": "",
+   "email": "aarsenault@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "details_read": "2026-12-10"
+  },
+  {
+   "id": "h-erin-brady",
+   "pid": "34740",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Erin Brady",
+   "last": "Brady",
+   "first": "Erin",
+   "party": "D",
+   "dist": {
+    "2025": "Chittenden-2"
+   },
+   "dname": {
+    "2025": "Chittenden-2"
+   },
+   "town": {
+    "2025": "Williston"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/34740",
+   "terms": [
+    {
+     "d": "Chittenden-2",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-2",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-doug-bishop",
+   "pid": "40411",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Doug Bishop",
+   "last": "Bishop",
+   "first": "Doug",
+   "party": "D",
+   "dist": {
+    "2025": "Chittenden-20"
+   },
+   "dname": {
+    "2025": "Chittenden-20"
+   },
+   "town": {
+    "2025": "Colchester"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40411",
+   "terms": [
+    {
+     "d": "Chittenden-20",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-20",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-gayle-pezzo",
+   "pid": "40412",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Gayle Pezzo",
+   "last": "Pezzo",
+   "first": "Gayle",
+   "party": "D",
+   "dist": {
+    "2025": "Chittenden-20"
+   },
+   "dname": {
+    "2025": "Chittenden-20"
+   },
+   "town": {
+    "2025": "Colchester"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40412",
+   "terms": [
+    {
+     "d": "Chittenden-20",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-20",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-chloe-tomlinson",
+   "pid": "40413",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Chloe Tomlinson",
+   "last": "Tomlinson",
+   "first": "Chloe",
+   "party": "Progressive/Democrat",
+   "dist": {
+    "2025": "Chittenden-21"
+   },
+   "dname": {
+    "2025": "Chittenden-21"
+   },
+   "town": {
+    "2025": "Winooski"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40413",
+   "terms": [
+    {
+     "d": "Chittenden-21",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-21",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-daisy-berbeco",
+   "pid": "37391",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Daisy Berbeco",
+   "last": "Berbeco",
+   "first": "Daisy",
+   "party": "D",
+   "dist": {
+    "2025": "Chittenden-21"
+   },
+   "dname": {
+    "2025": "Chittenden-21"
+   },
+   "town": {
+    "2025": "Winooski"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37391",
+   "terms": [
+    {
+     "d": "Chittenden-21",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-21",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": "",
+   "email": "dberbeco@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "details_read": "2026-12-10"
+  },
+  {
+   "id": "h-karen-dolan",
+   "pid": "34708",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Karen Dolan",
+   "last": "Dolan",
+   "first": "Karen",
+   "party": "D",
+   "dist": {
+    "2025": "Chittenden-22"
+   },
+   "dname": {
+    "2025": "Chittenden-22"
+   },
+   "town": {
+    "2025": "Essex Junction"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/34708",
+   "terms": [
+    {
+     "d": "Chittenden-22",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-22",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-lori-houghton",
+   "pid": "27166",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Lori Houghton",
+   "last": "Houghton",
+   "first": "Lori",
+   "party": "D",
+   "dist": {
+    "2025": "Chittenden-22"
+   },
+   "dname": {
+    "2025": "Chittenden-22"
+   },
+   "town": {
+    "2025": "Essex Junction"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/27166",
+   "terms": [
+    {
+     "d": "Chittenden-22",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-22",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-golrang-rey-garofano",
+   "pid": "36257",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Golrang \"Rey\" Garofano",
+   "last": "Garofano",
+   "first": "Golrang \"Rey\"",
+   "party": "D",
+   "dist": {
+    "2025": "Chittenden-23"
+   },
+   "dname": {
+    "2025": "Chittenden-23"
+   },
+   "town": {
+    "2025": "Essex"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/36257",
+   "terms": [
+    {
+     "d": "Chittenden-23",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-23",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-leonora-dodge",
+   "pid": "37390",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Leonora Dodge",
+   "last": "Dodge",
+   "first": "Leonora",
+   "party": "D",
+   "dist": {
+    "2025": "Chittenden-23"
+   },
+   "dname": {
+    "2025": "Chittenden-23"
+   },
+   "town": {
+    "2025": "Essex"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37390",
+   "terms": [
+    {
+     "d": "Chittenden-23",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-23",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-alyssa-black",
+   "pid": "34710",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Alyssa Black",
+   "last": "Black",
+   "first": "Alyssa",
+   "party": "D",
+   "dist": {
+    "2025": "Chittenden-24"
+   },
+   "dname": {
+    "2025": "Chittenden-24"
+   },
+   "town": {
+    "2025": "Essex"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/34710",
+   "terms": [
+    {
+     "d": "Chittenden-24",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-24",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-brenda-steady",
+   "pid": "40414",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Brenda Steady",
+   "last": "Steady",
+   "first": "Brenda",
+   "party": "R",
+   "dist": {
+    "2025": "Chittenden-25"
+   },
+   "dname": {
+    "2025": "Chittenden-25"
+   },
+   "town": {
+    "2025": "Milton"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40414",
+   "terms": [
+    {
+     "d": "Chittenden-25",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-25",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-edye-graning",
+   "pid": "37363",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Edye Graning",
+   "last": "Graning",
+   "first": "Edye",
+   "party": "D",
+   "dist": {
+    "2025": "Chittenden-3"
+   },
+   "dname": {
+    "2025": "Chittenden-3"
+   },
+   "town": {
+    "2025": "Jericho"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37363",
+   "terms": [
+    {
+     "d": "Chittenden-3",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-3",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-trevor-squirrell",
+   "pid": "27159",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Trevor Squirrell",
+   "last": "Squirrell",
+   "first": "Trevor",
+   "party": "D",
+   "dist": {
+    "2025": "Chittenden-3"
+   },
+   "dname": {
+    "2025": "Chittenden-3"
+   },
+   "town": {
+    "2025": "Underhill"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/27159",
+   "terms": [
+    {
+     "d": "Chittenden-3",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-3",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-phil-pouech",
+   "pid": "37365",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Phil Pouech",
+   "last": "Pouech",
+   "first": "Phil",
+   "party": "D",
+   "dist": {
+    "2025": "Chittenden-4"
+   },
+   "dname": {
+    "2025": "Chittenden-4"
+   },
+   "town": {
+    "2025": "Hinesburg"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37365",
+   "terms": [
+    {
+     "d": "Chittenden-4",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-4",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-chea-waters-evans",
+   "pid": "37367",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Chea Waters Evans",
+   "last": "Waters Evans",
+   "first": "Chea",
+   "party": "D",
+   "dist": {
+    "2025": "Chittenden-5"
+   },
+   "dname": {
+    "2025": "Chittenden-5"
+   },
+   "town": {
+    "2025": "Charlotte"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37367",
+   "terms": [
+    {
+     "d": "Chittenden-5",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-5",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-kate-lalley",
+   "pid": "37370",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Kate Lalley",
+   "last": "Lalley",
+   "first": "Kate",
+   "party": "D",
+   "dist": {
+    "2025": "Chittenden-6"
+   },
+   "dname": {
+    "2025": "Chittenden-6"
+   },
+   "town": {
+    "2025": "Shelburne"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37370",
+   "terms": [
+    {
+     "d": "Chittenden-6",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-6",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-shawn-sweeney",
+   "pid": "40407",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Shawn Sweeney",
+   "last": "Sweeney",
+   "first": "Shawn",
+   "party": "D",
+   "dist": {
+    "2025": "Chittenden-7"
+   },
+   "dname": {
+    "2025": "Chittenden-7"
+   },
+   "town": {
+    "2025": "Shelburne"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40407",
+   "terms": [
+    {
+     "d": "Chittenden-7",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-7",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-bridget-burkhardt",
+   "pid": "40408",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Bridget Burkhardt",
+   "last": "Burkhardt",
+   "first": "Bridget",
+   "party": "D",
+   "dist": {
+    "2025": "Chittenden-8"
+   },
+   "dname": {
+    "2025": "Chittenden-8"
+   },
+   "town": {
+    "2025": "South Burlington"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40408",
+   "terms": [
+    {
+     "d": "Chittenden-8",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-8",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-emilie-krasnow",
+   "pid": "37394",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Emilie Krasnow",
+   "last": "Krasnow",
+   "first": "Emilie",
+   "party": "D",
+   "dist": {
+    "2025": "Chittenden-9"
+   },
+   "dname": {
+    "2025": "Chittenden-9"
+   },
+   "town": {
+    "2025": "South Burlington"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37394",
+   "terms": [
+    {
+     "d": "Chittenden-9",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-9",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-anthony-tony-micklus",
+   "pid": "40415",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Anthony \"Tony\" Micklus",
+   "last": "Micklus",
+   "first": "Anthony \"Tony\"",
+   "party": "R",
+   "dist": {
+    "2025": "Chittenden-Franklin"
+   },
+   "dname": {
+    "2025": "Chittenden-Franklin"
+   },
+   "town": {
+    "2025": "Milton"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40415",
+   "terms": [
+    {
+     "d": "Chittenden-Franklin",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-Franklin",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-chris-taylor",
+   "pid": "37400",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Chris Taylor",
+   "last": "Taylor",
+   "first": "Chris",
+   "party": "R",
+   "dist": {
+    "2025": "Chittenden-Franklin"
+   },
+   "dname": {
+    "2025": "Chittenden-Franklin"
+   },
+   "town": {
+    "2025": "Milton"
+   },
+   "ended": {
+    "2025": "2026-03-27"
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37400",
+   "terms": [
+    {
+     "d": "Chittenden-Franklin",
+     "from": "2025-01-08",
+     "to": "2026-03-27",
+     "leg": 2025
+    }
+   ],
+   "current": false,
+   "d": "Chittenden-Franklin",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": "",
+   "left": "2026-03-27"
+  },
+  {
+   "id": "h-kumulia-kase-long",
+   "pid": "43336",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Kumulia \"Kase\" Long",
+   "last": "Long",
+   "first": "Kumulia \"Kase\"",
+   "party": "R",
+   "dist": {
+    "2025": "Chittenden-Franklin"
+   },
+   "dname": {
+    "2025": "Chittenden-Franklin"
+   },
+   "town": {
+    "2025": "Milton"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/43336",
+   "terms": [
+    {
+     "d": "Chittenden-Franklin",
+     "from": "2026-04-01",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden-Franklin",
+   "since": "2026-04-01",
+   "since_exact": true,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-john-kascenska",
+   "pid": "36986",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "John Kascenska",
+   "last": "Kascenska",
+   "first": "John",
+   "party": "R",
+   "dist": {
+    "2025": "Essex-Caledonia"
+   },
+   "dname": {
+    "2025": "Essex-Caledonia"
+   },
+   "town": {
+    "2025": "Burke"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/36986",
+   "terms": [
+    {
+     "d": "Essex-Caledonia",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Essex-Caledonia",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-larry-labor",
+   "pid": "36152",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Larry Labor",
+   "last": "Labor",
+   "first": "Larry",
+   "party": "R",
+   "dist": {
+    "2025": "Essex-Orleans"
+   },
+   "dname": {
+    "2025": "Essex-Orleans"
+   },
+   "town": {
+    "2025": "Morgan"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/36152",
+   "terms": [
+    {
+     "d": "Essex-Orleans",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Essex-Orleans",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-ashley-bartley",
+   "pid": "37389",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Ashley Bartley",
+   "last": "Bartley",
+   "first": "Ashley",
+   "party": "Republican/Democrat",
+   "dist": {
+    "2025": "Franklin-1"
+   },
+   "dname": {
+    "2025": "Franklin-1"
+   },
+   "town": {
+    "2025": "Fairfax"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37389",
+   "terms": [
+    {
+     "d": "Franklin-1",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Franklin-1",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": "",
+   "email": "abartley@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "details_read": "2026-12-10"
+  },
+  {
+   "id": "h-carolyn-branagan",
+   "pid": "37388",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Carolyn Branagan",
+   "last": "Branagan",
+   "first": "Carolyn",
+   "party": "R",
+   "dist": {
+    "2025": "Franklin-1"
+   },
+   "dname": {
+    "2025": "Franklin-1"
+   },
+   "town": {
+    "2025": "Georgia"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37388",
+   "terms": [
+    {
+     "d": "Franklin-1",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Franklin-1",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-eileen-dickinson",
+   "pid": "14677",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Eileen Dickinson",
+   "last": "Dickinson",
+   "first": "Eileen",
+   "party": "R",
+   "dist": {
+    "2025": "Franklin-2"
+   },
+   "dname": {
+    "2025": "Franklin-2"
+   },
+   "town": {
+    "2025": "St. Albans Town"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/14677",
+   "terms": [
+    {
+     "d": "Franklin-2",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Franklin-2",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-joseph-joe-luneau",
+   "pid": "40416",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Joseph \"Joe\" Luneau",
+   "last": "Luneau",
+   "first": "Joseph \"Joe\"",
+   "party": "R",
+   "dist": {
+    "2025": "Franklin-3"
+   },
+   "dname": {
+    "2025": "Franklin-3"
+   },
+   "town": {
+    "2025": "St. Albans City"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40416",
+   "terms": [
+    {
+     "d": "Franklin-3",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Franklin-3",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-matt-walker",
+   "pid": "36564",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Matt Walker",
+   "last": "Walker",
+   "first": "Matt",
+   "party": "R",
+   "dist": {
+    "2025": "Franklin-4"
+   },
+   "dname": {
+    "2025": "Franklin-4"
+   },
+   "town": {
+    "2025": "Swanton"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/36564",
+   "terms": [
+    {
+     "d": "Franklin-4",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Franklin-4",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-thomas-oliver",
+   "pid": "37387",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Thomas Oliver",
+   "last": "Oliver",
+   "first": "Thomas",
+   "party": "Republican/Democrat",
+   "dist": {
+    "2025": "Franklin-4"
+   },
+   "dname": {
+    "2025": "Franklin-4"
+   },
+   "town": {
+    "2025": "Sheldon"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37387",
+   "terms": [
+    {
+     "d": "Franklin-4",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Franklin-4",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-lisa-hango",
+   "pid": "31854",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Lisa Hango",
+   "last": "Hango",
+   "first": "Lisa",
+   "party": "R",
+   "dist": {
+    "2025": "Franklin-5"
+   },
+   "dname": {
+    "2025": "Franklin-5"
+   },
+   "town": {
+    "2025": "Berkshire"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/31854",
+   "terms": [
+    {
+     "d": "Franklin-5",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Franklin-5",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-wayne-laroche",
+   "pid": "36828",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Wayne Laroche",
+   "last": "Laroche",
+   "first": "Wayne",
+   "party": "R",
+   "dist": {
+    "2025": "Franklin-5"
+   },
+   "dname": {
+    "2025": "Franklin-5"
+   },
+   "town": {
+    "2025": "Franklin"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/36828",
+   "terms": [
+    {
+     "d": "Franklin-5",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Franklin-5",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-james-gregoire",
+   "pid": "30958",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "James Gregoire",
+   "last": "Gregoire",
+   "first": "James",
+   "party": "R",
+   "dist": {
+    "2025": "Franklin-6"
+   },
+   "dname": {
+    "2025": "Franklin-6"
+   },
+   "town": {
+    "2025": "Fairfield"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/30958",
+   "terms": [
+    {
+     "d": "Franklin-6",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Franklin-6",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-allen-penny-demar",
+   "pid": "37386",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Allen \"Penny\" Demar",
+   "last": "Demar",
+   "first": "Allen \"Penny\"",
+   "party": "R",
+   "dist": {
+    "2025": "Franklin-7"
+   },
+   "dname": {
+    "2025": "Franklin-7"
+   },
+   "town": {
+    "2025": "Enosburgh"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37386",
+   "terms": [
+    {
+     "d": "Franklin-7",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Franklin-7",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-casey-toof",
+   "pid": "30955",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Casey Toof",
+   "last": "Toof",
+   "first": "Casey",
+   "party": "R",
+   "dist": {
+    "2025": "Franklin-8"
+   },
+   "dname": {
+    "2025": "Franklin-8"
+   },
+   "town": {
+    "2025": "St. Albans Town"
+   },
+   "ended": {
+    "2025": "2026-01-16"
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/30955",
+   "terms": [
+    {
+     "d": "Franklin-8",
+     "from": "2025-01-08",
+     "to": "2026-01-16",
+     "leg": 2025
+    }
+   ],
+   "current": false,
+   "d": "Franklin-8",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": "",
+   "left": "2026-01-16"
+  },
+  {
+   "id": "h-jack-brigham",
+   "pid": "43013",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Jack Brigham",
+   "last": "Brigham",
+   "first": "Jack",
+   "party": "R",
+   "dist": {
+    "2025": "Franklin-8"
+   },
+   "dname": {
+    "2025": "Franklin-8"
+   },
+   "town": {
+    "2025": "St. Albans Town"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/43013",
+   "terms": [
+    {
+     "d": "Franklin-8",
+     "from": "2026-02-24",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Franklin-8",
+   "since": "2026-02-24",
+   "since_exact": true,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-leland-morgan",
+   "pid": "30960",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Leland Morgan",
+   "last": "Morgan",
+   "first": "Leland",
+   "party": "R",
+   "dist": {
+    "2025": "Grand Isle-Chittenden"
+   },
+   "dname": {
+    "2025": "Grand Isle-Chittenden"
+   },
+   "town": {
+    "2025": "Milton"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/30960",
+   "terms": [
+    {
+     "d": "Grand Isle-Chittenden",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Grand Isle-Chittenden",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-michael-morgan",
+   "pid": "34693",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Michael Morgan",
+   "last": "Morgan",
+   "first": "Michael",
+   "party": "R",
+   "dist": {
+    "2025": "Grand Isle-Chittenden"
+   },
+   "dname": {
+    "2025": "Grand Isle-Chittenden"
+   },
+   "town": {
+    "2025": "Milton"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/34693",
+   "terms": [
+    {
+     "d": "Grand Isle-Chittenden",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Grand Isle-Chittenden",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-jed-lipsky",
+   "pid": "37385",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Jed Lipsky",
+   "last": "Lipsky",
+   "first": "Jed",
+   "party": "I",
+   "dist": {
+    "2025": "Lamoille-1"
+   },
+   "dname": {
+    "2025": "Lamoille-1"
+   },
+   "town": {
+    "2025": "Stowe"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37385",
+   "terms": [
+    {
+     "d": "Lamoille-1",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Lamoille-1",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-daniel-noyes",
+   "pid": "27171",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Daniel Noyes",
+   "last": "Noyes",
+   "first": "Daniel",
+   "party": "D",
+   "dist": {
+    "2025": "Lamoille-2"
+   },
+   "dname": {
+    "2025": "Lamoille-2"
+   },
+   "town": {
+    "2025": "Wolcott"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/27171",
+   "terms": [
+    {
+     "d": "Lamoille-2",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Lamoille-2",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-richard-bailey",
+   "pid": "40417",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Richard Bailey",
+   "last": "Bailey",
+   "first": "Richard",
+   "party": "R",
+   "dist": {
+    "2025": "Lamoille-2"
+   },
+   "dname": {
+    "2025": "Lamoille-2"
+   },
+   "town": {
+    "2025": "Hyde Park"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40417",
+   "terms": [
+    {
+     "d": "Lamoille-2",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Lamoille-2",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": "",
+   "email": "rbailey@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "details_read": "2026-12-10"
+  },
+  {
+   "id": "h-lucy-boyden",
+   "pid": "37384",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Lucy Boyden",
+   "last": "Boyden",
+   "first": "Lucy",
+   "party": "D",
+   "dist": {
+    "2025": "Lamoille-3"
+   },
+   "dname": {
+    "2025": "Lamoille-3"
+   },
+   "town": {
+    "2025": "Cambridge"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37384",
+   "terms": [
+    {
+     "d": "Lamoille-3",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Lamoille-3",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-david-yacovone",
+   "pid": "27172",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "David Yacovone",
+   "last": "Yacovone",
+   "first": "David",
+   "party": "D",
+   "dist": {
+    "2025": "Lamoille-Washington"
+   },
+   "dname": {
+    "2025": "Lamoille-Washington"
+   },
+   "town": {
+    "2025": "Morristown"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/27172",
+   "terms": [
+    {
+     "d": "Lamoille-Washington",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Lamoille-Washington",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-saudia-lamont",
+   "pid": "37383",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Saudia LaMont",
+   "last": "LaMont",
+   "first": "Saudia",
+   "party": "D",
+   "dist": {
+    "2025": "Lamoille-Washington"
+   },
+   "dname": {
+    "2025": "Lamoille-Washington"
+   },
+   "town": {
+    "2025": "Morristown"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37383",
+   "terms": [
+    {
+     "d": "Lamoille-Washington",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Lamoille-Washington",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-michael-mike-tagliavia",
+   "pid": "40418",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Michael \"Mike\" Tagliavia",
+   "last": "Tagliavia",
+   "first": "Michael \"Mike\"",
+   "party": "R",
+   "dist": {
+    "2025": "Orange-1"
+   },
+   "dname": {
+    "2025": "Orange-1"
+   },
+   "town": {
+    "2025": "Corinth"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40418",
+   "terms": [
+    {
+     "d": "Orange-1",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Orange-1",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-monique-priestley",
+   "pid": "37382",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Monique Priestley",
+   "last": "Priestley",
+   "first": "Monique",
+   "party": "D",
+   "dist": {
+    "2025": "Orange-2"
+   },
+   "dname": {
+    "2025": "Orange-2"
+   },
+   "town": {
+    "2025": "Bradford"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37382",
+   "terms": [
+    {
+     "d": "Orange-2",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Orange-2",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-joshua-dobrovich",
+   "pid": "40419",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Joshua Dobrovich",
+   "last": "Dobrovich",
+   "first": "Joshua",
+   "party": "R",
+   "dist": {
+    "2025": "Orange-3"
+   },
+   "dname": {
+    "2025": "Orange-3"
+   },
+   "town": {
+    "2025": "Williamstown"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40419",
+   "terms": [
+    {
+     "d": "Orange-3",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Orange-3",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-joseph-parsons",
+   "pid": "34718",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Joseph Parsons",
+   "last": "Parsons",
+   "first": "Joseph",
+   "party": "I",
+   "dist": {
+    "2025": "Orange-Caledonia"
+   },
+   "dname": {
+    "2025": "Orange-Caledonia"
+   },
+   "town": {
+    "2025": "Newbury"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/34718",
+   "terms": [
+    {
+     "d": "Orange-Caledonia",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Orange-Caledonia",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-larry-satcowitz",
+   "pid": "34703",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Larry Satcowitz",
+   "last": "Satcowitz",
+   "first": "Larry",
+   "party": "D",
+   "dist": {
+    "2025": "Orange-Washington-Addison"
+   },
+   "dname": {
+    "2025": "Orange-Washington-Addison"
+   },
+   "town": {
+    "2025": "Randolph"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/34703",
+   "terms": [
+    {
+     "d": "Orange-Washington-Addison",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Orange-Washington-Addison",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-philip-jay-hooper",
+   "pid": "27174",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Philip Jay Hooper",
+   "last": "Hooper",
+   "first": "Philip Jay",
+   "party": "D",
+   "dist": {
+    "2025": "Orange-Washington-Addison"
+   },
+   "dname": {
+    "2025": "Orange-Washington-Addison"
+   },
+   "town": {
+    "2025": "Randolph"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/27174",
+   "terms": [
+    {
+     "d": "Orange-Washington-Addison",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Orange-Washington-Addison",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-richard-nelson",
+   "pid": "40420",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Richard Nelson",
+   "last": "Nelson",
+   "first": "Richard",
+   "party": "R",
+   "dist": {
+    "2025": "Orleans-1"
+   },
+   "dname": {
+    "2025": "Orleans-1"
+   },
+   "town": {
+    "2025": "Derby"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40420",
+   "terms": [
+    {
+     "d": "Orleans-1",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Orleans-1",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-woodman-page",
+   "pid": "30964",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Woodman Page",
+   "last": "Page",
+   "first": "Woodman",
+   "party": "R",
+   "dist": {
+    "2025": "Orleans-2"
+   },
+   "dname": {
+    "2025": "Orleans-2"
+   },
+   "town": {
+    "2025": "Newport City"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/30964",
+   "terms": [
+    {
+     "d": "Orleans-2",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Orleans-2",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-kenneth-ken-wells",
+   "pid": "40421",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Kenneth \"Ken\" Wells",
+   "last": "Wells",
+   "first": "Kenneth \"Ken\"",
+   "party": "R",
+   "dist": {
+    "2025": "Orleans-3"
+   },
+   "dname": {
+    "2025": "Orleans-3"
+   },
+   "town": {
+    "2025": "Brownington"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40421",
+   "terms": [
+    {
+     "d": "Orleans-3",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Orleans-3",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-leanne-harple",
+   "pid": "40422",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Leanne Harple",
+   "last": "Harple",
+   "first": "Leanne",
+   "party": "D",
+   "dist": {
+    "2025": "Orleans-4"
+   },
+   "dname": {
+    "2025": "Orleans-4"
+   },
+   "town": {
+    "2025": "Glover"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40422",
+   "terms": [
+    {
+     "d": "Orleans-4",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Orleans-4",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-mark-higley",
+   "pid": "14681",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Mark Higley",
+   "last": "Higley",
+   "first": "Mark",
+   "party": "R",
+   "dist": {
+    "2025": "Orleans-Lamoille"
+   },
+   "dname": {
+    "2025": "Orleans-Lamoille"
+   },
+   "town": {
+    "2025": "Lowell"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/14681",
+   "terms": [
+    {
+     "d": "Orleans-Lamoille",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Orleans-Lamoille",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-michael-marcotte",
+   "pid": "14568",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Michael Marcotte",
+   "last": "Marcotte",
+   "first": "Michael",
+   "party": "R",
+   "dist": {
+    "2025": "Orleans-Lamoille"
+   },
+   "dname": {
+    "2025": "Orleans-Lamoille"
+   },
+   "town": {
+    "2025": "Coventry"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/14568",
+   "terms": [
+    {
+     "d": "Orleans-Lamoille",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Orleans-Lamoille",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-patricia-mccoy",
+   "pid": "24015",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Patricia McCoy",
+   "last": "McCoy",
+   "first": "Patricia",
+   "party": "R",
+   "dist": {
+    "2025": "Rutland-1"
+   },
+   "dname": {
+    "2025": "Rutland-1"
+   },
+   "town": {
+    "2025": "Poultney"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/24015",
+   "terms": [
+    {
+     "d": "Rutland-1",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Rutland-1",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-william-canfield",
+   "pid": "14569",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "William Canfield",
+   "last": "Canfield",
+   "first": "William",
+   "party": "R",
+   "dist": {
+    "2025": "Rutland-10"
+   },
+   "dname": {
+    "2025": "Rutland-10"
+   },
+   "town": {
+    "2025": "Fair Haven"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/14569",
+   "terms": [
+    {
+     "d": "Rutland-10",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Rutland-10",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-jim-harrison",
+   "pid": "28878",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Jim Harrison",
+   "last": "Harrison",
+   "first": "Jim",
+   "party": "R",
+   "dist": {
+    "2025": "Rutland-11"
+   },
+   "dname": {
+    "2025": "Rutland-11"
+   },
+   "town": {
+    "2025": "Chittenden"
+   },
+   "ended": {
+    "2025": "2026-01-06"
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/28878",
+   "terms": [
+    {
+     "d": "Rutland-11",
+     "from": "2025-01-08",
+     "to": "2026-01-06",
+     "leg": 2025
+    }
+   ],
+   "current": false,
+   "d": "Rutland-11",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": "",
+   "left": "2026-01-06"
+  },
+  {
+   "id": "h-valorie-taylor",
+   "pid": "41956",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Valorie Taylor",
+   "last": "Taylor",
+   "first": "Valorie",
+   "party": "R",
+   "dist": {
+    "2025": "Rutland-11"
+   },
+   "dname": {
+    "2025": "Rutland-11"
+   },
+   "town": {
+    "2025": "Mendon"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/41956",
+   "terms": [
+    {
+     "d": "Rutland-11",
+     "from": "2026-01-07",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Rutland-11",
+   "since": "2026-01-07",
+   "since_exact": true,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-david-dave-bosch",
+   "pid": "40423",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "David \"Dave\" Bosch",
+   "last": "Bosch",
+   "first": "David \"Dave\"",
+   "party": "R",
+   "dist": {
+    "2025": "Rutland-2"
+   },
+   "dname": {
+    "2025": "Rutland-2"
+   },
+   "town": {
+    "2025": "Clarendon"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40423",
+   "terms": [
+    {
+     "d": "Rutland-2",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Rutland-2",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-thomas-burditt",
+   "pid": "15771",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Thomas Burditt",
+   "last": "Burditt",
+   "first": "Thomas",
+   "party": "R",
+   "dist": {
+    "2025": "Rutland-2"
+   },
+   "dname": {
+    "2025": "Rutland-2"
+   },
+   "town": {
+    "2025": "West Rutland"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/15771",
+   "terms": [
+    {
+     "d": "Rutland-2",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Rutland-2",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-zachary-harvey",
+   "pid": "40459",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Zachary Harvey",
+   "last": "Harvey",
+   "first": "Zachary",
+   "party": "R",
+   "dist": {
+    "2025": "Rutland-3"
+   },
+   "dname": {
+    "2025": "Rutland-3"
+   },
+   "town": {
+    "2025": "Castleton"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40459",
+   "terms": [
+    {
+     "d": "Rutland-3",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Rutland-3",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-christopher-howland",
+   "pid": "40425",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Christopher Howland",
+   "last": "Howland",
+   "first": "Christopher",
+   "party": "R",
+   "dist": {
+    "2025": "Rutland-4"
+   },
+   "dname": {
+    "2025": "Rutland-4"
+   },
+   "town": {
+    "2025": "Rutland Town"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40425",
+   "terms": [
+    {
+     "d": "Rutland-4",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Rutland-4",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-eric-maguire",
+   "pid": "37379",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Eric Maguire",
+   "last": "Maguire",
+   "first": "Eric",
+   "party": "R",
+   "dist": {
+    "2025": "Rutland-5"
+   },
+   "dname": {
+    "2025": "Rutland-5"
+   },
+   "town": {
+    "2025": "Rutland City"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37379",
+   "terms": [
+    {
+     "d": "Rutland-5",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Rutland-5",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-mary-e-howard",
+   "pid": "27177",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Mary E. Howard",
+   "last": "Howard",
+   "first": "Mary E.",
+   "party": "D",
+   "dist": {
+    "2025": "Rutland-6"
+   },
+   "dname": {
+    "2025": "Rutland-6"
+   },
+   "town": {
+    "2025": "Rutland City"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/27177",
+   "terms": [
+    {
+     "d": "Rutland-6",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Rutland-6",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-chris-keyser",
+   "pid": "40426",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Chris Keyser",
+   "last": "Keyser",
+   "first": "Chris",
+   "party": "R",
+   "dist": {
+    "2025": "Rutland-7"
+   },
+   "dname": {
+    "2025": "Rutland-7"
+   },
+   "town": {
+    "2025": "Rutland City"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40426",
+   "terms": [
+    {
+     "d": "Rutland-7",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Rutland-7",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-alicia-malay",
+   "pid": "40427",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Alicia Malay",
+   "last": "Malay",
+   "first": "Alicia",
+   "party": "Republican/Democrat",
+   "dist": {
+    "2025": "Rutland-8"
+   },
+   "dname": {
+    "2025": "Rutland-8"
+   },
+   "town": {
+    "2025": "Pittsford"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40427",
+   "terms": [
+    {
+     "d": "Rutland-8",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Rutland-8",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-todd-nielsen",
+   "pid": "40428",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Todd Nielsen",
+   "last": "Nielsen",
+   "first": "Todd",
+   "party": "R",
+   "dist": {
+    "2025": "Rutland-9"
+   },
+   "dname": {
+    "2025": "Rutland-9"
+   },
+   "town": {
+    "2025": "Brandon"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40428",
+   "terms": [
+    {
+     "d": "Rutland-9",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Rutland-9",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-christopher-chris-pritchard",
+   "pid": "40429",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Christopher \"Chris\" Pritchard",
+   "last": "Pritchard",
+   "first": "Christopher \"Chris\"",
+   "party": "R",
+   "dist": {
+    "2025": "Rutland-Bennington"
+   },
+   "dname": {
+    "2025": "Rutland-Bennington"
+   },
+   "town": {
+    "2025": "Pawlet"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40429",
+   "terms": [
+    {
+     "d": "Rutland-Bennington",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Rutland-Bennington",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-kevin-winter",
+   "pid": "40430",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Kevin Winter",
+   "last": "Winter",
+   "first": "Kevin",
+   "party": "R",
+   "dist": {
+    "2025": "Rutland-Windsor"
+   },
+   "dname": {
+    "2025": "Rutland-Windsor"
+   },
+   "town": {
+    "2025": "Ludlow"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40430",
+   "terms": [
+    {
+     "d": "Rutland-Windsor",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Rutland-Windsor",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-anne-b-donahue",
+   "pid": "14557",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Anne B. Donahue",
+   "last": "Donahue",
+   "first": "Anne B.",
+   "party": "I",
+   "dist": {
+    "2025": "Washington-1"
+   },
+   "dname": {
+    "2025": "Washington-1"
+   },
+   "town": {
+    "2025": "Northfield"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/14557",
+   "terms": [
+    {
+     "d": "Washington-1",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Washington-1",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-kenneth-goslant",
+   "pid": "30968",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Kenneth Goslant",
+   "last": "Goslant",
+   "first": "Kenneth",
+   "party": "R",
+   "dist": {
+    "2025": "Washington-1"
+   },
+   "dname": {
+    "2025": "Washington-1"
+   },
+   "town": {
+    "2025": "Northfield"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/30968",
+   "terms": [
+    {
+     "d": "Washington-1",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Washington-1",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-candice-white",
+   "pid": "40431",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Candice White",
+   "last": "White",
+   "first": "Candice",
+   "party": "D",
+   "dist": {
+    "2025": "Washington-2"
+   },
+   "dname": {
+    "2025": "Washington-2"
+   },
+   "town": {
+    "2025": "Waitsfield"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40431",
+   "terms": [
+    {
+     "d": "Washington-2",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Washington-2",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-dara-torre",
+   "pid": "37378",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Dara Torre",
+   "last": "Torre",
+   "first": "Dara",
+   "party": "D",
+   "dist": {
+    "2025": "Washington-2"
+   },
+   "dname": {
+    "2025": "Washington-2"
+   },
+   "town": {
+    "2025": "Moretown"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37378",
+   "terms": [
+    {
+     "d": "Washington-2",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Washington-2",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-edward-teddy-waszazak",
+   "pid": "40433",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Edward \"Teddy\" Waszazak",
+   "last": "Waszazak",
+   "first": "Edward \"Teddy\"",
+   "party": "D",
+   "dist": {
+    "2025": "Washington-3"
+   },
+   "dname": {
+    "2025": "Washington-3"
+   },
+   "town": {
+    "2025": "Barre City"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40433",
+   "terms": [
+    {
+     "d": "Washington-3",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Washington-3",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-michael-boutin",
+   "pid": "40432",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Michael Boutin",
+   "last": "Boutin",
+   "first": "Michael",
+   "party": "R",
+   "dist": {
+    "2025": "Washington-3"
+   },
+   "dname": {
+    "2025": "Washington-3"
+   },
+   "town": {
+    "2025": "Barre City"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40432",
+   "terms": [
+    {
+     "d": "Washington-3",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Washington-3",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-conor-casey",
+   "pid": "37376",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Conor Casey",
+   "last": "Casey",
+   "first": "Conor",
+   "party": "D",
+   "dist": {
+    "2025": "Washington-4"
+   },
+   "dname": {
+    "2025": "Washington-4"
+   },
+   "town": {
+    "2025": "Montpelier"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37376",
+   "terms": [
+    {
+     "d": "Washington-4",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Washington-4",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-kate-mccann",
+   "pid": "37375",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Kate McCann",
+   "last": "McCann",
+   "first": "Kate",
+   "party": "D",
+   "dist": {
+    "2025": "Washington-4"
+   },
+   "dname": {
+    "2025": "Washington-4"
+   },
+   "town": {
+    "2025": "Montpelier"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37375",
+   "terms": [
+    {
+     "d": "Washington-4",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Washington-4",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-ela-chapin",
+   "pid": "37374",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Ela Chapin",
+   "last": "Chapin",
+   "first": "Ela",
+   "party": "D",
+   "dist": {
+    "2025": "Washington-5"
+   },
+   "dname": {
+    "2025": "Washington-5"
+   },
+   "town": {
+    "2025": "East Montpelier"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37374",
+   "terms": [
+    {
+     "d": "Washington-5",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Washington-5",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-marc-mihaly",
+   "pid": "37373",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Marc Mihaly",
+   "last": "Mihaly",
+   "first": "Marc",
+   "party": "D",
+   "dist": {
+    "2025": "Washington-6"
+   },
+   "dname": {
+    "2025": "Washington-6"
+   },
+   "town": {
+    "2025": "Calais"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37373",
+   "terms": [
+    {
+     "d": "Washington-6",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Washington-6",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-theresa-wood",
+   "pid": "25699",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Theresa Wood",
+   "last": "Wood",
+   "first": "Theresa",
+   "party": "D",
+   "dist": {
+    "2025": "Washington-Chittenden"
+   },
+   "dname": {
+    "2025": "Washington-Chittenden"
+   },
+   "town": {
+    "2025": "Waterbury"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/25699",
+   "terms": [
+    {
+     "d": "Washington-Chittenden",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Washington-Chittenden",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-thomas-stevens",
+   "pid": "14689",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Thomas Stevens",
+   "last": "Stevens",
+   "first": "Thomas",
+   "party": "D",
+   "dist": {
+    "2025": "Washington-Chittenden"
+   },
+   "dname": {
+    "2025": "Washington-Chittenden"
+   },
+   "town": {
+    "2025": "Waterbury"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/14689",
+   "terms": [
+    {
+     "d": "Washington-Chittenden",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Washington-Chittenden",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-francis-mcfaun",
+   "pid": "14579",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Francis McFaun",
+   "last": "McFaun",
+   "first": "Francis",
+   "party": "R",
+   "dist": {
+    "2025": "Washington-Orange"
+   },
+   "dname": {
+    "2025": "Washington-Orange"
+   },
+   "town": {
+    "2025": "Barre Town"
+   },
+   "ended": {
+    "2025": "2026-04-03"
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/14579",
+   "terms": [
+    {
+     "d": "Washington-Orange",
+     "from": "2025-01-08",
+     "to": "2026-04-03",
+     "leg": 2025
+    }
+   ],
+   "current": false,
+   "d": "Washington-Orange",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": "",
+   "left": "2026-04-03"
+  },
+  {
+   "id": "h-gina-galfetti",
+   "pid": "37372",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Gina Galfetti",
+   "last": "Galfetti",
+   "first": "Gina",
+   "party": "R",
+   "dist": {
+    "2025": "Washington-Orange"
+   },
+   "dname": {
+    "2025": "Washington-Orange"
+   },
+   "town": {
+    "2025": "Barre Town"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37372",
+   "terms": [
+    {
+     "d": "Washington-Orange",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Washington-Orange",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-david-soucy",
+   "pid": "43427",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "David Soucy",
+   "last": "Soucy",
+   "first": "David",
+   "party": "R",
+   "dist": {
+    "2025": "Washington-Orange"
+   },
+   "dname": {
+    "2025": "Washington-Orange"
+   },
+   "town": {
+    "2025": "Barre Town"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/43427",
+   "terms": [
+    {
+     "d": "Washington-Orange",
+     "from": "2026-04-09",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Washington-Orange",
+   "since": "2026-04-09",
+   "since_exact": true,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-zon-eastes",
+   "pid": "40434",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Zon Eastes",
+   "last": "Eastes",
+   "first": "Zon",
+   "party": "D",
+   "dist": {
+    "2025": "Windham-1"
+   },
+   "dname": {
+    "2025": "Windham-1"
+   },
+   "town": {
+    "2025": "Guilford"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40434",
+   "terms": [
+    {
+     "d": "Windham-1",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Windham-1",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-laura-sibilia",
+   "pid": "24023",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Laura Sibilia",
+   "last": "Sibilia",
+   "first": "Laura",
+   "party": "I",
+   "dist": {
+    "2025": "Windham-2"
+   },
+   "dname": {
+    "2025": "Windham-2"
+   },
+   "town": {
+    "2025": "Dover"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/24023",
+   "terms": [
+    {
+     "d": "Windham-2",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Windham-2",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-leslie-goldman",
+   "pid": "34698",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Leslie Goldman",
+   "last": "Goldman",
+   "first": "Leslie",
+   "party": "D",
+   "dist": {
+    "2025": "Windham-3"
+   },
+   "dname": {
+    "2025": "Windham-3"
+   },
+   "town": {
+    "2025": "Rockingham"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/34698",
+   "terms": [
+    {
+     "d": "Windham-3",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Windham-3",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-michelle-bos-lun",
+   "pid": "34699",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Michelle Bos-Lun",
+   "last": "Bos-Lun",
+   "first": "Michelle",
+   "party": "D",
+   "dist": {
+    "2025": "Windham-3"
+   },
+   "dname": {
+    "2025": "Windham-3"
+   },
+   "town": {
+    "2025": "Westminster"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/34699",
+   "terms": [
+    {
+     "d": "Windham-3",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Windham-3",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-michael-mrowicki",
+   "pid": "14598",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Michael Mrowicki",
+   "last": "Mrowicki",
+   "first": "Michael",
+   "party": "D",
+   "dist": {
+    "2025": "Windham-4"
+   },
+   "dname": {
+    "2025": "Windham-4"
+   },
+   "town": {
+    "2025": "Putney"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/14598",
+   "terms": [
+    {
+     "d": "Windham-4",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Windham-4",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-emily-long",
+   "pid": "24012",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Emily Long",
+   "last": "Long",
+   "first": "Emily",
+   "party": "D",
+   "dist": {
+    "2025": "Windham-5"
+   },
+   "dname": {
+    "2025": "Windham-5"
+   },
+   "town": {
+    "2025": "Newfane"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/24012",
+   "terms": [
+    {
+     "d": "Windham-5",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Windham-5",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-emily-carris-duncan",
+   "pid": "40435",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Emily Carris Duncan",
+   "last": "Carris Duncan",
+   "first": "Emily",
+   "party": "D",
+   "dist": {
+    "2025": "Windham-6"
+   },
+   "dname": {
+    "2025": "Windham-6"
+   },
+   "town": {
+    "2025": "Whitingham"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40435",
+   "terms": [
+    {
+     "d": "Windham-6",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Windham-6",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-emilie-kornheiser",
+   "pid": "30972",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Emilie Kornheiser",
+   "last": "Kornheiser",
+   "first": "Emilie",
+   "party": "D",
+   "dist": {
+    "2025": "Windham-7"
+   },
+   "dname": {
+    "2025": "Windham-7"
+   },
+   "town": {
+    "2025": "Brattleboro"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/30972",
+   "terms": [
+    {
+     "d": "Windham-7",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Windham-7",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-mollie-s-burke",
+   "pid": "14690",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Mollie S. Burke",
+   "last": "Burke",
+   "first": "Mollie S.",
+   "party": "D",
+   "dist": {
+    "2025": "Windham-8"
+   },
+   "dname": {
+    "2025": "Windham-8"
+   },
+   "town": {
+    "2025": "Brattleboro"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/14690",
+   "terms": [
+    {
+     "d": "Windham-8",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Windham-8",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-ian-goodnow",
+   "pid": "40436",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Ian Goodnow",
+   "last": "Goodnow",
+   "first": "Ian",
+   "party": "D",
+   "dist": {
+    "2025": "Windham-9"
+   },
+   "dname": {
+    "2025": "Windham-9"
+   },
+   "town": {
+    "2025": "Brattleboro"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40436",
+   "terms": [
+    {
+     "d": "Windham-9",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Windham-9",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-christopher-morrow",
+   "pid": "40437",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Christopher Morrow",
+   "last": "Morrow",
+   "first": "Christopher",
+   "party": "D",
+   "dist": {
+    "2025": "Windham-Windsor-Bennington"
+   },
+   "dname": {
+    "2025": "Windham-Windsor-Bennington"
+   },
+   "town": {
+    "2025": "Weston"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40437",
+   "terms": [
+    {
+     "d": "Windham-Windsor-Bennington",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Windham-Windsor-Bennington",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-elizabeth-burrows",
+   "pid": "34722",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Elizabeth Burrows",
+   "last": "Burrows",
+   "first": "Elizabeth",
+   "party": "D",
+   "dist": {
+    "2025": "Windsor-1"
+   },
+   "dname": {
+    "2025": "Windsor-1"
+   },
+   "town": {
+    "2025": "West Windsor"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/34722",
+   "terms": [
+    {
+     "d": "Windsor-1",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Windsor-1",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-john-bartholomew",
+   "pid": "15769",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "John Bartholomew",
+   "last": "Bartholomew",
+   "first": "John",
+   "party": "D",
+   "dist": {
+    "2025": "Windsor-1"
+   },
+   "dname": {
+    "2025": "Windsor-1"
+   },
+   "town": {
+    "2025": "Hartland"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/15769",
+   "terms": [
+    {
+     "d": "Windsor-1",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Windsor-1",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": "",
+   "email": "jbartholomew@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "details_read": "2026-12-10"
+  },
+  {
+   "id": "h-vl-coffin",
+   "pid": "40438",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "VL Coffin IV",
+   "last": "Coffin",
+   "first": "VL",
+   "party": "R",
+   "dist": {
+    "2025": "Windsor-2"
+   },
+   "dname": {
+    "2025": "Windsor-2"
+   },
+   "town": {
+    "2025": "Cavendish"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40438",
+   "terms": [
+    {
+     "d": "Windsor-2",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Windsor-2",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-alice-m-emmons",
+   "pid": "14512",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Alice M. Emmons",
+   "last": "Emmons",
+   "first": "Alice M.",
+   "party": "D",
+   "dist": {
+    "2025": "Windsor-3"
+   },
+   "dname": {
+    "2025": "Windsor-3"
+   },
+   "town": {
+    "2025": "Springfield"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/14512",
+   "terms": [
+    {
+     "d": "Windsor-3",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Windsor-3",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-kristi-morris",
+   "pid": "33012",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Kristi Morris",
+   "last": "Morris",
+   "first": "Kristi",
+   "party": "D",
+   "dist": {
+    "2025": "Windsor-3"
+   },
+   "dname": {
+    "2025": "Windsor-3"
+   },
+   "town": {
+    "2025": "Springfield"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/33012",
+   "terms": [
+    {
+     "d": "Windsor-3",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Windsor-3",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-heather-surprenant",
+   "pid": "34695",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Heather Surprenant",
+   "last": "Surprenant",
+   "first": "Heather",
+   "party": "D",
+   "dist": {
+    "2025": "Windsor-4"
+   },
+   "dname": {
+    "2025": "Windsor-4"
+   },
+   "town": {
+    "2025": "Barnard"
+   },
+   "ended": {
+    "2025": "2025-09-29"
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/34695",
+   "terms": [
+    {
+     "d": "Windsor-4",
+     "from": "2025-01-08",
+     "to": "2025-09-29",
+     "leg": 2025
+    }
+   ],
+   "current": false,
+   "d": "Windsor-4",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": "",
+   "left": "2025-09-29"
+  },
+  {
+   "id": "h-michael-hoyt",
+   "pid": "41882",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Michael Hoyt",
+   "last": "Hoyt",
+   "first": "Michael",
+   "party": "D",
+   "dist": {
+    "2025": "Windsor-4"
+   },
+   "dname": {
+    "2025": "Windsor-4"
+   },
+   "town": {
+    "2025": "Hartford"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/41882",
+   "terms": [
+    {
+     "d": "Windsor-4",
+     "from": "2026-01-06",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Windsor-4",
+   "since": "2026-01-06",
+   "since_exact": true,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-charles-kimbell",
+   "pid": "27184",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Charles Kimbell",
+   "last": "Kimbell",
+   "first": "Charles",
+   "party": "D",
+   "dist": {
+    "2025": "Windsor-5"
+   },
+   "dname": {
+    "2025": "Windsor-5"
+   },
+   "town": {
+    "2025": "Woodstock"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/27184",
+   "terms": [
+    {
+     "d": "Windsor-5",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Windsor-5",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-esme-cole",
+   "pid": "37368",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Esme Cole",
+   "last": "Cole",
+   "first": "Esme",
+   "party": "D",
+   "dist": {
+    "2025": "Windsor-6"
+   },
+   "dname": {
+    "2025": "Windsor-6"
+   },
+   "town": {
+    "2025": "Hartford"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37368",
+   "terms": [
+    {
+     "d": "Windsor-6",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Windsor-6",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-kevin-coach-christie",
+   "pid": "15774",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Kevin \"Coach\" Christie",
+   "last": "Christie",
+   "first": "Kevin \"Coach\"",
+   "party": "D",
+   "dist": {
+    "2025": "Windsor-6"
+   },
+   "dname": {
+    "2025": "Windsor-6"
+   },
+   "town": {
+    "2025": "Hartford"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/15774",
+   "terms": [
+    {
+     "d": "Windsor-6",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Windsor-6",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-kirk-white",
+   "pid": "34694",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Kirk White",
+   "last": "White",
+   "first": "Kirk",
+   "party": "D",
+   "dist": {
+    "2025": "Windsor-Addison"
+   },
+   "dname": {
+    "2025": "Windsor-Addison"
+   },
+   "town": {
+    "2025": "Bethel"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/34694",
+   "terms": [
+    {
+     "d": "Windsor-Addison",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Windsor-Addison",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-john-o-brien",
+   "pid": "30977",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "John O'Brien",
+   "last": "O'Brien",
+   "first": "John",
+   "party": "D",
+   "dist": {
+    "2025": "Windsor-Orange-1"
+   },
+   "dname": {
+    "2025": "Windsor-Orange-1"
+   },
+   "town": {
+    "2025": "Tunbridge"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/30977",
+   "terms": [
+    {
+     "d": "Windsor-Orange-1",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Windsor-Orange-1",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-james-masland",
+   "pid": "14523",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "James Masland",
+   "last": "Masland",
+   "first": "James",
+   "party": "D",
+   "dist": {
+    "2025": "Windsor-Orange-2"
+   },
+   "dname": {
+    "2025": "Windsor-Orange-2"
+   },
+   "town": {
+    "2025": "Thetford"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/14523",
+   "terms": [
+    {
+     "d": "Windsor-Orange-2",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Windsor-Orange-2",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-rebecca-holcombe",
+   "pid": "37366",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Rebecca Holcombe",
+   "last": "Holcombe",
+   "first": "Rebecca",
+   "party": "D",
+   "dist": {
+    "2025": "Windsor-Orange-2"
+   },
+   "dname": {
+    "2025": "Windsor-Orange-2"
+   },
+   "town": {
+    "2025": "Norwich"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37366",
+   "terms": [
+    {
+     "d": "Windsor-Orange-2",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Windsor-Orange-2",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "h-thomas-tom-charlton",
+   "pid": "40439",
+   "first_seen": "2026-12-10",
+   "ch": "h",
+   "name": "Thomas \"Tom\" Charlton",
+   "last": "Charlton",
+   "first": "Thomas \"Tom\"",
+   "party": "R",
+   "dist": {
+    "2025": "Windsor-Windham"
+   },
+   "dname": {
+    "2025": "Windsor-Windham"
+   },
+   "town": {
+    "2025": "Chester"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40439",
+   "terms": [
+    {
+     "d": "Windsor-Windham",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Windsor-Windham",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "s-ruth-hardy",
+   "pid": "30978",
+   "first_seen": "2026-12-10",
+   "ch": "s",
+   "name": "Ruth Hardy",
+   "last": "Hardy",
+   "first": "Ruth",
+   "party": "D",
+   "dist": {
+    "2025": "Addison"
+   },
+   "dname": {
+    "2025": "Addison District"
+   },
+   "town": {
+    "2025": "Middlebury"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/30978",
+   "terms": [
+    {
+     "d": "Addison",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Addison",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "s-steven-heffernan",
+   "pid": "40387",
+   "first_seen": "2026-12-10",
+   "ch": "s",
+   "name": "Steven Heffernan",
+   "last": "Heffernan",
+   "first": "Steven",
+   "party": "R",
+   "dist": {
+    "2025": "Addison"
+   },
+   "dname": {
+    "2025": "Addison District"
+   },
+   "town": {
+    "2025": "Bristol"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40387",
+   "terms": [
+    {
+     "d": "Addison",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Addison",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "s-robert-plunkett",
+   "pid": "40389",
+   "first_seen": "2026-12-10",
+   "ch": "s",
+   "name": "Robert Plunkett",
+   "last": "Plunkett",
+   "first": "Robert",
+   "party": "D",
+   "dist": {
+    "2025": "Bennington"
+   },
+   "dname": {
+    "2025": "Bennington District"
+   },
+   "town": {
+    "2025": "Bennington"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40389",
+   "terms": [
+    {
+     "d": "Bennington",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Bennington",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "s-seth-bongartz",
+   "pid": "40388",
+   "first_seen": "2026-12-10",
+   "ch": "s",
+   "name": "Seth Bongartz",
+   "last": "Bongartz",
+   "first": "Seth",
+   "party": "D",
+   "dist": {
+    "2025": "Bennington"
+   },
+   "dname": {
+    "2025": "Bennington District"
+   },
+   "town": {
+    "2025": "Manchester"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40388",
+   "terms": [
+    {
+     "d": "Bennington",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Bennington",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "s-scott-beck",
+   "pid": "40390",
+   "first_seen": "2026-12-10",
+   "ch": "s",
+   "name": "Scott Beck",
+   "last": "Beck",
+   "first": "Scott",
+   "party": "R",
+   "dist": {
+    "2025": "Caledonia"
+   },
+   "dname": {
+    "2025": "Caledonia District"
+   },
+   "town": {
+    "2025": "St. Johnsbury"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40390",
+   "terms": [
+    {
+     "d": "Caledonia",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Caledonia",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "s-martine-larocque-gulick",
+   "pid": "37408",
+   "first_seen": "2026-12-10",
+   "ch": "s",
+   "name": "Martine Larocque Gulick",
+   "last": "Gulick",
+   "first": "Martine Larocque",
+   "party": "D",
+   "dist": {
+    "2025": "Chittenden Central"
+   },
+   "dname": {
+    "2025": "Chittenden-Central District"
+   },
+   "town": {
+    "2025": "Burlington"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37408",
+   "terms": [
+    {
+     "d": "Chittenden Central",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden Central",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "s-philip-baruth",
+   "pid": "15791",
+   "first_seen": "2026-12-10",
+   "ch": "s",
+   "name": "Philip Baruth",
+   "last": "Baruth",
+   "first": "Philip",
+   "party": "Democrat/Progressive",
+   "dist": {
+    "2025": "Chittenden Central"
+   },
+   "dname": {
+    "2025": "Chittenden-Central District"
+   },
+   "town": {
+    "2025": "Burlington"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/15791",
+   "terms": [
+    {
+     "d": "Chittenden Central",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden Central",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "s-tanya-vyhovsky",
+   "pid": "37410",
+   "first_seen": "2026-12-10",
+   "ch": "s",
+   "name": "Tanya Vyhovsky",
+   "last": "Vyhovsky",
+   "first": "Tanya",
+   "party": "Progressive/Democrat",
+   "dist": {
+    "2025": "Chittenden Central"
+   },
+   "dname": {
+    "2025": "Chittenden-Central District"
+   },
+   "town": {
+    "2025": "Essex"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37410",
+   "terms": [
+    {
+     "d": "Chittenden Central",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden Central",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "s-christopher-mattos",
+   "pid": "40391",
+   "first_seen": "2026-12-10",
+   "ch": "s",
+   "name": "Christopher Mattos",
+   "last": "Mattos",
+   "first": "Christopher",
+   "party": "R",
+   "dist": {
+    "2025": "Chittenden North"
+   },
+   "dname": {
+    "2025": "Chittenden-North District"
+   },
+   "town": {
+    "2025": "Milton"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40391",
+   "terms": [
+    {
+     "d": "Chittenden North",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden North",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "s-kesha-ram-hinsdale",
+   "pid": "34727",
+   "first_seen": "2026-12-10",
+   "ch": "s",
+   "name": "Kesha Ram Hinsdale",
+   "last": "Ram Hinsdale",
+   "first": "Kesha",
+   "party": "D",
+   "dist": {
+    "2025": "Chittenden South East"
+   },
+   "dname": {
+    "2025": "Chittenden-Southeast District"
+   },
+   "town": {
+    "2025": "Shelburne"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/34727",
+   "terms": [
+    {
+     "d": "Chittenden South East",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden South East",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "s-thomas-chittenden",
+   "pid": "34724",
+   "first_seen": "2026-12-10",
+   "ch": "s",
+   "name": "Thomas Chittenden",
+   "last": "Chittenden",
+   "first": "Thomas",
+   "party": "D",
+   "dist": {
+    "2025": "Chittenden South East"
+   },
+   "dname": {
+    "2025": "Chittenden-Southeast District"
+   },
+   "town": {
+    "2025": "South Burlington"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/34724",
+   "terms": [
+    {
+     "d": "Chittenden South East",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden South East",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "s-virginia-ginny-lyons",
+   "pid": "14616",
+   "first_seen": "2026-12-10",
+   "ch": "s",
+   "name": "Virginia \"Ginny\" Lyons",
+   "last": "Lyons",
+   "first": "Virginia \"Ginny\"",
+   "party": "D",
+   "dist": {
+    "2025": "Chittenden South East"
+   },
+   "dname": {
+    "2025": "Chittenden-Southeast District"
+   },
+   "town": {
+    "2025": "Williston"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/14616",
+   "terms": [
+    {
+     "d": "Chittenden South East",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Chittenden South East",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "s-russ-ingalls",
+   "pid": "34725",
+   "first_seen": "2026-12-10",
+   "ch": "s",
+   "name": "Russ Ingalls",
+   "last": "Ingalls",
+   "first": "Russ",
+   "party": "R",
+   "dist": {
+    "2025": "Essex"
+   },
+   "dname": {
+    "2025": "Essex District"
+   },
+   "town": {
+    "2025": "Newport"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/34725",
+   "terms": [
+    {
+     "d": "Essex",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Essex",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "s-randy-brock",
+   "pid": "29338",
+   "first_seen": "2026-12-10",
+   "ch": "s",
+   "name": "Randy Brock",
+   "last": "Brock",
+   "first": "Randy",
+   "party": "R",
+   "dist": {
+    "2025": "Franklin"
+   },
+   "dname": {
+    "2025": "Franklin District"
+   },
+   "town": {
+    "2025": "Swanton"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/29338",
+   "terms": [
+    {
+     "d": "Franklin",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Franklin",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "s-robert-norris",
+   "pid": "37409",
+   "first_seen": "2026-12-10",
+   "ch": "s",
+   "name": "Robert Norris",
+   "last": "Norris",
+   "first": "Robert",
+   "party": "R",
+   "dist": {
+    "2025": "Franklin"
+   },
+   "dname": {
+    "2025": "Franklin District"
+   },
+   "town": {
+    "2025": "Sheldon"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37409",
+   "terms": [
+    {
+     "d": "Franklin",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Franklin",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "s-patrick-pat-brennan",
+   "pid": "40392",
+   "first_seen": "2026-12-10",
+   "ch": "s",
+   "name": "Patrick \"Pat\" Brennan",
+   "last": "Brennan",
+   "first": "Patrick \"Pat\"",
+   "party": "R",
+   "dist": {
+    "2025": "Grand Isle"
+   },
+   "dname": {
+    "2025": "Grand Isle District"
+   },
+   "town": {
+    "2025": "Colchester"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40392",
+   "terms": [
+    {
+     "d": "Grand Isle",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Grand Isle",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "s-richard-westman",
+   "pid": "15796",
+   "first_seen": "2026-12-10",
+   "ch": "s",
+   "name": "Richard Westman",
+   "last": "Westman",
+   "first": "Richard",
+   "party": "R",
+   "dist": {
+    "2025": "Lamoille"
+   },
+   "dname": {
+    "2025": "Lamoille District"
+   },
+   "town": {
+    "2025": "Cambridge"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/15796",
+   "terms": [
+    {
+     "d": "Lamoille",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Lamoille",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "s-larry-hart",
+   "pid": "40393",
+   "first_seen": "2026-12-10",
+   "ch": "s",
+   "name": "Larry Hart",
+   "last": "Hart",
+   "first": "Larry",
+   "party": "R",
+   "dist": {
+    "2025": "Orange"
+   },
+   "dname": {
+    "2025": "Orange District"
+   },
+   "town": {
+    "2025": "Topsham"
+   },
+   "ended": {
+    "2025": "2025-11-14"
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40393",
+   "terms": [
+    {
+     "d": "Orange",
+     "from": "2025-01-08",
+     "to": "2025-11-14",
+     "leg": 2025
+    }
+   ],
+   "current": false,
+   "d": "Orange",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": "",
+   "left": "2025-11-14"
+  },
+  {
+   "id": "s-john-benson",
+   "pid": "41940",
+   "first_seen": "2026-12-10",
+   "ch": "s",
+   "name": "John Benson",
+   "last": "Benson",
+   "first": "John",
+   "party": "R",
+   "dist": {
+    "2025": "Orange"
+   },
+   "dname": {
+    "2025": "Orange District"
+   },
+   "town": {
+    "2025": "Brookfield"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/41940",
+   "terms": [
+    {
+     "d": "Orange",
+     "from": "2026-01-06",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Orange",
+   "since": "2026-01-06",
+   "since_exact": true,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "s-samuel-douglass",
+   "pid": "40394",
+   "first_seen": "2026-12-10",
+   "ch": "s",
+   "name": "Samuel Douglass",
+   "last": "Douglass",
+   "first": "Samuel",
+   "party": "R",
+   "dist": {
+    "2025": "Orleans"
+   },
+   "dname": {
+    "2025": "Orleans District"
+   },
+   "town": {
+    "2025": "Troy"
+   },
+   "ended": {
+    "2025": "2025-10-27"
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40394",
+   "terms": [
+    {
+     "d": "Orleans",
+     "from": "2025-01-08",
+     "to": "2025-10-27",
+     "leg": 2025
+    }
+   ],
+   "current": false,
+   "d": "Orleans",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": "",
+   "left": "2025-10-27"
+  },
+  {
+   "id": "s-john-morley",
+   "pid": "41884",
+   "first_seen": "2026-12-10",
+   "ch": "s",
+   "name": "John Morley III",
+   "last": "Morley",
+   "first": "John",
+   "party": "R",
+   "dist": {
+    "2025": "Orleans"
+   },
+   "dname": {
+    "2025": "Orleans District"
+   },
+   "town": {
+    "2025": "Barton"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/41884",
+   "terms": [
+    {
+     "d": "Orleans",
+     "from": "2025-12-16",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Orleans",
+   "since": "2025-12-16",
+   "since_exact": true,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "s-brian-collamore",
+   "pid": "24031",
+   "first_seen": "2026-12-10",
+   "ch": "s",
+   "name": "Brian Collamore",
+   "last": "Collamore",
+   "first": "Brian",
+   "party": "R",
+   "dist": {
+    "2025": "Rutland"
+   },
+   "dname": {
+    "2025": "Rutland District"
+   },
+   "town": {
+    "2025": "Rutland Town"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/24031",
+   "terms": [
+    {
+     "d": "Rutland",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Rutland",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "s-david-weeks",
+   "pid": "37412",
+   "first_seen": "2026-12-10",
+   "ch": "s",
+   "name": "David Weeks",
+   "last": "Weeks",
+   "first": "David",
+   "party": "R",
+   "dist": {
+    "2025": "Rutland"
+   },
+   "dname": {
+    "2025": "Rutland District"
+   },
+   "town": {
+    "2025": "Proctor"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37412",
+   "terms": [
+    {
+     "d": "Rutland",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Rutland",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "s-terry-williams",
+   "pid": "37413",
+   "first_seen": "2026-12-10",
+   "ch": "s",
+   "name": "Terry Williams",
+   "last": "Williams",
+   "first": "Terry",
+   "party": "R",
+   "dist": {
+    "2025": "Rutland"
+   },
+   "dname": {
+    "2025": "Rutland District"
+   },
+   "town": {
+    "2025": "Poultney"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37413",
+   "terms": [
+    {
+     "d": "Rutland",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Rutland",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "s-andrew-perchlik",
+   "pid": "30982",
+   "first_seen": "2026-12-10",
+   "ch": "s",
+   "name": "Andrew Perchlik",
+   "last": "Perchlik",
+   "first": "Andrew",
+   "party": "Democrat/Progressive",
+   "dist": {
+    "2025": "Washington"
+   },
+   "dname": {
+    "2025": "Washington District"
+   },
+   "town": {
+    "2025": "Montpelier"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/30982",
+   "terms": [
+    {
+     "d": "Washington",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Washington",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "s-ann-cummings",
+   "pid": "14604",
+   "first_seen": "2026-12-10",
+   "ch": "s",
+   "name": "Ann Cummings",
+   "last": "Cummings",
+   "first": "Ann",
+   "party": "D",
+   "dist": {
+    "2025": "Washington"
+   },
+   "dname": {
+    "2025": "Washington District"
+   },
+   "town": {
+    "2025": "Montpelier"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/14604",
+   "terms": [
+    {
+     "d": "Washington",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Washington",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "s-anne-watson",
+   "pid": "37411",
+   "first_seen": "2026-12-10",
+   "ch": "s",
+   "name": "Anne Watson",
+   "last": "Watson",
+   "first": "Anne",
+   "party": "Democrat/Progressive",
+   "dist": {
+    "2025": "Washington"
+   },
+   "dname": {
+    "2025": "Washington District"
+   },
+   "town": {
+    "2025": "Montpelier"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37411",
+   "terms": [
+    {
+     "d": "Washington",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Washington",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "s-nader-hashim",
+   "pid": "37407",
+   "first_seen": "2026-12-10",
+   "ch": "s",
+   "name": "Nader Hashim",
+   "last": "Hashim",
+   "first": "Nader",
+   "party": "D",
+   "dist": {
+    "2025": "Windham"
+   },
+   "dname": {
+    "2025": "Windham District"
+   },
+   "town": {
+    "2025": "Dummerston"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37407",
+   "terms": [
+    {
+     "d": "Windham",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Windham",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "s-wendy-harrison",
+   "pid": "37406",
+   "first_seen": "2026-12-10",
+   "ch": "s",
+   "name": "Wendy Harrison",
+   "last": "Harrison",
+   "first": "Wendy",
+   "party": "D",
+   "dist": {
+    "2025": "Windham"
+   },
+   "dname": {
+    "2025": "Windham District"
+   },
+   "town": {
+    "2025": "Brattleboro"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37406",
+   "terms": [
+    {
+     "d": "Windham",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Windham",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "s-alison-clarkson",
+   "pid": "27152",
+   "first_seen": "2026-12-10",
+   "ch": "s",
+   "name": "Alison Clarkson",
+   "last": "Clarkson",
+   "first": "Alison",
+   "party": "D",
+   "dist": {
+    "2025": "Windsor"
+   },
+   "dname": {
+    "2025": "Windsor District"
+   },
+   "town": {
+    "2025": "Woodstock"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/27152",
+   "terms": [
+    {
+     "d": "Windsor",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Windsor",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "s-joseph-joe-major",
+   "pid": "40395",
+   "first_seen": "2026-12-10",
+   "ch": "s",
+   "name": "Joseph \"Joe\" Major",
+   "last": "Major",
+   "first": "Joseph \"Joe\"",
+   "party": "D",
+   "dist": {
+    "2025": "Windsor"
+   },
+   "dname": {
+    "2025": "Windsor District"
+   },
+   "town": {
+    "2025": "Hartford"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/40395",
+   "terms": [
+    {
+     "d": "Windsor",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Windsor",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  },
+  {
+   "id": "s-rebecca-becca-white",
+   "pid": "37414",
+   "first_seen": "2026-12-10",
+   "ch": "s",
+   "name": "Rebecca \"Becca\" White",
+   "last": "White",
+   "first": "Rebecca \"Becca\"",
+   "party": "D",
+   "dist": {
+    "2025": "Windsor"
+   },
+   "dname": {
+    "2025": "Windsor District"
+   },
+   "town": {
+    "2025": "Hartford"
+   },
+   "ended": {
+    "2025": ""
+   },
+   "bienniums": [
+    2025
+   ],
+   "url": "https://legislature.vermont.gov/people/single/2026/37414",
+   "terms": [
+    {
+     "d": "Windsor",
+     "from": "2025-01-08",
+     "to": null,
+     "leg": 2025
+    }
+   ],
+   "current": true,
+   "d": "Windsor",
+   "since": "2025-01-08",
+   "since_exact": false,
+   "leader": null,
+   "role": ""
+  }
+ ]
+}

@@ -1,0 +1,1175 @@
+{
+ "version": 1,
+ "bills": {
+  "H125": {
+   "title": "An act relating to reporting on the energy transition",
+   "last": {
+    "ch": "Senate",
+    "date": "3/21/2025",
+    "text": "Read 1st time & referred to"
+   },
+   "act_page": "",
+   "read": "2026-12-10",
+   "status": "Latest: Read 1st time & referred to (3/21/2025)",
+   "chapter": "",
+   "passed": false,
+   "over": false,
+   "final": false
+  },
+  "H141": {
+   "title": "An act relating to fiscal year 2025 budget adjustments",
+   "last": {
+    "ch": "House",
+    "date": "3/25/2025",
+    "text": "Rep. Houghton of Essex Junction moved that the bill be committed to the"
+   },
+   "act_page": "",
+   "read": "2026-12-10",
+   "status": "Vetoed by the governor",
+   "chapter": "",
+   "passed": true,
+   "over": false,
+   "final": false
+  },
+  "H2": {
+   "title": "An act relating to increasing the minimum age for delinquency proceedings",
+   "last": {
+    "ch": "Senate",
+    "date": "4/2/2025",
+    "text": "House message: Governor approved bill on March 31, 2025 Opens in a new window"
+   },
+   "act_page": "4",
+   "read": "2026-12-10",
+   "status": "Became law: Act 4",
+   "chapter": "Act 4",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "H218": {
+   "title": "An act relating to fiscal year 2026 appropriations from the Opioid Abatement Special Fund",
+   "last": {
+    "ch": "Senate",
+    "date": "5/14/2025",
+    "text": "House message: Governor approved bill on May 13, 2025 Opens in a new window"
+   },
+   "act_page": "16",
+   "read": "2026-12-10",
+   "status": "Became law: Act 16",
+   "chapter": "Act 16",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "H248": {
+   "title": "An act relating to supplemental child care grants and the Child Care Financial Assistance Program",
+   "last": {
+    "ch": "Senate",
+    "date": "1/6/2026",
+    "text": "Referred to"
+   },
+   "act_page": "",
+   "read": "2026-12-10",
+   "status": "Latest: Referred to (1/6/2026)",
+   "chapter": "",
+   "passed": false,
+   "over": false,
+   "final": false
+  },
+  "H342": {
+   "title": "An act relating to protecting the personal information of certain public servants",
+   "last": {
+    "ch": "Senate",
+    "date": "4/2/2025",
+    "text": "Read 1st time & referred to"
+   },
+   "act_page": "",
+   "read": "2026-12-10",
+   "status": "Latest: Read 1st time & referred to (4/2/2025)",
+   "chapter": "",
+   "passed": false,
+   "over": false,
+   "final": false
+  },
+  "H454": {
+   "title": "An act relating to transforming Vermont’s education governance, quality, and finance systems",
+   "last": {
+    "ch": "Senate",
+    "date": "6/16/2025",
+    "text": "House message: Governor approved bill on July 1, 2025"
+   },
+   "act_page": "73",
+   "read": "2026-12-10",
+   "status": "Became law: Act 73",
+   "chapter": "Act 73",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "H474": {
+   "title": "An act relating to miscellaneous changes to election law",
+   "last": {
+    "ch": "Senate",
+    "date": "6/16/2025",
+    "text": "House message: Governor approved bill on June 25, 2025 Opens in a new window"
+   },
+   "act_page": "70",
+   "read": "2026-12-10",
+   "status": "Became law: Act 70",
+   "chapter": "Act 70",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "H480": {
+   "title": "An act relating to miscellaneous amendments to education law",
+   "last": {
+    "ch": "Senate",
+    "date": "6/16/2025",
+    "text": "House message: Governor approved bill on June 27, 2025 Opens in a new window"
+   },
+   "act_page": "72",
+   "read": "2026-12-10",
+   "status": "Became law: Act 72",
+   "chapter": "Act 72",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "H489": {
+   "title": "An act relating to fiscal year 2025 budget adjustments",
+   "last": {
+    "ch": "House",
+    "date": "4/9/2025",
+    "text": "Rep. Scheu of Middlebury moved that the bill be committed to the"
+   },
+   "act_page": "",
+   "read": "2026-12-10",
+   "status": "Vetoed by the governor",
+   "chapter": "",
+   "passed": true,
+   "over": false,
+   "final": false
+  },
+  "H491": {
+   "title": "An act relating to setting the homestead property tax yields and the nonhomestead property tax rate",
+   "last": {
+    "ch": "Senate",
+    "date": "5/20/2025",
+    "text": "House message: Governor approved bill on May 19, 2025 Opens in a new window"
+   },
+   "act_page": "24",
+   "read": "2026-12-10",
+   "status": "Became law: Act 24",
+   "chapter": "Act 24",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "H493": {
+   "title": "An act relating to making appropriations for the support of the government",
+   "last": {
+    "ch": "Senate",
+    "date": "5/22/2025",
+    "text": "House message: Governor approved bill on May 21, 2025 Opens in a new window"
+   },
+   "act_page": "27",
+   "read": "2026-12-10",
+   "status": "Became law: Act 27",
+   "chapter": "Act 27",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "H527": {
+   "title": "An act relating to extending the sunset of 30 V.S.A. § 248a",
+   "last": {
+    "ch": "Senate",
+    "date": "5/29/2026",
+    "text": "House message: Governor approved bill on June 15, 2026 Opens in a new window"
+   },
+   "act_page": "129",
+   "read": "2026-12-10",
+   "status": "Became law: Act 129",
+   "chapter": "Act 129",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "H536": {
+   "title": "An act relating to toxic heavy metals in baby food products",
+   "last": {
+    "ch": "Senate",
+    "date": "5/26/2026",
+    "text": "House message: Governor approved bill on May 26, 2026 Opens in a new window"
+   },
+   "act_page": "110",
+   "read": "2026-12-10",
+   "status": "Became law: Act 110",
+   "chapter": "Act 110",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "H542": {
+   "title": "An act relating to testing of schools in Vermont for polychlorinated biphenyls",
+   "last": {
+    "ch": "Senate",
+    "date": "5/29/2026",
+    "text": "House message: Governor approved bill on June 15, 2026 Opens in a new window"
+   },
+   "act_page": "130",
+   "read": "2026-12-10",
+   "status": "Became law: Act 130",
+   "chapter": "Act 130",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "H545": {
+   "title": "An act relating to issuing immunization recommendations",
+   "last": {
+    "ch": "Senate",
+    "date": "3/25/2026",
+    "text": "House message: Governor approved bill on March 24, 2026 Opens in a new window"
+   },
+   "act_page": "76",
+   "read": "2026-12-10",
+   "status": "Became law: Act 76",
+   "chapter": "Act 76",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "H550": {
+   "title": "An act relating to gender equity within Vermont’s correctional facilities",
+   "last": {
+    "ch": "Senate",
+    "date": "5/29/2026",
+    "text": "House message: Governor approved bill on June 8, 2026 Opens in a new window"
+   },
+   "act_page": "117",
+   "read": "2026-12-10",
+   "status": "Became law: Act 117",
+   "chapter": "Act 117",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "H585": {
+   "title": "An act relating to health insurance reforms",
+   "last": {
+    "ch": "Senate",
+    "date": "3/24/2026",
+    "text": "Read 1st time & referred to"
+   },
+   "act_page": "",
+   "read": "2026-12-10",
+   "status": "Latest: Read 1st time & referred to (3/24/2026)",
+   "chapter": "",
+   "passed": false,
+   "over": false,
+   "final": false
+  },
+  "H642": {
+   "title": "An act relating to youthful offender proceedings",
+   "last": {
+    "ch": "Senate",
+    "date": "5/29/2026",
+    "text": "House message: Governor approved bill on June 16, 2026 Opens in a new window"
+   },
+   "act_page": "140",
+   "read": "2026-12-10",
+   "status": "Became law: Act 140",
+   "chapter": "Act 140",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "H657": {
+   "title": "An act relating to various programming and requirements within the Department for Children and Families",
+   "last": {
+    "ch": "Senate",
+    "date": "5/29/2026",
+    "text": "House message: Governor approved bill on June 15, 2026 Opens in a new window"
+   },
+   "act_page": "136",
+   "read": "2026-12-10",
+   "status": "Became law: Act 136",
+   "chapter": "Act 136",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "H660": {
+   "title": "An act relating to fiscal year 2027 Opioid Abatement Special Fund and Substance Misuse Prevention Special Fund appropriations",
+   "last": {
+    "ch": "Senate",
+    "date": "5/29/2026",
+    "text": "House message: Governor approved bill on June 16, 2026 Opens in a new window"
+   },
+   "act_page": "141",
+   "read": "2026-12-10",
+   "status": "Became law: Act 141",
+   "chapter": "Act 141",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "H70": {
+   "title": "An act relating to the inclusion of use value appraisal land in the conserved land inventory",
+   "last": {
+    "ch": "House",
+    "date": "5/12/2026",
+    "text": "Which was disagreed to on a Roll Call Failed -- Needed 69 of 138 to Pass -- Yeas = 58, Nays = 80 Opens in a new window"
+   },
+   "act_page": "",
+   "read": "2026-12-10",
+   "status": "Latest: Which was disagreed to on a Roll Call Failed -- Needed 69 of 138 to Pass -- Yeas = 58, Nays = 80 Opens in a new window (5/12/2026)",
+   "chapter": "",
+   "passed": false,
+   "over": false,
+   "final": false
+  },
+  "H710": {
+   "title": "An act relating to defining electricity generating facilities",
+   "last": {
+    "ch": "Senate",
+    "date": "5/29/2026",
+    "text": "House message: Governor vetoed bill on June 17, 2026 Opens in a new window"
+   },
+   "act_page": "",
+   "read": "2026-12-10",
+   "status": "Vetoed by the governor",
+   "chapter": "",
+   "passed": true,
+   "over": false,
+   "final": false
+  },
+  "H718": {
+   "title": "An act relating to building energy efficiency",
+   "last": {
+    "ch": "Senate",
+    "date": "3/27/2026",
+    "text": "Read 1st time & referred to"
+   },
+   "act_page": "",
+   "read": "2026-12-10",
+   "status": "Latest: Read 1st time & referred to (3/27/2026)",
+   "chapter": "",
+   "passed": false,
+   "over": false,
+   "final": false
+  },
+  "H727": {
+   "title": "An act relating to sustainable data center deployment",
+   "last": {
+    "ch": "House",
+    "date": "5/29/2026",
+    "text": "Veto of the Governor sustained by a vote of Yeas = 83, Nays = 52 Opens in a new window"
+   },
+   "act_page": "",
+   "read": "2026-12-10",
+   "status": "Vetoed by the governor; the veto was sustained",
+   "chapter": "",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "H740": {
+   "title": "An act relating to the greenhouse gas inventory and registry",
+   "last": {
+    "ch": "House",
+    "date": "5/29/2026",
+    "text": "Notice Calendar: Report of"
+   },
+   "act_page": "",
+   "read": "2026-12-10",
+   "status": "Latest: Notice Calendar: Report of (5/29/2026)",
+   "chapter": "",
+   "passed": false,
+   "over": false,
+   "final": false
+  },
+  "H772": {
+   "title": "An act relating to residential rental agreements, eviction procedures, and the creation of the positive rental payment credit reporting pilot program",
+   "last": {
+    "ch": "Senate",
+    "date": "5/27/2026",
+    "text": "Roll Call, Requested by Sen. Ram Hinsdale Opens in a new window"
+   },
+   "act_page": "",
+   "read": "2026-12-10",
+   "status": "Latest: Roll Call, Requested by Sen. Ram Hinsdale Opens in a new window (5/27/2026)",
+   "chapter": "",
+   "passed": false,
+   "over": false,
+   "final": false
+  },
+  "H790": {
+   "title": "An act relating to fiscal year 2026 budget adjustments",
+   "last": {
+    "ch": "Senate",
+    "date": "3/25/2026",
+    "text": "House message: Governor approved bill on March 5, 2026 Opens in a new window"
+   },
+   "act_page": "74",
+   "read": "2026-12-10",
+   "status": "Became law: Act 74",
+   "chapter": "Act 74",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "H849": {
+   "title": "An act relating to a civil action for damages for deprivation of federal constitutional rights by any government official",
+   "last": {
+    "ch": "Senate",
+    "date": "4/29/2026",
+    "text": "House message: Governor allowed to become law without signature on April 27, 2026 Opens in a new window"
+   },
+   "act_page": "87",
+   "read": "2026-12-10",
+   "status": "Became law: Act 87 (became law without the governor’s signature)",
+   "chapter": "Act 87",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "H91": {
+   "title": "An act relating to the Vermont Homeless Emergency Assistance and Responsive Transition to Housing Program",
+   "last": {
+    "ch": "House",
+    "date": "1/6/2026",
+    "text": "Rep. Wood of Waterbury moved to commit the bill to the"
+   },
+   "act_page": "",
+   "read": "2026-12-10",
+   "status": "Vetoed by the governor",
+   "chapter": "",
+   "passed": true,
+   "over": false,
+   "final": false
+  },
+  "H930": {
+   "title": "An act relating to addressing and preventing chronic absenteeism",
+   "last": {
+    "ch": "Senate",
+    "date": "5/29/2026",
+    "text": "House message: Governor approved bill on June 8, 2026 Opens in a new window"
+   },
+   "act_page": "122",
+   "read": "2026-12-10",
+   "status": "Became law: Act 122",
+   "chapter": "Act 122",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "H931": {
+   "title": "An act relating to miscellaneous changes in education law",
+   "last": {
+    "ch": "Senate",
+    "date": "5/29/2026",
+    "text": "House message: Governor approved bill on June 17, 2026 Opens in a new window"
+   },
+   "act_page": "160",
+   "read": "2026-12-10",
+   "status": "Became law: Act 160",
+   "chapter": "Act 160",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "H933": {
+   "title": "An act relating to miscellaneous administrative and policy changes to the tax laws",
+   "last": {
+    "ch": "Senate",
+    "date": "5/29/2026",
+    "text": "House message: Governor approved bill on June 18, 2026 Opens in a new window"
+   },
+   "act_page": "164",
+   "read": "2026-12-10",
+   "status": "Became law: Act 164",
+   "chapter": "Act 164",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "H938": {
+   "title": "An act relating to establishing the Vermont Homelessness Response Continuum",
+   "last": {
+    "ch": "Senate",
+    "date": "5/29/2026",
+    "text": "House message: Governor approved bill on June 16, 2026 Opens in a new window"
+   },
+   "act_page": "143",
+   "read": "2026-12-10",
+   "status": "Became law: Act 143",
+   "chapter": "Act 143",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "H944": {
+   "title": "An act relating to the fiscal year 2027 Transportation Program and miscellaneous changes to laws related to transportation",
+   "last": {
+    "ch": "Senate",
+    "date": "5/29/2026",
+    "text": "House message: Governor approved bill on June 18, 2026 Opens in a new window"
+   },
+   "act_page": "168",
+   "read": "2026-12-10",
+   "status": "Became law: Act 168",
+   "chapter": "Act 168",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "H949": {
+   "title": "An act relating to homestead property tax yields, the nonhomestead property tax rate, and technical changes to education finance",
+   "last": {
+    "ch": "Senate",
+    "date": "5/29/2026",
+    "text": "House message: Governor approved bill on June 18, 2026 Opens in a new window"
+   },
+   "act_page": "169",
+   "read": "2026-12-10",
+   "status": "Became law: Act 169",
+   "chapter": "Act 169",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "H951": {
+   "title": "An act relating to making appropriations for the support of the government",
+   "last": {
+    "ch": "Senate",
+    "date": "5/29/2026",
+    "text": "House message: Governor approved bill on June 16, 2026 Opens in a new window"
+   },
+   "act_page": "144",
+   "read": "2026-12-10",
+   "status": "Became law: Act 144",
+   "chapter": "Act 144",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "H955": {
+   "title": "An act relating to next steps in transforming Vermont’s education system",
+   "last": {
+    "ch": "Senate",
+    "date": "5/29/2026",
+    "text": "House message: Governor approved bill on June 18, 2026 Opens in a new window"
+   },
+   "act_page": "170",
+   "read": "2026-12-10",
+   "status": "Became law: Act 170",
+   "chapter": "Act 170",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "HCR102": {
+   "title": "House concurrent resolution congratulating the 2024 8–10 Colchester All-Star Vermont championship Little League Baseball team",
+   "last": {
+    "ch": "House",
+    "date": "5/1/2025",
+    "text": "Ceremonial Reading Opens in a new window"
+   },
+   "act_page": "",
+   "read": "2026-12-10",
+   "status": "Latest: Ceremonial Reading Opens in a new window (5/1/2025)",
+   "chapter": "",
+   "passed": false,
+   "over": false,
+   "final": false
+  },
+  "HCR284": {
+   "title": "House concurrent resolution honoring former Senate Majority Leader and Department of State’s Attorneys and Sheriffs Executive Director John F. Campbell for his outstanding public service career",
+   "last": {
+    "ch": "House",
+    "date": "5/13/2026",
+    "text": "Ceremonial Reading Opens in a new window"
+   },
+   "act_page": "",
+   "read": "2026-12-10",
+   "status": "Latest: Ceremonial Reading Opens in a new window (5/13/2026)",
+   "chapter": "",
+   "passed": false,
+   "over": false,
+   "final": false
+  },
+  "HR12": {
+   "title": "House resolution expressing support for the principles behind the statement of Governor Philip B. Scott regarding the federal surge of U.S. Immigration and Customs Enforcement (ICE) and U.S. Customs and Border Protection (CBP) agents in the State of Minnesota",
+   "last": {
+    "ch": "House",
+    "date": "1/29/2026",
+    "text": "Which was agreed to on a Roll Call Passed -- Needed 66 of 131 to Pass -- Yeas = 106, Nays = 25 Opens in a new window"
+   },
+   "act_page": "",
+   "read": "2026-12-10",
+   "status": "Latest: Which was agreed to on a Roll Call Passed -- Needed 66 of 131 to Pass -- Yeas = 106, Nays = 25 Opens in a new window (1/29/2026)",
+   "chapter": "",
+   "passed": false,
+   "over": false,
+   "final": false
+  },
+  "JRS15": {
+   "title": "Joint resolution supporting Vermont’s transgender and non-binary community and declaring Vermont’s commitment to fighting discrimination and treating all citizens with respect and dignity",
+   "last": {
+    "ch": "Senate",
+    "date": "5/6/2025",
+    "text": "As adopted by Senate and House Opens in a new window"
+   },
+   "act_page": "",
+   "read": "2026-12-10",
+   "status": "Adopted by one chamber",
+   "chapter": "",
+   "passed": false,
+   "over": false,
+   "final": false
+  },
+  "JRS42": {
+   "title": "Joint resolution condemning the Russian Federation’s military and political actions in Ukraine and especially their impact on Ukrainian children",
+   "last": {
+    "ch": "House",
+    "date": "2/26/2026",
+    "text": "Read first time, treated as a bill, and referred to the"
+   },
+   "act_page": "",
+   "read": "2026-12-10",
+   "status": "Latest: Read first time, treated as a bill, and referred to the (2/26/2026)",
+   "chapter": "",
+   "passed": false,
+   "over": false,
+   "final": false
+  },
+  "JRS56": {
+   "title": "Joint resolution relating to final adjournment of the General Assembly in 2026",
+   "last": {
+    "ch": "Senate",
+    "date": "5/29/2026",
+    "text": "As adopted by Senate and House Opens in a new window"
+   },
+   "act_page": "",
+   "read": "2026-12-10",
+   "status": "Adopted by one chamber",
+   "chapter": "",
+   "passed": false,
+   "over": false,
+   "final": false
+  },
+  "PR3": {
+   "title": "Declaration of Rights; right to collectively bargain",
+   "last": {
+    "ch": "Senate",
+    "date": "5/29/2026",
+    "text": "Delivered to Secretary of State on June 3, 2026 pursuant to Vermont Constitution, Chapter II, section 72"
+   },
+   "act_page": "",
+   "read": "2026-12-10",
+   "status": "Latest: Delivered to Secretary of State on June 3, 2026 pursuant to Vermont Constitution, Chapter II, section 72 (5/29/2026)",
+   "chapter": "",
+   "passed": false,
+   "over": false,
+   "final": false
+  },
+  "PR4": {
+   "title": "Declaration of rights; government for the people; equality of rights",
+   "last": {
+    "ch": "Senate",
+    "date": "5/29/2026",
+    "text": "Delivered to Secretary of State on June 3, 2026 pursuant to Vermont Constitution, Chapter II, section 72"
+   },
+   "act_page": "",
+   "read": "2026-12-10",
+   "status": "Latest: Delivered to Secretary of State on June 3, 2026 pursuant to Vermont Constitution, Chapter II, section 72 (5/29/2026)",
+   "chapter": "",
+   "passed": false,
+   "over": false,
+   "final": false
+  },
+  "S124": {
+   "title": "An act relating to miscellaneous agricultural subjects",
+   "last": {
+    "ch": "House",
+    "date": "6/13/2025",
+    "text": "Senate Message: Signed by Governor June 12, 2025 Opens in a new window"
+   },
+   "act_page": "67",
+   "read": "2026-12-10",
+   "status": "Became law: Act 67",
+   "chapter": "Act 67",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "S125": {
+   "title": "An act relating to collective bargaining",
+   "last": {
+    "ch": "Senate",
+    "date": "6/16/2025",
+    "text": "Committed to"
+   },
+   "act_page": "",
+   "read": "2026-12-10",
+   "status": "Vetoed by the governor",
+   "chapter": "",
+   "passed": true,
+   "over": false,
+   "final": false
+  },
+  "S126": {
+   "title": "An act relating to health care payment and delivery system reform",
+   "last": {
+    "ch": "House",
+    "date": "6/13/2025",
+    "text": "Senate Message: Signed by Governor June 12, 2025 Opens in a new window"
+   },
+   "act_page": "68",
+   "read": "2026-12-10",
+   "status": "Became law: Act 68",
+   "chapter": "Act 68",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "S127": {
+   "title": "An act relating to housing and housing development",
+   "last": {
+    "ch": "House",
+    "date": "6/13/2025",
+    "text": "Senate Message: Signed by Governor June 12, 2025 Opens in a new window"
+   },
+   "act_page": "69",
+   "read": "2026-12-10",
+   "status": "Became law: Act 69",
+   "chapter": "Act 69",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "S131": {
+   "title": "An act relating to approval of an amendment to the charter of the City of Burlington relating to the possession of firearms",
+   "last": {
+    "ch": "House",
+    "date": "4/30/2025",
+    "text": "Read first time and referred to the"
+   },
+   "act_page": "",
+   "read": "2026-12-10",
+   "status": "Latest: Read first time and referred to the (4/30/2025)",
+   "chapter": "",
+   "passed": false,
+   "over": false,
+   "final": false
+  },
+  "S190": {
+   "title": "An act relating to reference-based pricing and the Green Mountain Care Board",
+   "last": {
+    "ch": "House",
+    "date": "5/29/2026",
+    "text": "Senate Message: Vetoed by Governor June 16, 2026 Opens in a new window"
+   },
+   "act_page": "",
+   "read": "2026-12-10",
+   "status": "Vetoed by the governor",
+   "chapter": "",
+   "passed": true,
+   "over": false,
+   "final": false
+  },
+  "S193": {
+   "title": "An act relating to establishing a forensic facility for certain criminal justice-involved persons",
+   "last": {
+    "ch": "House",
+    "date": "5/29/2026",
+    "text": "Senate Message: Signed by Governor June 16, 2026 Opens in a new window"
+   },
+   "act_page": "147",
+   "read": "2026-12-10",
+   "status": "Became law: Act 147",
+   "chapter": "Act 147",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "S202": {
+   "title": "An act relating to plug-in photovoltaic devices",
+   "last": {
+    "ch": "House",
+    "date": "5/29/2026",
+    "text": "Senate Message: Signed by Governor June 16, 2026 Opens in a new window"
+   },
+   "act_page": "149",
+   "read": "2026-12-10",
+   "status": "Became law: Act 149",
+   "chapter": "Act 149",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "S206": {
+   "title": "An act relating to licensure of early childhood educators by the Office of Professional Regulation",
+   "last": {
+    "ch": "House",
+    "date": "4/30/2026",
+    "text": "Rep. Birong of Vergennes moved that the"
+   },
+   "act_page": "",
+   "read": "2026-12-10",
+   "status": "Latest: Rep. Birong of Vergennes moved that the (4/30/2026)",
+   "chapter": "",
+   "passed": false,
+   "over": false,
+   "final": false
+  },
+  "S208": {
+   "title": "An act relating to standards for law enforcement identification",
+   "last": {
+    "ch": "House",
+    "date": "5/29/2026",
+    "text": "Which was disagreed to on a Roll Call Failed -- Needed 99 of 132 to Pass -- Yeas = 81, Nays = 51 Opens in a new window"
+   },
+   "act_page": "",
+   "read": "2026-12-10",
+   "status": "Latest: Which was disagreed to on a Roll Call Failed -- Needed 99 of 132 to Pass -- Yeas = 81, Nays = 51 Opens in a new window (5/29/2026)",
+   "chapter": "",
+   "passed": false,
+   "over": false,
+   "final": false
+  },
+  "S209": {
+   "title": "An act relating to prohibiting civil arrest in sensitive locations",
+   "last": {
+    "ch": "House",
+    "date": "5/29/2026",
+    "text": "Senate Message: Signed by Governor June 16, 2026 Opens in a new window"
+   },
+   "act_page": "150",
+   "read": "2026-12-10",
+   "status": "Became law: Act 150",
+   "chapter": "Act 150",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "S212": {
+   "title": "An act relating to potable water supply and wastewater system connections",
+   "last": {
+    "ch": "House",
+    "date": "5/29/2026",
+    "text": "Senate Message: Signed by Governor June 18, 2026 Opens in a new window"
+   },
+   "act_page": "174",
+   "read": "2026-12-10",
+   "status": "Became law: Act 174",
+   "chapter": "Act 174",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "S218": {
+   "title": "An act relating to reducing chloride contamination of State waters",
+   "last": {
+    "ch": "Senate",
+    "date": "5/15/2026",
+    "text": "Recommitted to"
+   },
+   "act_page": "",
+   "read": "2026-12-10",
+   "status": "Vetoed by the governor",
+   "chapter": "",
+   "passed": true,
+   "over": false,
+   "final": false
+  },
+  "S227": {
+   "title": "An act relating to creating immigration protocols in Vermont schools",
+   "last": {
+    "ch": "House",
+    "date": "5/29/2026",
+    "text": "Senate Message: Signed by Governor June 8, 2026 Opens in a new window"
+   },
+   "act_page": "125",
+   "read": "2026-12-10",
+   "status": "Became law: Act 125",
+   "chapter": "Act 125",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "S230": {
+   "title": "An act relating to fair employment practices",
+   "last": {
+    "ch": "House",
+    "date": "5/29/2026",
+    "text": "Senate Message: Vetoed by Governor June 18, 2026 Opens in a new window"
+   },
+   "act_page": "",
+   "read": "2026-12-10",
+   "status": "Vetoed by the governor",
+   "chapter": "",
+   "passed": true,
+   "over": false,
+   "final": false
+  },
+  "S28": {
+   "title": "An act relating to access to certain legally protected health care services",
+   "last": {
+    "ch": "House",
+    "date": "5/14/2025",
+    "text": "Senate Message: Signed by Governor May 13, 2025 Opens in a new window"
+   },
+   "act_page": "20",
+   "read": "2026-12-10",
+   "status": "Became law: Act 20",
+   "chapter": "Act 20",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "S298": {
+   "title": "An act relating to voter protections",
+   "last": {
+    "ch": "House",
+    "date": "5/29/2026",
+    "text": "Senate Message: Signed by Governor June 8, 2026 Opens in a new window"
+   },
+   "act_page": "126",
+   "read": "2026-12-10",
+   "status": "Became law: Act 126",
+   "chapter": "Act 126",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "S3": {
+   "title": "An act relating to the transfer of property to a trust",
+   "last": {
+    "ch": "House",
+    "date": "4/24/2025",
+    "text": "Senate Message: Signed by Governor April 24, 2025 Opens in a new window"
+   },
+   "act_page": "7",
+   "read": "2026-12-10",
+   "status": "Became law: Act 7",
+   "chapter": "Act 7",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "S325": {
+   "title": "An act relating to regional planning and Act 250 Tier jurisdiction",
+   "last": {
+    "ch": "House",
+    "date": "5/29/2026",
+    "text": "Senate Message: Signed by Governor June 16, 2026 Opens in a new window"
+   },
+   "act_page": "152",
+   "read": "2026-12-10",
+   "status": "Became law: Act 152",
+   "chapter": "Act 152",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "S329": {
+   "title": "An act relating to criminal procedures involving firearms",
+   "last": {
+    "ch": "House",
+    "date": "5/13/2026",
+    "text": "Read first time and referred to the"
+   },
+   "act_page": "",
+   "read": "2026-12-10",
+   "status": "Latest: Read first time and referred to the (5/13/2026)",
+   "chapter": "",
+   "passed": false,
+   "over": false,
+   "final": false
+  },
+  "S44": {
+   "title": "An act relating to authorization to enter into certain immigration agreements",
+   "last": {
+    "ch": "House",
+    "date": "5/23/2025",
+    "text": "Senate Message: Signed by Governor May 21, 2025 Opens in a new window"
+   },
+   "act_page": "28",
+   "read": "2026-12-10",
+   "status": "Became law: Act 28",
+   "chapter": "Act 28",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "S45": {
+   "title": "An act relating to protection from nuisance suits for agricultural activities",
+   "last": {
+    "ch": "House",
+    "date": "6/13/2025",
+    "text": "Senate Message: Signed by Governor June 12, 2025 Opens in a new window"
+   },
+   "act_page": "61",
+   "read": "2026-12-10",
+   "status": "Became law: Act 61",
+   "chapter": "Act 61",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "S51": {
+   "title": "An act relating to Vermont income tax exclusions and tax credits",
+   "last": {
+    "ch": "House",
+    "date": "6/16/2025",
+    "text": "Senate Message: Signed by Governor June 25, 2025 Opens in a new window"
+   },
+   "act_page": "71",
+   "read": "2026-12-10",
+   "status": "Became law: Act 71",
+   "chapter": "Act 71",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "S53": {
+   "title": "An act relating to certification of community-based perinatal doulas and Medicaid coverage for doula services",
+   "last": {
+    "ch": "House",
+    "date": "6/13/2025",
+    "text": "Senate Message: Signed by Governor June 9, 2025 Opens in a new window"
+   },
+   "act_page": "50",
+   "read": "2026-12-10",
+   "status": "Became law: Act 50",
+   "chapter": "Act 50",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "S64": {
+   "title": "An act relating to amendments to the scope of practice for optometrists",
+   "last": {
+    "ch": "House",
+    "date": "5/29/2026",
+    "text": "Senate Message: Signed by Governor June 18, 2026 Opens in a new window"
+   },
+   "act_page": "171",
+   "read": "2026-12-10",
+   "status": "Became law: Act 171",
+   "chapter": "Act 171",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "S69": {
+   "title": "An act relating to an age-appropriate design code",
+   "last": {
+    "ch": "House",
+    "date": "6/13/2025",
+    "text": "Senate Message: Signed by Governor June 12, 2025 Opens in a new window"
+   },
+   "act_page": "63",
+   "read": "2026-12-10",
+   "status": "Became law: Act 63",
+   "chapter": "Act 63",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "S71": {
+   "title": "An act relating to consumer data privacy and online surveillance",
+   "last": {
+    "ch": "House",
+    "date": "5/29/2026",
+    "text": "Senate Message: Signed by Governor June 16, 2026 Opens in a new window"
+   },
+   "act_page": "145",
+   "read": "2026-12-10",
+   "status": "Became law: Act 145",
+   "chapter": "Act 145",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "SR11": {
+   "title": "Senate resolution honoring the historic, integrated, and productive relations on the part of both the United States and the State of Vermont with Canada and the Province of Quebec; urging that Congress reassert its role in the crafting of international trade policy, including the imposition of tariffs; and urging that President Trump remove all tariffs he has imposed on Canada since January 20, 2025, including those outside the United States-Mexico-Canada Agreement (USMCA).",
+   "last": {
+    "ch": "Senate",
+    "date": "5/13/2025",
+    "text": "As adopted by Senate Opens in a new window"
+   },
+   "act_page": "",
+   "read": "2026-12-10",
+   "status": "Adopted",
+   "chapter": "",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "SR12": {
+   "title": "Senate resolution reaffirming the friendship between the State of Vermont and Taiwan and supporting enhanced Vermont-Taiwan bilateral relations and Taiwan’s participation in international organizations",
+   "last": {
+    "ch": "Senate",
+    "date": "5/2/2025",
+    "text": "As adopted by Senate Opens in a new window"
+   },
+   "act_page": "",
+   "read": "2026-12-10",
+   "status": "Adopted",
+   "chapter": "",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "SR13": {
+   "title": "Senate resolution strongly objecting to the manner and circumstances under which U.S. immigration authorities arrested and detained Mohsen Mahdawi and strongly advocating that he be afforded due process under the law and released immediately from detention",
+   "last": {
+    "ch": "Senate",
+    "date": "4/30/2025",
+    "text": "As adopted by Senate Opens in a new window"
+   },
+   "act_page": "",
+   "read": "2026-12-10",
+   "status": "Adopted",
+   "chapter": "",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "SR21": {
+   "title": "Senate resolution relating to U.S. Immigration and Customs Enforcement’s Operation Metro Surge",
+   "last": {
+    "ch": "Senate",
+    "date": "2/6/2026",
+    "text": "As adopted by Senate Opens in a new window"
+   },
+   "act_page": "",
+   "read": "2026-12-10",
+   "status": "Adopted",
+   "chapter": "",
+   "passed": true,
+   "over": true,
+   "final": true
+  },
+  "SR25": {
+   "title": "Senate resolution reaffirming the abiding friendship between the State of Vermont and the Republic of China (Taiwan) on the 27th anniversary of the Vermont-Taiwan sister-state relationship and supporting enhanced Vermont-Taiwan bilateral relations and Taiwan’s participation in international organizations",
+   "last": {
+    "ch": "Senate",
+    "date": "3/31/2026",
+    "text": "Roll Call, Requested by Sen. Ingalls Opens in a new window"
+   },
+   "act_page": "",
+   "read": "2026-12-10",
+   "status": "Latest: Roll Call, Requested by Sen. Ingalls Opens in a new window (3/31/2026)",
+   "chapter": "",
+   "passed": false,
+   "over": false,
+   "final": false
+  }
+ }
+}

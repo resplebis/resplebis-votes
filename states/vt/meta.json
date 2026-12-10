@@ -1,0 +1,881 @@
+{
+ "acts": {
+  "2025rs": {
+   "H78": {
+    "act": "1",
+    "title": "An act relating to the use of the Australian ballot system in local elections"
+   },
+   "H35": {
+    "act": "2",
+    "title": "An act relating to unmerging the individual and small group health insurance markets"
+   },
+   "H31": {
+    "act": "3",
+    "title": "An act relating to claim edit standards and prior authorization requirements"
+   },
+   "H2": {
+    "act": "4",
+    "title": "An act relating to increasing the minimum age for delinquency proceedings"
+   },
+   "H154": {
+    "act": "5",
+    "title": "An act relating to designating November as the Vermont Month of the Veteran"
+   },
+   "H80": {
+    "act": "6",
+    "title": "An act relating to the Office of the Health Care Advocate"
+   },
+   "S3": {
+    "act": "7",
+    "title": "An act relating to the transfer of property to a trust"
+   },
+   "H118": {
+    "act": "8",
+    "title": "An act relating to expanding the scope of hate-motivated crimes"
+   },
+   "H259": {
+    "act": "9",
+    "title": "An act relating to preventing workplace violence in hospitals"
+   },
+   "H243": {
+    "act": "10",
+    "title": "An act relating to the regulation of business organizations"
+   },
+   "S30": {
+    "act": "11",
+    "title": "An act relating to updating and reorganizing the health insurance statutes in 8 V.S.A. chapter 107"
+   },
+   "S9": {
+    "act": "12",
+    "title": "An act relating to after-hours access to orders against sexual assault"
+   },
+   "H21": {
+    "act": "13",
+    "title": "An act relating to service of writs of possession"
+   },
+   "H13": {
+    "act": "14",
+    "title": "An act relating to Medicaid payment rates for community-based service providers"
+   },
+   "H96": {
+    "act": "15",
+    "title": "An act relating to increasing the monetary thresholds for certificates of need"
+   },
+   "H218": {
+    "act": "16",
+    "title": "An act relating to fiscal year 2026 appropriations from the Opioid Abatement Special Fund"
+   },
+   "H206": {
+    "act": "17",
+    "title": "An act relating to the Uniform Commercial Code"
+   },
+   "H463": {
+    "act": "18",
+    "title": "An act relating to technical corrections for the 2025 legislative session"
+   },
+   "S18": {
+    "act": "19",
+    "title": "An act relating to licensure of freestanding birth centers"
+   },
+   "S28": {
+    "act": "20",
+    "title": "An act relating to access to certain legally protected health care services"
+   },
+   "S27": {
+    "act": "21",
+    "title": "An act relating to medical debt relief and excluding medical debt from credit reports"
+   },
+   "S36": {
+    "act": "22",
+    "title": "An act relating to the delivery and payment of certain services provided through the Agency of Human Services, services for persons who are incapacitated, and Human Services Board proceedings"
+   },
+   "H137": {
+    "act": "23",
+    "title": "An act relating to the regulation of insurance products and services"
+   },
+   "H491": {
+    "act": "24",
+    "title": "An act relating to setting the homestead property tax yields and the nonhomestead property tax rate"
+   },
+   "H27": {
+    "act": "25",
+    "title": "An act relating to the Domestic Violence Fatality Review Commission"
+   },
+   "H398": {
+    "act": "26",
+    "title": "An act relating to the Vermont Economic Development Authority"
+   },
+   "H493": {
+    "act": "27",
+    "title": "An act relating to making appropriations for the support of the government"
+   },
+   "S44": {
+    "act": "28",
+    "title": "An act relating to authorization to enter into certain immigration agreements"
+   },
+   "S56": {
+    "act": "29",
+    "title": "An act relating to creating an Office of New Americans"
+   },
+   "H41": {
+    "act": "30",
+    "title": "An act relating to abuse of the dead body of a person"
+   },
+   "H98": {
+    "act": "31",
+    "title": "An act relating to confirmatory adoptions and standby guardianships"
+   },
+   "H461": {
+    "act": "32",
+    "title": "An act relating to expanding employee access to unpaid leave"
+   },
+   "H494": {
+    "act": "33",
+    "title": "An act relating to capital construction and State bonding"
+   },
+   "H167": {
+    "act": "34",
+    "title": "An act relating to establishing the Vermonters Feeding Vermonters Grant at the Agency of Agriculture, Food and Markets"
+   },
+   "H339": {
+    "act": "35",
+    "title": "An act relating to removing the repeal of 7 V.S.A. § 230"
+   },
+   "H396": {
+    "act": "36",
+    "title": "An act relating to the creation of the Mollie Beattie Distinguished Service Award"
+   },
+   "H481": {
+    "act": "37",
+    "title": "An act relating to stormwater management"
+   },
+   "S50": {
+    "act": "38",
+    "title": "An act relating to increasing the size of solar net metering projects that qualify for expedited registration"
+   },
+   "S87": {
+    "act": "39",
+    "title": "An act relating to extradition procedures"
+   },
+   "S117": {
+    "act": "40",
+    "title": "An act relating to wage and hour, unemployment compensation, and workers' compensation"
+   },
+   "H44": {
+    "act": "41",
+    "title": "An act relating to miscellaneous amendments to the laws governing impaired driving"
+   },
+   "H401": {
+    "act": "42",
+    "title": "An act relating to exemptions for food manufacturing establishments"
+   },
+   "H488": {
+    "act": "43",
+    "title": "An act relating to the fiscal year 2026 Transportation Program and miscellaneous changes to laws related to transportation"
+   },
+   "H1": {
+    "act": "44",
+    "title": "An act relating to accepting and referring complaints by the State Ethics Commission"
+   },
+   "H105": {
+    "act": "45",
+    "title": "An act relating to expanding the Youth Substance Awareness Safety Program"
+   },
+   "H222": {
+    "act": "46",
+    "title": "An act relating to civil orders of protection"
+   },
+   "H231": {
+    "act": "47",
+    "title": "An act relating to technical corrections to fish and wildlife statutes"
+   },
+   "H458": {
+    "act": "48",
+    "title": "An act relating to the Agency of Digital Services"
+   },
+   "H482": {
+    "act": "49",
+    "title": "An act relating to Green Mountain Care Board authority to adjust a hospital’s reimbursement rates and to appoint a hospital observer"
+   },
+   "S53": {
+    "act": "50",
+    "title": "An act relating to certification of community-based perinatal doulas and Medicaid coverage for doula services"
+   },
+   "S59": {
+    "act": "51",
+    "title": "An act relating to amendments to Vermont’s Open Meeting Law"
+   },
+   "H106": {
+    "act": "52",
+    "title": "An act relating to selling real property within a FEMA mapped flood hazard area"
+   },
+   "H209": {
+    "act": "53",
+    "title": "An act relating to intranasal epinephrine in schools"
+   },
+   "H238": {
+    "act": "54",
+    "title": "An act relating to the phaseout of consumer products containing added perfluoroalkyl and polyfluoroalkyl substances"
+   },
+   "H266": {
+    "act": "55",
+    "title": "An act relating to the 340B prescription drug pricing program"
+   },
+   "H321": {
+    "act": "56",
+    "title": "An act relating to miscellaneous cannabis amendments"
+   },
+   "H397": {
+    "act": "57",
+    "title": "An act relating to miscellaneous amendments to the statutes governing emergency management and flood response"
+   },
+   "H472": {
+    "act": "58",
+    "title": "An act relating to professions and occupations regulated by the Office of Professional Regulation"
+   },
+   "H484": {
+    "act": "59",
+    "title": "An act relating to miscellaneous agricultural subjects"
+   },
+   "S12": {
+    "act": "60",
+    "title": "An act relating to sealing criminal history records"
+   },
+   "S45": {
+    "act": "61",
+    "title": "An act relating to protection from nuisance suits for agricultural activities"
+   },
+   "S63": {
+    "act": "62",
+    "title": "An act relating to modifying the regulatory duties of the Green Mountain Care Board"
+   },
+   "S69": {
+    "act": "63",
+    "title": "An act relating to an age-appropriate design code"
+   },
+   "S109": {
+    "act": "64",
+    "title": "An act relating to miscellaneous judiciary procedures"
+   },
+   "S122": {
+    "act": "65",
+    "title": "An act relating to economic and workforce development"
+   },
+   "S123": {
+    "act": "66",
+    "title": "An act relating to miscellaneous changes to laws related to motor vehicles"
+   },
+   "S124": {
+    "act": "67",
+    "title": "An act relating to miscellaneous agricultural subjects"
+   },
+   "S126": {
+    "act": "68",
+    "title": "An act relating to health care payment and delivery system reform"
+   },
+   "S127": {
+    "act": "69",
+    "title": "An act relating to housing and housing development"
+   },
+   "H474": {
+    "act": "70",
+    "title": "An act relating to miscellaneous changes to election law"
+   },
+   "S51": {
+    "act": "71",
+    "title": "An act relating to Vermont income tax exclusions and tax credits"
+   },
+   "H480": {
+    "act": "72",
+    "title": "An act relating to miscellaneous amendments to education law"
+   },
+   "H454": {
+    "act": "73",
+    "title": "An act relating to transforming Vermont’s education governance, quality, and finance systems"
+   },
+   "H790": {
+    "act": "74",
+    "title": "An act relating to fiscal year 2026 budget adjustments"
+   },
+   "S23": {
+    "act": "75",
+    "title": "An act relating to the use of synthetic media in elections"
+   },
+   "H545": {
+    "act": "76",
+    "title": "An act relating to issuing immunization recommendations"
+   },
+   "H649": {
+    "act": "77",
+    "title": "An act relating to captive insurance companies"
+   },
+   "S60": {
+    "act": "78",
+    "title": "An act relating to establishing the Farm and Forestry Operations Security Special Fund to provide payments for farm and forestry operation losses due to weather conditions"
+   },
+   "H50": {
+    "act": "79",
+    "title": "An act relating to identifying underutilized State buildings and land"
+   },
+   "H84": {
+    "act": "80",
+    "title": "An act relating to allowing telehealth appointments to be recorded with patient and provider consent"
+   },
+   "H540": {
+    "act": "81",
+    "title": "An act relating to the recommendations of the Post-Adjudication Reparative Program Working Group"
+   },
+   "H733": {
+    "act": "82",
+    "title": "An act relating to designating a franchise relationship"
+   },
+   "S210": {
+    "act": "83",
+    "title": "An act relating to access to autopsy reports"
+   },
+   "H237": {
+    "act": "84",
+    "title": "An act relating to prescribing by doctoral-level psychologists"
+   },
+   "H549": {
+    "act": "85",
+    "title": "An act relating to eligibility of sentenced or detained individuals to obtain a State-issued nondriver identification card, replacement operator's license, or replacement learner's permit"
+   },
+   "H744": {
+    "act": "86",
+    "title": "An act relating to procedures for release after arrest"
+   },
+   "H849": {
+    "act": "87",
+    "title": "An act relating to a civil action for damages for deprivation of federal constitutional rights by any government official"
+   },
+   "H917": {
+    "act": "88",
+    "title": "An act relating to military affairs"
+   },
+   "H626": {
+    "act": "89",
+    "title": "An act relating to sexual extortion, voyeurism, and disclosure of sexually explicit images without consent"
+   },
+   "H723": {
+    "act": "90",
+    "title": "An act relating to posting of land"
+   },
+   "H927": {
+    "act": "91",
+    "title": "An act relating to technical corrections for the 2026 legislative session"
+   },
+   "S163": {
+    "act": "92",
+    "title": "An act relating to the role of advanced practice providers in hospital care"
+   },
+   "S181": {
+    "act": "93",
+    "title": "An act relating to eliminating the requirement for a presentence investigation for imposition of a deferred sentence"
+   },
+   "H410": {
+    "act": "94",
+    "title": "An act relating to the calculation of recidivism and other related criminology measures"
+   },
+   "H519": {
+    "act": "95",
+    "title": "An act relating to Vermont State Employees' Retirement System Group G membership"
+   },
+   "H762": {
+    "act": "96",
+    "title": "An act relating to the County and Regional Governance Study Committee"
+   },
+   "H940": {
+    "act": "97",
+    "title": "An act relating to miscellaneous public utility subjects"
+   },
+   "H46": {
+    "act": "98",
+    "title": "An act relating to the Rare Disease Advisory Council"
+   },
+   "H534": {
+    "act": "99",
+    "title": "An act relating to community action agencies"
+   },
+   "H582": {
+    "act": "100",
+    "title": "An act relating to adult protective services"
+   },
+   "H814": {
+    "act": "101",
+    "title": "An act relating to neurological rights and the use of artificial intelligence technology in health and human services"
+   },
+   "S89": {
+    "act": "102",
+    "title": "An act relating to expanding survivor benefits"
+   },
+   "S157": {
+    "act": "103",
+    "title": "An act relating to recovery residence certification"
+   },
+   "S255": {
+    "act": "104",
+    "title": "An act relating to establishing a pilot Law Enforcement Governance Council in Windham County"
+   },
+   "H270": {
+    "act": "105",
+    "title": "An act relating to confidentiality in peer support sessions for emergency service providers"
+   },
+   "H385": {
+    "act": "106",
+    "title": "An act relating to remedies and protections for victims of coerced debt"
+   },
+   "S173": {
+    "act": "107",
+    "title": "An act relating to vocational rehabilitation and apprenticeships"
+   },
+   "S239": {
+    "act": "108",
+    "title": "An act relating to the Child Abuse and Neglect Reporting Working Group"
+   },
+   "H512": {
+    "act": "109",
+    "title": "An act relating to the regulation of the event ticketing market"
+   },
+   "H536": {
+    "act": "110",
+    "title": "An act relating to toxic heavy metals in baby food products"
+   },
+   "H559": {
+    "act": "111",
+    "title": "An act relating to the Parole Board"
+   },
+   "H739": {
+    "act": "112",
+    "title": "An act relating to prohibiting the use and sale of the herbicide paraquat"
+   },
+   "H635": {
+    "act": "113",
+    "title": "An act relating to eliminating Department of Corrections supervisory fees"
+   },
+   "H778": {
+    "act": "114",
+    "title": "An act relating to dam safety"
+   },
+   "H171": {
+    "act": "115",
+    "title": "An act relating to criminal justice agency protocols for an officer-involved shooting"
+   },
+   "H293": {
+    "act": "116",
+    "title": "An act relating to miscellaneous amendments to the Department of Health’s reporting and programming requirements"
+   },
+   "H550": {
+    "act": "117",
+    "title": "An act relating to gender equity within Vermont’s correctional facilities"
+   },
+   "H578": {
+    "act": "118",
+    "title": "An act relating to penalties and procedures for animal cruelty offenses"
+   },
+   "H588": {
+    "act": "119",
+    "title": "An act relating to professions and occupations regulated by the Office of Professional Regulation"
+   },
+   "H611": {
+    "act": "120",
+    "title": "An act relating to miscellaneous provisions affecting the Department of Vermont Health Access"
+   },
+   "H841": {
+    "act": "121",
+    "title": "An act relating to miscellaneous animal welfare procedures"
+   },
+   "H930": {
+    "act": "122",
+    "title": "An act relating to addressing and preventing chronic absenteeism"
+   },
+   "S179": {
+    "act": "123",
+    "title": "An act relating to the Uniform Disclaimer of Property Interests Act"
+   },
+   "S214": {
+    "act": "124",
+    "title": "An act relating to the provision of prekindergarten education in geographically isolated school districts"
+   },
+   "S227": {
+    "act": "125",
+    "title": "An act relating to creating immigration protocols in Vermont schools"
+   },
+   "S298": {
+    "act": "126",
+    "title": "An act relating to voter protections"
+   },
+   "S232": {
+    "act": "127",
+    "title": "An act relating to public libraries and the Department of Libraries"
+   },
+   "S327": {
+    "act": "128",
+    "title": "An act relating to economic development"
+   },
+   "H527": {
+    "act": "129",
+    "title": "An act relating to extending the sunset of 30 V.S.A. § 248a"
+   },
+   "H542": {
+    "act": "130",
+    "title": "An act relating to testing of schools in Vermont for polychlorinated biphenyls"
+   },
+   "H567": {
+    "act": "131",
+    "title": "An act relating to unclaimed property, State retirement systems, and capital debt"
+   },
+   "H577": {
+    "act": "132",
+    "title": "An act relating to establishing the Vermont Prescription Drug Discount Card Program"
+   },
+   "H583": {
+    "act": "133",
+    "title": "An act relating to clinical decision making"
+   },
+   "H606": {
+    "act": "134",
+    "title": "An act relating to firearms relinquishment and storage procedures"
+   },
+   "H639": {
+    "act": "135",
+    "title": "An act relating to genetic data privacy"
+   },
+   "H657": {
+    "act": "136",
+    "title": "An act relating to various programming and requirements within the Department for Children and Families"
+   },
+   "H921": {
+    "act": "137",
+    "title": "An act relating to alcoholic beverages"
+   },
+   "H211": {
+    "act": "138",
+    "title": "An act relating to data brokers and personal information"
+   },
+   "H294": {
+    "act": "139",
+    "title": "An act relating to telecommunications services and wages in correctional facilities"
+   },
+   "H642": {
+    "act": "140",
+    "title": "An act relating to youthful offender proceedings"
+   },
+   "H660": {
+    "act": "141",
+    "title": "An act relating to fiscal year 2027 Opioid Abatement Special Fund and Substance Misuse Prevention Special Fund appropriations"
+   },
+   "H648": {
+    "act": "142",
+    "title": "An act relating to banking, insurance, and securities"
+   },
+   "H938": {
+    "act": "143",
+    "title": "An act relating to establishing the Vermont Homelessness Response Continuum"
+   },
+   "H951": {
+    "act": "144",
+    "title": "An act relating to making appropriations for the support of the government"
+   },
+   "S71": {
+    "act": "145",
+    "title": "An act relating to consumer data privacy and online surveillance"
+   },
+   "S189": {
+    "act": "146",
+    "title": "An act relating to establishing a process for the elimination of certain hospital services"
+   },
+   "S193": {
+    "act": "147",
+    "title": "An act relating to establishing a forensic facility for certain criminal justice-involved persons"
+   },
+   "S198": {
+    "act": "148",
+    "title": "An act relating to the regulation of tobacco products and tobacco substitutes"
+   },
+   "S202": {
+    "act": "149",
+    "title": "An act relating to plug-in photovoltaic devices"
+   },
+   "S209": {
+    "act": "150",
+    "title": "An act relating to prohibiting civil arrest in sensitive locations"
+   },
+   "S243": {
+    "act": "151",
+    "title": "An act relating to distributing funds to the Vermont Language Justice Project"
+   },
+   "S325": {
+    "act": "152",
+    "title": "An act relating to regional planning and Act 250 Tier jurisdiction"
+   },
+   "S326": {
+    "act": "153",
+    "title": "An act relating to miscellaneous amendments to laws relating to motor vehicles"
+   },
+   "H686": {
+    "act": "154",
+    "title": "An act relating to expanding identification of certain lobbying advertisements"
+   },
+   "H757": {
+    "act": "155",
+    "title": "An act relating to manufactured homes and limited equity cooperatives"
+   },
+   "H816": {
+    "act": "156",
+    "title": "An act relating to regulating the use of artificial intelligence in the provision of mental health services"
+   },
+   "H907": {
+    "act": "157",
+    "title": "An act relating to legislative review of reporting requirements"
+   },
+   "H915": {
+    "act": "158",
+    "title": "An act relating to establishing an extended producer responsibility program for beverage containers"
+   },
+   "H928": {
+    "act": "159",
+    "title": "An act relating to technical corrections to fish and wildlife statutes"
+   },
+   "H931": {
+    "act": "160",
+    "title": "An act relating to miscellaneous changes in education law"
+   },
+   "H932": {
+    "act": "161",
+    "title": "An act relating to the regulation of forestry under Act 250"
+   },
+   "H935": {
+    "act": "162",
+    "title": "An act relating to emergency management"
+   },
+   "H952": {
+    "act": "163",
+    "title": "An act relating to capital construction and State bonding budget adjustment"
+   },
+   "H933": {
+    "act": "164",
+    "title": "An act relating to miscellaneous administrative and policy changes to the tax laws"
+   },
+   "H937": {
+    "act": "165",
+    "title": "An act relating to miscellaneous judiciary procedures"
+   },
+   "H941": {
+    "act": "166",
+    "title": "An act relating to municipal regulation of agriculture"
+   },
+   "H942": {
+    "act": "167",
+    "title": "An act relating to miscellaneous agricultural subjects"
+   },
+   "H944": {
+    "act": "168",
+    "title": "An act relating to the fiscal year 2027 Transportation Program and miscellaneous changes to laws related to transportation"
+   },
+   "H949": {
+    "act": "169",
+    "title": "An act relating to homestead property tax yields, the nonhomestead property tax rate, and technical changes to education finance"
+   },
+   "H955": {
+    "act": "170",
+    "title": "An act relating to next steps in transforming Vermont’s education system"
+   },
+   "S64": {
+    "act": "171",
+    "title": "An act relating to amendments to the scope of practice for optometrists"
+   },
+   "S142": {
+    "act": "172",
+    "title": "An act relating to a pathway to licensure for internationally trained physicians"
+   },
+   "S197": {
+    "act": "173",
+    "title": "An act relating to reform for primary care"
+   },
+   "S212": {
+    "act": "174",
+    "title": "An act relating to potable water supply and wastewater system connections"
+   },
+   "S223": {
+    "act": "175",
+    "title": "An act relating to water quality of the waters of Vermont"
+   },
+   "S278": {
+    "act": "176",
+    "title": "An act relating to cannabis"
+   },
+   "S313": {
+    "act": "177",
+    "title": "An act relating to transforming Vermont’s career technical education system"
+   },
+   "S323": {
+    "act": "178",
+    "title": "An act relating to miscellaneous agricultural subjects"
+   },
+   "S328": {
+    "act": "179",
+    "title": "An act relating to housing and common interest communities"
+   }
+  }
+ },
+ "vetoed": {
+  "2025rs": [
+   "H141",
+   "H219",
+   "H489",
+   "H674",
+   "H710",
+   "H727",
+   "H817",
+   "H91",
+   "S125",
+   "S183",
+   "S190",
+   "S218",
+   "S230"
+  ]
+ },
+ "acts_read": {
+  "2025rs": "2026-12-10"
+ },
+ "held": {
+  "2025rs-h-20260313-1": {
+   "session": "2025rs",
+   "ch": "h",
+   "seq": 1,
+   "url": "https://legislature.vermont.gov/Documents/2026/Docs/JOURNAL/hj260313.pdf#page=51",
+   "why": "the Journal does not name Jill Krowinski, who was serving that day",
+   "label": "House Journal, March 13, 2026, roll call 1"
+  }
+ },
+ "dnames": {
+  "hAddison-1": "Addison-1 District",
+  "hAddison-2": "Addison-2 District",
+  "hAddison-3": "Addison-3 District",
+  "hAddison-4": "Addison-4 District",
+  "hAddison-5": "Addison-5 District",
+  "hAddison-Rutland": "Addison-Rutland District",
+  "hBennington-1": "Bennington-1 District",
+  "hBennington-2": "Bennington-2 District",
+  "hBennington-3": "Bennington-3 District",
+  "hBennington-4": "Bennington-4 District",
+  "hBennington-5": "Bennington-5 District",
+  "hBennington-Rutland": "Bennington-Rutland District",
+  "hCaledonia-1": "Caledonia-1 District",
+  "hCaledonia-2": "Caledonia-2 District",
+  "hCaledonia-3": "Caledonia-3 District",
+  "hCaledonia-Essex": "Caledonia-Essex District",
+  "hCaledonia-Washington": "Caledonia-Washington District",
+  "hChittenden-1": "Chittenden-1 District",
+  "hChittenden-10": "Chittenden-10 District",
+  "hChittenden-11": "Chittenden-11 District",
+  "hChittenden-12": "Chittenden-12 District",
+  "hChittenden-13": "Chittenden-13 District",
+  "hChittenden-14": "Chittenden-14 District",
+  "hChittenden-15": "Chittenden-15 District",
+  "hChittenden-16": "Chittenden-16 District",
+  "hChittenden-17": "Chittenden-17 District",
+  "hChittenden-18": "Chittenden-18 District",
+  "hChittenden-19": "Chittenden-19 District",
+  "hChittenden-2": "Chittenden-2 District",
+  "hChittenden-20": "Chittenden-20 District",
+  "hChittenden-21": "Chittenden-21 District",
+  "hChittenden-22": "Chittenden-22 District",
+  "hChittenden-23": "Chittenden-23 District",
+  "hChittenden-24": "Chittenden-24 District",
+  "hChittenden-25": "Chittenden-25 District",
+  "hChittenden-3": "Chittenden-3 District",
+  "hChittenden-4": "Chittenden-4 District",
+  "hChittenden-5": "Chittenden-5 District",
+  "hChittenden-6": "Chittenden-6 District",
+  "hChittenden-7": "Chittenden-7 District",
+  "hChittenden-8": "Chittenden-8 District",
+  "hChittenden-9": "Chittenden-9 District",
+  "hChittenden-Franklin": "Chittenden-Franklin District",
+  "hEssex-Caledonia": "Essex-Caledonia District",
+  "hEssex-Orleans": "Essex-Orleans District",
+  "hFranklin-1": "Franklin-1 District",
+  "hFranklin-2": "Franklin-2 District",
+  "hFranklin-3": "Franklin-3 District",
+  "hFranklin-4": "Franklin-4 District",
+  "hFranklin-5": "Franklin-5 District",
+  "hFranklin-6": "Franklin-6 District",
+  "hFranklin-7": "Franklin-7 District",
+  "hFranklin-8": "Franklin-8 District",
+  "hGrand Isle-Chittenden": "Grand Isle-Chittenden District",
+  "hLamoille-1": "Lamoille-1 District",
+  "hLamoille-2": "Lamoille-2 District",
+  "hLamoille-3": "Lamoille-3 District",
+  "hLamoille-Washington": "Lamoille-Washington District",
+  "hOrange-1": "Orange-1 District",
+  "hOrange-2": "Orange-2 District",
+  "hOrange-3": "Orange-3 District",
+  "hOrange-Caledonia": "Orange-Caledonia District",
+  "hOrange-Washington-Addison": "Orange-Washington-Addison District",
+  "hOrleans-1": "Orleans-1 District",
+  "hOrleans-2": "Orleans-2 District",
+  "hOrleans-3": "Orleans-3 District",
+  "hOrleans-4": "Orleans-4 District",
+  "hOrleans-Lamoille": "Orleans-Lamoille District",
+  "hRutland-1": "Rutland-1 District",
+  "hRutland-10": "Rutland-10 District",
+  "hRutland-11": "Rutland-11 District",
+  "hRutland-2": "Rutland-2 District",
+  "hRutland-3": "Rutland-3 District",
+  "hRutland-4": "Rutland-4 District",
+  "hRutland-5": "Rutland-5 District",
+  "hRutland-6": "Rutland-6 District",
+  "hRutland-7": "Rutland-7 District",
+  "hRutland-8": "Rutland-8 District",
+  "hRutland-9": "Rutland-9 District",
+  "hRutland-Bennington": "Rutland-Bennington District",
+  "hRutland-Windsor": "Rutland-Windsor District",
+  "hWashington-1": "Washington-1 District",
+  "hWashington-2": "Washington-2 District",
+  "hWashington-3": "Washington-3 District",
+  "hWashington-4": "Washington-4 District",
+  "hWashington-5": "Washington-5 District",
+  "hWashington-6": "Washington-6 District",
+  "hWashington-Chittenden": "Washington-Chittenden District",
+  "hWashington-Orange": "Washington-Orange District",
+  "hWindham-1": "Windham-1 District",
+  "hWindham-2": "Windham-2 District",
+  "hWindham-3": "Windham-3 District",
+  "hWindham-4": "Windham-4 District",
+  "hWindham-5": "Windham-5 District",
+  "hWindham-6": "Windham-6 District",
+  "hWindham-7": "Windham-7 District",
+  "hWindham-8": "Windham-8 District",
+  "hWindham-9": "Windham-9 District",
+  "hWindham-Windsor-Bennington": "Windham-Windsor-Bennington District",
+  "hWindsor-1": "Windsor-1 District",
+  "hWindsor-2": "Windsor-2 District",
+  "hWindsor-3": "Windsor-3 District",
+  "hWindsor-4": "Windsor-4 District",
+  "hWindsor-5": "Windsor-5 District",
+  "hWindsor-6": "Windsor-6 District",
+  "hWindsor-Addison": "Windsor-Addison District",
+  "hWindsor-Orange-1": "Windsor-Orange-1 District",
+  "hWindsor-Orange-2": "Windsor-Orange-2 District",
+  "hWindsor-Windham": "Windsor-Windham District",
+  "sAddison": "Addison District",
+  "sBennington": "Bennington District",
+  "sCaledonia": "Caledonia District",
+  "sChittenden Central": "Chittenden-Central District",
+  "sChittenden North": "Chittenden-North District",
+  "sChittenden South East": "Chittenden-Southeast District",
+  "sEssex": "Essex District",
+  "sFranklin": "Franklin District",
+  "sGrand Isle": "Grand Isle District",
+  "sLamoille": "Lamoille District",
+  "sOrange": "Orange District",
+  "sOrleans": "Orleans District",
+  "sRutland": "Rutland District",
+  "sWashington": "Washington District",
+  "sWindham": "Windham District",
+  "sWindsor": "Windsor District"
+ },
+ "last_checked": "2026-12-10T07:10:12+00:00",
+ "problems": []
+}
