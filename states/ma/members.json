@@ -1,0 +1,8131 @@
+{
+ "checked": "2026-12-09",
+ "members": [
+  {
+   "id": "h-mark-d-sylvia",
+   "ch": "h",
+   "code": "MDS1",
+   "first_seen": "2026-12-09",
+   "name": "Mark D. Sylvia",
+   "last": "Sylvia",
+   "first": "Mark",
+   "dname": "10th Bristol",
+   "party": "D",
+   "role": "",
+   "email": "Mark.Sylvia@mahouse.gov",
+   "phone": "(617) 722-2400",
+   "office": [
+    "Room 134, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/MDS1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "10th Bristol"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "10th Bristol",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "10th Bristol",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-daniel-cahill",
+   "ch": "h",
+   "code": "DFC1",
+   "first_seen": "2026-12-09",
+   "name": "Daniel Cahill",
+   "last": "Cahill",
+   "first": "Daniel",
+   "dname": "10th Essex",
+   "party": "D",
+   "role": "",
+   "email": "Daniel.Cahill@mahouse.gov",
+   "phone": "(617) 722-2020",
+   "office": [
+    "Room 527A, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/DFC1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "10th Essex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "10th Essex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "10th Essex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-carlos-gonzalez",
+   "ch": "h",
+   "code": "C_G1",
+   "first_seen": "2026-12-09",
+   "name": "Carlos González",
+   "last": "González",
+   "first": "Carlos",
+   "dname": "10th Hampden",
+   "party": "D",
+   "role": "Third Division Chair",
+   "email": "Carlos.Gonzalez@mahouse.gov",
+   "phone": "(617) 722-2199",
+   "office": [
+    "Room 163, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/C_G1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "10th Hampden"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "10th Hampden",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "10th Hampden",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-john-j-lawn-jr",
+   "ch": "h",
+   "code": "JJL2",
+   "first_seen": "2026-12-09",
+   "name": "John J. Lawn, Jr.",
+   "last": "Lawn",
+   "first": "John",
+   "dname": "10th Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "John.Lawn@mahouse.gov",
+   "phone": "(617) 722-2430",
+   "office": [
+    "Room 236, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/JJL2",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "10th Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "10th Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "10th Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-jeffrey-n-roy",
+   "ch": "h",
+   "code": "JNR1",
+   "first_seen": "2026-12-09",
+   "name": "Jeffrey N. Roy",
+   "last": "Roy",
+   "first": "Jeffrey",
+   "dname": "10th Norfolk",
+   "party": "D",
+   "role": "Second Division Chair",
+   "email": "Jeffrey.Roy@mahouse.gov",
+   "phone": "(617) 722-2040",
+   "office": [
+    "Room 7, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/JNR1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "10th Norfolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "10th Norfolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "10th Norfolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-michelle-m-dubois",
+   "ch": "h",
+   "code": "MMD1",
+   "first_seen": "2026-12-09",
+   "name": "Michelle M. DuBois",
+   "last": "DuBois",
+   "first": "Michelle",
+   "dname": "10th Plymouth",
+   "party": "D",
+   "role": "",
+   "email": "Michelle.DuBois@MAHouse.gov",
+   "phone": "(617) 722-2017",
+   "office": [
+    "Room 466, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/MMD1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "10th Plymouth"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "10th Plymouth",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "10th Plymouth",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-william-f-macgregor",
+   "ch": "h",
+   "code": "WFM1",
+   "first_seen": "2026-12-09",
+   "name": "William F. MacGregor",
+   "last": "MacGregor",
+   "first": "William",
+   "dname": "10th Suffolk",
+   "party": "D",
+   "role": "",
+   "email": "bill.macgregor@mahouse.gov",
+   "phone": "(617) 722-2020",
+   "office": [
+    "Room 527, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/WFM1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "10th Suffolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "10th Suffolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "10th Suffolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-brian-w-murray",
+   "ch": "h",
+   "code": "BWM1",
+   "first_seen": "2026-12-09",
+   "name": "Brian W. Murray",
+   "last": "Murray",
+   "first": "Brian",
+   "dname": "10th Worcester",
+   "party": "D",
+   "role": "",
+   "email": "Brian.Murray@mahouse.gov",
+   "phone": "(617) 722-2380",
+   "office": [
+    "Room 238, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/BWM1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "10th Worcester"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "10th Worcester",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "10th Worcester",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-christopher-hendricks",
+   "ch": "h",
+   "code": "C_H1",
+   "first_seen": "2026-12-09",
+   "name": "Christopher Hendricks",
+   "last": "Hendricks",
+   "first": "Christopher",
+   "dname": "11th Bristol",
+   "party": "D",
+   "role": "",
+   "email": "Chris.Hendricks@mahouse.gov",
+   "phone": "(617) 722-2080",
+   "office": [
+    "Room 26, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/C_H1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "11th Bristol"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "11th Bristol",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "11th Bristol",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-sean-reid",
+   "ch": "h",
+   "code": "S_R1",
+   "first_seen": "2026-12-09",
+   "name": "Sean Reid",
+   "last": "Reid",
+   "first": "Sean",
+   "dname": "11th Essex",
+   "party": "D",
+   "role": "",
+   "email": "Sean.Reid@mahouse.gov",
+   "phone": "(617) 722-2460",
+   "office": [
+    "Room 443, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/S_R1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "11th Essex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "11th Essex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "11th Essex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-bud-l-williams",
+   "ch": "h",
+   "code": "BLW1",
+   "first_seen": "2026-12-09",
+   "name": "Bud L. Williams",
+   "last": "Williams",
+   "first": "Bud",
+   "dname": "11th Hampden",
+   "party": "D",
+   "role": "",
+   "email": "Bud.Williams@mahouse.gov",
+   "phone": "(617) 722-2430",
+   "office": [
+    "Room 236, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/BLW1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "11th Hampden"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "11th Hampden",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "11th Hampden",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-amy-mah-sangiolo",
+   "ch": "h",
+   "code": "AMS3",
+   "first_seen": "2026-12-09",
+   "name": "Amy Mah Sangiolo",
+   "last": "Sangiolo",
+   "first": "Amy",
+   "dname": "11th Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "Amy.Sangiolo@mahouse.gov",
+   "phone": "(617) 722-2130",
+   "office": [
+    "Room 130, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/AMS3",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "11th Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "11th Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "11th Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-paul-mcmurtry",
+   "ch": "h",
+   "code": "P_M1",
+   "first_seen": "2026-12-09",
+   "name": "Paul McMurtry",
+   "last": "McMurtry",
+   "first": "Paul",
+   "dname": "11th Norfolk",
+   "party": "D",
+   "role": "",
+   "email": "Paul.McMurtry@mahouse.gov",
+   "phone": "(617) 722-2013",
+   "office": [
+    "Room 472, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/P_M1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "11th Norfolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "11th Norfolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "11th Norfolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-rita-a-mendes",
+   "ch": "h",
+   "code": "RAM1",
+   "first_seen": "2026-12-09",
+   "name": "Rita A. Mendes",
+   "last": "Mendes",
+   "first": "Rita",
+   "dname": "11th Plymouth",
+   "party": "D",
+   "role": "",
+   "email": "Rita.Mendes@mahouse.gov",
+   "phone": "(617) 722-2460",
+   "office": [
+    "Room 443, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/RAM1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "11th Plymouth"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "11th Plymouth",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "11th Plymouth",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-judith-a-garcia",
+   "ch": "h",
+   "code": "JAG2",
+   "first_seen": "2026-12-09",
+   "name": "Judith A. Garcia",
+   "last": "Garcia",
+   "first": "Judith",
+   "dname": "11th Suffolk",
+   "party": "D",
+   "role": "",
+   "email": "Judith.Garcia@mahouse.gov",
+   "phone": "(617) 722-2011",
+   "office": [
+    "Room 146, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/JAG2",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "11th Suffolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "11th Suffolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "11th Suffolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-hannah-kane",
+   "ch": "h",
+   "code": "HEK1",
+   "first_seen": "2026-12-09",
+   "name": "Hannah Kane",
+   "last": "Kane",
+   "first": "Hannah",
+   "dname": "11th Worcester",
+   "party": "R",
+   "role": "",
+   "email": "Hannah.Kane@mahouse.gov",
+   "phone": "(617) 722-2810",
+   "office": [
+    "Room 167, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/HEK1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "11th Worcester"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "11th Worcester",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "11th Worcester",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-norman-j-orrall",
+   "ch": "h",
+   "code": "NJO1",
+   "first_seen": "2026-12-09",
+   "name": "Norman J. Orrall",
+   "last": "Orrall",
+   "first": "Norman",
+   "dname": "12th Bristol",
+   "party": "R",
+   "role": "",
+   "email": "norman.orrall@mahouse.gov",
+   "phone": "(617) 722-2090",
+   "office": [
+    "Room 540, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/NJO1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "12th Bristol"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "12th Bristol",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "12th Bristol",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-thomas-p-walsh",
+   "ch": "h",
+   "code": "TJW1",
+   "first_seen": "2026-12-09",
+   "name": "Thomas P. Walsh",
+   "last": "Walsh",
+   "first": "Thomas",
+   "dname": "12th Essex",
+   "party": "D",
+   "role": "",
+   "email": "Thomas.Walsh@mahouse.gov",
+   "phone": "(617) 722-2410",
+   "office": [
+    "Room 20, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/TJW1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "12th Essex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "12th Essex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "12th Essex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-angelo-j-puppolo-jr",
+   "ch": "h",
+   "code": "AJP1",
+   "first_seen": "2026-12-09",
+   "name": "Angelo J. Puppolo, Jr.",
+   "last": "Puppolo",
+   "first": "Angelo",
+   "dname": "12th Hampden",
+   "party": "D",
+   "role": "",
+   "email": "Angelo.Puppolo@mahouse.gov",
+   "phone": "(617) 722-2006",
+   "office": [
+    "Room 122, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/AJP1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "12th Hampden"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "12th Hampden",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "12th Hampden",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-greg-schwartz",
+   "ch": "h",
+   "code": "G_S1",
+   "first_seen": "2026-12-09",
+   "name": "Greg Schwartz",
+   "last": "Schwartz",
+   "first": "Greg",
+   "dname": "12th Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "Greg.Schwartz@mahouse.gov",
+   "phone": "(617) 722-2014",
+   "office": [
+    "Room 39, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/G_S1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "12th Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "12th Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "12th Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-john-h-rogers",
+   "ch": "h",
+   "code": "JHR1",
+   "first_seen": "2026-12-09",
+   "name": "John H. Rogers",
+   "last": "Rogers",
+   "first": "John",
+   "dname": "12th Norfolk",
+   "party": "D",
+   "role": "",
+   "email": "John.Rogers@mahouse.gov",
+   "phone": "(617) 722-2450",
+   "office": [
+    "Room 155, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/JHR1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "12th Norfolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "12th Norfolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "12th Norfolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-kathleen-r-lanatra",
+   "ch": "h",
+   "code": "KPL1",
+   "first_seen": "2026-12-09",
+   "name": "Kathleen R. LaNatra",
+   "last": "LaNatra",
+   "first": "Kathleen",
+   "dname": "12th Plymouth",
+   "party": "D",
+   "role": "",
+   "email": "kathleen.lanatra@mahouse.gov",
+   "phone": "(617) 722-2370",
+   "office": [
+    "Room 42, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/KPL1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "12th Plymouth"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "12th Plymouth",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "12th Plymouth",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-brandy-fluker-reid",
+   "ch": "h",
+   "code": "BFR1",
+   "first_seen": "2026-12-09",
+   "name": "Brandy Fluker-Reid",
+   "last": "Fluker-Reid",
+   "first": "Brandy",
+   "dname": "12th Suffolk",
+   "party": "D",
+   "role": "",
+   "email": "Brandy.FlukerReid@mahouse.gov",
+   "phone": "(617) 722-2396",
+   "office": [
+    "Room 136, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/BFR1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "12th Suffolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "12th Suffolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "12th Suffolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-meghan-k-kilcoyne",
+   "ch": "h",
+   "code": "M_K1",
+   "first_seen": "2026-12-09",
+   "name": "Meghan K. Kilcoyne",
+   "last": "Kilcoyne",
+   "first": "Meghan",
+   "dname": "12th Worcester",
+   "party": "D",
+   "role": "",
+   "email": "meghan.kilcoyne@mahouse.gov",
+   "phone": "(617) 722-2575",
+   "office": [
+    "Room 146, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/M_K1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "12th Worcester"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "12th Worcester",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "12th Worcester",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-antonio-f-d-cabral",
+   "ch": "h",
+   "code": "AFC1",
+   "first_seen": "2026-12-09",
+   "name": "Antonio F. D. Cabral",
+   "last": "Cabral",
+   "first": "Antonio",
+   "dname": "13th Bristol",
+   "party": "D",
+   "role": "",
+   "email": "Antonio.Cabral@mahouse.gov",
+   "phone": "(617) 722-2017",
+   "office": [
+    "Room 466, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/AFC1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "13th Bristol"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "13th Bristol",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "13th Bristol",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-sally-p-kerans",
+   "ch": "h",
+   "code": "SPK1",
+   "first_seen": "2026-12-09",
+   "name": "Sally P. Kerans",
+   "last": "Kerans",
+   "first": "Sally",
+   "dname": "13th Essex",
+   "party": "D",
+   "role": "",
+   "email": "Sally.Kerans@mahouse.gov",
+   "phone": "(617) 722-2210",
+   "office": [
+    "Room 473F, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/SPK1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "13th Essex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "13th Essex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "13th Essex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-carmine-lawrence-gentile",
+   "ch": "h",
+   "code": "CLG1",
+   "first_seen": "2026-12-09",
+   "name": "Carmine Lawrence Gentile",
+   "last": "Gentile",
+   "first": "Carmine",
+   "dname": "13th Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "carmine.gentile@mahouse.gov",
+   "phone": "(617) 722-2810",
+   "office": [
+    "Room 167, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/CLG1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "13th Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "13th Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "13th Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-joshua-tarsky",
+   "ch": "h",
+   "code": "J_T1",
+   "first_seen": "2026-12-09",
+   "name": "Joshua Tarsky",
+   "last": "Tarsky",
+   "first": "Joshua",
+   "dname": "13th Norfolk",
+   "party": "D",
+   "role": "",
+   "email": "Joshua.Tarsky@mahouse.gov",
+   "phone": "(617) 722-2582",
+   "office": [
+    "Room 448, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/J_T1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "13th Norfolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "13th Norfolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "13th Norfolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-daniel-j-hunt",
+   "ch": "h",
+   "code": "djh1",
+   "first_seen": "2026-12-09",
+   "name": "Daniel J. Hunt",
+   "last": "Hunt",
+   "first": "Daniel",
+   "dname": "13th Suffolk",
+   "party": "D",
+   "role": "",
+   "email": "Daniel.Hunt@mahouse.gov",
+   "phone": "(617) 722-2460",
+   "office": [
+    "Room 443, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/djh1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "13th Suffolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "13th Suffolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "13th Suffolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-john-j-mahoney",
+   "ch": "h",
+   "code": "JJM2",
+   "first_seen": "2026-12-09",
+   "name": "John J. Mahoney",
+   "last": "Mahoney",
+   "first": "John",
+   "dname": "13th Worcester",
+   "party": "D",
+   "role": "",
+   "email": "John.Mahoney@mahouse.gov",
+   "phone": "(617) 722-2575",
+   "office": [
+    "Room 146, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/JJM2",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "13th Worcester"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "13th Worcester",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "13th Worcester",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-adam-j-scanlon",
+   "ch": "h",
+   "code": "AJS1",
+   "first_seen": "2026-12-09",
+   "name": "Adam J. Scanlon",
+   "last": "Scanlon",
+   "first": "Adam",
+   "dname": "14th Bristol",
+   "party": "D",
+   "role": "",
+   "email": "Adam.Scanlon@mahouse.gov",
+   "phone": "(617) 722-2680",
+   "office": [
+    "Room 127, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/AJS1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "14th Bristol"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "14th Bristol",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "14th Bristol",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-adrianne-pusateri-ramos",
+   "ch": "h",
+   "code": "APR1",
+   "first_seen": "2026-12-09",
+   "name": "Adrianne Pusateri Ramos",
+   "last": "Ramos",
+   "first": "Adrianne",
+   "dname": "14th Essex",
+   "party": "D",
+   "role": "",
+   "email": "Adrianne.Ramos@mahouse.gov",
+   "phone": "(617) 722-2140",
+   "office": [
+    "Room 21, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/APR1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "14th Essex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "14th Essex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "14th Essex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-simon-cataldo",
+   "ch": "h",
+   "code": "S_C1",
+   "first_seen": "2026-12-09",
+   "name": "Simon Cataldo",
+   "last": "Cataldo",
+   "first": "Simon",
+   "dname": "14th Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "Simon.Cataldo@mahouse.gov",
+   "phone": "(617) 722-2396",
+   "office": [
+    "Room 136, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/S_C1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "14th Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "14th Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "14th Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-alice-hanlon-peisch",
+   "ch": "h",
+   "code": "AHP1",
+   "first_seen": "2026-12-09",
+   "name": "Alice Hanlon Peisch",
+   "last": "Peisch",
+   "first": "Alice",
+   "dname": "14th Norfolk",
+   "party": "D",
+   "role": "Assistant Majority Leader",
+   "email": "Alice.Peisch@mahouse.gov",
+   "phone": "(617) 722-2783",
+   "office": [
+    "Room 234, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/AHP1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "14th Norfolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "14th Norfolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "14th Norfolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-rob-consalvo",
+   "ch": "h",
+   "code": "R_C1",
+   "first_seen": "2026-12-09",
+   "name": "Rob Consalvo",
+   "last": "Consalvo",
+   "first": "Rob",
+   "dname": "14th Suffolk",
+   "party": "D",
+   "role": "",
+   "email": "Rob.Consalvo@mahouse.gov",
+   "phone": "(617) 722-2692",
+   "office": [
+    "Room 166, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/R_C1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "14th Suffolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "14th Suffolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "14th Suffolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-james-j-o-day",
+   "ch": "h",
+   "code": "JJO1",
+   "first_seen": "2026-12-09",
+   "name": "James J. O'Day",
+   "last": "O'Day",
+   "first": "James",
+   "dname": "14th Worcester",
+   "party": "D",
+   "role": "Fourth Division Chair",
+   "email": "James.O'Day@mahouse.gov",
+   "phone": "(617) 722-2090",
+   "office": [
+    "Room 540, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/JJO1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "14th Worcester"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "14th Worcester",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "14th Worcester",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-ryan-m-hamilton",
+   "ch": "h",
+   "code": "RMH2",
+   "first_seen": "2026-12-09",
+   "name": "Ryan M. Hamilton",
+   "last": "Hamilton",
+   "first": "Ryan",
+   "dname": "15th Essex",
+   "party": "D",
+   "role": "",
+   "email": "Ryan.Hamilton@mahouse.gov",
+   "phone": "(617) 722-2090",
+   "office": [
+    "Room 540, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/RMH2",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "15th Essex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "15th Essex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "15th Essex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-michelle-l-ciccolo",
+   "ch": "h",
+   "code": "M_C2",
+   "first_seen": "2026-12-09",
+   "name": "Michelle L. Ciccolo",
+   "last": "Ciccolo",
+   "first": "Michelle",
+   "dname": "15th Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "michelle.ciccolo@mahouse.gov",
+   "phone": "(617) 722-2210",
+   "office": [
+    "Room 473F, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/M_C2",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "15th Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "15th Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "15th Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-tommy-vitolo",
+   "ch": "h",
+   "code": "T_V1",
+   "first_seen": "2026-12-09",
+   "name": "Tommy Vitolo",
+   "last": "Vitolo",
+   "first": "Tommy",
+   "dname": "15th Norfolk",
+   "party": "D",
+   "role": "",
+   "email": "tommy.vitolo@mahouse.gov",
+   "phone": "(617) 722-2013",
+   "office": [
+    "Room 472, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/T_V1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "15th Norfolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "15th Norfolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "15th Norfolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-samantha-montano",
+   "ch": "h",
+   "code": "S_M1",
+   "first_seen": "2026-12-09",
+   "name": "Samantha Montaño",
+   "last": "Montaño",
+   "first": "Samantha",
+   "dname": "15th Suffolk",
+   "party": "D",
+   "role": "",
+   "email": "Samantha.Montano@mahouse.gov",
+   "phone": "(617) 722-2460",
+   "office": [
+    "Room 446, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/S_M1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "15th Suffolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "15th Suffolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "15th Suffolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-mary-s-keefe",
+   "ch": "h",
+   "code": "MSK1",
+   "first_seen": "2026-12-09",
+   "name": "Mary S. Keefe",
+   "last": "Keefe",
+   "first": "Mary",
+   "dname": "15th Worcester",
+   "party": "D",
+   "role": "",
+   "email": "Mary.Keefe@mahouse.gov",
+   "phone": "(617) 722-2017",
+   "office": [
+    "Room 466, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/MSK1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "15th Worcester"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "15th Worcester",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "15th Worcester",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-francisco-e-paulino",
+   "ch": "h",
+   "code": "FEP1",
+   "first_seen": "2026-12-09",
+   "name": "Francisco E. Paulino",
+   "last": "Paulino",
+   "first": "Francisco",
+   "dname": "16th Essex",
+   "party": "D",
+   "role": "",
+   "email": "Francisco.Paulino@mahouse.gov",
+   "phone": "(617) 722-2060",
+   "office": [
+    "Room 33, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/FEP1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "16th Essex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "16th Essex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "16th Essex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-rodney-m-elliott",
+   "ch": "h",
+   "code": "RME1",
+   "first_seen": "2026-12-09",
+   "name": "Rodney M. Elliott",
+   "last": "Elliott",
+   "first": "Rodney",
+   "dname": "16th Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "Rodney.Elliott@mahouse.gov",
+   "phone": "(617) 722-2030",
+   "office": [
+    "Room 43, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/RME1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "16th Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "16th Middlesex",
+     "from": "2025-01-01",
+     "to": "2026-08-01"
+    }
+   ],
+   "current": false,
+   "d": "16th Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null,
+   "left": "2026-08-01"
+  },
+  {
+   "id": "h-jessica-ann-giannino",
+   "ch": "h",
+   "code": "JAG1",
+   "first_seen": "2026-12-09",
+   "name": "Jessica Ann Giannino",
+   "last": "Giannino",
+   "first": "Jessica",
+   "dname": "16th Suffolk",
+   "party": "D",
+   "role": "",
+   "email": "Jessica.Giannino@mahouse.gov",
+   "phone": "(617) 722-2020",
+   "office": [
+    "Room 527A, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/JAG1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "16th Suffolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "16th Suffolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "16th Suffolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-daniel-m-donahue",
+   "ch": "h",
+   "code": "DMD1",
+   "first_seen": "2026-12-09",
+   "name": "Daniel M. Donahue",
+   "last": "Donahue",
+   "first": "Daniel",
+   "dname": "16th Worcester",
+   "party": "D",
+   "role": "",
+   "email": "Daniel.Donahue@mahouse.gov",
+   "phone": "(617) 722-2637",
+   "office": [
+    "Room 544, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/DMD1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "16th Worcester"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "16th Worcester",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "16th Worcester",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-frank-a-moran",
+   "ch": "h",
+   "code": "FAM1",
+   "first_seen": "2026-12-09",
+   "name": "Frank A. Moran",
+   "last": "Moran",
+   "first": "Frank",
+   "dname": "17th Essex",
+   "party": "D",
+   "role": "Second Assistant Majority Leader",
+   "email": "Frank.Moran@mahouse.gov",
+   "phone": "(617) 722-2180",
+   "office": [
+    "Room 481, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/FAM1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "17th Essex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "17th Essex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "17th Essex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-vanna-howard",
+   "ch": "h",
+   "code": "V_H1",
+   "first_seen": "2026-12-09",
+   "name": "Vanna Howard",
+   "last": "Howard",
+   "first": "Vanna",
+   "dname": "17th Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "Vanna.Howard@mahouse.gov",
+   "phone": "(617) 722-2060",
+   "office": [
+    "Room 33, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/V_H1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "17th Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "17th Middlesex",
+     "from": "2025-01-01",
+     "to": "2026-03-17"
+    }
+   ],
+   "current": false,
+   "d": "17th Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null,
+   "left": "2026-03-17"
+  },
+  {
+   "id": "h-kevin-g-honan",
+   "ch": "h",
+   "code": "KGH1",
+   "first_seen": "2026-12-09",
+   "name": "Kevin G. Honan",
+   "last": "Honan",
+   "first": "Kevin",
+   "dname": "17th Suffolk",
+   "party": "D",
+   "role": "",
+   "email": "Kevin.Honan@mahouse.gov",
+   "phone": "(617) 722-2470",
+   "office": [
+    "Room 38, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/KGH1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "17th Suffolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "17th Suffolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "17th Suffolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-david-henry-argosky-leboeuf",
+   "ch": "h",
+   "code": "DAL1",
+   "first_seen": "2026-12-09",
+   "name": "David Henry Argosky LeBoeuf",
+   "last": "LeBoeuf",
+   "first": "David",
+   "dname": "17th Worcester",
+   "party": "D",
+   "role": "",
+   "email": "david.leboeuf@mahouse.gov",
+   "phone": "(617) 722-2305",
+   "office": [
+    "Room 237, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/DAL1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "17th Worcester"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "17th Worcester",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "17th Worcester",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-tram-t-nguyen",
+   "ch": "h",
+   "code": "TTN1",
+   "first_seen": "2026-12-09",
+   "name": "Tram T. Nguyen",
+   "last": "Nguyen",
+   "first": "Tram",
+   "dname": "18th Essex",
+   "party": "D",
+   "role": "",
+   "email": "tram.nguyen@mahouse.gov",
+   "phone": "(617) 722-2370",
+   "office": [
+    "Room 36, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/TTN1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "18th Essex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "18th Essex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "18th Essex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-tara-t-hong",
+   "ch": "h",
+   "code": "TTH1",
+   "first_seen": "2026-12-09",
+   "name": "Tara T. Hong",
+   "last": "Hong",
+   "first": "Tara",
+   "dname": "18th Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "Tara.Hong@mahouse.gov",
+   "phone": "(617) 722-2080",
+   "office": [
+    "Room 26, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/TTH1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "18th Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "18th Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "18th Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-michael-j-moran",
+   "ch": "h",
+   "code": "MJM1",
+   "first_seen": "2026-12-09",
+   "name": "Michael J. Moran",
+   "last": "Moran",
+   "first": "Michael",
+   "dname": "18th Suffolk",
+   "party": "D",
+   "role": "Majority Leader",
+   "email": "Michael.Moran@mahouse.gov",
+   "phone": "(617) 722-2300",
+   "office": [
+    "Room 343, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/MJM1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "18th Suffolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "18th Suffolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "18th Suffolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-joseph-d-mckenna",
+   "ch": "h",
+   "code": "JDM1",
+   "first_seen": "2026-12-09",
+   "name": "Joseph D. McKenna",
+   "last": "McKenna",
+   "first": "Joseph",
+   "dname": "18th Worcester",
+   "party": "R",
+   "role": "",
+   "email": "joseph.mckenna@mahouse.gov",
+   "phone": "(617) 722-2810",
+   "office": [
+    "Room 167, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/JDM1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "18th Worcester"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "18th Worcester",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "18th Worcester",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-david-allen-robertson",
+   "ch": "h",
+   "code": "D_R1",
+   "first_seen": "2026-12-09",
+   "name": "David Allen Robertson",
+   "last": "Robertson",
+   "first": "David",
+   "dname": "19th Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "david.robertson@mahouse.gov",
+   "phone": "(617) 722-2210",
+   "office": [
+    "Room 473F, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/D_R1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "19th Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "19th Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "19th Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-jeffrey-rosario-turco",
+   "ch": "h",
+   "code": "JRT1",
+   "first_seen": "2026-12-09",
+   "name": "Jeffrey Rosario Turco",
+   "last": "Turco",
+   "first": "Jeffrey",
+   "dname": "19th Suffolk",
+   "party": "D",
+   "role": "",
+   "email": "Jeffrey.Turco@mahouse.gov",
+   "phone": "(617) 722-2230",
+   "office": [
+    "Room 167, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/JRT1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "19th Suffolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "19th Suffolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "19th Suffolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-kate-donaghue",
+   "ch": "h",
+   "code": "K_D1",
+   "first_seen": "2026-12-09",
+   "name": "Kate Donaghue",
+   "last": "Donaghue",
+   "first": "Kate",
+   "dname": "19th Worcester",
+   "party": "D",
+   "role": "",
+   "email": "Kate.Donaghue@mahouse.gov",
+   "phone": "(617) 722-2013",
+   "office": [
+    "Room 472, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/K_D1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "19th Worcester"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "19th Worcester",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "19th Worcester",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-christopher-richard-flanagan",
+   "ch": "h",
+   "code": "CRF1",
+   "first_seen": "2026-12-09",
+   "name": "Christopher Richard Flanagan",
+   "last": "Flanagan",
+   "first": "Christopher",
+   "dname": "1st Barnstable",
+   "party": "D",
+   "role": "",
+   "email": "Christopher.Flanagan@mahouse.gov",
+   "phone": "(617) 722-2080",
+   "office": [
+    "Room 26, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/CRF1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "1st Barnstable"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "1st Barnstable",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "1st Barnstable",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-john-barrett-iii",
+   "ch": "h",
+   "code": "J_B1",
+   "first_seen": "2026-12-09",
+   "name": "John Barrett, III",
+   "last": "Barrett",
+   "first": "John",
+   "dname": "1st Berkshire",
+   "party": "D",
+   "role": "",
+   "email": "john.barrett@mahouse.gov",
+   "phone": "(617) 722-2012",
+   "office": [
+    "Room 277, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/J_B1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "1st Berkshire"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "1st Berkshire",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "1st Berkshire",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-michael-s-chaisson",
+   "ch": "h",
+   "code": "MSC1",
+   "first_seen": "2026-12-09",
+   "name": "Michael S. Chaisson",
+   "last": "Chaisson",
+   "first": "Michael",
+   "dname": "1st Bristol",
+   "party": "R",
+   "role": "",
+   "email": "Michael.Chaisson@mahouse.gov",
+   "phone": "(617) 722-2090",
+   "office": [
+    "Room 540, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/MSC1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "1st Bristol"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "1st Bristol",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "1st Bristol",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-dawne-shand",
+   "ch": "h",
+   "code": "D_S1",
+   "first_seen": "2026-12-09",
+   "name": "Dawne Shand",
+   "last": "Shand",
+   "first": "Dawne",
+   "dname": "1st Essex",
+   "party": "D",
+   "role": "",
+   "email": "Dawne.Shand@mahouse.gov",
+   "phone": "(617) 722-2263",
+   "office": [
+    "Room 473B, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/D_S1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "1st Essex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "1st Essex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "1st Essex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-natalie-m-blais",
+   "ch": "h",
+   "code": "NMB1",
+   "first_seen": "2026-12-09",
+   "name": "Natalie M. Blais",
+   "last": "Blais",
+   "first": "Natalie",
+   "dname": "1st Franklin",
+   "party": "D",
+   "role": "",
+   "email": "Natalie.Blais@mahouse.gov",
+   "phone": "(413) 362-9453",
+   "office": [
+    "Room 473, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/NMB1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "1st Franklin"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "1st Franklin",
+     "from": "2025-01-01",
+     "to": "2026-01-19"
+    }
+   ],
+   "current": false,
+   "d": "1st Franklin",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null,
+   "left": "2026-01-19"
+  },
+  {
+   "id": "h-todd-m-smola",
+   "ch": "h",
+   "code": "TMS2",
+   "first_seen": "2026-12-09",
+   "name": "Todd M. Smola",
+   "last": "Smola",
+   "first": "Todd",
+   "dname": "1st Hampden",
+   "party": "R",
+   "role": "",
+   "email": "Todd.Smola@mahouse.gov",
+   "phone": "(617) 722-2100",
+   "office": [
+    "Room 124, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/TMS2",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "1st Hampden"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "1st Hampden",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "1st Hampden",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-lindsay-n-sabadosa",
+   "ch": "h",
+   "code": "L_S1",
+   "first_seen": "2026-12-09",
+   "name": "Lindsay N. Sabadosa",
+   "last": "Sabadosa",
+   "first": "Lindsay",
+   "dname": "1st Hampshire",
+   "party": "D",
+   "role": "",
+   "email": "lindsay.sabadosa@mahouse.gov",
+   "phone": "(617) 722-2304",
+   "office": [
+    "Room 160, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/L_S1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "1st Hampshire"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "1st Hampshire",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "1st Hampshire",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-margaret-r-scarsdale",
+   "ch": "h",
+   "code": "MRS1",
+   "first_seen": "2026-12-09",
+   "name": "Margaret R. Scarsdale",
+   "last": "Scarsdale",
+   "first": "Margaret",
+   "dname": "1st Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "Margaret.Scarsdale@mahouse.gov",
+   "phone": "(617) 722-2210",
+   "office": [
+    "Room 473F, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/MRS1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "1st Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "1st Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "1st Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-bruce-j-ayers",
+   "ch": "h",
+   "code": "BJA1",
+   "first_seen": "2026-12-09",
+   "name": "Bruce J. Ayers",
+   "last": "Ayers",
+   "first": "Bruce",
+   "dname": "1st Norfolk",
+   "party": "D",
+   "role": "",
+   "email": "Bruce.Ayers@mahouse.gov",
+   "phone": "(617) 722-2070",
+   "office": [
+    "Room 473-C, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/BJA1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "1st Norfolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "1st Norfolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "1st Norfolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-michelle-l-badger",
+   "ch": "h",
+   "code": "MLB1",
+   "first_seen": "2026-12-09",
+   "name": "Michelle L. Badger",
+   "last": "Badger",
+   "first": "Michelle",
+   "dname": "1st Plymouth",
+   "party": "D",
+   "role": "",
+   "email": "Michelle.Badger@mahouse.gov",
+   "phone": "(617) 722-2060",
+   "office": [
+    "Room 33, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/MLB1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "1st Plymouth"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "1st Plymouth",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "1st Plymouth",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-adrian-c-madaro",
+   "ch": "h",
+   "code": "ACM1",
+   "first_seen": "2026-12-09",
+   "name": "Adrian C. Madaro",
+   "last": "Madaro",
+   "first": "Adrian",
+   "dname": "1st Suffolk",
+   "party": "D",
+   "role": "",
+   "email": "Adrian.Madaro@mahouse.gov",
+   "phone": "(617) 722-2320",
+   "office": [
+    "Room 34, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/ACM1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "1st Suffolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "1st Suffolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "1st Suffolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-kimberly-n-ferguson",
+   "ch": "h",
+   "code": "KNF1",
+   "first_seen": "2026-12-09",
+   "name": "Kimberly N. Ferguson",
+   "last": "Ferguson",
+   "first": "Kimberly",
+   "dname": "1st Worcester",
+   "party": "R",
+   "role": "First Assistant Minority Leader",
+   "email": "Kimberly.Ferguson@mahouse.gov",
+   "phone": "(617) 722-2100",
+   "office": [
+    "Room 124, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/KNF1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "1st Worcester"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "1st Worcester",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "1st Worcester",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-bradley-h-jones-jr",
+   "ch": "h",
+   "code": "BHJ1",
+   "first_seen": "2026-12-09",
+   "name": "Bradley H. Jones, Jr.",
+   "last": "Jones",
+   "first": "Bradley",
+   "dname": "20th Middlesex",
+   "party": "R",
+   "role": "Minority Leader",
+   "email": "Bradley.Jones@mahouse.gov",
+   "phone": "(617) 722-2100",
+   "office": [
+    "Room 124, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/BHJ1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "20th Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "20th Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "20th Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-kenneth-i-gordon",
+   "ch": "h",
+   "code": "KIG1",
+   "first_seen": "2026-12-09",
+   "name": "Kenneth I. Gordon",
+   "last": "Gordon",
+   "first": "Kenneth",
+   "dname": "21st Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "Ken.Gordon@mahouse.gov",
+   "phone": "(617) 722-2070",
+   "office": [
+    "Room 473G, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/KIG1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "21st Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "21st Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "21st Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-marc-t-lombardo",
+   "ch": "h",
+   "code": "MTL1",
+   "first_seen": "2026-12-09",
+   "name": "Marc T. Lombardo",
+   "last": "Lombardo",
+   "first": "Marc",
+   "dname": "22nd Middlesex",
+   "party": "R",
+   "role": "",
+   "email": "Marc.Lombardo@mahouse.gov",
+   "phone": "(617) 722-2460",
+   "office": [
+    "Room 443, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/MTL1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "22nd Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "22nd Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "22nd Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-sean-garballey",
+   "ch": "h",
+   "code": "S_G1",
+   "first_seen": "2026-12-09",
+   "name": "Sean Garballey",
+   "last": "Garballey",
+   "first": "Sean",
+   "dname": "23rd Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "Sean.Garballey@mahouse.gov",
+   "phone": "(617) 722-2090",
+   "office": [
+    "Room 540, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/S_G1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "23rd Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "23rd Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "23rd Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-david-m-rogers",
+   "ch": "h",
+   "code": "DMR1",
+   "first_seen": "2026-12-09",
+   "name": "David M. Rogers",
+   "last": "Rogers",
+   "first": "David",
+   "dname": "24th Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "Dave.Rogers@mahouse.gov",
+   "phone": "(617) 722-2263",
+   "office": [
+    "Room 473B, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/DMR1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "24th Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "24th Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "24th Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-marjorie-c-decker",
+   "ch": "h",
+   "code": "MCD1",
+   "first_seen": "2026-12-09",
+   "name": "Marjorie C. Decker",
+   "last": "Decker",
+   "first": "Marjorie",
+   "dname": "25th Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "Marjorie.Decker@mahouse.gov",
+   "phone": "(617) 722-2130",
+   "office": [
+    "Room 130, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/MCD1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "25th Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "25th Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "25th Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-mike-connolly",
+   "ch": "h",
+   "code": "M_C1",
+   "first_seen": "2026-12-09",
+   "name": "Mike Connolly",
+   "last": "Connolly",
+   "first": "Mike",
+   "dname": "26th Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "Mike.Connolly@mahouse.gov",
+   "phone": "(617) 722-2230",
+   "office": [
+    "Room 167, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/M_C1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "26th Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "26th Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "26th Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-erika-uyterhoeven",
+   "ch": "h",
+   "code": "E_U1",
+   "first_seen": "2026-12-09",
+   "name": "Erika Uyterhoeven",
+   "last": "Uyterhoeven",
+   "first": "Erika",
+   "dname": "27th Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "Erika.Uyterhoeven@mahouse.gov",
+   "phone": "(508) 319-9510",
+   "office": [
+    "Room 473B, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/E_U1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "27th Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "27th Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "27th Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-joseph-w-mcgonagle-jr",
+   "ch": "h",
+   "code": "jwm1",
+   "first_seen": "2026-12-09",
+   "name": "Joseph W. McGonagle, Jr.",
+   "last": "McGonagle",
+   "first": "Joseph",
+   "dname": "28th Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "Joseph.McGonagle@mahouse.gov",
+   "phone": "(617) 722-2015",
+   "office": [
+    "Room 171, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/jwm1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "28th Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "28th Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "28th Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-steven-owens",
+   "ch": "h",
+   "code": "SCO1",
+   "first_seen": "2026-12-09",
+   "name": "Steven Owens",
+   "last": "Owens",
+   "first": "Steven",
+   "dname": "29th Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "Steven.Owens@mahouse.gov",
+   "phone": "(617) 722-2230",
+   "office": [
+    "Room 167, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/SCO1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "29th Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "29th Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "29th Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-kip-a-diggs",
+   "ch": "h",
+   "code": "KAD1",
+   "first_seen": "2026-12-09",
+   "name": "Kip A. Diggs",
+   "last": "Diggs",
+   "first": "Kip",
+   "dname": "2nd Barnstable",
+   "party": "D",
+   "role": "",
+   "email": "Kip.Diggs@mahouse.gov",
+   "phone": "(617) 722-2380",
+   "office": [
+    "Room 238, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/KAD1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "2nd Barnstable"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "2nd Barnstable",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "2nd Barnstable",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-tricia-farley-bouvier",
+   "ch": "h",
+   "code": "TFB1",
+   "first_seen": "2026-12-09",
+   "name": "Tricia Farley-Bouvier",
+   "last": "Farley-Bouvier",
+   "first": "Tricia",
+   "dname": "2nd Berkshire",
+   "party": "D",
+   "role": "",
+   "email": "Tricia.Farley-Bouvier@mahouse.gov",
+   "phone": "(617) 722-2676",
+   "office": [
+    "Room 274, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/TFB1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "2nd Berkshire"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "2nd Berkshire",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "2nd Berkshire",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-james-k-hawkins",
+   "ch": "h",
+   "code": "JKH1",
+   "first_seen": "2026-12-09",
+   "name": "James K. Hawkins",
+   "last": "Hawkins",
+   "first": "James",
+   "dname": "2nd Bristol",
+   "party": "D",
+   "role": "",
+   "email": "james.hawkins@mahouse.gov",
+   "phone": "(617) 722-2013",
+   "office": [
+    "Room 472, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/JKH1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "2nd Bristol"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "2nd Bristol",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "2nd Bristol",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-kristin-e-kassner",
+   "ch": "h",
+   "code": "K_K2",
+   "first_seen": "2026-12-09",
+   "name": "Kristin E. Kassner",
+   "last": "Kassner",
+   "first": "Kristin",
+   "dname": "2nd Essex",
+   "party": "D",
+   "role": "",
+   "email": "Kristin.Kassner@mahouse.gov",
+   "phone": "(617) 722-2220",
+   "office": [
+    "Room 254, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/K_K2",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "2nd Essex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "2nd Essex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "2nd Essex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-susannah-m-whipps",
+   "ch": "h",
+   "code": "SLG1",
+   "first_seen": "2026-12-09",
+   "name": "Susannah M. Whipps",
+   "last": "Whipps",
+   "first": "Susannah",
+   "dname": "2nd Franklin",
+   "party": "Unenrolled",
+   "role": "",
+   "email": "Susannah.Whipps@mahouse.gov",
+   "phone": "(617) 722-2090",
+   "office": [
+    "Room 540, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/SLG1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "2nd Franklin"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "2nd Franklin",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "2nd Franklin",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-brian-m-ashe",
+   "ch": "h",
+   "code": "BMA1",
+   "first_seen": "2026-12-09",
+   "name": "Brian M. Ashe",
+   "last": "Ashe",
+   "first": "Brian",
+   "dname": "2nd Hampden",
+   "party": "D",
+   "role": "",
+   "email": "Brian.Ashe@mahouse.gov",
+   "phone": "(617) 722-2304",
+   "office": [
+    "Room 160, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/BMA1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "2nd Hampden"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "2nd Hampden",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "2nd Hampden",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-homar-gomez",
+   "ch": "h",
+   "code": "H_G1",
+   "first_seen": "2026-12-09",
+   "name": "Homar Gómez",
+   "last": "Gómez",
+   "first": "Homar",
+   "dname": "2nd Hampshire",
+   "party": "D",
+   "role": "",
+   "email": "Homar.Gomez@mahouse.gov",
+   "phone": "(413) 977-2676",
+   "office": [
+    "Room 130, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/H_G1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "2nd Hampshire"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "2nd Hampshire",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "2nd Hampshire",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-james-arciero",
+   "ch": "h",
+   "code": "J_A1",
+   "first_seen": "2026-12-09",
+   "name": "James Arciero",
+   "last": "Arciero",
+   "first": "James",
+   "dname": "2nd Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "James.Arciero@mahouse.gov",
+   "phone": "(617) 722-2400",
+   "office": [
+    "Room 134, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/J_A1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "2nd Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "2nd Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "2nd Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-tackey-chan",
+   "ch": "h",
+   "code": "T_C1",
+   "first_seen": "2026-12-09",
+   "name": "Tackey Chan",
+   "last": "Chan",
+   "first": "Tackey",
+   "dname": "2nd Norfolk",
+   "party": "D",
+   "role": "",
+   "email": "Tackey.Chan@mahouse.gov",
+   "phone": "(617) 722-2370",
+   "office": [
+    "Room 42, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/T_C1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "2nd Norfolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "2nd Norfolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "2nd Norfolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-john-r-gaskey",
+   "ch": "h",
+   "code": "JRG2",
+   "first_seen": "2026-12-09",
+   "name": "John R. Gaskey",
+   "last": "Gaskey",
+   "first": "John",
+   "dname": "2nd Plymouth",
+   "party": "R",
+   "role": "",
+   "email": "John.Gaskey@mahouse.gov",
+   "phone": "(617) 722-2060",
+   "office": [
+    "Room 33, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/JRG2",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "2nd Plymouth"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "2nd Plymouth",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "2nd Plymouth",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-daniel-j-ryan",
+   "ch": "h",
+   "code": "djr1",
+   "first_seen": "2026-12-09",
+   "name": "Daniel J. Ryan",
+   "last": "Ryan",
+   "first": "Daniel",
+   "dname": "2nd Suffolk",
+   "party": "D",
+   "role": "",
+   "email": "Dan.Ryan@mahouse.gov",
+   "phone": "(617) 722-2240",
+   "office": [
+    "Room 156, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/djr1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "2nd Suffolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "2nd Suffolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "2nd Suffolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-jonathan-d-zlotnik",
+   "ch": "h",
+   "code": "JDZ1",
+   "first_seen": "2026-12-09",
+   "name": "Jonathan D. Zlotnik",
+   "last": "Zlotnik",
+   "first": "Jonathan",
+   "dname": "2nd Worcester",
+   "party": "D",
+   "role": "",
+   "email": "Jon.Zlotnik@mahouse.gov",
+   "phone": "(617) 722-2582",
+   "office": [
+    "Room 449, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/JDZ1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "2nd Worcester"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "2nd Worcester",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "2nd Worcester",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-richard-m-haggerty",
+   "ch": "h",
+   "code": "RMH1",
+   "first_seen": "2026-12-09",
+   "name": "Richard M. Haggerty",
+   "last": "Haggerty",
+   "first": "Richard",
+   "dname": "30th Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "richard.haggerty@mahouse.gov",
+   "phone": "(617) 722-2575",
+   "office": [
+    "Room 146, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/RMH1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "30th Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "30th Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "30th Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-michael-s-day",
+   "ch": "h",
+   "code": "MSD1",
+   "first_seen": "2026-12-09",
+   "name": "Michael S. Day",
+   "last": "Day",
+   "first": "Michael",
+   "dname": "31st Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "Michael.Day@mahouse.gov",
+   "phone": "(617) 722-2396",
+   "office": [
+    "Room 136, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/MSD1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "31st Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "31st Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "31st Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-kate-lipper-garabedian",
+   "ch": "h",
+   "code": "KLG1",
+   "first_seen": "2026-12-09",
+   "name": "Kate Lipper-Garabedian",
+   "last": "Lipper-Garabedian",
+   "first": "Kate",
+   "dname": "32nd Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "kate.lipper-garabedian@mahouse.gov",
+   "phone": "(617) 722-2960",
+   "office": [
+    "Room 185, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/KLG1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "32nd Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "32nd Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "32nd Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-steven-ultrino",
+   "ch": "h",
+   "code": "S_G2",
+   "first_seen": "2026-12-09",
+   "name": "Steven Ultrino",
+   "last": "Ultrino",
+   "first": "Steven",
+   "dname": "33rd Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "Steven.Ultrino@mahouse.gov",
+   "phone": "(617) 722-2877",
+   "office": [
+    "Room 174, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/S_G2",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "33rd Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "33rd Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "33rd Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-christine-p-barber",
+   "ch": "h",
+   "code": "CPB2",
+   "first_seen": "2026-12-09",
+   "name": "Christine P. Barber",
+   "last": "Barber",
+   "first": "Christine",
+   "dname": "34th Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "Christine.Barber@mahouse.gov",
+   "phone": "(617) 722-2230",
+   "office": [
+    "Room 167, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/CPB2",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "34th Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "34th Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "34th Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-paul-j-donato",
+   "ch": "h",
+   "code": "PJD1",
+   "first_seen": "2026-12-09",
+   "name": "Paul J. Donato",
+   "last": "Donato",
+   "first": "Paul",
+   "dname": "35th Middlesex",
+   "party": "D",
+   "role": "Second Assistant Majority Leader",
+   "email": "Paul.Donato@mahouse.gov",
+   "phone": "(617) 722-2520",
+   "office": [
+    "Room 478, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/PJD1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "35th Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "35th Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "35th Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-colleen-m-garry",
+   "ch": "h",
+   "code": "CMG1",
+   "first_seen": "2026-12-09",
+   "name": "Colleen M. Garry",
+   "last": "Garry",
+   "first": "Colleen",
+   "dname": "36th Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "Colleen.Garry@mahouse.gov",
+   "phone": "(617) 722-2380",
+   "office": [
+    "Room 238, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/CMG1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "36th Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "36th Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "36th Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-danillo-a-sena",
+   "ch": "h",
+   "code": "DAS1",
+   "first_seen": "2026-12-09",
+   "name": "Danillo A. Sena",
+   "last": "Sena",
+   "first": "Danillo",
+   "dname": "37th Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "Danillo.Sena@mahouse.gov",
+   "phone": "(617) 722-2014",
+   "office": [
+    "Room 39, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/DAS1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "37th Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "37th Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "37th Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-david-t-vieira",
+   "ch": "h",
+   "code": "DTV1",
+   "first_seen": "2026-12-09",
+   "name": "David T. Vieira",
+   "last": "Vieira",
+   "first": "David",
+   "dname": "3rd Barnstable",
+   "party": "R",
+   "role": "Third Assistant Minority Leader",
+   "email": "David.Vieira@mahouse.gov",
+   "phone": "(617) 722-2230",
+   "office": [
+    "Room 167, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/DTV1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "3rd Barnstable"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "3rd Barnstable",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "3rd Barnstable",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-leigh-davis",
+   "ch": "h",
+   "code": "LSD1",
+   "first_seen": "2026-12-09",
+   "name": "Leigh Davis",
+   "last": "Davis",
+   "first": "Leigh",
+   "dname": "3rd Berkshire",
+   "party": "D",
+   "role": "",
+   "email": "Leigh.Davis@mahouse.gov",
+   "phone": "(617) 722-2400",
+   "office": [
+    "Room 134, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/LSD1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "3rd Berkshire"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "3rd Berkshire",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "3rd Berkshire",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-carol-a-doherty",
+   "ch": "h",
+   "code": "CAD1",
+   "first_seen": "2026-12-09",
+   "name": "Carol A. Doherty",
+   "last": "Doherty",
+   "first": "Carol",
+   "dname": "3rd Bristol",
+   "party": "D",
+   "role": "",
+   "email": "carol.doherty@mahouse.gov",
+   "phone": "(617) 722-2014",
+   "office": [
+    "Room 39, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/CAD1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "3rd Bristol"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "3rd Bristol",
+     "from": "2025-02-05",
+     "to": "2025-02-15"
+    }
+   ],
+   "current": false,
+   "d": "3rd Bristol",
+   "since": "2025-02-05",
+   "since_exact": true,
+   "leader": null,
+   "left": "2025-02-15"
+  },
+  {
+   "id": "h-lisa-field",
+   "ch": "h",
+   "code": "LMF1",
+   "first_seen": "2026-12-09",
+   "name": "Lisa Field",
+   "last": "Field",
+   "first": "Lisa",
+   "dname": "3rd Bristol",
+   "party": "D",
+   "role": "",
+   "email": "Lisa.Field@mahouse.gov",
+   "phone": "(617) 722-2460",
+   "office": [
+    "Room 443, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/LMF1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "3rd Bristol"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "3rd Bristol",
+     "from": "2025-07-16",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "3rd Bristol",
+   "since": "2025-07-16",
+   "since_exact": true,
+   "leader": null
+  },
+  {
+   "id": "h-andres-x-vargas",
+   "ch": "h",
+   "code": "AXV1",
+   "first_seen": "2026-12-09",
+   "name": "Andres X. Vargas",
+   "last": "Vargas",
+   "first": "Andres",
+   "dname": "3rd Essex",
+   "party": "D",
+   "role": "",
+   "email": "andy.vargas@mahouse.gov",
+   "phone": "(617) 722-2080",
+   "office": [
+    "Room 26, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/AXV1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "3rd Essex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "3rd Essex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "3rd Essex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-nicholas-a-boldyga",
+   "ch": "h",
+   "code": "NAG1",
+   "first_seen": "2026-12-09",
+   "name": "Nicholas A. Boldyga",
+   "last": "Boldyga",
+   "first": "Nicholas",
+   "dname": "3rd Hampden",
+   "party": "R",
+   "role": "",
+   "email": "Nicholas.Boldyga@mahouse.gov",
+   "phone": "(413) 274-8084",
+   "office": [
+    "Room 167, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/NAG1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "3rd Hampden"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "3rd Hampden",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "3rd Hampden",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-mindy-domb",
+   "ch": "h",
+   "code": "M_D2",
+   "first_seen": "2026-12-09",
+   "name": "Mindy Domb",
+   "last": "Domb",
+   "first": "Mindy",
+   "dname": "3rd Hampshire",
+   "party": "D",
+   "role": "",
+   "email": "mindy.domb@mahouse.gov",
+   "phone": "(617) 722-2060",
+   "office": [
+    "Room 33, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/M_D2",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "3rd Hampshire"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "3rd Hampshire",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "3rd Hampshire",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-kate-hogan",
+   "ch": "h",
+   "code": "K_H1",
+   "first_seen": "2026-12-09",
+   "name": "Kate Hogan",
+   "last": "Hogan",
+   "first": "Kate",
+   "dname": "3rd Middlesex",
+   "party": "D",
+   "role": "Speaker Pro Tempore",
+   "email": "Kate.Hogan@mahouse.gov",
+   "phone": "(617) 722-2600",
+   "office": [
+    "Room 370, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/K_H1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "3rd Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "3rd Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "3rd Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-ronald-mariano",
+   "ch": "h",
+   "code": "R_M1",
+   "first_seen": "2026-12-09",
+   "name": "Ronald Mariano",
+   "last": "Mariano",
+   "first": "Ronald",
+   "dname": "3rd Norfolk",
+   "party": "D",
+   "role": "Speaker of the House",
+   "email": "Ronald.Mariano@mahouse.gov",
+   "phone": "(617) 722-2500",
+   "office": [
+    "Room 356, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/R_M1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "3rd Norfolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "3rd Norfolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "3rd Norfolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": "h"
+  },
+  {
+   "id": "h-joan-meschino",
+   "ch": "h",
+   "code": "J_M1",
+   "first_seen": "2026-12-09",
+   "name": "Joan Meschino",
+   "last": "Meschino",
+   "first": "Joan",
+   "dname": "3rd Plymouth",
+   "party": "D",
+   "role": "",
+   "email": "Joan.Meschino@mahouse.gov",
+   "phone": "(617) 722-2092",
+   "office": [
+    "Room 162, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/J_M1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "3rd Plymouth"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "3rd Plymouth",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "3rd Plymouth",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-aaron-michlewitz",
+   "ch": "h",
+   "code": "AMM1",
+   "first_seen": "2026-12-09",
+   "name": "Aaron Michlewitz",
+   "last": "Michlewitz",
+   "first": "Aaron",
+   "dname": "3rd Suffolk",
+   "party": "D",
+   "role": "House Ways and Means Chair",
+   "email": "Aaron.M.Michlewitz@mahouse.gov",
+   "phone": "(617) 722-2990",
+   "office": [
+    "Room 243, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/AMM1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "3rd Suffolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "3rd Suffolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "3rd Suffolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-michael-p-kushmerek",
+   "ch": "h",
+   "code": "MPK1",
+   "first_seen": "2026-12-09",
+   "name": "Michael P. Kushmerek",
+   "last": "Kushmerek",
+   "first": "Michael",
+   "dname": "3rd Worcester",
+   "party": "D",
+   "role": "",
+   "email": "Michael.Kushmerek@mahouse.gov",
+   "phone": "(617) 722-2396",
+   "office": [
+    "Room 136, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/MPK1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "3rd Worcester"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "3rd Worcester",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "3rd Worcester",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-hadley-luddy",
+   "ch": "h",
+   "code": "H_L1",
+   "first_seen": "2026-12-09",
+   "name": "Hadley Luddy",
+   "last": "Luddy",
+   "first": "Hadley",
+   "dname": "4th Barnstable",
+   "party": "D",
+   "role": "",
+   "email": "Hadley.Luddy@mahouse.gov",
+   "phone": "(617) 722-2582",
+   "office": [
+    "Room 448, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/H_L1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "4th Barnstable"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "4th Barnstable",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "4th Barnstable",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-steven-s-howitt",
+   "ch": "h",
+   "code": "SSH1",
+   "first_seen": "2026-12-09",
+   "name": "Steven S. Howitt",
+   "last": "Howitt",
+   "first": "Steven",
+   "dname": "4th Bristol",
+   "party": "R",
+   "role": "",
+   "email": "Steven.Howitt@mahouse.gov",
+   "phone": "(617) 722-2305",
+   "office": [
+    "Room 237, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/SSH1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "4th Bristol"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "4th Bristol",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "4th Bristol",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-estela-a-reyes",
+   "ch": "h",
+   "code": "EAR1",
+   "first_seen": "2026-12-09",
+   "name": "Estela A. Reyes",
+   "last": "Reyes",
+   "first": "Estela",
+   "dname": "4th Essex",
+   "party": "D",
+   "role": "",
+   "email": "Estela.Reyes@mahouse.gov",
+   "phone": "(617) 722-2240",
+   "office": [
+    "Room 156, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/EAR1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "4th Essex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "4th Essex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "4th Essex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-kelly-w-pease",
+   "ch": "h",
+   "code": "KWP1",
+   "first_seen": "2026-12-09",
+   "name": "Kelly W. Pease",
+   "last": "Pease",
+   "first": "Kelly",
+   "dname": "4th Hampden",
+   "party": "R",
+   "role": "",
+   "email": "Kelly.Pease@mahouse.gov",
+   "phone": "(413) 875-8787",
+   "office": [
+    "Room 237, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/KWP1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "4th Hampden"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "4th Hampden",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "4th Hampden",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-danielle-w-gregoire",
+   "ch": "h",
+   "code": "DWG1",
+   "first_seen": "2026-12-09",
+   "name": "Danielle W. Gregoire",
+   "last": "Gregoire",
+   "first": "Danielle",
+   "dname": "4th Middlesex",
+   "party": "D",
+   "role": "First Division Chair",
+   "email": "Danielle.Gregoire@mahouse.gov",
+   "phone": "(617) 722-2140",
+   "office": [
+    "Room 21, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/DWG1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "4th Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "4th Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "4th Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-james-m-murphy",
+   "ch": "h",
+   "code": "JMM1",
+   "first_seen": "2026-12-09",
+   "name": "James M. Murphy",
+   "last": "Murphy",
+   "first": "James",
+   "dname": "4th Norfolk",
+   "party": "D",
+   "role": "",
+   "email": "James.Murphy@mahouse.gov",
+   "phone": "(617) 722-2220",
+   "office": [
+    "Room 254, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/JMM1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "4th Norfolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "4th Norfolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "4th Norfolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-patrick-joseph-kearney",
+   "ch": "h",
+   "code": "PJK1",
+   "first_seen": "2026-12-09",
+   "name": "Patrick Joseph Kearney",
+   "last": "Kearney",
+   "first": "Patrick",
+   "dname": "4th Plymouth",
+   "party": "D",
+   "role": "",
+   "email": "patrick.kearney@mahouse.gov",
+   "phone": "(617) 722-2017",
+   "office": [
+    "Room 279, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/PJK1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "4th Plymouth"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "4th Plymouth",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "4th Plymouth",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-david-biele",
+   "ch": "h",
+   "code": "D_B1",
+   "first_seen": "2026-12-09",
+   "name": "David Biele",
+   "last": "Biele",
+   "first": "David",
+   "dname": "4th Suffolk",
+   "party": "D",
+   "role": "",
+   "email": "David.Biele@mahouse.gov",
+   "phone": "(617) 722-2220",
+   "office": [
+    "Room 254, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/D_B1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "4th Suffolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "4th Suffolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "4th Suffolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-natalie-m-higgins",
+   "ch": "h",
+   "code": "N_H1",
+   "first_seen": "2026-12-09",
+   "name": "Natalie M. Higgins",
+   "last": "Higgins",
+   "first": "Natalie",
+   "dname": "4th Worcester",
+   "party": "D",
+   "role": "",
+   "email": "Natalie.Higgins@mahouse.gov",
+   "phone": "(617) 722-2014",
+   "office": [
+    "Room 39, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/N_H1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "4th Worcester"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "4th Worcester",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "4th Worcester",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-steven-george-xiarhos",
+   "ch": "h",
+   "code": "SGX1",
+   "first_seen": "2026-12-09",
+   "name": "Steven George Xiarhos",
+   "last": "Xiarhos",
+   "first": "Steven",
+   "dname": "5th Barnstable",
+   "party": "R",
+   "role": "",
+   "email": "Steven.Xiarhos@mahouse.gov",
+   "phone": "(617) 722-2488",
+   "office": [
+    "Room 542, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/SGX1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "5th Barnstable"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "5th Barnstable",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "5th Barnstable",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-justin-thurber",
+   "ch": "h",
+   "code": "J_T2",
+   "first_seen": "2026-12-09",
+   "name": "Justin Thurber",
+   "last": "Thurber",
+   "first": "Justin",
+   "dname": "5th Bristol",
+   "party": "R",
+   "role": "",
+   "email": "Justin.Thurber@mahouse.gov",
+   "phone": "(617) 722-2460",
+   "office": [
+    "Room 443, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/J_T2",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "5th Bristol"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "5th Bristol",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "5th Bristol",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-ann-margaret-ferrante",
+   "ch": "h",
+   "code": "AMF1",
+   "first_seen": "2026-12-09",
+   "name": "Ann-Margaret Ferrante",
+   "last": "Ferrante",
+   "first": "Ann-Margaret",
+   "dname": "5th Essex",
+   "party": "D",
+   "role": "",
+   "email": "Ann-Margaret.Ferrante@mahouse.gov",
+   "phone": "(617) 722-2380",
+   "office": [
+    "Room 238, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/AMF1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "5th Essex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "5th Essex",
+     "from": "2025-01-08",
+     "to": "2025-11-27"
+    }
+   ],
+   "current": false,
+   "d": "5th Essex",
+   "since": "2025-01-08",
+   "since_exact": true,
+   "leader": null,
+   "left": "2025-11-27"
+  },
+  {
+   "id": "h-andrew-tarr",
+   "ch": "h",
+   "code": "AFT1",
+   "first_seen": "2026-12-09",
+   "name": "Andrew Tarr",
+   "last": "Tarr",
+   "first": "Andrew",
+   "dname": "5th Essex",
+   "party": "D",
+   "role": "",
+   "email": "Andrew.Tarr@mahouse.gov",
+   "phone": "(617) 722-2014",
+   "office": [
+    "Room 39, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/AFT1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "5th Essex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "5th Essex",
+     "from": "2026-04-15",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "5th Essex",
+   "since": "2026-04-15",
+   "since_exact": true,
+   "leader": null
+  },
+  {
+   "id": "h-patricia-a-duffy",
+   "ch": "h",
+   "code": "PAD1",
+   "first_seen": "2026-12-09",
+   "name": "Patricia A. Duffy",
+   "last": "Duffy",
+   "first": "Patricia",
+   "dname": "5th Hampden",
+   "party": "D",
+   "role": "",
+   "email": "Patricia.Duffy@mahouse.gov",
+   "phone": "(617) 722-2637",
+   "office": [
+    "Room 544, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/PAD1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "5th Hampden"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "5th Hampden",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "5th Hampden",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-david-paul-linsky",
+   "ch": "h",
+   "code": "DPL1",
+   "first_seen": "2026-12-09",
+   "name": "David Paul Linsky",
+   "last": "Linsky",
+   "first": "David",
+   "dname": "5th Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "David.Linsky@mahouse.gov",
+   "phone": "(617) 722-2810",
+   "office": [
+    "Room 167, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/DPL1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "5th Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "5th Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "5th Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-mark-j-cusack",
+   "ch": "h",
+   "code": "MJC1",
+   "first_seen": "2026-12-09",
+   "name": "Mark J. Cusack",
+   "last": "Cusack",
+   "first": "Mark",
+   "dname": "5th Norfolk",
+   "party": "D",
+   "role": "",
+   "email": "Mark.Cusack@mahouse.gov",
+   "phone": "(617) 722-2030",
+   "office": [
+    "Room 43, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/MJC1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "5th Norfolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "5th Norfolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "5th Norfolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-david-f-decoste",
+   "ch": "h",
+   "code": "DFD1",
+   "first_seen": "2026-12-09",
+   "name": "David F. DeCoste",
+   "last": "DeCoste",
+   "first": "David",
+   "dname": "5th Plymouth",
+   "party": "R",
+   "role": "",
+   "email": "David.DeCoste@mahouse.gov",
+   "phone": "(617) 722-2489",
+   "office": [
+    "Room 542, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/DFD1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "5th Plymouth"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "5th Plymouth",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "5th Plymouth",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-christopher-j-worrell",
+   "ch": "h",
+   "code": "CJW1",
+   "first_seen": "2026-12-09",
+   "name": "Christopher J. Worrell",
+   "last": "Worrell",
+   "first": "Christopher",
+   "dname": "5th Suffolk",
+   "party": "D",
+   "role": "",
+   "email": "Christopher.Worrell@mahouse.gov",
+   "phone": "(617) 722-2396",
+   "office": [
+    "Room 136, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/CJW1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "5th Suffolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "5th Suffolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "5th Suffolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-donald-r-berthiaume-jr",
+   "ch": "h",
+   "code": "DRB1",
+   "first_seen": "2026-12-09",
+   "name": "Donald R. Berthiaume, Jr.",
+   "last": "Berthiaume",
+   "first": "Donald",
+   "dname": "5th Worcester",
+   "party": "R",
+   "role": "",
+   "email": "Donald.Berthiaume@mahouse.gov",
+   "phone": "(617) 722-2488",
+   "office": [
+    "Room 548, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/DRB1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "5th Worcester"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "5th Worcester",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "5th Worcester",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-carole-a-fiola",
+   "ch": "h",
+   "code": "CAF1",
+   "first_seen": "2026-12-09",
+   "name": "Carole A. Fiola",
+   "last": "Fiola",
+   "first": "Carole",
+   "dname": "6th Bristol",
+   "party": "D",
+   "role": "",
+   "email": "Carole.Fiola@mahouse.gov",
+   "phone": "(617) 722-2430",
+   "office": [
+    "Room 236, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/CAF1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "6th Bristol"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "6th Bristol",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "6th Bristol",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-hannah-bowen",
+   "ch": "h",
+   "code": "HLB1",
+   "first_seen": "2026-12-09",
+   "name": "Hannah Bowen",
+   "last": "Bowen",
+   "first": "Hannah",
+   "dname": "6th Essex",
+   "party": "D",
+   "role": "",
+   "email": "Hannah.Bowen@mahouse.gov",
+   "phone": "(617) 722-2460",
+   "office": [
+    "Room 443, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/HLB1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "6th Essex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "6th Essex",
+     "from": "2025-05-21",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "6th Essex",
+   "since": "2025-05-21",
+   "since_exact": true,
+   "leader": null
+  },
+  {
+   "id": "h-michael-j-finn",
+   "ch": "h",
+   "code": "MJF1",
+   "first_seen": "2026-12-09",
+   "name": "Michael J. Finn",
+   "last": "Finn",
+   "first": "Michael",
+   "dname": "6th Hampden",
+   "party": "D",
+   "role": "",
+   "email": "Michael.Finn@mahouse.gov",
+   "phone": "(617) 722-2014",
+   "office": [
+    "Room 39, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/MJF1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "6th Hampden"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "6th Hampden",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "6th Hampden",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-priscila-s-sousa",
+   "ch": "h",
+   "code": "PSS1",
+   "first_seen": "2026-12-09",
+   "name": "Priscila S. Sousa",
+   "last": "Sousa",
+   "first": "Priscila",
+   "dname": "6th Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "Priscila.Sousa@mahouse.gov",
+   "phone": "(617) 722-2396",
+   "office": [
+    "Room 136, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/PSS1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "6th Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "6th Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "6th Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-william-c-galvin",
+   "ch": "h",
+   "code": "WCG1",
+   "first_seen": "2026-12-09",
+   "name": "William C. Galvin",
+   "last": "Galvin",
+   "first": "William",
+   "dname": "6th Norfolk",
+   "party": "D",
+   "role": "",
+   "email": "William.Galvin@mahouse.gov",
+   "phone": "(617) 722-2692",
+   "office": [
+    "Room 166, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/WCG1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "6th Norfolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "6th Norfolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "6th Norfolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-kenneth-p-sweezey",
+   "ch": "h",
+   "code": "KPS1",
+   "first_seen": "2026-12-09",
+   "name": "Kenneth P. Sweezey",
+   "last": "Sweezey",
+   "first": "Kenneth",
+   "dname": "6th Plymouth",
+   "party": "R",
+   "role": "",
+   "email": "Ken.Sweezey@mahouse.gov",
+   "phone": "(617) 722-2305",
+   "office": [
+    "Room 237, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/KPS1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "6th Plymouth"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "6th Plymouth",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "6th Plymouth",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-russell-e-holmes",
+   "ch": "h",
+   "code": "REH1",
+   "first_seen": "2026-12-09",
+   "name": "Russell E. Holmes",
+   "last": "Holmes",
+   "first": "Russell",
+   "dname": "6th Suffolk",
+   "party": "D",
+   "role": "",
+   "email": "Russell.Holmes@mahouse.gov",
+   "phone": "(617) 722-2220",
+   "office": [
+    "Room 254, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/REH1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "6th Suffolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "6th Suffolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "6th Suffolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-john-j-marsi",
+   "ch": "h",
+   "code": "JJM1",
+   "first_seen": "2026-12-09",
+   "name": "John J. Marsi",
+   "last": "Marsi",
+   "first": "John",
+   "dname": "6th Worcester",
+   "party": "R",
+   "role": "",
+   "email": "John.Marsi@mahouse.gov",
+   "phone": "(617) 722-2240",
+   "office": [
+    "Room 156, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/JJM1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "6th Worcester"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "6th Worcester",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "6th Worcester",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-alan-silvia",
+   "ch": "h",
+   "code": "A_S1",
+   "first_seen": "2026-12-09",
+   "name": "Alan Silvia",
+   "last": "Silvia",
+   "first": "Alan",
+   "dname": "7th Bristol",
+   "party": "D",
+   "role": "",
+   "email": "Alan.Silvia@mahouse.gov",
+   "phone": "(617) 722-2230",
+   "office": [
+    "Room 167, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/A_S1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "7th Bristol"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "7th Bristol",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "7th Bristol",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-manny-cruz",
+   "ch": "h",
+   "code": "M_C3",
+   "first_seen": "2026-12-09",
+   "name": "Manny Cruz",
+   "last": "Cruz",
+   "first": "Manny",
+   "dname": "7th Essex",
+   "party": "D",
+   "role": "",
+   "email": "Manny.Cruz@mahouse.gov",
+   "phone": "(617) 722-2011",
+   "office": [
+    "Room 146, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/M_C3",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "7th Essex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "7th Essex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "7th Essex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-aaron-l-saunders",
+   "ch": "h",
+   "code": "ALS1",
+   "first_seen": "2026-12-09",
+   "name": "Aaron L. Saunders",
+   "last": "Saunders",
+   "first": "Aaron",
+   "dname": "7th Hampden",
+   "party": "D",
+   "role": "",
+   "email": "Aaron.Saunders@mahouse.gov",
+   "phone": "(617) 722-2320",
+   "office": [
+    "Room 34, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/ALS1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "7th Hampden"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "7th Hampden",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "7th Hampden",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-jack-patrick-lewis",
+   "ch": "h",
+   "code": "JPL1",
+   "first_seen": "2026-12-09",
+   "name": "Jack Patrick Lewis",
+   "last": "Lewis",
+   "first": "Jack",
+   "dname": "7th Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "Jack.Lewis@mahouse.gov",
+   "phone": "(617) 722-2582",
+   "office": [
+    "Room 452, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/JPL1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "7th Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "7th Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "7th Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-richard-g-wells-jr",
+   "ch": "h",
+   "code": "RGW1",
+   "first_seen": "2026-12-09",
+   "name": "Richard G. Wells, Jr.",
+   "last": "Wells",
+   "first": "Richard",
+   "dname": "7th Norfolk",
+   "party": "D",
+   "role": "",
+   "email": "Richard.Wells@mahouse.gov",
+   "phone": "(617) 722-2582",
+   "office": [
+    "Room 448, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/RGW1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "7th Norfolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "7th Norfolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "7th Norfolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-alyson-m-sullivan-almeida",
+   "ch": "h",
+   "code": "AMS2",
+   "first_seen": "2026-12-09",
+   "name": "Alyson M. Sullivan-Almeida",
+   "last": "Sullivan-Almeida",
+   "first": "Alyson",
+   "dname": "7th Plymouth",
+   "party": "R",
+   "role": "",
+   "email": "alyson.sullivan@mahouse.gov",
+   "phone": "(617) 722-2488",
+   "office": [
+    "Room 548, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/AMS2",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "7th Plymouth"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "7th Plymouth",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "7th Plymouth",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-chynah-tyler",
+   "ch": "h",
+   "code": "C_T1",
+   "first_seen": "2026-12-09",
+   "name": "Chynah Tyler",
+   "last": "Tyler",
+   "first": "Chynah",
+   "dname": "7th Suffolk",
+   "party": "D",
+   "role": "",
+   "email": "Chynah.Tyler@mahouse.gov",
+   "phone": "(617) 722-2060",
+   "office": [
+    "Room 33, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/C_T1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "7th Suffolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "7th Suffolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "7th Suffolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-paul-k-frost",
+   "ch": "h",
+   "code": "PKF1",
+   "first_seen": "2026-12-09",
+   "name": "Paul K. Frost",
+   "last": "Frost",
+   "first": "Paul",
+   "dname": "7th Worcester",
+   "party": "R",
+   "role": "Second Assistant Minority Leader",
+   "email": "Paul.Frost@mahouse.gov",
+   "phone": "(617) 722-2100",
+   "office": [
+    "Room 124, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/PKF1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "7th Worcester"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "7th Worcester",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "7th Worcester",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-steven-j-ouellette",
+   "ch": "h",
+   "code": "SJO1",
+   "first_seen": "2026-12-09",
+   "name": "Steven J. Ouellette",
+   "last": "Ouellette",
+   "first": "Steven",
+   "dname": "8th Bristol",
+   "party": "D",
+   "role": "",
+   "email": "Steve.Ouellette@mahouse.gov",
+   "phone": "(617) 722-2060",
+   "office": [
+    "Room 33, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/SJO1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "8th Bristol"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "8th Bristol",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "8th Bristol",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-jennifer-balinsky-armini",
+   "ch": "h",
+   "code": "JBA1",
+   "first_seen": "2026-12-09",
+   "name": "Jennifer Balinsky Armini",
+   "last": "Armini",
+   "first": "Jennifer",
+   "dname": "8th Essex",
+   "party": "D",
+   "role": "",
+   "email": "Jennifer.Armini@mahouse.gov",
+   "phone": "(617) 722-2140",
+   "office": [
+    "Room 21, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/JBA1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "8th Essex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "8th Essex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "8th Essex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-shirley-b-arriaga",
+   "ch": "h",
+   "code": "SBA1",
+   "first_seen": "2026-12-09",
+   "name": "Shirley B. Arriaga",
+   "last": "Arriaga",
+   "first": "Shirley",
+   "dname": "8th Hampden",
+   "party": "D",
+   "role": "",
+   "email": "Shirley.Arriaga@mahouse.gov",
+   "phone": "(617) 722-2305",
+   "office": [
+    "Room 237, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/SBA1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "8th Hampden"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "8th Hampden",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "8th Hampden",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-james-c-arena-derosa",
+   "ch": "h",
+   "code": "JCD1",
+   "first_seen": "2026-12-09",
+   "name": "James C. Arena-DeRosa",
+   "last": "Arena-DeRosa",
+   "first": "James",
+   "dname": "8th Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "James.Arena-DeRosa@mahouse.gov",
+   "phone": "(617) 722-2810",
+   "office": [
+    "Room 167, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/JCD1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "8th Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "8th Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "8th Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-edward-r-philips",
+   "ch": "h",
+   "code": "ERP1",
+   "first_seen": "2026-12-09",
+   "name": "Edward R. Philips",
+   "last": "Philips",
+   "first": "Edward",
+   "dname": "8th Norfolk",
+   "party": "D",
+   "role": "",
+   "email": "Edward.Philips@mahouse.gov",
+   "phone": "(617) 722-2400",
+   "office": [
+    "Room 134, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/ERP1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "8th Norfolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "8th Norfolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "8th Norfolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-dennis-c-gallagher",
+   "ch": "h",
+   "code": "DCG2",
+   "first_seen": "2026-12-09",
+   "name": "Dennis C. Gallagher",
+   "last": "Gallagher",
+   "first": "Dennis",
+   "dname": "8th Plymouth",
+   "party": "D",
+   "role": "",
+   "email": "Dennis.Gallagher@mahouse.gov",
+   "phone": "(617) 722-2014",
+   "office": [
+    "Room 39, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/DCG2",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "8th Plymouth"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "8th Plymouth",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "8th Plymouth",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-jay-d-livingstone",
+   "ch": "h",
+   "code": "J_L1",
+   "first_seen": "2026-12-09",
+   "name": "Jay D. Livingstone",
+   "last": "Livingstone",
+   "first": "Jay",
+   "dname": "8th Suffolk",
+   "party": "D",
+   "role": "",
+   "email": "Jay.Livingstone@mahouse.gov",
+   "phone": "(617) 722-2011",
+   "office": [
+    "Room 146, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/J_L1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "8th Suffolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "8th Suffolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "8th Suffolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-michael-j-soter",
+   "ch": "h",
+   "code": "MJS3",
+   "first_seen": "2026-12-09",
+   "name": "Michael J. Soter",
+   "last": "Soter",
+   "first": "Michael",
+   "dname": "8th Worcester",
+   "party": "R",
+   "role": "",
+   "email": "michael.soter@mahouse.gov",
+   "phone": "(617) 722-2488",
+   "office": [
+    "Room 551, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/MJS3",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "8th Worcester"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "8th Worcester",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "8th Worcester",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-christopher-m-markey",
+   "ch": "h",
+   "code": "CMM1",
+   "first_seen": "2026-12-09",
+   "name": "Christopher M. Markey",
+   "last": "Markey",
+   "first": "Christopher",
+   "dname": "9th Bristol",
+   "party": "D",
+   "role": "",
+   "email": "Christopher.Markey@mahouse.gov",
+   "phone": "(617) 722-2676",
+   "office": [
+    "Room 276, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/CMM1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "9th Bristol"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "9th Bristol",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "9th Bristol",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-donald-h-wong",
+   "ch": "h",
+   "code": "DHW1",
+   "first_seen": "2026-12-09",
+   "name": "Donald H. Wong",
+   "last": "Wong",
+   "first": "Donald",
+   "dname": "9th Essex",
+   "party": "R",
+   "role": "",
+   "email": "Donald.Wong@mahouse.gov",
+   "phone": "(617) 722-2488",
+   "office": [
+    "Room 541, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/DHW1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "9th Essex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "9th Essex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "9th Essex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-orlando-ramos",
+   "ch": "h",
+   "code": "O_R1",
+   "first_seen": "2026-12-09",
+   "name": "Orlando Ramos",
+   "last": "Ramos",
+   "first": "Orlando",
+   "dname": "9th Hampden",
+   "party": "D",
+   "role": "",
+   "email": "Orlando.Ramos@mahouse.gov",
+   "phone": "(617) 722-2430",
+   "office": [
+    "Room 236, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/O_R1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "9th Hampden"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "9th Hampden",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "9th Hampden",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-thomas-m-stanley",
+   "ch": "h",
+   "code": "TMS1",
+   "first_seen": "2026-12-09",
+   "name": "Thomas M. Stanley",
+   "last": "Stanley",
+   "first": "Thomas",
+   "dname": "9th Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "Thomas.Stanley@mahouse.gov",
+   "phone": "(617) 722-2810",
+   "office": [
+    "Room 167, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/TMS1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "9th Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "9th Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "9th Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-marcus-s-vaughn",
+   "ch": "h",
+   "code": "MSV1",
+   "first_seen": "2026-12-09",
+   "name": "Marcus S. Vaughn",
+   "last": "Vaughn",
+   "first": "Marcus",
+   "dname": "9th Norfolk",
+   "party": "R",
+   "role": "",
+   "email": "Marcus.Vaughn@mahouse.gov",
+   "phone": "(617) 722-2263",
+   "office": [
+    "Room 473B, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/MSV1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "9th Norfolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "9th Norfolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "9th Norfolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-bridget-plouffe",
+   "ch": "h",
+   "code": "BMP1",
+   "first_seen": "2026-12-09",
+   "name": "Bridget Plouffe",
+   "last": "Plouffe",
+   "first": "Bridget",
+   "dname": "9th Plymouth",
+   "party": "D",
+   "role": "",
+   "email": "Bridget.Plouffe@mahouse.gov",
+   "phone": "(617) 722-2460",
+   "office": [
+    "Room 443, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/BMP1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "9th Plymouth"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "9th Plymouth",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "9th Plymouth",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-john-francis-moran",
+   "ch": "h",
+   "code": "JFM1",
+   "first_seen": "2026-12-09",
+   "name": "John Francis Moran",
+   "last": "Moran",
+   "first": "John",
+   "dname": "9th Suffolk",
+   "party": "D",
+   "role": "",
+   "email": "john.moran@mahouse.gov",
+   "phone": "(617) 722-2460",
+   "office": [
+    "Room 443, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/JFM1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "9th Suffolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "9th Suffolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "9th Suffolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-david-k-muradian-jr",
+   "ch": "h",
+   "code": "DKM1",
+   "first_seen": "2026-12-09",
+   "name": "David K. Muradian, Jr.",
+   "last": "Muradian",
+   "first": "David",
+   "dname": "9th Worcester",
+   "party": "R",
+   "role": "Third Assistant Minority Leader",
+   "email": "David.Muradian@mahouse.gov",
+   "phone": "(617) 722-2100",
+   "office": [
+    "Room 128, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/DKM1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "9th Worcester"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "9th Worcester",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "9th Worcester",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "h-thomas-w-moakley",
+   "ch": "h",
+   "code": "TWM1",
+   "first_seen": "2026-12-09",
+   "name": "Thomas W. Moakley",
+   "last": "Moakley",
+   "first": "Thomas",
+   "dname": "Barnstable, Dukes and Nantucket",
+   "party": "D",
+   "role": "",
+   "email": "Thomas.Moakley@mahouse.gov",
+   "phone": "(617) 722-2400",
+   "office": [
+    "Room 134, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/TWM1",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "Barnstable-Dukes-Nantucket"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "Barnstable-Dukes-Nantucket",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "Barnstable-Dukes-Nantucket",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-paul-w-mark",
+   "ch": "s",
+   "code": "PWM0",
+   "first_seen": "2026-12-09",
+   "name": "Paul W. Mark",
+   "last": "Mark",
+   "first": "Paul",
+   "dname": "Berkshire, Hampden, Franklin and Hampshire",
+   "party": "D",
+   "role": "",
+   "email": "Paul.Mark@masenate.gov",
+   "phone": "(617) 722-1625",
+   "office": [
+    "Room 504, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/PWM0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "Berkshire-Hampden-Franklin-Hampshire"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "Berkshire-Hampden-Franklin-Hampshire",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "Berkshire-Hampden-Franklin-Hampshire",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-paul-r-feeney",
+   "ch": "s",
+   "code": "PRF0",
+   "first_seen": "2026-12-09",
+   "name": "Paul R. Feeney",
+   "last": "Feeney",
+   "first": "Paul",
+   "dname": "Bristol and Norfolk",
+   "party": "D",
+   "role": "",
+   "email": "paul.feeney@masenate.gov",
+   "phone": "(617) 722-1222",
+   "office": [
+    "Room 112, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/PRF0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "Bristol and Norfolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "Bristol and Norfolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "Bristol and Norfolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-julian-cyr",
+   "ch": "s",
+   "code": "JAC0",
+   "first_seen": "2026-12-09",
+   "name": "Julian Cyr",
+   "last": "Cyr",
+   "first": "Julian",
+   "dname": "Cape and Islands",
+   "party": "D",
+   "role": "Assistant Majority Whip",
+   "email": "julian.cyr@masenate.gov",
+   "phone": "(617) 722-1570",
+   "office": [
+    "Room 111, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/JAC0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "Cape and Islands"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "Cape and Islands",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "Cape and Islands",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-jason-m-lewis",
+   "ch": "s",
+   "code": "jml0",
+   "first_seen": "2026-12-09",
+   "name": "Jason M. Lewis",
+   "last": "Lewis",
+   "first": "Jason",
+   "dname": "Fifth Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "Jason.Lewis@masenate.gov",
+   "phone": "(617) 722-1206",
+   "office": [
+    "Room 511-B, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/jml0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "Fifth Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "Fifth Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "Fifth Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-michael-j-rodrigues",
+   "ch": "s",
+   "code": "MJR0",
+   "first_seen": "2026-12-09",
+   "name": "Michael J. Rodrigues",
+   "last": "Rodrigues",
+   "first": "Michael",
+   "dname": "First Bristol and Plymouth",
+   "party": "D",
+   "role": "",
+   "email": "Michael.Rodrigues@masenate.gov",
+   "phone": "(617) 722-1114",
+   "office": [
+    "Room 212, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/MJR0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "First Bristol and Plymouth"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "First Bristol and Plymouth",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "First Bristol and Plymouth",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-pavel-m-payano",
+   "ch": "s",
+   "code": "PMP0",
+   "first_seen": "2026-12-09",
+   "name": "Pavel M. Payano",
+   "last": "Payano",
+   "first": "Pavel",
+   "dname": "First Essex",
+   "party": "D",
+   "role": "",
+   "email": "Pavel.Payano@masenate.gov",
+   "phone": "(617) 722-1604",
+   "office": [
+    "Room 413-B, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/PMP0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "First Essex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "First Essex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "First Essex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-bruce-e-tarr",
+   "ch": "s",
+   "code": "BET0",
+   "first_seen": "2026-12-09",
+   "name": "Bruce E. Tarr",
+   "last": "Tarr",
+   "first": "Bruce",
+   "dname": "First Essex and Middlesex",
+   "party": "R",
+   "role": "Minority Leader",
+   "email": "Bruce.Tarr@masenate.gov",
+   "phone": "(617) 722-1600",
+   "office": [
+    "Room 308, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/BET0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "First Essex and Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "First Essex and Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "First Essex and Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-edward-j-kennedy",
+   "ch": "s",
+   "code": "EDJ0",
+   "first_seen": "2026-12-09",
+   "name": "Edward J. Kennedy",
+   "last": "Kennedy",
+   "first": "Edward",
+   "dname": "First Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "edward.kennedy@masenate.gov",
+   "phone": "(617) 722-1630",
+   "office": [
+    "Room 109-E, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/EDJ0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "First Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "First Middlesex",
+     "from": "2025-01-01",
+     "to": "2025-10-01"
+    }
+   ],
+   "current": false,
+   "d": "First Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null,
+   "left": "2025-10-01"
+  },
+  {
+   "id": "s-vanna-howard",
+   "ch": "s",
+   "code": "V_H0",
+   "first_seen": "2026-12-09",
+   "name": "Vanna Howard",
+   "last": "Howard",
+   "first": "Vanna",
+   "dname": "First Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "Vanna.Howard@masenate.gov",
+   "phone": "(617) 722-1630",
+   "office": [
+    "Room 109-E, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/V_H0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "First Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "First Middlesex",
+     "from": "2026-03-18",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "First Middlesex",
+   "since": "2026-03-18",
+   "since_exact": true,
+   "leader": null
+  },
+  {
+   "id": "s-patrick-m-o-connor",
+   "ch": "s",
+   "code": "PMO",
+   "first_seen": "2026-12-09",
+   "name": "Patrick M. O'Connor",
+   "last": "O'Connor",
+   "first": "Patrick",
+   "dname": "First Plymouth and Norfolk",
+   "party": "R",
+   "role": "Assistant Minority Leader",
+   "email": "Patrick.OConnor@masenate.gov",
+   "phone": "(617) 722-1646",
+   "office": [
+    "Room 419, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/PMO",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "First Plymouth and Norfolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "First Plymouth and Norfolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "First Plymouth and Norfolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-nick-collins",
+   "ch": "s",
+   "code": "N_C0",
+   "first_seen": "2026-12-09",
+   "name": "Nick Collins",
+   "last": "Collins",
+   "first": "Nick",
+   "dname": "First Suffolk",
+   "party": "D",
+   "role": "",
+   "email": "Nick.Collins@masenate.gov",
+   "phone": "(617) 722-1150",
+   "office": [
+    "Room 511-A, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/N_C0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "First Suffolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "First Suffolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "First Suffolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-robyn-k-kennedy",
+   "ch": "s",
+   "code": "RKK0",
+   "first_seen": "2026-12-09",
+   "name": "Robyn K. Kennedy",
+   "last": "Kennedy",
+   "first": "Robyn",
+   "dname": "First Worcester",
+   "party": "D",
+   "role": "",
+   "email": "Robyn.Kennedy@masenate.gov",
+   "phone": "(617) 722-1544",
+   "office": [
+    "Room 312-D, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/RKK0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "First Worcester"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "First Worcester",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "First Worcester",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-cindy-f-friedman",
+   "ch": "s",
+   "code": "CFF0",
+   "first_seen": "2026-12-09",
+   "name": "Cindy F. Friedman",
+   "last": "Friedman",
+   "first": "Cindy",
+   "dname": "Fourth Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "Cindy.Friedman@masenate.gov",
+   "phone": "(617) 722-1432",
+   "office": [
+    "Room 313, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/CFF0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "Fourth Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "Fourth Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "Fourth Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-adam-gomez",
+   "ch": "s",
+   "code": "A_G0",
+   "first_seen": "2026-12-09",
+   "name": "Adam Gómez",
+   "last": "Gómez",
+   "first": "Adam",
+   "dname": "Hampden",
+   "party": "D",
+   "role": "",
+   "email": "Adam.Gomez@masenate.gov",
+   "phone": "(617) 722-1660",
+   "office": [
+    "Room 312-E, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/A_G0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "Hampden"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "Hampden",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "Hampden",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-john-c-velis",
+   "ch": "s",
+   "code": "JCV0",
+   "first_seen": "2026-12-09",
+   "name": "John C. Velis",
+   "last": "Velis",
+   "first": "John",
+   "dname": "Hampden and Hampshire",
+   "party": "D",
+   "role": "",
+   "email": "john.velis@masenate.gov",
+   "phone": "(617) 722-1415",
+   "office": [
+    "Room 513, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/JCV0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "Hampden and Hampshire"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "Hampden and Hampshire",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "Hampden and Hampshire",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-jacob-r-oliveira",
+   "ch": "s",
+   "code": "JRO0",
+   "first_seen": "2026-12-09",
+   "name": "Jacob R. Oliveira",
+   "last": "Oliveira",
+   "first": "Jacob",
+   "dname": "Hampden, Hampshire and Worcester",
+   "party": "D",
+   "role": "",
+   "email": "Jacob.Oliveira@masenate.gov",
+   "phone": "(617) 722-1291",
+   "office": [
+    "Room 416-B, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/JRO0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "Hampden-Hampshire-Worcester"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "Hampden-Hampshire-Worcester",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "Hampden-Hampshire-Worcester",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-joanne-m-comerford",
+   "ch": "s",
+   "code": "JMC0",
+   "first_seen": "2026-12-09",
+   "name": "Joanne M. Comerford",
+   "last": "Comerford",
+   "first": "Joanne",
+   "dname": "Hampshire, Franklin and Worcester",
+   "party": "D",
+   "role": "",
+   "email": "Jo.Comerford@masenate.gov",
+   "phone": "(617) 722-1532",
+   "office": [
+    "Room 410, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/JMC0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "Hampshire-Franklin-Worcester"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "Hampshire-Franklin-Worcester",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "Hampshire-Franklin-Worcester",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-karen-e-spilka",
+   "ch": "s",
+   "code": "KES0",
+   "first_seen": "2026-12-09",
+   "name": "Karen E. Spilka",
+   "last": "Spilka",
+   "first": "Karen",
+   "dname": "Middlesex and Norfolk",
+   "party": "D",
+   "role": "President of the Senate",
+   "email": "Karen.Spilka@masenate.gov",
+   "phone": "(617) 722-1500",
+   "office": [
+    "Room 332, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/KES0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "Middlesex and Norfolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "Middlesex and Norfolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "Middlesex and Norfolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": "s"
+  },
+  {
+   "id": "s-sal-n-didomenico",
+   "ch": "s",
+   "code": "SND0",
+   "first_seen": "2026-12-09",
+   "name": "Sal N. DiDomenico",
+   "last": "DiDomenico",
+   "first": "Sal",
+   "dname": "Middlesex and Suffolk",
+   "party": "D",
+   "role": "Assistant Majority Leader",
+   "email": "Sal.DiDomenico@masenate.gov",
+   "phone": "(617) 722-1650",
+   "office": [
+    "Room 405, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/SND0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "Middlesex and Suffolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "Middlesex and Suffolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "Middlesex and Suffolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-james-b-eldridge",
+   "ch": "s",
+   "code": "JBE0",
+   "first_seen": "2026-12-09",
+   "name": "James B. Eldridge",
+   "last": "Eldridge",
+   "first": "James",
+   "dname": "Middlesex and Worcester",
+   "party": "D",
+   "role": "",
+   "email": "James.Eldridge@masenate.gov",
+   "phone": "(617) 722-1120",
+   "office": [
+    "Room 511-C, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/JBE0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "Middlesex and Worcester"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "Middlesex and Worcester",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "Middlesex and Worcester",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-cynthia-stone-creem",
+   "ch": "s",
+   "code": "CSC0",
+   "first_seen": "2026-12-09",
+   "name": "Cynthia Stone Creem",
+   "last": "Creem",
+   "first": "Cynthia",
+   "dname": "Norfolk and Middlesex",
+   "party": "D",
+   "role": "Majority Leader",
+   "email": "Cynthia.Creem@masenate.gov",
+   "phone": "(617) 722-1639",
+   "office": [
+    "Room 312-A, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/CSC0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "Norfolk and Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "Norfolk and Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "Norfolk and Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-john-f-keenan",
+   "ch": "s",
+   "code": "JFK0",
+   "first_seen": "2026-12-09",
+   "name": "John F. Keenan",
+   "last": "Keenan",
+   "first": "John",
+   "dname": "Norfolk and Plymouth",
+   "party": "D",
+   "role": "",
+   "email": "John.Keenan@masenate.gov",
+   "phone": "(617) 722-1494",
+   "office": [
+    "Room 413-F, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/JFK0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "Norfolk and Plymouth"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "Norfolk and Plymouth",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "Norfolk and Plymouth",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-michael-f-rush",
+   "ch": "s",
+   "code": "MFR0",
+   "first_seen": "2026-12-09",
+   "name": "Michael F. Rush",
+   "last": "Rush",
+   "first": "Michael",
+   "dname": "Norfolk and Suffolk",
+   "party": "D",
+   "role": "Senate Majority Whip",
+   "email": "Mike.Rush@masenate.gov",
+   "phone": "(617) 722-1348",
+   "office": [
+    "Room 208, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/MFR0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "Norfolk and Suffolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "Norfolk and Suffolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "Norfolk and Suffolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-william-j-driscoll-jr",
+   "ch": "s",
+   "code": "WJD0",
+   "first_seen": "2026-12-09",
+   "name": "William J. Driscoll, Jr.",
+   "last": "Driscoll",
+   "first": "William",
+   "dname": "Norfolk, Plymouth and Bristol",
+   "party": "D",
+   "role": "",
+   "email": "william.driscoll@masenate.gov",
+   "phone": "(617) 722-1643",
+   "office": [
+    "Room 507, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/WJD0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "Norfolk-Plymouth-Bristol"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "Norfolk-Plymouth-Bristol",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "Norfolk-Plymouth-Bristol",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-rebecca-l-rausch",
+   "ch": "s",
+   "code": "RLR0",
+   "first_seen": "2026-12-09",
+   "name": "Rebecca L. Rausch",
+   "last": "Rausch",
+   "first": "Rebecca",
+   "dname": "Norfolk, Worcester and Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "Becca.Rausch@masenate.gov",
+   "phone": "(617) 722-1555",
+   "office": [
+    "Room 215, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/RLR0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "Norfolk-Worcester-Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "Norfolk-Worcester-Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "Norfolk-Worcester-Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-dylan-a-fernandes",
+   "ch": "s",
+   "code": "DAF0",
+   "first_seen": "2026-12-09",
+   "name": "Dylan A. Fernandes",
+   "last": "Fernandes",
+   "first": "Dylan",
+   "dname": "Plymouth and Barnstable",
+   "party": "D",
+   "role": "",
+   "email": "dylan.fernandes@masenate.gov",
+   "phone": "(617) 722-1330",
+   "office": [
+    "Room 519, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/DAF0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "Plymouth and Barnstable"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "Plymouth and Barnstable",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "Plymouth and Barnstable",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-mark-c-montigny",
+   "ch": "s",
+   "code": "MCM0",
+   "first_seen": "2026-12-09",
+   "name": "Mark C. Montigny",
+   "last": "Montigny",
+   "first": "Mark",
+   "dname": "Second Bristol and Plymouth",
+   "party": "D",
+   "role": "",
+   "email": "Mark.Montigny@masenate.gov",
+   "phone": "(617) 722-1440",
+   "office": [
+    "Room 312-C, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/MCM0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "Second Bristol and Plymouth"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "Second Bristol and Plymouth",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "Second Bristol and Plymouth",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-joan-b-lovely",
+   "ch": "s",
+   "code": "JBL0",
+   "first_seen": "2026-12-09",
+   "name": "Joan B. Lovely",
+   "last": "Lovely",
+   "first": "Joan",
+   "dname": "Second Essex",
+   "party": "D",
+   "role": "Assistant Majority Leader",
+   "email": "Joan.Lovely@masenate.gov",
+   "phone": "(617) 722-1410",
+   "office": [
+    "Room 413-D, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/JBL0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "Second Essex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "Second Essex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "Second Essex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-barry-r-finegold",
+   "ch": "s",
+   "code": "BRF0",
+   "first_seen": "2026-12-09",
+   "name": "Barry R. Finegold",
+   "last": "Finegold",
+   "first": "Barry",
+   "dname": "Second Essex and Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "Barry.Finegold@masenate.gov",
+   "phone": "(617) 722-1612",
+   "office": [
+    "Room 109-D, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/BRF0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "Second Essex and Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "Second Essex and Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "Second Essex and Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-patricia-d-jehlen",
+   "ch": "s",
+   "code": "PDJ0",
+   "first_seen": "2026-12-09",
+   "name": "Patricia D. Jehlen",
+   "last": "Jehlen",
+   "first": "Patricia",
+   "dname": "Second Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "Patricia.Jehlen@masenate.gov",
+   "phone": "(617) 722-1578",
+   "office": [
+    "Room 424, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/PDJ0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "Second Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "Second Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "Second Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-michael-d-brady",
+   "ch": "s",
+   "code": "MDB0",
+   "first_seen": "2026-12-09",
+   "name": "Michael D. Brady",
+   "last": "Brady",
+   "first": "Michael",
+   "dname": "Second Plymouth and Norfolk",
+   "party": "D",
+   "role": "",
+   "email": "Michael.Brady@masenate.gov",
+   "phone": "(617) 722-1200",
+   "office": [
+    "Room 416-A, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/MDB0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "Second Plymouth and Norfolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "Second Plymouth and Norfolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "Second Plymouth and Norfolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-liz-miranda",
+   "ch": "s",
+   "code": "L M0",
+   "first_seen": "2026-12-09",
+   "name": "Liz Miranda",
+   "last": "Miranda",
+   "first": "Liz",
+   "dname": "Second Suffolk",
+   "party": "D",
+   "role": "",
+   "email": "Liz.Miranda@masenate.gov",
+   "phone": "(617) 722-1673",
+   "office": [
+    "Room 413-C, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/L%20M0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "Second Suffolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "Second Suffolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "Second Suffolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-michael-o-moore",
+   "ch": "s",
+   "code": "MOM0",
+   "first_seen": "2026-12-09",
+   "name": "Michael O. Moore",
+   "last": "Moore",
+   "first": "Michael",
+   "dname": "Second Worcester",
+   "party": "D",
+   "role": "",
+   "email": "Michael.Moore@masenate.gov",
+   "phone": "(617) 722-1485",
+   "office": [
+    "Room 109-B, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/MOM0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "Second Worcester"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "Second Worcester",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "Second Worcester",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-william-n-brownsberger",
+   "ch": "s",
+   "code": "WNB0",
+   "first_seen": "2026-12-09",
+   "name": "William N. Brownsberger",
+   "last": "Brownsberger",
+   "first": "William",
+   "dname": "Suffolk and Middlesex",
+   "party": "D",
+   "role": "President Pro Tempore",
+   "email": "William.Brownsberger@masenate.gov",
+   "phone": "(617) 722-1280",
+   "office": [
+    "Room 319, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/WNB0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "Suffolk and Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "Suffolk and Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "Suffolk and Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-kelly-a-dooner",
+   "ch": "s",
+   "code": "KAD0",
+   "first_seen": "2026-12-09",
+   "name": "Kelly A. Dooner",
+   "last": "Dooner",
+   "first": "Kelly",
+   "dname": "Third Bristol and Plymouth",
+   "party": "R",
+   "role": "Assistant Minority Leader",
+   "email": "kelly.dooner@masenate.gov",
+   "phone": "(617) 722-1551",
+   "office": [
+    "Room 213-B, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/KAD0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "Third Bristol and Plymouth"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "Third Bristol and Plymouth",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "Third Bristol and Plymouth",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-brendan-p-crighton",
+   "ch": "s",
+   "code": "BPC0",
+   "first_seen": "2026-12-09",
+   "name": "Brendan P. Crighton",
+   "last": "Crighton",
+   "first": "Brendan",
+   "dname": "Third Essex",
+   "party": "D",
+   "role": "",
+   "email": "brendan.crighton@masenate.gov",
+   "phone": "(617) 722-1350",
+   "office": [
+    "Room 109-C, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/BPC0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "Third Essex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "Third Essex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "Third Essex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-michael-j-barrett",
+   "ch": "s",
+   "code": "MJB0",
+   "first_seen": "2026-12-09",
+   "name": "Michael J. Barrett",
+   "last": "Barrett",
+   "first": "Michael",
+   "dname": "Third Middlesex",
+   "party": "D",
+   "role": "Assistant Majority Leader",
+   "email": "Mike.Barrett@masenate.gov",
+   "phone": "(617) 722-1572",
+   "office": [
+    "Room 312-B, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/MJB0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "Third Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "Third Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "Third Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-lydia-edwards",
+   "ch": "s",
+   "code": "LME0",
+   "first_seen": "2026-12-09",
+   "name": "Lydia Edwards",
+   "last": "Edwards",
+   "first": "Lydia",
+   "dname": "Third Suffolk",
+   "party": "D",
+   "role": "",
+   "email": "Lydia.Edwards@masenate.gov",
+   "phone": "(617) 722-1634",
+   "office": [
+    "Room 413-A, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/LME0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "Third Suffolk"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "Third Suffolk",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "Third Suffolk",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-ryan-c-fattman",
+   "ch": "s",
+   "code": "RCF0",
+   "first_seen": "2026-12-09",
+   "name": "Ryan C. Fattman",
+   "last": "Fattman",
+   "first": "Ryan",
+   "dname": "Worcester and Hampden",
+   "party": "R",
+   "role": "Assistant Minority Leader",
+   "email": "Ryan.Fattman@masenate.gov",
+   "phone": "(617) 722-1420",
+   "office": [
+    "Room 213-A, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/RCF0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "Worcester and Hampden"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "Worcester and Hampden",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "Worcester and Hampden",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-peter-j-durant",
+   "ch": "s",
+   "code": "PJD0",
+   "first_seen": "2026-12-09",
+   "name": "Peter J. Durant",
+   "last": "Durant",
+   "first": "Peter",
+   "dname": "Worcester and Hampshire",
+   "party": "R",
+   "role": "Assistant Minority Leader",
+   "email": "peter.durant@masenate.gov",
+   "phone": "(617) 722-1540",
+   "office": [
+    "Room 520, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/PJD0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "Worcester and Hampshire"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "Worcester and Hampshire",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "Worcester and Hampshire",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  },
+  {
+   "id": "s-john-j-cronin",
+   "ch": "s",
+   "code": "JJC0",
+   "first_seen": "2026-12-09",
+   "name": "John J. Cronin",
+   "last": "Cronin",
+   "first": "John",
+   "dname": "Worcester and Middlesex",
+   "party": "D",
+   "role": "",
+   "email": "John.Cronin@masenate.gov",
+   "phone": "(617) 722-1230",
+   "office": [
+    "Room 218, State House"
+   ],
+   "url": "https://malegislature.gov/Legislators/Profile/JJC0",
+   "contact": "",
+   "county": "",
+   "committees": [],
+   "checked": "2026-12-09",
+   "dist": {
+    "194": "Worcester and Middlesex"
+   },
+   "courts": [
+    194
+   ],
+   "terms": [
+    {
+     "d": "Worcester and Middlesex",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "current": true,
+   "d": "Worcester and Middlesex",
+   "since": "2025-01-01",
+   "since_exact": false,
+   "leader": null
+  }
+ ]
+}
