@@ -596,7 +596,10 @@
    "since": "2025-01-08",
    "since_exact": false,
    "leader": null,
-   "role": ""
+   "role": "",
+   "email": "ddurfee@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "details_read": "2026-12-10"
   },
   {
    "id": "h-kathleen-james",
@@ -636,7 +639,10 @@
    "since": "2025-01-08",
    "since_exact": false,
    "leader": null,
-   "role": ""
+   "role": "",
+   "email": "kjames@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "details_read": "2026-12-10"
   },
   {
    "id": "h-robert-hunter",
@@ -676,7 +682,10 @@
    "since": "2025-01-08",
    "since_exact": false,
    "leader": null,
-   "role": ""
+   "role": "",
+   "email": "rhunter@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "details_read": "2026-12-10"
   },
   {
    "id": "h-mary-a-morrissey",
@@ -716,7 +725,10 @@
    "since": "2025-01-08",
    "since_exact": false,
    "leader": null,
-   "role": ""
+   "role": "",
+   "email": "mmorrissey@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "details_read": "2026-12-10"
   },
   {
    "id": "h-michael-nigro",
@@ -756,7 +768,10 @@
    "since": "2025-01-08",
    "since_exact": false,
    "leader": null,
-   "role": ""
+   "role": "",
+   "email": "mnigro@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "details_read": "2026-12-10"
   },
   {
    "id": "h-sandra-sandy-pinsonault",
@@ -796,7 +811,10 @@
    "since": "2025-01-08",
    "since_exact": false,
    "leader": null,
-   "role": ""
+   "role": "",
+   "email": "spinsonault@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "details_read": "2026-12-10"
   },
   {
    "id": "h-debra-powers",
