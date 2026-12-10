@@ -11,7 +11,7 @@
    "checked": "2026-12-10"
   }
  },
- "last_checked": "2026-12-10T03:22:49+00:00",
+ "last_checked": "2026-12-10T03:50:10+00:00",
  "problems": [
   "member list for the Senate could not be read (https://apps.senate.virginia.gov/Senator/index.php failed after 4 tries (URLError)); kept the saved list"
  ]
