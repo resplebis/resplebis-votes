@@ -556,7 +556,7 @@ def bill_status(b: dict) -> dict:
     last = [x for x in ((CODE["h"], hs), (CODE["s"], ss)) if x[1]]
     dead = any(re.search(r"INEXPEDIENT|DIED|KILLED|INDEFINITELY POSTPONED|LAID ON TABLE|INTERIM STUDY", x[1], re.I) for x in last)
     words = "; ".join(f"{c}: {x[1].capitalize()}" for c, x in [(c, (c, s)) for c, s in last])
-    return {"status": f"Latest: {words}" if words else "", "chapter": "", "passed": False, "over": dead}
+    return {"status": words if words else "", "chapter": "", "passed": False, "over": dead}
 
 
 # ---------------------------------------------------------------- what each roll call was

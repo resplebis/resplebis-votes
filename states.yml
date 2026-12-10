@@ -12,7 +12,7 @@
 # A state can be "open" only once Res Plebis has built its data connection (Maryland,
 # Virginia, D.C., Delaware, New Jersey, Pennsylvania, New York, North Carolina, South
 # Carolina, Georgia, Florida, Connecticut, Rhode Island, Massachusetts, Maine, Vermont, New
-# Hampshire and West Virginia today).
+# Hampshire, West Virginia and Ohio today).
 # If a state is set to open too early, the update stops with a message and the site keeps
 # showing the previous version.
 #
@@ -88,3 +88,6 @@
 - state: WV
   status: open
   note: Legislature · 134 lawmakers · 2025-26 votes · 2027 session from Jan. 13
+- state: OH
+  status: open
+  note: General Assembly · 132 lawmakers · 2025-26 votes · new term from Jan. 1

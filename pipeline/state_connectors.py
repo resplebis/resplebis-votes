@@ -19,6 +19,7 @@ import state_nc  # noqa: E402
 import state_nh  # noqa: E402
 import state_nj  # noqa: E402
 import state_ny  # noqa: E402
+import state_oh  # noqa: E402
 import state_pa  # noqa: E402
 import state_ri  # noqa: E402
 import state_ma  # noqa: E402
@@ -30,4 +31,4 @@ import state_wv  # noqa: E402
 
 CONNECTORS = {"MD": state_md, "VA": state_va, "DC": state_dc, "DE": state_de, "NJ": state_nj, "PA": state_pa, "NY": state_ny,
               "NC": state_nc, "SC": state_sc, "GA": state_ga, "FL": state_fl, "CT": state_ct, "RI": state_ri, "MA": state_ma,
-              "ME": state_me, "VT": state_vt, "NH": state_nh, "WV": state_wv}
+              "ME": state_me, "VT": state_vt, "NH": state_nh, "WV": state_wv, "OH": state_oh}

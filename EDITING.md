@@ -681,6 +681,42 @@ Differences worth knowing:
 - The update reads only www.wvlegislature.gov, one page at a time, and stays out of the folders its
   robots.txt closes.
 
+**Ohio** (https://votes.resplebis.com/states/ohio) has its own
+https://github.com/resplebis/resplebis-votes/blob/main/states/oh/highlights.yml and
+https://github.com/resplebis/resplebis-votes/blob/main/states/oh/topics.yml (same topic ids).
+Differences worth knowing:
+
+- The 99 House and 33 Senate districts are numbered; each Senate district is made of three House
+  districts. The map shows them separately.
+- A General Assembly sits for two years and numbers its bills once for both: the 136th is 2025 and 2026.
+  Bills are written like `track: [HB 96]` with `session: 2025` (the first year of the General Assembly).
+  Resolutions and constitutional amendments work too: `HR 244`, `SCR 3`, `HJR 1`. The records do not
+  number roll calls, so single votes cannot be listed under `votes:`; track the bill instead.
+- Votes come from each bill's Votes tab on the Legislature's website, which lists the members who voted
+  yea and nay on passage, concurrence, conference reports, veto overrides and resolutions. Votes on
+  amendments and other motions are printed only in the House and Senate Journals and are not listed.
+  Committee votes are not included.
+- The record lists only yeas and nays. A member serving that day who is on neither list is shown as
+  "not voting".
+- A vote is shown only when every name on it matches one member serving that day, no one is listed
+  twice, and the names add up to the printed totals. Anything else is held back and listed at the bottom
+  of the page.
+- What each vote was on ("Passed", "Concurred in Senate amendments", "Conference report agreed to") and
+  where the bill ended up (signed, vetoed, became law over a veto, the latest step) come from the bill's
+  history on the same website.
+- Every vote was checked member by member against the House and Senate Journals before the page opened.
+  Where a bill's vote page and the Journal disagree, the vote is held back with the reason
+  (pipeline/state_oh.py, DISAGREE).
+- No photos (the Legislature's pages are marked All Rights Reserved), so members are shown with
+  initials. Each member links to their House or Senate page for contact details.
+- **Seat changes:** members who joined or left during the 136th General Assembly are written in
+  pipeline/state_oh.py (CHANGES), from the resolutions that filled each seat and the members'
+  resignations. When the Legislature's member list stops showing a member, or shows a new one, the update
+  reports a problem and counts them from or to that day until Claude adds the right date to CHANGES.
+- The 137th General Assembly, elected Nov. 3, 2026, takes office Jan. 1, 2027. The page switches to its
+  members once the Legislature's data lists them; the 2025-2026 votes stay on the page.
+- codes.ohio.gov asks automated readers to stay out, and the update never reads it.
+
 ## 4. Run an update right now
 
 Go to https://github.com/resplebis/resplebis-votes/actions/workflows/update.yml, click

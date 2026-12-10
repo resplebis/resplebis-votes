@@ -232,6 +232,16 @@ West Virginia sources (no key; www.wvlegislature.gov only, one page at a time, 3
 | Members | `/House/roster.cfm` and `/Senate1/roster.cfm` (the members serving now: district, party, county, email, phone, leadership), linked to `/House/lawmaker.cfm?member=…` and `/Senate1/lawmaker.cfm?member=…`. Members who left and appointees' first days: `PAST` and `JOINED` in `state_wv.py`, from the 2025-2026 Manual and Membership Directories. |
 | Map, lookup | Census TIGERweb House and Senate layers, `make_state_map.py WV --separate`; Census geocoder |
 
+Ohio sources (no key; www.legislature.ohio.gov and its data service search-prod.lis.state.oh.us, 3.5 seconds between requests; codes.ohio.gov asks automated readers to stay out and is never used. The website's server leaves out an intermediate certificate, which is supplied from `pipeline/certs/sectigo-public-server-ov-r36.pem`):
+
+| What | Source |
+|---|---|
+| Votes | `/legislation/136/{hb96}/votes`: each floor vote on the bill (date, chamber, result, totals, the members who voted yea and nay, with links to their pages). Kept in `raw/{session}.json`. Ids: `2025rs-h-hb96-20250430` (the 136th General Assembly is session `2025rs`). |
+| What each vote was, outcomes | `/legislation/136/{hb96}/status`: the bill's history ("Passed", "Concurred in Senate amendments", "Signed by the Governor"). Kept in `raw/{session}.json` and `bills/{session}.json`. |
+| Which bills to read | `/api/v2/general_assembly_136/legislation/` (every bill and resolution, its title and latest version: a new version means a chamber acted), and `/api/v2/general_assembly_136/journals/house/` and `/senate/` (the Journals; a bill named before "The yeas and nays were taken" in a new Journal is read again) |
+| Members | `/api/v2/general_assembly_136/legislators/` (name, chamber, district, party, leadership post, whether serving). Members who joined or left mid-term: `CHANGES` in `state_oh.py`. |
+| Map, lookup | Census TIGERweb House and Senate layers, `make_state_map.py OH --separate`; Census geocoder |
+
 Adding a state: write `pipeline/state_<st>.py` with a `CONFIG` and `update()` like Maryland's
 or Virginia's (plus `parse_bill`, `bill_label`, and optionally `bill_url`, `area_key`,
 `public_config`, `KEY_STEP`, `AMEND`), add it to `pipeline/state_connectors.py`, run

@@ -28,7 +28,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import fetch, write_json  # noqa: E402
 
-FIPS = {"MD": "24", "VA": "51", "DE": "10", "DC": "11", "NJ": "34", "PA": "42", "NY": "36", "NC": "37", "SC": "45", "GA": "13", "FL": "12", "CT": "09", "RI": "44", "MA": "25", "ME": "23", "VT": "50", "NH": "33", "WV": "54"}
+FIPS = {"MD": "24", "VA": "51", "DE": "10", "DC": "11", "NJ": "34", "PA": "42", "NY": "36", "NC": "37", "SC": "45", "GA": "13", "FL": "12", "CT": "09", "RI": "44", "MA": "25", "ME": "23", "VT": "50", "NH": "33", "WV": "54", "OH": "39"}
 LAYER = "https://tigerweb.geo.census.gov/arcgis/rest/services/Generalized_ACS2024/Legislative/MapServer/{n}/query"
 LOWER, UPPER = 9, 8   # 2024 State Legislative Districts - Lower / Upper, 500K
 ROOT = Path(__file__).resolve().parent.parent

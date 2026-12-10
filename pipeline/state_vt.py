@@ -959,7 +959,7 @@ def bill_status(key: str, b: dict, act: dict | None, vetoed: bool, over: bool) -
         return {"status": "Did not become law" if key[0] in "HS" and key[1:2].isdigit() else "Not adopted", "chapter": "",
                 "passed": False, "over": True, "final": True}
     when = (b.get("last") or {}).get("date", "")
-    return {"status": f"Latest: {last}" + (f" ({when})" if when else "") if last else "", "chapter": "", "passed": False,
+    return {"status": f"{last}" + (f" ({when})" if when else "") if last else "", "chapter": "", "passed": False,
             "over": False, "final": False}
 
 
