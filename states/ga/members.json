@@ -38,7 +38,9 @@
    ],
    "role": "",
    "since": "2021-01-11",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/cameron-mike-4986.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/cameron-mike-4986.jpg"
   },
   {
    "id": "h-tarvin-steve",
@@ -78,7 +80,9 @@
    ],
    "role": "",
    "since": "2014-02-11",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/tarvin-steve-849.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/tarvin-steve-849.jpg"
   },
   {
    "id": "h-horner-mitchell",
@@ -115,7 +119,9 @@
    ],
    "role": "",
    "since": "2023-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/horner-mitchell-5018.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/horner-mitchell-5018.jpg"
   },
   {
    "id": "h-carpenter-kasey",
@@ -154,7 +160,9 @@
    ],
    "role": "",
    "since": "2017-11-20",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/carpenter-kasey-4911.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/carpenter-kasey-4911.jpg"
   },
   {
    "id": "h-barton-matt",
@@ -195,7 +203,9 @@
    ],
    "role": "",
    "since": "2019-02-12",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/barton-matt-4966.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/barton-matt-4966.jpg"
   },
   {
    "id": "h-ridley-jason",
@@ -235,7 +245,9 @@
    ],
    "role": "",
    "since": "2017-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/ridley-jason-4883.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/ridley-jason-4883.jpg"
   },
   {
    "id": "h-chastain-johnny",
@@ -272,7 +284,9 @@
    ],
    "role": "",
    "since": "2023-02-06",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/chastain-johnny-5057.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/chastain-johnny-5057.jpg"
   },
   {
    "id": "h-gunter-stan",
@@ -312,7 +326,9 @@
    ],
    "role": "",
    "since": "2021-01-11",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/gunter-stan-4987.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/gunter-stan-4987.jpg"
   },
   {
    "id": "h-wade-will",
@@ -349,7 +365,9 @@
    ],
    "role": "Governor's Floor Leader",
    "since": "2021-01-11",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/wade-will-4988.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/wade-will-4988.jpg"
   },
   {
    "id": "h-anderson-victor",
@@ -389,7 +407,9 @@
    ],
    "role": "",
    "since": "2021-01-11",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/anderson-victor-4989.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/anderson-victor-4989.jpg"
   },
   {
    "id": "h-jasperse-rick",
@@ -429,7 +449,9 @@
    ],
    "role": "",
    "since": "2010-05-25",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/jasperse-rick-755.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/jasperse-rick-755.jpg"
   },
   {
    "id": "h-lumsden-eddie",
@@ -468,7 +490,9 @@
    ],
    "role": "",
    "since": "2013-01-14",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/lumsden-eddie-826.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/lumsden-eddie-826.jpg"
   },
   {
    "id": "h-dempsey-katie",
@@ -508,7 +532,9 @@
    ],
    "role": "",
    "since": "2007-01-08",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/dempsey-katie-92.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/dempsey-katie-92.jpg"
   },
   {
    "id": "h-scoggins-mitchell",
@@ -548,7 +574,9 @@
    ],
    "role": "",
    "since": "2019-01-14",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/scoggins-mitchell-4964.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/scoggins-mitchell-4964.jpg"
   },
   {
    "id": "h-gambill-matthew",
@@ -587,7 +615,9 @@
    ],
    "role": "Governor's Floor Leader",
    "since": "2019-01-14",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/gambill-matthew-4934.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/gambill-matthew-4934.jpg"
   },
   {
    "id": "h-kelley-trey",
@@ -627,7 +657,9 @@
    ],
    "role": "",
    "since": "2013-01-14",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/kelley-trey-825.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/kelley-trey-825.jpg"
   },
   {
    "id": "h-momtahan-martin",
@@ -669,7 +701,9 @@
    ],
    "role": "",
    "since": "2019-01-14",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/momtahan-martin-4935.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/momtahan-martin-4935.jpg"
   },
   {
    "id": "h-smith-tyler-paul",
@@ -707,7 +741,9 @@
    ],
    "role": "",
    "since": "2020-01-11",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/smith-tyler-paul-4990.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/smith-tyler-paul-4990.jpg"
   },
   {
    "id": "h-gullett-joseph",
@@ -746,7 +782,9 @@
    ],
    "role": "",
    "since": "2019-01-14",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/gullett-joseph-4936.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/gullett-joseph-4936.jpg"
   },
   {
    "id": "h-byrd-charlice",
@@ -786,7 +824,9 @@
    ],
    "role": "",
    "since": "2021-01-11",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/byrd-charlice-75.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/byrd-charlice-75.jpg"
   },
   {
    "id": "h-thomas-brad",
@@ -827,7 +867,9 @@
    ],
    "role": "",
    "since": "2021-01-11",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/thomas-brad-4991.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/thomas-brad-4991.jpg"
   },
   {
    "id": "h-ridley-jordan",
@@ -864,7 +906,9 @@
    ],
    "role": "",
    "since": "2023-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/ridley-jordan-5019.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/ridley-jordan-5019.jpg"
   },
   {
    "id": "h-ballinger-mandi",
@@ -920,7 +964,9 @@
    ],
    "role": "",
    "since": "2026-01-10",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/fincher-bill-5092.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/fincher-bill-5092.jpg"
   },
   {
    "id": "h-barrett-carter",
@@ -958,7 +1004,9 @@
    ],
    "role": "",
    "since": "2023-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/barrett-carter-5020.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/barrett-carter-5020.jpg"
   },
   {
    "id": "h-jones-todd",
@@ -998,7 +1046,9 @@
    ],
    "role": "",
    "since": "2017-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/jones-todd-4885.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/jones-todd-4885.jpg"
   },
   {
    "id": "h-mcdonald-lauren",
@@ -1037,7 +1087,9 @@
    ],
    "role": "",
    "since": "2021-01-11",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/mcdonald-lauren-4992.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/mcdonald-lauren-4992.jpg"
   },
   {
    "id": "h-hawkins-lee",
@@ -1078,7 +1130,9 @@
    ],
    "role": "",
    "since": "2013-01-14",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/hawkins-lee-19.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/hawkins-lee-19.jpg"
   },
   {
    "id": "h-cox-brent",
@@ -1115,7 +1169,9 @@
    ],
    "role": "",
    "since": "2023-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/cox-brent-5021.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/cox-brent-5021.jpg"
   },
   {
    "id": "h-dubnik-matt",
@@ -1154,7 +1210,9 @@
    ],
    "role": "",
    "since": "2017-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/dubnik-matt-4886.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/dubnik-matt-4886.jpg"
   },
   {
    "id": "h-mccollum-derrick",
@@ -1192,7 +1250,9 @@
    ],
    "role": "",
    "since": "2023-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/mccollum-derrick-5022.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/mccollum-derrick-5022.jpg"
   },
   {
    "id": "h-dunahoo-emory",
@@ -1231,7 +1291,9 @@
    ],
    "role": "",
    "since": "2011-12-14",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/dunahoo-emory-797.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/dunahoo-emory-797.jpg"
   },
   {
    "id": "h-erwin-chris",
@@ -1270,7 +1332,9 @@
    ],
    "role": "",
    "since": "2019-04-26",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/erwin-chris-4965.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/erwin-chris-4965.jpg"
   },
   {
    "id": "h-powell-alan",
@@ -1310,7 +1374,9 @@
    ],
    "role": "",
    "since": "1991-01-14",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/powell-alan-187.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/powell-alan-187.jpg"
   },
   {
    "id": "h-seabaugh-devan",
@@ -1348,7 +1414,9 @@
    ],
    "role": "Governor's Floor Leader",
    "since": "2021-07-21",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/seabaugh-devan-5009.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/seabaugh-devan-5009.jpg"
   },
   {
    "id": "h-campbell-lisa",
@@ -1384,7 +1452,9 @@
    ],
    "role": "",
    "since": "2023-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/campbell-lisa-5023.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/campbell-lisa-5023.jpg"
   },
   {
    "id": "h-ehrhart-ginny",
@@ -1423,7 +1493,9 @@
    ],
    "role": "Majority Caucus Secretary/Treasurer",
    "since": "2019-01-14",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/ehrhart-ginny-4937.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/ehrhart-ginny-4937.jpg"
   },
   {
    "id": "h-williams-mary-frances",
@@ -1460,7 +1532,9 @@
    ],
    "role": "",
    "since": "2019-01-14",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/williams-mary-frances-4938.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/williams-mary-frances-4938.jpg"
   },
   {
    "id": "h-wilkerson-david",
@@ -1497,7 +1571,9 @@
    ],
    "role": "",
    "since": "2011-01-10",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/wilkerson-david-760.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/wilkerson-david-760.jpg"
   },
   {
    "id": "h-cummings-terry",
@@ -1533,7 +1609,9 @@
    ],
    "role": "",
    "since": "2023-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/cummings-terry-5024.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/cummings-terry-5024.jpg"
   },
   {
    "id": "h-new-kimberly",
@@ -1571,7 +1649,9 @@
    ],
    "role": "",
    "since": "2023-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/new-kimberly-5030.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/new-kimberly-5030.jpg"
   },
   {
    "id": "h-smith-michael",
@@ -1609,7 +1689,9 @@
    ],
    "role": "",
    "since": "2013-01-14",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/smith-michael-832.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/smith-michael-832.jpg"
   },
   {
    "id": "h-sanchez-gabriel",
@@ -1645,7 +1727,9 @@
    ],
    "role": "",
    "since": "2025-01-13",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/sanchez-gabriel-5068.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/sanchez-gabriel-5068.jpg"
   },
   {
    "id": "h-adesanya-solomon",
@@ -1681,7 +1765,9 @@
    ],
    "role": "Minority Caucus Treasurer",
    "since": "2023-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/adesanya-solomon-5025.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/adesanya-solomon-5025.jpg"
   },
   {
    "id": "h-parsons-don",
@@ -1721,7 +1807,9 @@
    ],
    "role": "",
    "since": "1995-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/parsons-don-184.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/parsons-don-184.jpg"
   },
   {
    "id": "h-cooper-sharon",
@@ -1761,7 +1849,9 @@
    ],
    "role": "",
    "since": "1997-01-13",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/cooper-sharon-86.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/cooper-sharon-86.jpg"
   },
   {
    "id": "h-carson-john",
@@ -1800,7 +1890,9 @@
    ],
    "role": "",
    "since": "2011-11-01",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/carson-john-795.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/carson-john-795.jpg"
   },
   {
    "id": "h-jones-jan",
@@ -1839,7 +1931,9 @@
    ],
    "role": "Speaker Pro Tempore",
    "since": "2003-01-13",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/jones-jan-142.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/jones-jan-142.jpg"
   },
   {
    "id": "h-hilton-scott",
@@ -1880,7 +1974,9 @@
    ],
    "role": "",
    "since": "2023-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/hilton-scott-4899.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/hilton-scott-4899.jpg"
   },
   {
    "id": "h-martin-chuck",
@@ -1919,7 +2015,9 @@
    ],
    "role": "",
    "since": "2003-01-13",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/martin-chuck-164.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/martin-chuck-164.jpg"
   },
   {
    "id": "h-au-michelle",
@@ -1956,7 +2054,9 @@
    ],
    "role": "",
    "since": "2023-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/au-michelle-4983.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/au-michelle-4983.jpg"
   },
   {
    "id": "h-panitch-esther",
@@ -1992,7 +2092,9 @@
    ],
    "role": "",
    "since": "2023-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/panitch-esther-5026.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/panitch-esther-5026.jpg"
   },
   {
    "id": "h-roberts-shea",
@@ -2029,7 +2131,9 @@
    ],
    "role": "",
    "since": "2021-01-11",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/roberts-shea-4994.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/roberts-shea-4994.jpg"
   },
   {
    "id": "h-silcox-deborah",
@@ -2068,7 +2172,9 @@
    ],
    "role": "",
    "since": "2023-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/silcox-deborah-4887.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/silcox-deborah-4887.jpg"
   },
   {
    "id": "h-holland-betsy",
@@ -2105,7 +2211,9 @@
    ],
    "role": "",
    "since": "2019-01-14",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/holland-betsy-4943.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/holland-betsy-4943.jpg"
   },
   {
    "id": "h-willis-inga",
@@ -2141,7 +2249,9 @@
    ],
    "role": "",
    "since": "2023-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/willis-inga-5027.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/willis-inga-5027.jpg"
   },
   {
    "id": "h-berry-bryce",
@@ -2177,7 +2287,9 @@
    ],
    "role": "",
    "since": "2025-01-13",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/berry-bryce-5069.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/berry-bryce-5069.jpg"
   },
   {
    "id": "h-evans-stacey",
@@ -2215,7 +2327,9 @@
    ],
    "role": "",
    "since": "2021-01-11",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/evans-stacey-762.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/evans-stacey-762.jpg"
   },
   {
    "id": "h-cannon-park",
@@ -2254,7 +2368,9 @@
    ],
    "role": "Minority Caucus Secretary",
    "since": "2016-02-22",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/cannon-park-4880.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/cannon-park-4880.jpg"
   },
   {
    "id": "h-olaleye-phil",
@@ -2290,7 +2406,9 @@
    ],
    "role": "",
    "since": "2023-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/olaleye-phil-5028.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/olaleye-phil-5028.jpg"
   },
   {
    "id": "h-jones-sheila",
@@ -2328,7 +2446,9 @@
    ],
    "role": "",
    "since": "2005-01-10",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/jones-sheila-143.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/jones-sheila-143.jpg"
   },
   {
    "id": "h-mcqueen-mekyah",
@@ -2364,7 +2484,9 @@
    ],
    "role": "",
    "since": "2025-01-13",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/mcqueen-mekyah-5070.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/mcqueen-mekyah-5070.jpg"
   },
   {
    "id": "h-miller-tanya-f",
@@ -2401,7 +2523,9 @@
    ],
    "role": "Minority Caucus Chairman",
    "since": "2023-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/miller-tanya-f-5029.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/miller-tanya-f-5029.jpg"
   },
   {
    "id": "h-schofield-kim",
@@ -2439,7 +2563,9 @@
    ],
    "role": "",
    "since": "2017-12-15",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/schofield-kim-4916.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/schofield-kim-4916.jpg"
   },
   {
    "id": "h-baker-sylvia-wayfer",
@@ -2475,7 +2601,9 @@
    ],
    "role": "",
    "since": "2025-01-13",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/wayfer-baker-sylvia-5071.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/wayfer-baker-sylvia-5071.jpg"
   },
   {
    "id": "h-dawson-robert",
@@ -2512,7 +2640,9 @@
    ],
    "role": "",
    "since": "2025-01-13",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/dawson-robert-5072.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/dawson-robert-5072.jpg"
   },
   {
    "id": "h-alexander-kimberly",
@@ -2550,7 +2680,9 @@
    ],
    "role": "",
    "since": "2013-01-14",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/alexander-kimberly-806.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/alexander-kimberly-806.jpg"
   },
   {
    "id": "h-glaize-lydia",
@@ -2586,7 +2718,9 @@
    ],
    "role": "",
    "since": "2023-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/glaize-lydia-5031.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/glaize-lydia-5031.jpg"
   },
   {
    "id": "h-jackson-derrick",
@@ -2623,7 +2757,9 @@
    ],
    "role": "",
    "since": "2023-06-29",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/jackson-derrick-4891.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/jackson-derrick-4891.jpg"
   },
   {
    "id": "h-bazemore-debra",
@@ -2661,7 +2797,9 @@
    ],
    "role": "",
    "since": "2017-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/bazemore-debra-4890.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/bazemore-debra-4890.jpg"
   },
   {
    "id": "h-smith-lynn",
@@ -2701,7 +2839,9 @@
    ],
    "role": "",
    "since": "1997-01-13",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/smith-lynn-212.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/smith-lynn-212.jpg"
   },
   {
    "id": "h-howard-jutt",
@@ -2737,7 +2877,9 @@
    ],
    "role": "",
    "since": "2025-01-13",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/howard-justin-5073.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/howard-justin-5073.jpg"
   },
   {
    "id": "h-huddleston-david",
@@ -2775,7 +2917,9 @@
    ],
    "role": "",
    "since": "2023-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/huddleston-david-5033.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/huddleston-david-5033.jpg"
   },
   {
    "id": "h-bonner-josh",
@@ -2814,7 +2958,9 @@
    ],
    "role": "",
    "since": "2017-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/bonner-josh-4893.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/bonner-josh-4893.jpg"
   },
   {
    "id": "h-flournoy-robert",
@@ -2850,7 +2996,9 @@
    ],
    "role": "",
    "since": "2025-01-13",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/flournoy-robert-5074.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/flournoy-robert-5074.jpg"
   },
   {
    "id": "h-bell-eric",
@@ -2886,7 +3034,9 @@
    ],
    "role": "",
    "since": "2023-03-27",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/bell-eric-5061.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/bell-eric-5061.jpg"
   },
   {
    "id": "h-scott-sandra",
@@ -2924,7 +3074,9 @@
    ],
    "role": "",
    "since": "2011-01-10",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/scott-sandra-766.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/scott-sandra-766.jpg"
   },
   {
    "id": "h-burnough-rhonda",
@@ -2961,7 +3113,9 @@
    ],
    "role": "",
    "since": "2017-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/burnough-rhonda-4895.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/burnough-rhonda-4895.jpg"
   },
   {
    "id": "h-douglas-demetrius",
@@ -3000,7 +3154,9 @@
    ],
    "role": "",
    "since": "2013-01-14",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/douglas-demetrius-817.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/douglas-demetrius-817.jpg"
   },
   {
    "id": "h-neal-yasmin",
@@ -3037,7 +3193,9 @@
    ],
    "role": "",
    "since": "2021-01-11",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/neal-yasmin-765.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/neal-yasmin-765.jpg"
   },
   {
    "id": "h-tran-long",
@@ -3073,7 +3231,9 @@
    ],
    "role": "",
    "since": "2023-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/tran-long-5034.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/tran-long-5034.jpg"
   },
   {
    "id": "h-kahaian-noelle",
@@ -3109,7 +3269,9 @@
    ],
    "role": "",
    "since": "2025-01-13",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/kahaian-noelle-5075.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/kahaian-noelle-5075.jpg"
   },
   {
    "id": "h-mathiak-karen",
@@ -3149,7 +3311,9 @@
    ],
    "role": "",
    "since": "2017-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/mathiak-karen-4894.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/mathiak-karen-4894.jpg"
   },
   {
    "id": "h-lupton-karen",
@@ -3185,7 +3349,9 @@
    ],
    "role": "",
    "since": "2023-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/lupton-karen-5035.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/lupton-karen-5035.jpg"
   },
   {
    "id": "h-oliver-mary-margaret",
@@ -3224,7 +3390,9 @@
    ],
    "role": "",
    "since": "2003-01-13",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/oliver-mary-margaret-181.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/oliver-mary-margaret-181.jpg"
   },
   {
    "id": "h-drenner-karla",
@@ -3264,7 +3432,9 @@
    ],
    "role": "",
    "since": "2001-01-08",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/drenner-karla-95.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/drenner-karla-95.jpg"
   },
   {
    "id": "h-barnes-imani",
@@ -3300,7 +3470,9 @@
    ],
    "role": "",
    "since": "2023-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/barnes-imani-5037.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/barnes-imani-5037.jpg"
   },
   {
    "id": "h-davis-viola",
@@ -3338,7 +3510,9 @@
    ],
    "role": "",
    "since": "2019-01-14",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/davis-viola-4947.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/davis-viola-4947.jpg"
   },
   {
    "id": "h-mitchell-billy",
@@ -3376,7 +3550,9 @@
    ],
    "role": "",
    "since": "2003-01-13",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/mitchell-billy-172.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/mitchell-billy-172.jpg"
   },
   {
    "id": "h-crawford-omari",
@@ -3412,7 +3588,9 @@
    ],
    "role": "",
    "since": "2023-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/crawford-omari-5036.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/crawford-omari-5036.jpg"
   },
   {
    "id": "h-draper-saira",
@@ -3448,7 +3626,9 @@
    ],
    "role": "Minority Caucus Chief Deputy Whip",
    "since": "2023-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/draper-saira-5038.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/draper-saira-5038.jpg"
   },
   {
    "id": "h-moore-angela",
@@ -3484,7 +3664,9 @@
    ],
    "role": "",
    "since": "2021-03-16",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/moore-angela-5008.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/moore-angela-5008.jpg"
   },
   {
    "id": "h-taylor-rhonda",
@@ -3521,7 +3703,9 @@
    ],
    "role": "",
    "since": "2021-01-11",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/taylor-rhonda-4998.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/taylor-rhonda-4998.jpg"
   },
   {
    "id": "h-carter-doreen",
@@ -3559,7 +3743,9 @@
    ],
    "role": "",
    "since": "2015-11-12",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/carter-doreen-3877.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/carter-doreen-3877.jpg"
   },
   {
    "id": "h-bennett-karen",
@@ -3611,7 +3797,9 @@
    "committees": [],
    "role": "",
    "since": "2026-04-18",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/mason-venola-5095.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/mason-venola-5095.jpg"
   },
   {
    "id": "h-kendrick-dar-shun",
@@ -3648,7 +3836,9 @@
    ],
    "role": "",
    "since": "2011-01-10",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/kendrick-dar-shun-770.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/kendrick-dar-shun-770.jpg"
   },
   {
    "id": "h-beckles-arlene",
@@ -3684,7 +3874,9 @@
    ],
    "role": "",
    "since": "2025-01-13",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/beckles-arlene-5076.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/beckles-arlene-5076.jpg"
   },
   {
    "id": "h-romman-ruwa",
@@ -3720,7 +3912,9 @@
    ],
    "role": "",
    "since": "2023-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/romman-ruwa-5039.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/romman-ruwa-5039.jpg"
   },
   {
    "id": "h-lim-marvin",
@@ -3757,7 +3951,9 @@
    ],
    "role": "",
    "since": "2021-01-11",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/lim-marvin-4999.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/lim-marvin-4999.jpg"
   },
   {
    "id": "h-reeves-matt",
@@ -3794,7 +3990,9 @@
    ],
    "role": "",
    "since": "2023-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/reeves-matt-5040.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/reeves-matt-5040.jpg"
   },
   {
    "id": "h-clark-david",
@@ -3834,7 +4032,9 @@
    ],
    "role": "",
    "since": "2014-01-12",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/clark-david-867.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/clark-david-867.jpg"
   },
   {
    "id": "h-holcomb-scott",
@@ -3875,7 +4075,9 @@
    ],
    "role": "",
    "since": "2011-01-10",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/holcomb-scott-769.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/holcomb-scott-769.jpg"
   },
   {
    "id": "h-okoye-gabe",
@@ -3911,7 +4113,9 @@
    ],
    "role": "",
    "since": "2023-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/okoye-gabe-5041.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/okoye-gabe-5041.jpg"
   },
   {
    "id": "h-hong-soo",
@@ -3947,7 +4151,9 @@
    ],
    "role": "Majority Caucus Vice-Chairman",
    "since": "2023-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/hong-soo-5042.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/hong-soo-5042.jpg"
   },
   {
    "id": "h-efstration-chuck",
@@ -3988,7 +4194,9 @@
    ],
    "role": "Majority Leader",
    "since": "2013-12-13",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/efstration-chuck-846.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/efstration-chuck-846.jpg"
   },
   {
    "id": "h-donatucci-sandy",
@@ -4024,7 +4232,9 @@
    ],
    "role": "",
    "since": "2025-01-13",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/donatucci-sandy-5077.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/donatucci-sandy-5077.jpg"
   },
   {
    "id": "h-ali-akbar",
@@ -4060,7 +4270,9 @@
    ],
    "role": "",
    "since": "2025-12-18",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/ali-akbar-5089.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/ali-akbar-5089.jpg"
   },
   {
    "id": "h-hutchinson-shelly",
@@ -4120,7 +4332,9 @@
    ],
    "role": "Minority Caucus Whip",
    "since": "2017-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/park-sam-4901.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/park-sam-4901.jpg"
   },
   {
    "id": "h-clark-jasmine",
@@ -4158,7 +4372,9 @@
    ],
    "role": "",
    "since": "2019-01-14",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/clark-jasmine-4953.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/clark-jasmine-4953.jpg"
   },
   {
    "id": "h-mcclain-dewey",
@@ -4195,7 +4411,9 @@
    ],
    "role": "",
    "since": "2013-12-05",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/mcclain-dewey-845.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/mcclain-dewey-845.jpg"
   },
   {
    "id": "h-adeyina-segun",
@@ -4231,7 +4449,9 @@
    ],
    "role": "",
    "since": "2023-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/adeyina-segun-5044.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/adeyina-segun-5044.jpg"
   },
   {
    "id": "h-martinez-reynaldo",
@@ -4268,7 +4488,9 @@
    ],
    "role": "",
    "since": "2023-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/martinez-reynaldo--rey--5045.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/martinez-reynaldo--rey--5045.jpg"
   },
   {
    "id": "h-williamson-bruce",
@@ -4308,7 +4530,9 @@
    ],
    "role": "Majority Caucus Chairman",
    "since": "2011-01-10",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/williamson-bruce-778.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/williamson-bruce-778.jpg"
   },
   {
    "id": "h-henderson-sharon",
@@ -4345,7 +4569,9 @@
    ],
    "role": "Suspended from office by executive order, Jan. 22, 2026",
    "since": "2021-01-11",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/henderson-sharon-5003.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/henderson-sharon-5003.jpg"
   },
   {
    "id": "h-fleming-tim",
@@ -4382,7 +4608,9 @@
    ],
    "role": "",
    "since": "2023-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/fleming-tim-5046.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/fleming-tim-5046.jpg"
   },
   {
    "id": "h-lewis-ward-regina",
@@ -4419,7 +4647,9 @@
    ],
    "role": "",
    "since": "2021-01-11",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/lewis-ward-regina-5001.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/lewis-ward-regina-5001.jpg"
   },
   {
    "id": "h-holly-el-mahdi",
@@ -4457,7 +4687,9 @@
    ],
    "role": "",
    "since": "2019-01-14",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/holly-el-mahdi-4954.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/holly-el-mahdi-4954.jpg"
   },
   {
    "id": "h-santos-mary-ann",
@@ -4493,7 +4725,9 @@
    ],
    "role": "",
    "since": "2025-01-13",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/santos-mary-ann-5078.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/santos-mary-ann-5078.jpg"
   },
   {
    "id": "h-crowe-clint",
@@ -4532,7 +4766,9 @@
    ],
    "role": "",
    "since": "2021-01-11",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/crowe-clint-5002.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/crowe-clint-5002.jpg"
   },
   {
    "id": "h-persinger-holt",
@@ -4569,7 +4805,9 @@
    ],
    "role": "",
    "since": "2023-03-06",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/persinger-holt-5060.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/persinger-holt-5060.jpg"
   },
   {
    "id": "h-gaines-houston",
@@ -4610,7 +4848,9 @@
    ],
    "role": "",
    "since": "2019-01-14",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/gaines-houston-4955.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/gaines-houston-4955.jpg"
   },
   {
    "id": "h-gisler-eric",
@@ -4646,7 +4886,9 @@
    ],
    "role": "",
    "since": "2026-01-08",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/gisler-eric-5091.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/gisler-eric-5091.jpg"
   },
   {
    "id": "h-wiedower-marcus",
@@ -4706,7 +4948,9 @@
    ],
    "role": "Minority Caucus Vice-Chairman",
    "since": "2013-01-14",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/frye-spencer-819.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/frye-spencer-819.jpg"
   },
   {
    "id": "h-leverett-rob",
@@ -4744,7 +4988,9 @@
    ],
    "role": "Majority Caucus Chief Deputy Whip",
    "since": "2021-01-11",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/leverett-rob-4993.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/leverett-rob-4993.jpg"
   },
   {
    "id": "h-rhodes-trey",
@@ -4782,7 +5028,9 @@
    ],
    "role": "",
    "since": "2015-01-10",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/rhodes-trey-876.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/rhodes-trey-876.jpg"
   },
   {
    "id": "h-richardson-gary",
@@ -4818,7 +5066,9 @@
    ],
    "role": "",
    "since": "2024-03-20",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/richardson-gary-5063.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/richardson-gary-5063.jpg"
   },
   {
    "id": "h-myles-l-c",
@@ -4854,7 +5104,9 @@
    ],
    "role": "",
    "since": "2025-01-13",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/myles-lc-5079.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/myles-lc-5079.jpg"
   },
   {
    "id": "h-newton-mark",
@@ -4894,7 +5146,9 @@
    ],
    "role": "",
    "since": "2017-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/newton-mark-4902.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/newton-mark-4902.jpg"
   },
   {
    "id": "h-jackson-mack",
@@ -4934,7 +5188,9 @@
    ],
    "role": "",
    "since": "2009-01-12",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/jackson-mack-738.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/jackson-mack-738.jpg"
   },
   {
    "id": "h-howard-karlton",
@@ -4970,7 +5226,9 @@
    ],
    "role": "",
    "since": "2023-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/howard-karlton-5056.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/howard-karlton-5056.jpg"
   },
   {
    "id": "h-heffner-lynn",
@@ -5022,7 +5280,9 @@
    "committees": [],
    "role": "",
    "since": "2026-04-15",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/nelson-sheila-4903.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/nelson-sheila-4903.jpg"
   },
   {
    "id": "h-clifton-rob",
@@ -5059,7 +5319,9 @@
    ],
    "role": "",
    "since": "2025-01-13",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/clifton-rob-5080.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/clifton-rob-5080.jpg"
   },
   {
    "id": "h-prince-brian",
@@ -5099,7 +5361,9 @@
    ],
    "role": "",
    "since": "2013-12-16",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/prince-brian-847.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/prince-brian-847.jpg"
   },
   {
    "id": "h-mathis-danny",
@@ -5139,7 +5403,9 @@
    ],
    "role": "",
    "since": "2019-01-14",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/mathis-danny-4959.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/mathis-danny-4959.jpg"
   },
   {
    "id": "h-dickey-robert",
@@ -5179,7 +5445,9 @@
    ],
    "role": "",
    "since": "2011-02-23",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/dickey-robert-791.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/dickey-robert-791.jpg"
   },
   {
    "id": "h-camp-beth",
@@ -5216,7 +5484,9 @@
    ],
    "role": "",
    "since": "2021-01-11",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/camp-beth-5004.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/camp-beth-5004.jpg"
   },
   {
    "id": "h-jenkins-david",
@@ -5256,7 +5526,9 @@
    ],
    "role": "",
    "since": "2021-01-11",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/jenkins-david-5005.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/jenkins-david-5005.jpg"
   },
   {
    "id": "h-buckner-debbie",
@@ -5295,7 +5567,9 @@
    ],
    "role": "",
    "since": "2003-01-13",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/buckner-debbie-71.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/buckner-debbie-71.jpg"
   },
   {
    "id": "h-smith-vance",
@@ -5335,7 +5609,9 @@
    ],
    "role": "",
    "since": "2019-01-14",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/smith-vance-215.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/smith-vance-215.jpg"
   },
   {
    "id": "h-rice-carmen",
@@ -5372,7 +5648,9 @@
    ],
    "role": "",
    "since": "2024-05-15",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/rice-carmen-5064.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/rice-carmen-5064.jpg"
   },
   {
    "id": "h-reese-tremaine-teddy",
@@ -5409,7 +5687,9 @@
    ],
    "role": "",
    "since": "2023-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/reese-tremaine-teddy-5050.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/reese-tremaine-teddy-5050.jpg"
   },
   {
    "id": "h-hugley-carolyn",
@@ -5448,7 +5728,9 @@
    ],
    "role": "Minority Leader",
    "since": "1993-01-11",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/hugley-carolyn-133.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/hugley-carolyn-133.jpg"
   },
   {
    "id": "h-paris-miriam",
@@ -5486,7 +5768,9 @@
    ],
    "role": "",
    "since": "2017-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/paris-miriam-794.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/paris-miriam-794.jpg"
   },
   {
    "id": "h-jones-anissa",
@@ -5522,7 +5806,9 @@
    ],
    "role": "",
    "since": "2025-01-13",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/jones-anissa-5081.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/jones-anissa-5081.jpg"
   },
   {
    "id": "h-washburn-dale",
@@ -5562,7 +5848,9 @@
    ],
    "role": "",
    "since": "2019-01-14",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/washburn-dale-4958.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/washburn-dale-4958.jpg"
   },
   {
    "id": "h-herring-tangie",
@@ -5599,7 +5887,9 @@
    ],
    "role": "",
    "since": "2025-01-13",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/herring-tangie-5082.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/herring-tangie-5082.jpg"
   },
   {
    "id": "h-blackmon-shaw",
@@ -5641,7 +5931,9 @@
    ],
    "role": "",
    "since": "2015-08-20",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/blackmon-shaw-1878.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/blackmon-shaw-1878.jpg"
   },
   {
    "id": "h-ballard-bethany",
@@ -5678,7 +5970,9 @@
    ],
    "role": "",
    "since": "2023-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/ballard-bethany-5051.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/ballard-bethany-5051.jpg"
   },
   {
    "id": "h-williams-noel",
@@ -5718,7 +6012,9 @@
    ],
    "role": "",
    "since": "2019-01-14",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/williams--jr-noel-4960.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/williams--jr-noel-4960.jpg"
   },
   {
    "id": "h-griffin-floyd",
@@ -5754,7 +6050,9 @@
    ],
    "role": "",
    "since": "2025-01-13",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/griffin-floyd-5083.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/griffin-floyd-5083.jpg"
   },
   {
    "id": "h-stinson-patty-marie",
@@ -5795,7 +6093,9 @@
    ],
    "role": "",
    "since": "2013-01-14",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/stinson-patty-marie-811.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/stinson-patty-marie-811.jpg"
   },
   {
    "id": "h-cheokas-mike",
@@ -5834,7 +6134,9 @@
    ],
    "role": "",
    "since": "2019-01-14",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/cheokas-mike-81.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/cheokas-mike-81.jpg"
   },
   {
    "id": "h-yearta-bill",
@@ -5872,7 +6174,9 @@
    ],
    "role": "",
    "since": "2019-12-24",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/yearta-bill-4969.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/yearta-bill-4969.jpg"
   },
   {
    "id": "h-sampson-david",
@@ -5908,7 +6212,9 @@
    ],
    "role": "",
    "since": "2023-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/sampson-david-5052.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/sampson-david-5052.jpg"
   },
   {
    "id": "h-greene-gerald",
@@ -5947,7 +6253,9 @@
    ],
    "role": "",
    "since": "1983-01-10",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/greene-gerald-115.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/greene-gerald-115.jpg"
   },
   {
    "id": "h-hatchett-matt",
@@ -5987,7 +6295,9 @@
    ],
    "role": "",
    "since": "2011-01-10",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/hatchett-matt-781.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/hatchett-matt-781.jpg"
   },
   {
    "id": "h-hagan-leesa",
@@ -6026,7 +6336,9 @@
    ],
    "role": "",
    "since": "2021-07-22",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/hagan-leesa-5010.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/hagan-leesa-5010.jpg"
   },
   {
    "id": "h-werkheiser-bill",
@@ -6065,7 +6377,9 @@
    ],
    "role": "",
    "since": "2014-01-12",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/werkheiser-bill-863.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/werkheiser-bill-863.jpg"
   },
   {
    "id": "h-parrish-butch",
@@ -6105,7 +6419,9 @@
    ],
    "role": "",
    "since": "1985-01-14",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/parrish-butch-183.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/parrish-butch-183.jpg"
   },
   {
    "id": "h-burns-jon",
@@ -6136,7 +6452,9 @@
    "committees": [],
    "role": "Speaker of the House",
    "since": "2005-01-10",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/burns-jon-73.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/burns-jon-73.jpg"
   },
   {
    "id": "h-franklin-lehman",
@@ -6173,7 +6491,9 @@
    ],
    "role": "",
    "since": "2023-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/franklin-lehman-5053.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/franklin-lehman-5053.jpg"
   },
   {
    "id": "h-hitchens-bill",
@@ -6212,7 +6532,9 @@
    ],
    "role": "",
    "since": "2013-01-14",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/hitchens-bill-823.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/hitchens-bill-823.jpg"
   },
   {
    "id": "h-gilliard-carl",
@@ -6251,7 +6573,9 @@
    ],
    "role": "",
    "since": "2016-05-05",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/gilliard-carl-4881.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/gilliard-carl-4881.jpg"
   },
   {
    "id": "h-westbrook-anne-allen",
@@ -6287,7 +6611,9 @@
    ],
    "role": "",
    "since": "2023-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/westbrook-anne-allen-5054.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/westbrook-anne-allen-5054.jpg"
   },
   {
    "id": "h-stephens-ron",
@@ -6326,7 +6652,9 @@
    ],
    "role": "",
    "since": "1997-07-20",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/stephens-ron-219.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/stephens-ron-219.jpg"
   },
   {
    "id": "h-jackson-edna",
@@ -6364,7 +6692,9 @@
    ],
    "role": "",
    "since": "2021-11-10",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/jackson-edna-5011.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/jackson-edna-5011.jpg"
   },
   {
    "id": "h-petrea-jesse",
@@ -6404,7 +6734,9 @@
    ],
    "role": "",
    "since": "2014-01-12",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/petrea-jesse-862.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/petrea-jesse-862.jpg"
   },
   {
    "id": "h-deloach-buddy",
@@ -6445,7 +6777,9 @@
    ],
    "role": "",
    "since": "2021-01-11",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/deloach-buddy-303.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/deloach-buddy-303.jpg"
   },
   {
    "id": "h-williams-al",
@@ -6485,7 +6819,9 @@
    ],
    "role": "",
    "since": "2003-01-13",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/williams-al-230.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/williams-al-230.jpg"
   },
   {
    "id": "h-o-steen-angie",
@@ -6521,7 +6857,9 @@
    ],
    "role": "",
    "since": "2025-01-13",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/o-steen-angie-5084.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/o-steen-angie-5084.jpg"
   },
   {
    "id": "h-ford-jaclyn",
@@ -6557,7 +6895,9 @@
    ],
    "role": "",
    "since": "2025-01-13",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/ford-jaclyn-5085.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/ford-jaclyn-5085.jpg"
   },
   {
    "id": "h-campbell-joe",
@@ -6597,7 +6937,9 @@
    ],
    "role": "",
    "since": "2020-02-06",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/campbell-joe-4970.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/campbell-joe-4970.jpg"
   },
   {
    "id": "h-cannon-chas",
@@ -6637,7 +6979,9 @@
    ],
    "role": "",
    "since": "2023-02-06",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/cannon-charles--chas--5058.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/cannon-charles--chas--5058.jpg"
   },
   {
    "id": "h-taylor-darlene",
@@ -6677,7 +7021,9 @@
    ],
    "role": "",
    "since": "2011-01-10",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/taylor-darlene-786.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/taylor-darlene-786.jpg"
   },
   {
    "id": "h-corbett-john",
@@ -6716,7 +7062,9 @@
    ],
    "role": "",
    "since": "2014-01-12",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/corbett-john-859.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/corbett-john-859.jpg"
   },
   {
    "id": "h-lahood-john",
@@ -6755,7 +7103,9 @@
    ],
    "role": "",
    "since": "2018-02-20",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/lahood-john-4923.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/lahood-john-4923.jpg"
   },
   {
    "id": "h-burchett-james",
@@ -6796,7 +7146,9 @@
    ],
    "role": "Majority Caucus Whip",
    "since": "2019-03-18",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/burchett-james-4967.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/burchett-james-4967.jpg"
   },
   {
    "id": "h-payton-alvin",
@@ -6828,7 +7180,9 @@
    "committees": [],
    "role": "",
    "since": "2026-06-16",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/payton-alvin-5096.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/payton-alvin-5096.jpg"
   },
   {
    "id": "h-sharper-dexter",
@@ -6887,7 +7241,9 @@
    ],
    "role": "",
    "since": "2019-01-14",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/meeks-steven-4961.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/meeks-steven-4961.jpg"
   },
   {
    "id": "h-townsend-rick",
@@ -6924,7 +7280,9 @@
    ],
    "role": "",
    "since": "2023-01-09",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/townsend-rick-5055.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/townsend-rick-5055.jpg"
   },
   {
    "id": "h-sainz-steven",
@@ -6964,7 +7322,9 @@
    ],
    "role": "",
    "since": "2019-01-14",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/sainz-steven-4962.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/sainz-steven-4962.jpg"
   },
   {
    "id": "s-watson-ben",
@@ -6985,7 +7345,9 @@
    "current": true,
    "left": "",
    "county": "Bryan, Chatham and Liberty counties",
-   "url": "https://www.legis.ga.gov/members/senate/784"
+   "url": "https://www.legis.ga.gov/members/senate/784",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/watson-ben-784.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/watson-ben-784.jpg"
   },
   {
    "id": "s-mallow-derek",
@@ -7006,7 +7368,9 @@
    "current": true,
    "left": "",
    "county": "Chatham County",
-   "url": "https://www.legis.ga.gov/members/senate/5007"
+   "url": "https://www.legis.ga.gov/members/senate/5007",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/mallow-derek-5007.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/mallow-derek-5007.jpg"
   },
   {
    "id": "s-hodges-mike",
@@ -7027,7 +7391,9 @@
    "current": true,
    "left": "",
    "county": "Brantley, Camden, Charlton, Glynn, McIntosh and Ware counties",
-   "url": "https://www.legis.ga.gov/members/senate/5013"
+   "url": "https://www.legis.ga.gov/members/senate/5013",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/hodges-mike-5013.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/hodges-mike-5013.jpg"
   },
   {
    "id": "s-hickman-billy",
@@ -7048,7 +7414,9 @@
    "current": true,
    "left": "",
    "county": "Bulloch, Candler, Chatham, Effingham and Evans counties",
-   "url": "https://www.legis.ga.gov/members/senate/4972"
+   "url": "https://www.legis.ga.gov/members/senate/4972",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/hickman-billy-4972.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/hickman-billy-4972.jpg"
   },
   {
    "id": "s-rahman-sheikh",
@@ -7069,7 +7437,9 @@
    "current": true,
    "left": "",
    "county": "Gwinnett County",
-   "url": "https://www.legis.ga.gov/members/senate/4924"
+   "url": "https://www.legis.ga.gov/members/senate/4924",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/rahman-sheikh-4924.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/rahman-sheikh-4924.jpg"
   },
   {
    "id": "s-brass-matt",
@@ -7090,7 +7460,9 @@
    "current": true,
    "left": "",
    "county": "Carroll, Coweta and Heard counties",
-   "url": "https://www.legis.ga.gov/members/senate/4907"
+   "url": "https://www.legis.ga.gov/members/senate/4907",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/brass-matt-4907.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/brass-matt-4907.jpg"
   },
   {
    "id": "s-carden-adrienne-white",
@@ -7111,7 +7483,9 @@
    "current": true,
    "left": "",
    "county": "Gwinnett County",
-   "url": "https://www.legis.ga.gov/members/senate/5097"
+   "url": "https://www.legis.ga.gov/members/senate/5097",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/carden-adrienne-white-5097.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/carden-adrienne-white-5097.jpg"
   },
   {
    "id": "s-parkes-nabilah",
@@ -7152,7 +7526,9 @@
    "current": true,
    "left": "",
    "county": "Atkinson, Clinch, Echols, Lanier, Lowndes, Pierce and Ware counties",
-   "url": "https://www.legis.ga.gov/members/senate/4977"
+   "url": "https://www.legis.ga.gov/members/senate/4977",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/goodman-russ-4977.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/goodman-russ-4977.jpg"
   },
   {
    "id": "s-merritt-nikki",
@@ -7173,7 +7549,9 @@
    "current": true,
    "left": "",
    "county": "Gwinnett County",
-   "url": "https://www.legis.ga.gov/members/senate/4978"
+   "url": "https://www.legis.ga.gov/members/senate/4978",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/merritt-nikki-4978.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/merritt-nikki-4978.jpg"
   },
   {
    "id": "s-jones-emanuel",
@@ -7194,7 +7572,9 @@
    "current": true,
    "left": "",
    "county": "DeKalb and Henry counties",
-   "url": "https://www.legis.ga.gov/members/senate/28"
+   "url": "https://www.legis.ga.gov/members/senate/28",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/jones-emanuel-28.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/jones-emanuel-28.jpg"
   },
   {
    "id": "s-watson-sam",
@@ -7215,7 +7595,9 @@
    "current": true,
    "left": "",
    "county": "Brooks, Colquitt, Cook, Decatur, Grady, Seminole and Thomas counties",
-   "url": "https://www.legis.ga.gov/members/senate/837"
+   "url": "https://www.legis.ga.gov/members/senate/837",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/watson-sam-837.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/watson-sam-837.jpg"
   },
   {
    "id": "s-sims-freddie-powell",
@@ -7236,7 +7618,9 @@
    "current": true,
    "left": "",
    "county": "Baker, Calhoun, Clay, Dougherty, Early, Miller, Mitchell, Quitman, Randolph, Stewart, Sumter, Terrell and Webster counties",
-   "url": "https://www.legis.ga.gov/members/senate/209"
+   "url": "https://www.legis.ga.gov/members/senate/209",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/sims-freddie-209.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/sims-freddie-209.jpg"
   },
   {
    "id": "s-summers-carden",
@@ -7257,7 +7641,9 @@
    "current": true,
    "left": "",
    "county": "Ben Hill, Berrien, Coffee, Crisp, Irwin, Lee, Tift, Turner and Worth counties",
-   "url": "https://www.legis.ga.gov/members/senate/4971"
+   "url": "https://www.legis.ga.gov/members/senate/4971",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/summers-carden-4971.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/summers-carden-4971.jpg"
   },
   {
    "id": "s-mclaurin-josh",
@@ -7278,7 +7664,9 @@
    "current": true,
    "left": "",
    "county": "Fulton County",
-   "url": "https://www.legis.ga.gov/members/senate/4942"
+   "url": "https://www.legis.ga.gov/members/senate/4942",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/mclaurin-josh-4942.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/mclaurin-josh-4942.jpg"
   },
   {
    "id": "s-harbison-ed",
@@ -7299,7 +7687,9 @@
    "current": true,
    "left": "",
    "county": "Chattahoochee, Macon, Marion, Muscogee, Schley, Talbot and Taylor counties",
-   "url": "https://www.legis.ga.gov/members/senate/17"
+   "url": "https://www.legis.ga.gov/members/senate/17",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/harbison-ed-17.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/harbison-ed-17.jpg"
   },
   {
    "id": "s-harbin-marty",
@@ -7320,7 +7710,9 @@
    "current": true,
    "left": "",
    "county": "Fayette, Lamar, Pike and Spalding counties",
-   "url": "https://www.legis.ga.gov/members/senate/850"
+   "url": "https://www.legis.ga.gov/members/senate/850",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/harbin-marty-850.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/harbin-marty-850.jpg"
   },
   {
    "id": "s-davenport-gail",
@@ -7341,7 +7733,9 @@
    "current": true,
    "left": "",
    "county": "Clayton and Henry counties",
-   "url": "https://www.legis.ga.gov/members/senate/10"
+   "url": "https://www.legis.ga.gov/members/senate/10",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/davenport-gail-10.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/davenport-gail-10.jpg"
   },
   {
    "id": "s-kennedy-john-f",
@@ -7384,7 +7778,9 @@
    "county": "Bibb, Crawford, Houston, Monroe, Peach and Upson counties",
    "url": "https://www.legis.ga.gov/members/senate/5093",
    "since": "2026-02-24",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/mcneel-steven-5093.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/mcneel-steven-5093.jpg"
   },
   {
    "id": "s-tillery-blake",
@@ -7405,7 +7801,9 @@
    "current": true,
    "left": "",
    "county": "Appling, Bacon, Coffee, Jeff Davis, Long, Montgomery, Tattnall, Telfair, Toombs, Wayne and Wheeler counties",
-   "url": "https://www.legis.ga.gov/members/senate/4908"
+   "url": "https://www.legis.ga.gov/members/senate/4908",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/tillery-blake-4908.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/tillery-blake-4908.jpg"
   },
   {
    "id": "s-walker-larry",
@@ -7426,7 +7824,9 @@
    "current": true,
    "left": "",
    "county": "Bleckley, Dodge, Dooly, Houston, Laurens, Pulaski, Treutlen and Wilcox counties",
-   "url": "https://www.legis.ga.gov/members/senate/4878"
+   "url": "https://www.legis.ga.gov/members/senate/4878",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/walker--iii-larry-4878.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/walker--iii-larry-4878.jpg"
   },
   {
    "id": "s-beach-brandon",
@@ -7469,7 +7869,9 @@
    "county": "Cherokee and Fulton counties",
    "url": "https://www.legis.ga.gov/members/senate/5088",
    "since": "2025-10-14",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/dickerson-jason-5088.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/dickerson-jason-5088.jpg"
   },
   {
    "id": "s-jones-harold",
@@ -7490,7 +7892,9 @@
    "current": true,
    "left": "",
    "county": "Richmond County",
-   "url": "https://www.legis.ga.gov/members/senate/851"
+   "url": "https://www.legis.ga.gov/members/senate/851",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/jones-ii-harold-851.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/jones-ii-harold-851.jpg"
   },
   {
    "id": "s-burns-max",
@@ -7511,7 +7915,9 @@
    "current": true,
    "left": "",
    "county": "Burke, Columbia, Emanuel, Glascock, Jefferson, Jenkins, McDuffie, Richmond, Screven, Taliaferro and Warren counties",
-   "url": "https://www.legis.ga.gov/members/senate/4979"
+   "url": "https://www.legis.ga.gov/members/senate/4979",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/burns-max-4979.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/burns-max-4979.jpg"
   },
   {
    "id": "s-anderson-lee",
@@ -7532,7 +7938,9 @@
    "current": true,
    "left": "",
    "county": "Columbia, Elbert, Greene, Hart, Lincoln, Oglethorpe and Wilkes counties",
-   "url": "https://www.legis.ga.gov/members/senate/723"
+   "url": "https://www.legis.ga.gov/members/senate/723",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/anderson-lee-723.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/anderson-lee-723.jpg"
   },
   {
    "id": "s-williams-rick",
@@ -7553,7 +7961,9 @@
    "current": true,
    "left": "",
    "county": "Baldwin, Bibb, Butts, Henry, Jasper, Jones and Putnam counties",
-   "url": "https://www.legis.ga.gov/members/senate/4905"
+   "url": "https://www.legis.ga.gov/members/senate/4905",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/williams-rick-4905.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/williams-rick-4905.jpg"
   },
   {
    "id": "s-lucas-david",
@@ -7574,7 +7984,9 @@
    "current": true,
    "left": "",
    "county": "Bibb, Hancock, Houston, Johnson, Twiggs, Washington and Wilkinson counties",
-   "url": "https://www.legis.ga.gov/members/senate/157"
+   "url": "https://www.legis.ga.gov/members/senate/157",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/lucas-david-157.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/lucas-david-157.jpg"
   },
   {
    "id": "s-dolezal-greg",
@@ -7595,7 +8007,9 @@
    "current": true,
    "left": "",
    "county": "Forsyth County",
-   "url": "https://www.legis.ga.gov/members/senate/4925"
+   "url": "https://www.legis.ga.gov/members/senate/4925",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/dolezal-greg-4925.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/dolezal-greg-4925.jpg"
   },
   {
    "id": "s-james-donzella",
@@ -7616,7 +8030,9 @@
    "current": true,
    "left": "",
    "county": "Cobb, Douglas and Fulton counties",
-   "url": "https://www.legis.ga.gov/members/senate/372"
+   "url": "https://www.legis.ga.gov/members/senate/372",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/james-donzella-372.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/james-donzella-372.jpg"
   },
   {
    "id": "s-robertson-randy",
@@ -7637,7 +8053,9 @@
    "current": true,
    "left": "",
    "county": "Harris, Meriwether, Muscogee and Troup counties",
-   "url": "https://www.legis.ga.gov/members/senate/4926"
+   "url": "https://www.legis.ga.gov/members/senate/4926",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/robertson-randy-4926.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/robertson-randy-4926.jpg"
   },
   {
    "id": "s-bearden-timothy",
@@ -7658,7 +8076,9 @@
    "current": true,
    "left": "",
    "county": "Carroll, Douglas, Haralson and Paulding counties",
-   "url": "https://www.legis.ga.gov/members/senate/62"
+   "url": "https://www.legis.ga.gov/members/senate/62",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/bearden-timothy-62.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/bearden-timothy-62.jpg"
   },
   {
    "id": "s-anavitarte-jason",
@@ -7679,7 +8099,9 @@
    "current": true,
    "left": "",
    "county": "Paulding and Polk counties",
-   "url": "https://www.legis.ga.gov/members/senate/4980"
+   "url": "https://www.legis.ga.gov/members/senate/4980",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/anavitarte-jason-4980.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/anavitarte-jason-4980.jpg"
   },
   {
    "id": "s-kirkpatrick-kay",
@@ -7700,7 +8122,9 @@
    "current": true,
    "left": "",
    "county": "Cherokee and Cobb counties",
-   "url": "https://www.legis.ga.gov/members/senate/4910"
+   "url": "https://www.legis.ga.gov/members/senate/4910",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/kirkpatrick-kay-4910.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/kirkpatrick-kay-4910.jpg"
   },
   {
    "id": "s-rhett-michael",
@@ -7721,7 +8145,9 @@
    "current": true,
    "left": "",
    "county": "Cobb County",
-   "url": "https://www.legis.ga.gov/members/senate/855"
+   "url": "https://www.legis.ga.gov/members/senate/855",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/rhett-michael--doc--855.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/rhett-michael--doc--855.jpg"
   },
   {
    "id": "s-wicks-kenya",
@@ -7742,7 +8168,9 @@
    "current": true,
    "left": "",
    "county": "Clayton and Fayette counties",
-   "url": "https://www.legis.ga.gov/members/senate/5065"
+   "url": "https://www.legis.ga.gov/members/senate/5065",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/wicks-kenya-5065.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/wicks-kenya-5065.jpg"
   },
   {
    "id": "s-esteves-jason",
@@ -7785,7 +8213,9 @@
    "county": "Cobb and Fulton counties",
    "url": "https://www.legis.ga.gov/members/senate/5090",
    "since": "2025-12-31",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/howard-jaha-5090.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/howard-jaha-5090.jpg"
   },
   {
    "id": "s-orrock-nan",
@@ -7806,7 +8236,9 @@
    "current": true,
    "left": "",
    "county": "Fulton County",
-   "url": "https://www.legis.ga.gov/members/senate/33"
+   "url": "https://www.legis.ga.gov/members/senate/33",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/orrock-nan-33.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/orrock-nan-33.jpg"
   },
   {
    "id": "s-setzler-ed",
@@ -7827,7 +8259,9 @@
    "current": true,
    "left": "",
    "county": "Bartow and Cobb counties",
-   "url": "https://www.legis.ga.gov/members/senate/203"
+   "url": "https://www.legis.ga.gov/members/senate/203",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/setzler-ed-203.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/setzler-ed-203.jpg"
   },
   {
    "id": "s-kemp-rashaun",
@@ -7848,7 +8282,9 @@
    "current": true,
    "left": "",
    "county": "Fulton County",
-   "url": "https://www.legis.ga.gov/members/senate/5066"
+   "url": "https://www.legis.ga.gov/members/senate/5066",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/kemp-rashaun-5066.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/kemp-rashaun-5066.jpg"
   },
   {
    "id": "s-halpern-sonya",
@@ -7869,7 +8305,9 @@
    "current": true,
    "left": "",
    "county": "Fulton County",
-   "url": "https://www.legis.ga.gov/members/senate/4985"
+   "url": "https://www.legis.ga.gov/members/senate/4985",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/halpern-sonya-4985.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/halpern-sonya-4985.jpg"
   },
   {
    "id": "s-harrell-sally",
@@ -7890,7 +8328,9 @@
    "current": true,
    "left": "",
    "county": "DeKalb and Gwinnett counties",
-   "url": "https://www.legis.ga.gov/members/senate/311"
+   "url": "https://www.legis.ga.gov/members/senate/311",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/harrell-sally-311.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/harrell-sally-311.jpg"
   },
   {
    "id": "s-jackson-kim",
@@ -7911,7 +8351,9 @@
    "current": true,
    "left": "",
    "county": "DeKalb County",
-   "url": "https://www.legis.ga.gov/members/senate/4981"
+   "url": "https://www.legis.ga.gov/members/senate/4981",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/jackson-kim-4981.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/jackson-kim-4981.jpg"
   },
   {
    "id": "s-strickland-brian",
@@ -7932,7 +8374,9 @@
    "current": true,
    "left": "",
    "county": "Henry, Morgan, Newton and Walton counties",
-   "url": "https://www.legis.ga.gov/members/senate/835"
+   "url": "https://www.legis.ga.gov/members/senate/835",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/strickland-brian-835.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/strickland-brian-835.jpg"
   },
   {
    "id": "s-anderson-tonya",
@@ -7953,7 +8397,9 @@
    "current": true,
    "left": "",
    "county": "DeKalb, Gwinnett, Newton and Rockdale counties",
-   "url": "https://www.legis.ga.gov/members/senate/807"
+   "url": "https://www.legis.ga.gov/members/senate/807",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/anderson-tonya-807.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/anderson-tonya-807.jpg"
   },
   {
    "id": "s-parent-elena",
@@ -7974,7 +8420,9 @@
    "current": true,
    "left": "",
    "county": "Clayton and DeKalb counties",
-   "url": "https://www.legis.ga.gov/members/senate/768"
+   "url": "https://www.legis.ga.gov/members/senate/768",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/parent-elena-768.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/parent-elena-768.jpg"
   },
   {
    "id": "s-dixon-clint",
@@ -7995,7 +8443,9 @@
    "current": true,
    "left": "",
    "county": "Barrow and Gwinnett counties",
-   "url": "https://www.legis.ga.gov/members/senate/4982"
+   "url": "https://www.legis.ga.gov/members/senate/4982",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/dixon-clint-4982.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/dixon-clint-4982.jpg"
   },
   {
    "id": "s-cowsert-bill",
@@ -8016,7 +8466,9 @@
    "current": true,
    "left": "",
    "county": "Barrow, Clarke, Gwinnett, Oconee and Walton counties",
-   "url": "https://www.legis.ga.gov/members/senate/9"
+   "url": "https://www.legis.ga.gov/members/senate/9",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/cowsert-bill-9.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/cowsert-bill-9.jpg"
   },
   {
    "id": "s-ginn-frank",
@@ -8037,7 +8489,9 @@
    "current": true,
    "left": "",
    "county": "Barrow, Clarke, Jackson and Madison counties",
-   "url": "https://www.legis.ga.gov/members/senate/751"
+   "url": "https://www.legis.ga.gov/members/senate/751",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/ginn-frank-751.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/ginn-frank-751.jpg"
   },
   {
    "id": "s-still-shawn",
@@ -8058,7 +8512,9 @@
    "current": true,
    "left": "",
    "county": "Forsyth, Fulton and Gwinnett counties",
-   "url": "https://www.legis.ga.gov/members/senate/5016"
+   "url": "https://www.legis.ga.gov/members/senate/5016",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/still-shawn-5016.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/still-shawn-5016.jpg"
   },
   {
    "id": "s-echols-drew",
@@ -8079,7 +8535,9 @@
    "current": true,
    "left": "",
    "county": "Hall County",
-   "url": "https://www.legis.ga.gov/members/senate/5067"
+   "url": "https://www.legis.ga.gov/members/senate/5067",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/echols-drew-5067.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/echols-drew-5067.jpg"
   },
   {
    "id": "s-hatchett-bo",
@@ -8100,7 +8558,9 @@
    "current": true,
    "left": "",
    "county": "Banks, Franklin, Habersham, Hall, Jackson, Rabun, Stephens, Towns and White counties",
-   "url": "https://www.legis.ga.gov/members/senate/4984"
+   "url": "https://www.legis.ga.gov/members/senate/4984",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/hatchett-bo-4984.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/hatchett-bo-4984.jpg"
   },
   {
    "id": "s-gooch-steve",
@@ -8121,7 +8581,9 @@
    "current": true,
    "left": "",
    "county": "Dawson, Fannin, Gilmer, Lumpkin, Pickens, Union and White counties",
-   "url": "https://www.legis.ga.gov/members/senate/752"
+   "url": "https://www.legis.ga.gov/members/senate/752",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/gooch-steve-752.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/gooch-steve-752.jpg"
   },
   {
    "id": "s-hufstetler-chuck",
@@ -8142,7 +8604,9 @@
    "current": true,
    "left": "",
    "county": "Bartow, Floyd and Gordon counties",
-   "url": "https://www.legis.ga.gov/members/senate/838"
+   "url": "https://www.legis.ga.gov/members/senate/838",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/hufstetler-chuck-838.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/hufstetler-chuck-838.jpg"
   },
   {
    "id": "s-moore-colton",
@@ -8185,7 +8649,9 @@
    "county": "Catoosa, Chattooga, Dade, Floyd and Walker counties",
    "url": "https://www.legis.ga.gov/members/senate/5094",
    "since": "2026-04-23",
-   "since_exact": true
+   "since_exact": true,
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/thomas-lanny-5094.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/thomas-lanny-5094.jpg"
   },
   {
    "id": "s-payne-chuck",
@@ -8206,7 +8672,9 @@
    "current": true,
    "left": "",
    "county": "Gordon, Murray and Whitfield counties",
-   "url": "https://www.legis.ga.gov/members/senate/4909"
+   "url": "https://www.legis.ga.gov/members/senate/4909",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/payne-chuck--4909.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/payne-chuck--4909.jpg"
   },
   {
    "id": "s-mangham-randal",
@@ -8227,7 +8695,9 @@
    "current": true,
    "left": "",
    "county": "DeKalb and Gwinnett counties",
-   "url": "https://www.legis.ga.gov/members/senate/161"
+   "url": "https://www.legis.ga.gov/members/senate/161",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/mangham-randal-161.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/mangham-randal-161.jpg"
   },
   {
    "id": "s-albers-john",
@@ -8248,7 +8718,9 @@
    "current": true,
    "left": "",
    "county": "Cherokee, Cobb and Fulton counties",
-   "url": "https://www.legis.ga.gov/members/senate/754"
+   "url": "https://www.legis.ga.gov/members/senate/754",
+   "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/albers-john-754.jpg",
+   "photo_saved": "https://www.legis.ga.gov/api/images/default-source/portraits/albers-john-754.jpg"
   }
  ]
 }
