@@ -39,7 +39,9 @@
    "d": "10th Bristol",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/MDS1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/MDS1.jpg"
   },
   {
    "id": "h-daniel-cahill",
@@ -79,7 +81,9 @@
    "d": "10th Essex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/DFC1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/DFC1.jpg"
   },
   {
    "id": "h-carlos-gonzalez",
@@ -119,7 +123,9 @@
    "d": "10th Hampden",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/C_G1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/C_G1.jpg"
   },
   {
    "id": "h-john-j-lawn-jr",
@@ -159,7 +165,9 @@
    "d": "10th Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/JJL2.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/JJL2.jpg"
   },
   {
    "id": "h-jeffrey-n-roy",
@@ -199,7 +207,9 @@
    "d": "10th Norfolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/JNR1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/JNR1.jpg"
   },
   {
    "id": "h-michelle-m-dubois",
@@ -239,7 +249,9 @@
    "d": "10th Plymouth",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/MMD1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/MMD1.jpg"
   },
   {
    "id": "h-william-f-macgregor",
@@ -279,7 +291,9 @@
    "d": "10th Suffolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/WFM1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/WFM1.jpg"
   },
   {
    "id": "h-brian-w-murray",
@@ -319,7 +333,9 @@
    "d": "10th Worcester",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/BWM1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/BWM1.jpg"
   },
   {
    "id": "h-christopher-hendricks",
@@ -359,7 +375,9 @@
    "d": "11th Bristol",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/C_H1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/C_H1.jpg"
   },
   {
    "id": "h-sean-reid",
@@ -399,7 +417,9 @@
    "d": "11th Essex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/S_R1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/S_R1.jpg"
   },
   {
    "id": "h-bud-l-williams",
@@ -439,7 +459,9 @@
    "d": "11th Hampden",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/BLW1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/BLW1.jpg"
   },
   {
    "id": "h-amy-mah-sangiolo",
@@ -479,7 +501,9 @@
    "d": "11th Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/AMS3.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/AMS3.jpg"
   },
   {
    "id": "h-paul-mcmurtry",
@@ -519,7 +543,9 @@
    "d": "11th Norfolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/P_M1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/P_M1.jpg"
   },
   {
    "id": "h-rita-a-mendes",
@@ -559,7 +585,9 @@
    "d": "11th Plymouth",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/RAM1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/RAM1.jpg"
   },
   {
    "id": "h-judith-a-garcia",
@@ -599,7 +627,9 @@
    "d": "11th Suffolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/JAG2.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/JAG2.jpg"
   },
   {
    "id": "h-hannah-kane",
@@ -639,7 +669,9 @@
    "d": "11th Worcester",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/HEK1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/HEK1.jpg"
   },
   {
    "id": "h-norman-j-orrall",
@@ -679,7 +711,9 @@
    "d": "12th Bristol",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/NJO1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/NJO1.jpg"
   },
   {
    "id": "h-thomas-p-walsh",
@@ -719,7 +753,9 @@
    "d": "12th Essex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/TJW1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/TJW1.jpg"
   },
   {
    "id": "h-angelo-j-puppolo-jr",
@@ -759,7 +795,9 @@
    "d": "12th Hampden",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/AJP1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/AJP1.jpg"
   },
   {
    "id": "h-greg-schwartz",
@@ -799,7 +837,9 @@
    "d": "12th Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/G_S1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/G_S1.jpg"
   },
   {
    "id": "h-john-h-rogers",
@@ -839,7 +879,9 @@
    "d": "12th Norfolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/JHR1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/JHR1.jpg"
   },
   {
    "id": "h-kathleen-r-lanatra",
@@ -879,7 +921,9 @@
    "d": "12th Plymouth",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/KPL1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/KPL1.jpg"
   },
   {
    "id": "h-brandy-fluker-reid",
@@ -919,7 +963,9 @@
    "d": "12th Suffolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/BFR1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/BFR1.jpg"
   },
   {
    "id": "h-meghan-k-kilcoyne",
@@ -959,7 +1005,9 @@
    "d": "12th Worcester",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/M_K1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/M_K1.jpg"
   },
   {
    "id": "h-antonio-f-d-cabral",
@@ -999,7 +1047,9 @@
    "d": "13th Bristol",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/AFC1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/AFC1.jpg"
   },
   {
    "id": "h-sally-p-kerans",
@@ -1039,7 +1089,9 @@
    "d": "13th Essex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/SPK1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/SPK1.jpg"
   },
   {
    "id": "h-carmine-lawrence-gentile",
@@ -1079,7 +1131,9 @@
    "d": "13th Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/CLG1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/CLG1.jpg"
   },
   {
    "id": "h-joshua-tarsky",
@@ -1119,7 +1173,9 @@
    "d": "13th Norfolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/J_T1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/J_T1.jpg"
   },
   {
    "id": "h-daniel-j-hunt",
@@ -1159,7 +1215,9 @@
    "d": "13th Suffolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/djh1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/djh1.jpg"
   },
   {
    "id": "h-john-j-mahoney",
@@ -1199,7 +1257,9 @@
    "d": "13th Worcester",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/JJM2.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/JJM2.jpg"
   },
   {
    "id": "h-adam-j-scanlon",
@@ -1239,7 +1299,9 @@
    "d": "14th Bristol",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/AJS1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/AJS1.jpg"
   },
   {
    "id": "h-adrianne-pusateri-ramos",
@@ -1279,7 +1341,9 @@
    "d": "14th Essex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/APR1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/APR1.jpg"
   },
   {
    "id": "h-simon-cataldo",
@@ -1319,7 +1383,9 @@
    "d": "14th Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/S_C1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/S_C1.jpg"
   },
   {
    "id": "h-alice-hanlon-peisch",
@@ -1359,7 +1425,9 @@
    "d": "14th Norfolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/AHP1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/AHP1.jpg"
   },
   {
    "id": "h-rob-consalvo",
@@ -1399,7 +1467,9 @@
    "d": "14th Suffolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/R_C1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/R_C1.jpg"
   },
   {
    "id": "h-james-j-o-day",
@@ -1439,7 +1509,9 @@
    "d": "14th Worcester",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/JJO1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/JJO1.jpg"
   },
   {
    "id": "h-ryan-m-hamilton",
@@ -1479,7 +1551,9 @@
    "d": "15th Essex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/RMH2.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/RMH2.jpg"
   },
   {
    "id": "h-michelle-l-ciccolo",
@@ -1519,7 +1593,9 @@
    "d": "15th Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/M_C2.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/M_C2.jpg"
   },
   {
    "id": "h-tommy-vitolo",
@@ -1559,7 +1635,9 @@
    "d": "15th Norfolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/T_V1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/T_V1.jpg"
   },
   {
    "id": "h-samantha-montano",
@@ -1599,7 +1677,9 @@
    "d": "15th Suffolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/S_M1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/S_M1.jpg"
   },
   {
    "id": "h-mary-s-keefe",
@@ -1639,7 +1719,9 @@
    "d": "15th Worcester",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/MSK1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/MSK1.jpg"
   },
   {
    "id": "h-francisco-e-paulino",
@@ -1679,7 +1761,9 @@
    "d": "16th Essex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/FEP1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/FEP1.jpg"
   },
   {
    "id": "h-rodney-m-elliott",
@@ -1760,7 +1844,9 @@
    "d": "16th Suffolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/JAG1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/JAG1.jpg"
   },
   {
    "id": "h-daniel-m-donahue",
@@ -1800,7 +1886,9 @@
    "d": "16th Worcester",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/DMD1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/DMD1.jpg"
   },
   {
    "id": "h-frank-a-moran",
@@ -1840,7 +1928,9 @@
    "d": "17th Essex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/FAM1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/FAM1.jpg"
   },
   {
    "id": "h-vanna-howard",
@@ -1921,7 +2011,9 @@
    "d": "17th Suffolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/KGH1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/KGH1.jpg"
   },
   {
    "id": "h-david-henry-argosky-leboeuf",
@@ -1961,7 +2053,9 @@
    "d": "17th Worcester",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/DAL1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/DAL1.jpg"
   },
   {
    "id": "h-tram-t-nguyen",
@@ -2001,7 +2095,9 @@
    "d": "18th Essex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/TTN1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/TTN1.jpg"
   },
   {
    "id": "h-tara-t-hong",
@@ -2041,7 +2137,9 @@
    "d": "18th Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/TTH1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/TTH1.jpg"
   },
   {
    "id": "h-michael-j-moran",
@@ -2081,7 +2179,9 @@
    "d": "18th Suffolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/MJM1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/MJM1.jpg"
   },
   {
    "id": "h-joseph-d-mckenna",
@@ -2121,7 +2221,9 @@
    "d": "18th Worcester",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/JDM1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/JDM1.jpg"
   },
   {
    "id": "h-david-allen-robertson",
@@ -2161,7 +2263,9 @@
    "d": "19th Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/D_R1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/D_R1.jpg"
   },
   {
    "id": "h-jeffrey-rosario-turco",
@@ -2201,7 +2305,9 @@
    "d": "19th Suffolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/JRT1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/JRT1.jpg"
   },
   {
    "id": "h-kate-donaghue",
@@ -2241,7 +2347,9 @@
    "d": "19th Worcester",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/K_D1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/K_D1.jpg"
   },
   {
    "id": "h-christopher-richard-flanagan",
@@ -2281,7 +2389,9 @@
    "d": "1st Barnstable",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/CRF1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/CRF1.jpg"
   },
   {
    "id": "h-john-barrett-iii",
@@ -2321,7 +2431,9 @@
    "d": "1st Berkshire",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/J_B1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/J_B1.jpg"
   },
   {
    "id": "h-michael-s-chaisson",
@@ -2361,7 +2473,9 @@
    "d": "1st Bristol",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/MSC1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/MSC1.jpg"
   },
   {
    "id": "h-dawne-shand",
@@ -2401,7 +2515,9 @@
    "d": "1st Essex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/D_S1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/D_S1.jpg"
   },
   {
    "id": "h-natalie-m-blais",
@@ -2482,7 +2598,9 @@
    "d": "1st Hampden",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/TMS2.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/TMS2.jpg"
   },
   {
    "id": "h-lindsay-n-sabadosa",
@@ -2522,7 +2640,9 @@
    "d": "1st Hampshire",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/L_S1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/L_S1.jpg"
   },
   {
    "id": "h-margaret-r-scarsdale",
@@ -2562,7 +2682,9 @@
    "d": "1st Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/MRS1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/MRS1.jpg"
   },
   {
    "id": "h-bruce-j-ayers",
@@ -2602,7 +2724,9 @@
    "d": "1st Norfolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/BJA1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/BJA1.jpg"
   },
   {
    "id": "h-michelle-l-badger",
@@ -2642,7 +2766,9 @@
    "d": "1st Plymouth",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/MLB1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/MLB1.jpg"
   },
   {
    "id": "h-adrian-c-madaro",
@@ -2682,7 +2808,9 @@
    "d": "1st Suffolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/ACM1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/ACM1.jpg"
   },
   {
    "id": "h-kimberly-n-ferguson",
@@ -2722,7 +2850,9 @@
    "d": "1st Worcester",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/KNF1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/KNF1.jpg"
   },
   {
    "id": "h-bradley-h-jones-jr",
@@ -2762,7 +2892,9 @@
    "d": "20th Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/BHJ1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/BHJ1.jpg"
   },
   {
    "id": "h-kenneth-i-gordon",
@@ -2802,7 +2934,9 @@
    "d": "21st Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/KIG1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/KIG1.jpg"
   },
   {
    "id": "h-marc-t-lombardo",
@@ -2842,7 +2976,9 @@
    "d": "22nd Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/MTL1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/MTL1.jpg"
   },
   {
    "id": "h-sean-garballey",
@@ -2882,7 +3018,9 @@
    "d": "23rd Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/S_G1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/S_G1.jpg"
   },
   {
    "id": "h-david-m-rogers",
@@ -2922,7 +3060,9 @@
    "d": "24th Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/DMR1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/DMR1.jpg"
   },
   {
    "id": "h-marjorie-c-decker",
@@ -2962,7 +3102,9 @@
    "d": "25th Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/MCD1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/MCD1.jpg"
   },
   {
    "id": "h-mike-connolly",
@@ -3002,7 +3144,9 @@
    "d": "26th Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/M_C1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/M_C1.jpg"
   },
   {
    "id": "h-erika-uyterhoeven",
@@ -3042,7 +3186,9 @@
    "d": "27th Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/E_U1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/E_U1.jpg"
   },
   {
    "id": "h-joseph-w-mcgonagle-jr",
@@ -3082,7 +3228,9 @@
    "d": "28th Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/jwm1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/jwm1.jpg"
   },
   {
    "id": "h-steven-owens",
@@ -3122,7 +3270,9 @@
    "d": "29th Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/SCO1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/SCO1.jpg"
   },
   {
    "id": "h-kip-a-diggs",
@@ -3162,7 +3312,9 @@
    "d": "2nd Barnstable",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/KAD1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/KAD1.jpg"
   },
   {
    "id": "h-tricia-farley-bouvier",
@@ -3202,7 +3354,9 @@
    "d": "2nd Berkshire",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/TFB1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/TFB1.jpg"
   },
   {
    "id": "h-james-k-hawkins",
@@ -3242,7 +3396,9 @@
    "d": "2nd Bristol",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/JKH1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/JKH1.jpg"
   },
   {
    "id": "h-kristin-e-kassner",
@@ -3282,7 +3438,9 @@
    "d": "2nd Essex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/K_K2.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/K_K2.jpg"
   },
   {
    "id": "h-susannah-m-whipps",
@@ -3322,7 +3480,9 @@
    "d": "2nd Franklin",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/SLG1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/SLG1.jpg"
   },
   {
    "id": "h-brian-m-ashe",
@@ -3362,7 +3522,9 @@
    "d": "2nd Hampden",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/BMA1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/BMA1.jpg"
   },
   {
    "id": "h-homar-gomez",
@@ -3402,7 +3564,9 @@
    "d": "2nd Hampshire",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/H_G1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/H_G1.jpg"
   },
   {
    "id": "h-james-arciero",
@@ -3442,7 +3606,9 @@
    "d": "2nd Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/J_A1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/J_A1.jpg"
   },
   {
    "id": "h-tackey-chan",
@@ -3482,7 +3648,9 @@
    "d": "2nd Norfolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/T_C1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/T_C1.jpg"
   },
   {
    "id": "h-john-r-gaskey",
@@ -3522,7 +3690,9 @@
    "d": "2nd Plymouth",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/JRG2.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/JRG2.jpg"
   },
   {
    "id": "h-daniel-j-ryan",
@@ -3562,7 +3732,9 @@
    "d": "2nd Suffolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/djr1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/djr1.jpg"
   },
   {
    "id": "h-jonathan-d-zlotnik",
@@ -3602,7 +3774,9 @@
    "d": "2nd Worcester",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/JDZ1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/JDZ1.jpg"
   },
   {
    "id": "h-richard-m-haggerty",
@@ -3642,7 +3816,9 @@
    "d": "30th Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/RMH1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/RMH1.jpg"
   },
   {
    "id": "h-michael-s-day",
@@ -3682,7 +3858,9 @@
    "d": "31st Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/MSD1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/MSD1.jpg"
   },
   {
    "id": "h-kate-lipper-garabedian",
@@ -3722,7 +3900,9 @@
    "d": "32nd Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/KLG1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/KLG1.jpg"
   },
   {
    "id": "h-steven-ultrino",
@@ -3762,7 +3942,9 @@
    "d": "33rd Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/S_G2.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/S_G2.jpg"
   },
   {
    "id": "h-christine-p-barber",
@@ -3802,7 +3984,9 @@
    "d": "34th Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/CPB2.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/CPB2.jpg"
   },
   {
    "id": "h-paul-j-donato",
@@ -3842,7 +4026,9 @@
    "d": "35th Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/PJD1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/PJD1.jpg"
   },
   {
    "id": "h-colleen-m-garry",
@@ -3882,7 +4068,9 @@
    "d": "36th Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/CMG1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/CMG1.jpg"
   },
   {
    "id": "h-danillo-a-sena",
@@ -3922,7 +4110,9 @@
    "d": "37th Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/DAS1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/DAS1.jpg"
   },
   {
    "id": "h-david-t-vieira",
@@ -3962,7 +4152,9 @@
    "d": "3rd Barnstable",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/DTV1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/DTV1.jpg"
   },
   {
    "id": "h-leigh-davis",
@@ -4002,7 +4194,9 @@
    "d": "3rd Berkshire",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/LSD1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/LSD1.jpg"
   },
   {
    "id": "h-carol-a-doherty",
@@ -4083,7 +4277,9 @@
    "d": "3rd Bristol",
    "since": "2025-07-16",
    "since_exact": true,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/LMF1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/LMF1.jpg"
   },
   {
    "id": "h-andres-x-vargas",
@@ -4123,7 +4319,9 @@
    "d": "3rd Essex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/AXV1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/AXV1.jpg"
   },
   {
    "id": "h-nicholas-a-boldyga",
@@ -4163,7 +4361,9 @@
    "d": "3rd Hampden",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/NAG1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/NAG1.jpg"
   },
   {
    "id": "h-mindy-domb",
@@ -4203,7 +4403,9 @@
    "d": "3rd Hampshire",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/M_D2.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/M_D2.jpg"
   },
   {
    "id": "h-kate-hogan",
@@ -4243,7 +4445,9 @@
    "d": "3rd Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/K_H1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/K_H1.jpg"
   },
   {
    "id": "h-ronald-mariano",
@@ -4283,7 +4487,9 @@
    "d": "3rd Norfolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": "h"
+   "leader": "h",
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/R_M1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/R_M1.jpg"
   },
   {
    "id": "h-joan-meschino",
@@ -4323,7 +4529,9 @@
    "d": "3rd Plymouth",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/J_M1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/J_M1.jpg"
   },
   {
    "id": "h-aaron-michlewitz",
@@ -4363,7 +4571,9 @@
    "d": "3rd Suffolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/AMM1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/AMM1.jpg"
   },
   {
    "id": "h-michael-p-kushmerek",
@@ -4403,7 +4613,9 @@
    "d": "3rd Worcester",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/MPK1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/MPK1.jpg"
   },
   {
    "id": "h-hadley-luddy",
@@ -4443,7 +4655,9 @@
    "d": "4th Barnstable",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/H_L1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/H_L1.jpg"
   },
   {
    "id": "h-steven-s-howitt",
@@ -4483,7 +4697,9 @@
    "d": "4th Bristol",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/SSH1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/SSH1.jpg"
   },
   {
    "id": "h-estela-a-reyes",
@@ -4523,7 +4739,9 @@
    "d": "4th Essex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/EAR1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/EAR1.jpg"
   },
   {
    "id": "h-kelly-w-pease",
@@ -4563,7 +4781,9 @@
    "d": "4th Hampden",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/KWP1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/KWP1.jpg"
   },
   {
    "id": "h-danielle-w-gregoire",
@@ -4603,7 +4823,9 @@
    "d": "4th Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/DWG1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/DWG1.jpg"
   },
   {
    "id": "h-james-m-murphy",
@@ -4643,7 +4865,9 @@
    "d": "4th Norfolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/JMM1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/JMM1.jpg"
   },
   {
    "id": "h-patrick-joseph-kearney",
@@ -4683,7 +4907,9 @@
    "d": "4th Plymouth",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/PJK1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/PJK1.jpg"
   },
   {
    "id": "h-david-biele",
@@ -4723,7 +4949,9 @@
    "d": "4th Suffolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/D_B1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/D_B1.jpg"
   },
   {
    "id": "h-natalie-m-higgins",
@@ -4763,7 +4991,9 @@
    "d": "4th Worcester",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/N_H1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/N_H1.jpg"
   },
   {
    "id": "h-steven-george-xiarhos",
@@ -4803,7 +5033,9 @@
    "d": "5th Barnstable",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/SGX1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/SGX1.jpg"
   },
   {
    "id": "h-justin-thurber",
@@ -4843,7 +5075,9 @@
    "d": "5th Bristol",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/J_T2.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/J_T2.jpg"
   },
   {
    "id": "h-ann-margaret-ferrante",
@@ -4924,7 +5158,9 @@
    "d": "5th Essex",
    "since": "2026-04-15",
    "since_exact": true,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/AFT1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/AFT1.jpg"
   },
   {
    "id": "h-patricia-a-duffy",
@@ -4964,7 +5200,9 @@
    "d": "5th Hampden",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/PAD1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/PAD1.jpg"
   },
   {
    "id": "h-david-paul-linsky",
@@ -5004,7 +5242,9 @@
    "d": "5th Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/DPL1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/DPL1.jpg"
   },
   {
    "id": "h-mark-j-cusack",
@@ -5044,7 +5284,9 @@
    "d": "5th Norfolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/MJC1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/MJC1.jpg"
   },
   {
    "id": "h-david-f-decoste",
@@ -5084,7 +5326,9 @@
    "d": "5th Plymouth",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/DFD1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/DFD1.jpg"
   },
   {
    "id": "h-christopher-j-worrell",
@@ -5124,7 +5368,9 @@
    "d": "5th Suffolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/CJW1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/CJW1.jpg"
   },
   {
    "id": "h-donald-r-berthiaume-jr",
@@ -5164,7 +5410,9 @@
    "d": "5th Worcester",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/DRB1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/DRB1.jpg"
   },
   {
    "id": "h-carole-a-fiola",
@@ -5204,7 +5452,9 @@
    "d": "6th Bristol",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/CAF1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/CAF1.jpg"
   },
   {
    "id": "h-hannah-bowen",
@@ -5244,7 +5494,9 @@
    "d": "6th Essex",
    "since": "2025-05-21",
    "since_exact": true,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/HLB1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/HLB1.jpg"
   },
   {
    "id": "h-michael-j-finn",
@@ -5284,7 +5536,9 @@
    "d": "6th Hampden",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/MJF1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/MJF1.jpg"
   },
   {
    "id": "h-priscila-s-sousa",
@@ -5324,7 +5578,9 @@
    "d": "6th Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/PSS1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/PSS1.jpg"
   },
   {
    "id": "h-william-c-galvin",
@@ -5364,7 +5620,9 @@
    "d": "6th Norfolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/WCG1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/WCG1.jpg"
   },
   {
    "id": "h-kenneth-p-sweezey",
@@ -5404,7 +5662,9 @@
    "d": "6th Plymouth",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/KPS1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/KPS1.jpg"
   },
   {
    "id": "h-russell-e-holmes",
@@ -5444,7 +5704,9 @@
    "d": "6th Suffolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/REH1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/REH1.jpg"
   },
   {
    "id": "h-john-j-marsi",
@@ -5484,7 +5746,9 @@
    "d": "6th Worcester",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/JJM1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/JJM1.jpg"
   },
   {
    "id": "h-alan-silvia",
@@ -5524,7 +5788,9 @@
    "d": "7th Bristol",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/A_S1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/A_S1.jpg"
   },
   {
    "id": "h-manny-cruz",
@@ -5564,7 +5830,9 @@
    "d": "7th Essex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/M_C3.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/M_C3.jpg"
   },
   {
    "id": "h-aaron-l-saunders",
@@ -5604,7 +5872,9 @@
    "d": "7th Hampden",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/ALS1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/ALS1.jpg"
   },
   {
    "id": "h-jack-patrick-lewis",
@@ -5644,7 +5914,9 @@
    "d": "7th Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/JPL1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/JPL1.jpg"
   },
   {
    "id": "h-richard-g-wells-jr",
@@ -5684,7 +5956,9 @@
    "d": "7th Norfolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/RGW1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/RGW1.jpg"
   },
   {
    "id": "h-alyson-m-sullivan-almeida",
@@ -5724,7 +5998,9 @@
    "d": "7th Plymouth",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/AMS2.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/AMS2.jpg"
   },
   {
    "id": "h-chynah-tyler",
@@ -5764,7 +6040,9 @@
    "d": "7th Suffolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/C_T1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/C_T1.jpg"
   },
   {
    "id": "h-paul-k-frost",
@@ -5804,7 +6082,9 @@
    "d": "7th Worcester",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/PKF1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/PKF1.jpg"
   },
   {
    "id": "h-steven-j-ouellette",
@@ -5844,7 +6124,9 @@
    "d": "8th Bristol",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/SJO1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/SJO1.jpg"
   },
   {
    "id": "h-jennifer-balinsky-armini",
@@ -5884,7 +6166,9 @@
    "d": "8th Essex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/JBA1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/JBA1.jpg"
   },
   {
    "id": "h-shirley-b-arriaga",
@@ -5924,7 +6208,9 @@
    "d": "8th Hampden",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/SBA1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/SBA1.jpg"
   },
   {
    "id": "h-james-c-arena-derosa",
@@ -5964,7 +6250,9 @@
    "d": "8th Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/JCD1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/JCD1.jpg"
   },
   {
    "id": "h-edward-r-philips",
@@ -6004,7 +6292,9 @@
    "d": "8th Norfolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/ERP1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/ERP1.jpg"
   },
   {
    "id": "h-dennis-c-gallagher",
@@ -6044,7 +6334,9 @@
    "d": "8th Plymouth",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/DCG2.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/DCG2.jpg"
   },
   {
    "id": "h-jay-d-livingstone",
@@ -6084,7 +6376,9 @@
    "d": "8th Suffolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/J_L1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/J_L1.jpg"
   },
   {
    "id": "h-michael-j-soter",
@@ -6124,7 +6418,9 @@
    "d": "8th Worcester",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/MJS3.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/MJS3.jpg"
   },
   {
    "id": "h-christopher-m-markey",
@@ -6164,7 +6460,9 @@
    "d": "9th Bristol",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/CMM1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/CMM1.jpg"
   },
   {
    "id": "h-donald-h-wong",
@@ -6204,7 +6502,9 @@
    "d": "9th Essex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/DHW1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/DHW1.jpg"
   },
   {
    "id": "h-orlando-ramos",
@@ -6244,7 +6544,9 @@
    "d": "9th Hampden",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/O_R1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/O_R1.jpg"
   },
   {
    "id": "h-thomas-m-stanley",
@@ -6284,7 +6586,9 @@
    "d": "9th Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/TMS1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/TMS1.jpg"
   },
   {
    "id": "h-marcus-s-vaughn",
@@ -6324,7 +6628,9 @@
    "d": "9th Norfolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/MSV1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/MSV1.jpg"
   },
   {
    "id": "h-bridget-plouffe",
@@ -6364,7 +6670,9 @@
    "d": "9th Plymouth",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/BMP1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/BMP1.jpg"
   },
   {
    "id": "h-john-francis-moran",
@@ -6404,7 +6712,9 @@
    "d": "9th Suffolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/JFM1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/JFM1.jpg"
   },
   {
    "id": "h-david-k-muradian-jr",
@@ -6444,7 +6754,9 @@
    "d": "9th Worcester",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/DKM1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/DKM1.jpg"
   },
   {
    "id": "h-thomas-w-moakley",
@@ -6484,7 +6796,9 @@
    "d": "Barnstable-Dukes-Nantucket",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/TWM1.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/TWM1.jpg"
   },
   {
    "id": "s-paul-w-mark",
@@ -6524,7 +6838,9 @@
    "d": "Berkshire-Hampden-Franklin-Hampshire",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/PWM0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/PWM0.jpg"
   },
   {
    "id": "s-paul-r-feeney",
@@ -6564,7 +6880,9 @@
    "d": "Bristol and Norfolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/PRF0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/PRF0.jpg"
   },
   {
    "id": "s-julian-cyr",
@@ -6604,7 +6922,9 @@
    "d": "Cape and Islands",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/JAC0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/JAC0.jpg"
   },
   {
    "id": "s-jason-m-lewis",
@@ -6644,7 +6964,9 @@
    "d": "Fifth Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/jml0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/jml0.jpg"
   },
   {
    "id": "s-michael-j-rodrigues",
@@ -6684,7 +7006,9 @@
    "d": "First Bristol and Plymouth",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/MJR0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/MJR0.jpg"
   },
   {
    "id": "s-pavel-m-payano",
@@ -6724,7 +7048,9 @@
    "d": "First Essex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/PMP0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/PMP0.jpg"
   },
   {
    "id": "s-bruce-e-tarr",
@@ -6764,7 +7090,9 @@
    "d": "First Essex and Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/BET0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/BET0.jpg"
   },
   {
    "id": "s-edward-j-kennedy",
@@ -6845,7 +7173,9 @@
    "d": "First Middlesex",
    "since": "2026-03-18",
    "since_exact": true,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/V_H0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/V_H0.jpg"
   },
   {
    "id": "s-patrick-m-o-connor",
@@ -6885,7 +7215,9 @@
    "d": "First Plymouth and Norfolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/PMO.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/PMO.jpg"
   },
   {
    "id": "s-nick-collins",
@@ -6925,7 +7257,9 @@
    "d": "First Suffolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/N_C0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/N_C0.jpg"
   },
   {
    "id": "s-robyn-k-kennedy",
@@ -6965,7 +7299,9 @@
    "d": "First Worcester",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/RKK0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/RKK0.jpg"
   },
   {
    "id": "s-cindy-f-friedman",
@@ -7005,7 +7341,9 @@
    "d": "Fourth Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/CFF0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/CFF0.jpg"
   },
   {
    "id": "s-adam-gomez",
@@ -7045,7 +7383,9 @@
    "d": "Hampden",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/A_G0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/A_G0.jpg"
   },
   {
    "id": "s-john-c-velis",
@@ -7085,7 +7425,9 @@
    "d": "Hampden and Hampshire",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/JCV0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/JCV0.jpg"
   },
   {
    "id": "s-jacob-r-oliveira",
@@ -7125,7 +7467,9 @@
    "d": "Hampden-Hampshire-Worcester",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/JRO0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/JRO0.jpg"
   },
   {
    "id": "s-joanne-m-comerford",
@@ -7165,7 +7509,9 @@
    "d": "Hampshire-Franklin-Worcester",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/JMC0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/JMC0.jpg"
   },
   {
    "id": "s-karen-e-spilka",
@@ -7205,7 +7551,9 @@
    "d": "Middlesex and Norfolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": "s"
+   "leader": "s",
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/KES0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/KES0.jpg"
   },
   {
    "id": "s-sal-n-didomenico",
@@ -7245,7 +7593,9 @@
    "d": "Middlesex and Suffolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/SND0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/SND0.jpg"
   },
   {
    "id": "s-james-b-eldridge",
@@ -7285,7 +7635,9 @@
    "d": "Middlesex and Worcester",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/JBE0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/JBE0.jpg"
   },
   {
    "id": "s-cynthia-stone-creem",
@@ -7325,7 +7677,9 @@
    "d": "Norfolk and Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/CSC0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/CSC0.jpg"
   },
   {
    "id": "s-john-f-keenan",
@@ -7365,7 +7719,9 @@
    "d": "Norfolk and Plymouth",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/JFK0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/JFK0.jpg"
   },
   {
    "id": "s-michael-f-rush",
@@ -7405,7 +7761,9 @@
    "d": "Norfolk and Suffolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/MFR0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/MFR0.jpg"
   },
   {
    "id": "s-william-j-driscoll-jr",
@@ -7445,7 +7803,9 @@
    "d": "Norfolk-Plymouth-Bristol",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/WJD0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/WJD0.jpg"
   },
   {
    "id": "s-rebecca-l-rausch",
@@ -7485,7 +7845,9 @@
    "d": "Norfolk-Worcester-Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/RLR0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/RLR0.jpg"
   },
   {
    "id": "s-dylan-a-fernandes",
@@ -7525,7 +7887,9 @@
    "d": "Plymouth and Barnstable",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/DAF0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/DAF0.jpg"
   },
   {
    "id": "s-mark-c-montigny",
@@ -7565,7 +7929,9 @@
    "d": "Second Bristol and Plymouth",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/MCM0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/MCM0.jpg"
   },
   {
    "id": "s-joan-b-lovely",
@@ -7605,7 +7971,9 @@
    "d": "Second Essex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/JBL0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/JBL0.jpg"
   },
   {
    "id": "s-barry-r-finegold",
@@ -7645,7 +8013,9 @@
    "d": "Second Essex and Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/BRF0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/BRF0.jpg"
   },
   {
    "id": "s-patricia-d-jehlen",
@@ -7685,7 +8055,9 @@
    "d": "Second Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/PDJ0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/PDJ0.jpg"
   },
   {
    "id": "s-michael-d-brady",
@@ -7725,7 +8097,9 @@
    "d": "Second Plymouth and Norfolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/MDB0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/MDB0.jpg"
   },
   {
    "id": "s-liz-miranda",
@@ -7765,7 +8139,9 @@
    "d": "Second Suffolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/L%20M0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/L%20M0.jpg"
   },
   {
    "id": "s-michael-o-moore",
@@ -7805,7 +8181,9 @@
    "d": "Second Worcester",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/MOM0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/MOM0.jpg"
   },
   {
    "id": "s-william-n-brownsberger",
@@ -7845,7 +8223,9 @@
    "d": "Suffolk and Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/WNB0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/WNB0.jpg"
   },
   {
    "id": "s-kelly-a-dooner",
@@ -7885,7 +8265,9 @@
    "d": "Third Bristol and Plymouth",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/KAD0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/KAD0.jpg"
   },
   {
    "id": "s-brendan-p-crighton",
@@ -7925,7 +8307,9 @@
    "d": "Third Essex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/BPC0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/BPC0.jpg"
   },
   {
    "id": "s-michael-j-barrett",
@@ -7965,7 +8349,9 @@
    "d": "Third Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/MJB0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/MJB0.jpg"
   },
   {
    "id": "s-lydia-edwards",
@@ -8005,7 +8391,9 @@
    "d": "Third Suffolk",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/LME0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/LME0.jpg"
   },
   {
    "id": "s-ryan-c-fattman",
@@ -8045,7 +8433,9 @@
    "d": "Worcester and Hampden",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/RCF0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/RCF0.jpg"
   },
   {
    "id": "s-peter-j-durant",
@@ -8085,7 +8475,9 @@
    "d": "Worcester and Hampshire",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/PJD0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/PJD0.jpg"
   },
   {
    "id": "s-john-j-cronin",
@@ -8125,7 +8517,9 @@
    "d": "Worcester and Middlesex",
    "since": "2025-01-01",
    "since_exact": false,
-   "leader": null
+   "leader": null,
+   "photo_src": "https://malegislature.gov/Legislators/Profile/400/JJC0.jpg",
+   "photo_saved": "https://malegislature.gov/Legislators/Profile/400/JJC0.jpg"
   }
  ]
 }
