@@ -384,8 +384,10 @@
   function districtSummary(ch, d) {
     if (!CUR || CUR.ch !== ch) return '';
     const ids = Object.keys(CUR.pos).filter(id => dOf(id) === d);
+    // A district with more than one member (Vermont): each vote with the member's name.
+    const many = ids.length > 1, who = id => many ? esc(nameOf(id)) + ' ' : '';
     return '<p class="del-summary">On the vote on the map (' + esc(chName(CUR.ch)) + ', ' + apDate(CUR.date, false) + '), ' + esc(distName(ch + d)) + '’s ' +
-      esc(memberWord(ch)) + ': ' + (ids.map(id => '<b>' + esc(WORD[CUR.pos[id]]) + '</b>').join(' · ') || 'no record') + '</p>';
+      esc(memberWord(ch)) + (many ? 's' : '') + ': ' + (ids.map(id => who(id) + '<b>' + esc(WORD[CUR.pos[id]]) + '</b>').join(' · ') || 'no record') + '</p>';
   }
   function renderPanelSep() {
     const p = $('#panel');

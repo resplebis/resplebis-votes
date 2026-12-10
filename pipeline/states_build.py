@@ -32,7 +32,7 @@ HISTORY = 60          # recent votes per member in the district files
 WATCH_DAYS = 45       # how long a watchlist card stays up after its latest vote
 WATCH_MAX = 6
 DIVIDED = 0.10        # morning email: a topic vote is listed when at least this share voted the other way
-ORG = re.compile(r"^ELECTION OF|ADOPTION OF (THE )?RULES|\bRule \d+\b", re.I)
+ORG = re.compile(r"^ELECTION OF|ADOPTION OF (THE )?RULES|\bRule \d+\b|\bContested Election\b", re.I)          # Vermont: seating a member
 AMEND = re.compile(r"^(FLA|Floor Amendment|Amendment)\b|Floor Amendment", re.I)
 KEY_STEP = re.compile(r"third reading|final passage|concur|conference|veto|overrid|adoption of the resolution", re.I)
 VOTE_REF = re.compile(r"^\s*(house|senate)\s+(\d{4}(?:s\d)?)\s*#?\s*(\d+)\s*$", re.I)
@@ -148,6 +148,12 @@ def load_state_highlights(path: Path, st: str, mod, topic_ids: list[str], bills_
                 keys.append(f"{s_k}:{cross}")
         votes = []
         for v in h.get("votes") or []:
+            if hasattr(mod, "vote_ref"):             # Vermont: the Journals do not number roll calls
+                vid = mod.vote_ref(str(v))
+                if not vid:
+                    raise ConfigError(f'{where}: the vote "{v}" should look like  {mod.VOTE_EXAMPLE}')
+                votes.append(vid)
+                continue
             m = VOTE_REF.match(str(v))
             if not m:
                 raise ConfigError(f'{where}: the vote "{v}" should look like  House 2027 #62  or  Senate 2027 #100')

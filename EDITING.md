@@ -563,6 +563,49 @@ Differences worth knowing:
   the update never reads them; the page only links readers to them. The Legislature's older address,
   www.mainelegislature.org, asks AI tools not to read it, and the update never uses it.
 
+**Vermont** (https://votes.resplebis.com/states/vermont) has its own
+https://github.com/resplebis/resplebis-votes/blob/main/states/vt/highlights.yml and
+https://github.com/resplebis/resplebis-votes/blob/main/states/vt/topics.yml (same topic ids).
+Differences worth knowing:
+
+- The 109 House districts and 16 Senate districts are drawn separately and known by name
+  (Chittenden-2, Windsor-Orange-1, Chittenden-Southeast). Many House districts elect two
+  representatives, and Senate districts elect one to three senators; the district panel lists each
+  member's vote by name.
+- A General Assembly sits for two years and numbers its bills once for both: 2025 and 2026 are the
+  2025-2026 biennium. Bills are written the Legislature's way, like `track: [H.454]` or `track: [S.71]`,
+  with `session: 2025` or `session: 2026` (either year). Resolutions work too: `J.R.S.56`, `J.R.H.3`,
+  `H.C.R.100`, `S.R.5`, and proposals of amendment to the Vermont Constitution: `PR.2`.
+- The Journals do not number roll calls, so a single roll call is written like
+  `votes: [House 2026-05-29 #2]`: the chamber, the date of the day's Journal and its place among that
+  day's roll calls (the second roll call printed in the House Journal of May 29, 2026).
+- Votes come from the House and Senate Journals (PDFs), which print every roll call with the question,
+  the result, the Yeas and Nays, and each member's vote. Each vote links to its page of the Journal.
+  The Legislature's own roll call feeds are closed to automated readers by its robots.txt, so the update
+  never reads them, and it waits 31 seconds between requests, as the site asks. Because of that wait, a
+  day's new Journals, bills and member pages can take a few days to catch up after a busy week.
+- A vote is shown only when every name in the Journal's lists matches one member, the names add up to
+  the printed Yeas and Nays, and every member serving that day is named. Anything else is held back and
+  listed at the bottom of the page. The Speaker usually presides and does not vote, and the House
+  Journal does not list her; those votes say so. The Senate lists its presiding senator as not voting.
+- Each vote says what it was on (third reading, passage, an amendment or proposal of amendment,
+  concurrence, a Committee of Conference report, a veto override, a motion to suspend the rules). When
+  a motion needed more than a majority, the vote says how many yes votes the Journal records as required.
+- Where a bill ended up comes from the Legislature's lists of Acts and vetoed bills and from the bill's
+  page: the Act it became (whether the governor signed it, let it become law without signing, or it
+  passed over a veto), a veto, or the last recorded action.
+- Not listed: votes taken by voice (most votes in Vermont; no names are recorded), the Senate's votes on
+  the governor's nominees, and committee votes.
+- Members show initials instead of photos until the Legislature answers a request to use its portraits.
+  Phone numbers and email addresses are from each member's page on the Legislature's website.
+- **Seat changes:** the Legislature's member lists give the day a member left ("Resigned June 19,
+  2025"). A member appointed to fill a seat is counted from the first roll call that names them, so no
+  earlier vote leaves the page; the day they took the oath is written in pipeline/state_vt.py (CHANGES)
+  from the Journals. If a roll call is held back because it names someone not yet on the lists, or
+  leaves out someone who has left, Claude adds the date to CHANGES.
+- The General Assembly elected Nov. 3, 2026 takes office Jan. 6, 2027. The page switches to its members
+  once the Legislature lists them; the 2025-2026 votes stay on the page with the members who cast them.
+
 ## 4. Run an update right now
 
 Go to https://github.com/resplebis/resplebis-votes/actions/workflows/update.yml, click

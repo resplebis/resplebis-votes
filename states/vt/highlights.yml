@@ -1,0 +1,40 @@
+# VERMONT EDITOR'S HIGHLIGHTS (votes.resplebis.com/states/vermont)
+#
+# Works like the Congress highlights.yml. These lead the Vermont page, newest first. Each
+# highlight follows a bill through every floor roll call on it, in both chambers. When a new
+# roll call happens on a tracked bill, it is added automatically the next morning.
+#
+# How to edit on GitHub.com: open this file, click the pencil icon, make the change, then
+# click "Commit changes". The site updates within a few minutes. Full instructions: EDITING.md
+#
+# Fields:
+#   headline   (required) what readers see as the card title
+#   short      (optional) a short name used in vote lists
+#   topic      (optional) one topic id from states/vt/topics.yml, e.g. ice, budget, energy
+#   track      (required) the bill number(s), e.g. H.454 or S.71. Resolutions work too: J.R.S.56,
+#              J.R.H.3, H.C.R.100, S.R.5, and proposals of amendment to the Vermont Constitution:
+#              PR.2. The General Assembly numbers its bills once for its two years: the 2025-2026
+#              biennium's run from H.1 and S.1; the 2027-2028 biennium's start again in 2027.
+#   session    (optional) either year of the biennium the numbers belong to: 2025 or 2026 for
+#              2025-2026, 2027 or 2028 for 2027-2028. Defaults to the year in "added".
+#   votes      (optional) single roll calls not tied to a tracked bill. The Journals do not number
+#              roll calls, so name one by its chamber, the date of the day's Journal and its place
+#              among that day's roll calls: [House 2026-05-29 #2] is the second roll call printed
+#              in the House Journal of May 29, 2026.
+#   summary    (optional) your plain-English summary. Shown as "Res Plebis summary".
+#   note       (optional) a short factual note shown under the summary
+#   added      (required) the date you added it, YYYY-MM-DD
+#   hide       (optional) set to true to take a highlight off the page without deleting it
+#
+# Only roll call votes appear. Most votes in the General Assembly are taken by voice, with no
+# names recorded; a bill passed that way shows no votes here until a roll call is taken on it.
+#
+# Example (delete the # signs to use it):
+#
+# - headline: Education finance and property tax changes (2025)
+#   short: Education finance
+#   topic: education
+#   track: [H.454]
+#   session: 2025
+#   added: 2026-12-10
+#   summary: One to three plain-English sentences in Res Plebis's voice.

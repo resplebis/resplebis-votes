@@ -202,6 +202,15 @@ Maine sources (no key; legislature.maine.gov, one request a second. Its robots.t
 | Bill outcomes | A chapter and law type from `LegislativeItem`; otherwise the last entries of the bill's official history, `/backendLM/breeze/data/Stamp?$filter=LegislativeItemID ge … and LegislativeItemID le …` (vetoes, bills that died), kept in `bills/{session}.json`. |
 | Map, lookup | Census TIGERweb House and Senate layers, `make_state_map.py ME --separate`; Census geocoder |
 
+Vermont sources (no key; legislature.vermont.gov, 31 seconds between requests, as its robots.txt asks. The roll call, detailed status and bills-introduced feeds that robots.txt closes, `/bill/loadBillRollCalls/`, `/bill/loadBillRollCallDetails/`, `/bill/loadBillDetailedStatus/` and `/bill/loadBillsIntroduced/`, are never read):
+
+| What | Source |
+|---|---|
+| Votes | `/house/service/2026/journal` and `/senate/service/2026/journal` list each day's Journal (`/Documents/2026/Docs/JOURNAL/hj250108.pdf`, `sj…`; a `?stamp` marks a corrected copy, which is read again). Each roll call: the question, the result, the printed Yeas and Nays, and the lists (House: "Surname of Town" in three columns, under yes, no, and absent with leave; Senate: surnames, with "(presiding)"). Read Journals are kept, parsed, in `rollcalls/{session}.json`. Ids: `2025rs-h-20260529-2` (the second roll call in the House Journal of May 29, 2026; the 2025-2026 biennium is session `2025rs`). |
+| Members | `/people/loadAll/2026/House` and `/Senate` (every member of the biennium, with district, town, party and, for members who left, the reason and date). `/people/single/2026/{id}` (email, phone), read about monthly. The Speaker: from the first day's House Journal ("had 111 votes ... elected Speaker"). Appointments: `CHANGES` in `state_vt.py`. |
+| Bills | `/bill/loadBillActs/2026/regular` (Act numbers, titles), `/bill/loadBillsVetoed/2026`, read once a day; `/bill/status/2026/H.454` (title, last recorded action), read when a bill first has a roll call and weekly until it is settled. Kept in `bills/{session}.json`. |
+| Map, lookup | Census TIGERweb House and Senate layers, `make_state_map.py VT --separate` (keys are the Census Bureau's district names; the Senate's differ slightly from the Legislature's, "Chittenden South East"); Census geocoder |
+
 Adding a state: write `pipeline/state_<st>.py` with a `CONFIG` and `update()` like Maryland's
 or Virginia's (plus `parse_bill`, `bill_label`, and optionally `bill_url`, `area_key`,
 `public_config`, `KEY_STEP`, `AMEND`), add it to `pipeline/state_connectors.py`, run
