@@ -439,7 +439,9 @@ def update_details(run: Run, members: dict, now: int) -> None:
         m["email"] = email.group(1) if email else ""
         m["phone"] = phone_of(phone.group(1)) if phone else ""
         img = re.search(r'<img[^>]*class="profile-photo"[^>]*src="([^"]+)"', page) or re.search(r'<img[^>]*src="([^"]+)"[^>]*class="profile-photo"', page)
-        m["photo_src"] = (SITE + img.group(1).strip().replace(" ", "%20")) if img and img.group(1).strip().startswith("/") else ""
+        # Portraits are under /Documents/Legislators/; a member without one gets the site's generic /images/profile.png.
+        path = img.group(1).strip() if img else ""
+        m["photo_src"] = (SITE + path.replace(" ", "%20")) if path.startswith("/Documents/") else ""
         m["details_read"] = run.today.isoformat()
 
 
@@ -447,6 +449,10 @@ def update_photos(run: Run, members: dict) -> None:
     """Each current member's official portrait (its address read from their own page), saved again when it changes."""
     for m in sorted(members.values(), key=lambda m: m["id"]):
         src = m.get("photo_src", "")
+        if m.get("details_read") and not src:
+            # No portrait posted (the page shows the generic silhouette): drop any picture saved before.
+            (run.dir / "photos" / f"{m['id']}.jpg").unlink(missing_ok=True)
+            m.pop("photo_saved", None)
         if not m.get("current") or not src or run.out_of_time():
             continue
         if m.get("photo_saved") != src or not (run.dir / "photos" / f"{m['id']}.jpg").exists():
