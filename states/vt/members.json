@@ -1112,7 +1112,10 @@
    "since": "2025-01-08",
    "since_exact": false,
    "leader": null,
-   "role": ""
+   "role": "",
+   "email": "gburtt@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "details_read": "2026-12-10"
   },
   {
    "id": "h-jana-brown",
@@ -1152,7 +1155,10 @@
    "since": "2025-01-08",
    "since_exact": false,
    "leader": null,
-   "role": ""
+   "role": "",
+   "email": "jbrown@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "details_read": "2026-12-10"
   },
   {
    "id": "h-kate-nugent",
@@ -1192,7 +1198,10 @@
    "since": "2025-01-08",
    "since_exact": false,
    "leader": null,
-   "role": ""
+   "role": "",
+   "email": "knugent@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "details_read": "2026-12-10"
   },
   {
    "id": "h-brian-minier",
@@ -1232,7 +1241,10 @@
    "since": "2025-01-08",
    "since_exact": false,
    "leader": null,
-   "role": ""
+   "role": "",
+   "email": "bminier@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "details_read": "2026-12-10"
   },
   {
    "id": "h-martin-lalonde",
@@ -1272,7 +1284,10 @@
    "since": "2025-01-08",
    "since_exact": false,
    "leader": null,
-   "role": ""
+   "role": "",
+   "email": "mlalonde@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "details_read": "2026-12-10"
   },
   {
    "id": "h-bram-kleppner",
@@ -1312,7 +1327,10 @@
    "since": "2025-01-08",
    "since_exact": false,
    "leader": null,
-   "role": ""
+   "role": "",
+   "email": "bkleppner@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "details_read": "2026-12-10"
   },
   {
    "id": "h-tiffany-bluemle",
