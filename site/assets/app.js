@@ -101,18 +101,24 @@
   // ---------------------------------------------------------------- highlights
   function stepsHtml(card) {
     const steps = card.steps.filter(id => BYID[id]);
-    const chambers = ['h', 's'].filter(ch => steps.some(id => BYID[id].ch === ch))
-      .sort((a, b) => firstDate(steps, a).localeCompare(firstDate(steps, b)));
+    const quiet = card.quiet || [];   // chambers that passed the measure without a roll call vote
+    const first = ch => firstDate(steps, ch) || (quiet.find(q => q.ch === ch) || {}).date || '';
+    const chambers = ['h', 's'].filter(ch => steps.some(id => BYID[id].ch === ch) || quiet.some(q => q.ch === ch))
+      .sort((a, b) => first(a).localeCompare(first(b)));
     let h = '';
     for (const ch of chambers) {
       const list = steps.filter(id => BYID[id].ch === ch);
       const long = list.length > 3;
-      h += '<div class="ch-label">' + CHN[ch] + '</div><ol class="steps' + (long ? ' long' : '') + '">' + list.map(id => {
+      h += '<div class="ch-label">' + CHN[ch] + '</div>';
+      if (list.length) h += '<ol class="steps' + (long ? ' long' : '') + '">' + list.map(id => {
         const m = BYID[id];
         return '<li class="' + (id === S.vote ? 'on' : '') + '"><span class="d">' + apDate(m.date, false) + '</span>' +
           '<button type="button" class="step" data-vote="' + id + '" title="Show on the map">' + esc(stepLabel(m)) + '</button>' +
           '<span class="res"><b>' + esc(shortResult(m)) + '</b> ' + m.tot[0] + '–' + m.tot[1] + '</span></li>';
       }).join('') + '</ol>' + (long ? '<button type="button" class="linkish more-steps" data-more>Show all ' + list.length + ' ' + CHN[ch] + ' votes</button>' : '');
+      const q = quiet.find(x => x.ch === ch);
+      if (q) h += '<p class="pending">Passed ' + apDate(q.date, false) + (q.how ? ' ' + esc(q.how) : '') + ', with no roll call vote, so there is no record of how each ' +
+        (ch === 's' ? 'senator' : 'representative') + ' voted.</p>';
     }
     if (card.waiting) {
       h += '<div class="ch-label">' + CHN[card.waiting] + '</div><p class="pending">No vote yet. ' + CHN[card.waiting] +

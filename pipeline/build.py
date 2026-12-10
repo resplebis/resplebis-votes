@@ -173,6 +173,15 @@ def tag_topics(text: str, subjects: set, topics: list[dict]) -> list[str]:
     return found
 
 
+def how_passed(text: str) -> str:
+    """'Passed Senate without amendment by Unanimous Consent.' -> 'by unanimous consent'."""
+    low = text.lower()
+    for phrase in ("unanimous consent", "voice vote", "without objection"):
+        if phrase in low:
+            return phrase if phrase == "without objection" else "by " + phrase
+    return ""
+
+
 def significant(v: dict) -> bool:
     if PROCEDURAL.search(v.get("question", "")):
         return False
@@ -289,9 +298,23 @@ def main() -> int:
         if (len(chambers) == 1 and not law and codes & BILL_CODES_BOTH_CHAMBERS
                 and any(PASSED.search(index[i]["result"]) and PASSAGE_Q.search(index[i]["q"]) for i in steps)):
             waiting = "s" if chambers == {"h"} else "h"
+        # A chamber that passed the bill without a roll call (unanimous consent, voice vote) has no
+        # member-by-member record; the card says how it passed instead of "No vote yet". Only for a
+        # chamber with no roll calls on the card: a vehicle bill's earlier passage (H.R. 2347 by voice
+        # vote in April, before BAAJA's text was added) is not this measure's.
+        quiet = []
+        for ch in ("h", "s"):
+            if ch in chambers:
+                continue
+            acts = [a for k in h["keys"] for a in (bills.get(k) or {}).get("passage") or [] if a["ch"] == ch and not a.get("roll")]
+            if acts:
+                a = max(acts, key=lambda a: a["date"])
+                quiet.append({"ch": ch, "date": a["date"], "how": how_passed(a["text"])})
+        if any(q["ch"] == waiting for q in quiet):
+            waiting = None
         editor_cards.append({"kind": "editor", "id": h["id"], "headline": h["headline"], "short": h["short"],
                              "topic": h["topic"], "summary": h["summary"], "note": h["note"],
-                             "law": ", ".join(law) if law else "", "waiting": waiting, "steps": steps,
+                             "law": ", ".join(law) if law else "", "waiting": waiting, "quiet": quiet, "steps": steps,
                              "added": h["added"]})
         if not steps:
             print(f"Note: no roll call votes found yet for highlight \"{h['headline']}\" ({', '.join(h['keys'] + h['votes'])}).")

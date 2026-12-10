@@ -31,11 +31,14 @@ import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
+import yaml
+
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import (BILL_TYPES, CongressAPI, FetchError, bill_key, congress_for, fetch,  # noqa: E402
                     measure_display, now_utc, parse_measure, read_json, session_year, vote_code,
                     write_json)
 
+ROOT = Path(__file__).resolve().parent.parent
 LEGISLATORS_URL = "https://unitedstates.github.io/congress-legislators/legislators-current.json"
 LEGISLATORS_PAST = "https://unitedstates.github.io/congress-legislators/legislators-historical.json"
 HOUSE_TERMS_SINCE = "2023-01-03"   # House terms kept per member, for placing each vote on the district map
@@ -421,12 +424,58 @@ def update_senate(run: Run, c: int, s: int) -> None:
 
 # ---------------------------------------------------------------- bills & amendments
 
+def highlight_bill_keys() -> set:
+    """Bills tracked in highlights.yml. The build checks the file; an entry it cannot read is skipped here."""
+    try:
+        items = yaml.safe_load((ROOT / "highlights.yml").read_text(encoding="utf-8")) or []
+    except (OSError, yaml.YAMLError):
+        return set()
+    keys = set()
+    for h in items if isinstance(items, list) else []:
+        if not isinstance(h, dict) or h.get("hide") is True:
+            continue
+        try:
+            added = h.get("added")
+            added = added if isinstance(added, dt.date) else dt.date.fromisoformat(str(added).strip())
+            c = int(h.get("congress") or congress_for(added))
+        except (TypeError, ValueError):
+            continue
+        track = h.get("track") or []
+        for t in [track] if isinstance(track, str) else track:
+            p = parse_measure(str(t))
+            if p:
+                keys.add(bill_key(c, *p))
+    return keys
+
+
+def passage_actions(actions: list) -> list:
+    """Each time a chamber passed the bill, from Congress.gov's actions, oldest first:
+    {"ch": "s", "date": "2026-12-02", "text": "Passed Senate without amendment by Unanimous Consent.", "roll": false}.
+    "roll" is true when the action names a roll call vote. Passage without one (unanimous consent,
+    voice vote) leaves no member-by-member record, so the highlight card says so instead of "No vote yet"."""
+    out, seen = [], set()
+    for a in actions:
+        m = re.match(r"Passed/agreed to in (House|Senate):\s*(.*)", a.get("text") or "", re.S)
+        if not m:
+            continue
+        item = {"ch": "h" if m.group(1) == "House" else "s", "date": (a.get("actionDate") or "")[:10],
+                "text": m.group(2).strip(), "roll": bool(a.get("recordedVotes"))}
+        if (item["ch"], item["date"], item["text"]) not in seen:
+            seen.add((item["ch"], item["date"], item["text"]))
+            out.append(item)
+    return sorted(out, key=lambda x: x["date"])
+
+
 def update_bills(run: Run) -> None:
     if not run.api.available:
         print("Bill details skipped (no Congress.gov key)", flush=True)
         return
     cutoff = (run.today - dt.timedelta(days=45)).isoformat()
     stale = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=7)).isoformat()
+    # Bills in the editor's highlights are read every day, with their actions, so a chamber passing
+    # one without a roll call (unanimous consent, voice vote) shows on its card the next morning.
+    tracked = highlight_bill_keys()
+    daily = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=20)).isoformat()
     bills: dict[str, dict] = {}
     amdts: dict[str, tuple] = {}
     for p in (run.data / "votes").glob("*.json"):
@@ -443,7 +492,8 @@ def update_bills(run: Run) -> None:
         old = read_json(run.data / "bills" / f"{key}.json")
         # Bills saved before Nov 28, 2026 kept only the first page of subjects (19); re-read those once.
         cut_short = old is not None and not old.get("subjectsAll") and len(old.get("subjects") or []) >= 19
-        if old is None or cut_short or (b["last"] >= cutoff and old.get("fetched", "") < stale):
+        highlighted = key in tracked and (old is None or "passage" not in old or old.get("fetched", "") < daily)
+        if old is None or cut_short or highlighted or (b["last"] >= cutoff and old.get("fetched", "") < stale):
             todo.append(b)
     todo.sort(key=lambda b: b["last"], reverse=True)
     amdt_todo = [(k, c, n) for k, (c, n) in amdts.items() if not (run.data / "amendments" / f"{k}.json").exists()]
@@ -459,7 +509,7 @@ def update_bills(run: Run) -> None:
         for x in [info.get("title")] + [t.get("title") for t in titles]:
             if x and x not in names:
                 names.append(x)
-        return {
+        rec = {
             "key": b["key"], "title": info.get("title", ""), "titles": names[:30],
             "policyArea": (info.get("policyArea") or {}).get("name", ""),
             "subjects": [x.get("name") for x in subj.get("legislativeSubjects", []) if x.get("name")],
@@ -468,6 +518,9 @@ def update_bills(run: Run) -> None:
             "latestAction": info.get("latestAction") or {},
             "fetched": now_utc(),
         }
+        if b["key"] in tracked:
+            rec["passage"] = passage_actions(run.api.paginate(f"{base}/actions", "actions"))
+        return rec
 
     def one_amdt(k, c, n):
         a = run.api.get(f"amendment/{c}/hamdt/{n}").get("amendment", {})
@@ -624,8 +677,14 @@ def main() -> int:
     # evening or editor-triggered run still reach the next morning's email.
     prev = read_json(data / "changes.json", {}) or {}
     carry = [] if prev.get("emailed", True) else prev.get("votes", [])
-    write_json(data / "changes.json", {"run": meta["last_checked"], "votes": sorted(set(carry) | set(run.changed)),
-                                       "emailed": args.email_run}, pretty=True)
+    # Votes already in a morning email are not listed again: the day after a vote Congress.gov marks
+    # it updated, often with nothing changed, and the vote is read again. "sent" keeps 30 days.
+    sent = set(prev.get("sent", [])) | (set(prev.get("votes", [])) if prev.get("emailed", True) else set())
+    keep = (run.today - dt.timedelta(days=30)).isoformat()
+    sent = {v for v in sent if (read_json(data / "votes" / f"{v}.json", {}) or {}).get("date", "") >= keep}
+    write_json(data / "changes.json", {"run": meta["last_checked"],
+                                       "votes": sorted((set(carry) | set(run.changed)) - sent),
+                                       "emailed": args.email_run, "sent": sorted(sent)}, pretty=True)
     print(f"Done: {len(run.changed)} votes new or updated, {api.calls} Congress.gov calls, "
           f"{len(run.problems)} problems.", flush=True)
     return 2 if run.problems else 0
