@@ -1370,7 +1370,12 @@
    "since": "2025-01-08",
    "since_exact": false,
    "leader": null,
-   "role": ""
+   "role": "",
+   "email": "tbluemle@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "photo_src": "https://legislature.vermont.gov/Documents/Legislators/Blumle.Tiff.jpg",
+   "details_read": "2026-12-10",
+   "photo_saved": "https://legislature.vermont.gov/Documents/Legislators/Blumle.Tiff.jpg"
   },
   {
    "id": "h-barbara-rachelson",
@@ -1410,7 +1415,12 @@
    "since": "2025-01-08",
    "since_exact": false,
    "leader": null,
-   "role": ""
+   "role": "",
+   "email": "brachelson@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "photo_src": "https://legislature.vermont.gov/Documents/Legislators/Rachelson.Barb.jpg",
+   "details_read": "2026-12-10",
+   "photo_saved": "https://legislature.vermont.gov/Documents/Legislators/Rachelson.Barb.jpg"
   },
   {
    "id": "h-mary-katherine-stone",
@@ -1450,7 +1460,12 @@
    "since": "2025-01-08",
    "since_exact": false,
    "leader": null,
-   "role": ""
+   "role": "",
+   "email": "mstone@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "photo_src": "https://legislature.vermont.gov/Documents/Legislators/Stone,Mary-Katherine.jpg",
+   "details_read": "2026-12-10",
+   "photo_saved": "https://legislature.vermont.gov/Documents/Legislators/Stone,Mary-Katherine.jpg"
   },
   {
    "id": "h-brian-cina",
@@ -1490,7 +1505,12 @@
    "since": "2025-01-08",
    "since_exact": false,
    "leader": null,
-   "role": ""
+   "role": "",
+   "email": "bcina@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "photo_src": "https://legislature.vermont.gov/Documents/Legislators/Cina,Brian3.jpg",
+   "details_read": "2026-12-10",
+   "photo_saved": "https://legislature.vermont.gov/Documents/Legislators/Cina,Brian3.jpg"
   },
   {
    "id": "h-troy-headrick",
@@ -1530,7 +1550,12 @@
    "since": "2025-01-08",
    "since_exact": false,
    "leader": null,
-   "role": ""
+   "role": "",
+   "email": "theadrick@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "photo_src": "https://legislature.vermont.gov/Documents/Legislators/Headrick,Troy%20010.jpg",
+   "details_read": "2026-12-10",
+   "photo_saved": "https://legislature.vermont.gov/Documents/Legislators/Headrick,Troy%20010.jpg"
   },
   {
    "id": "h-jill-krowinski",
@@ -1570,7 +1595,12 @@
    "since": "2025-01-08",
    "since_exact": false,
    "leader": "h",
-   "role": "Speaker of the House"
+   "role": "Speaker of the House",
+   "email": "jkrowinski@leg.state.vt.us",
+   "phone": "(802) 828-2228",
+   "photo_src": "https://legislature.vermont.gov/Documents/Legislators/Krowinski,%20Jill.jpg",
+   "details_read": "2026-12-10",
+   "photo_saved": "https://legislature.vermont.gov/Documents/Legislators/Krowinski,%20Jill.jpg"
   },
   {
    "id": "h-kate-logan",
