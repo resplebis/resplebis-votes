@@ -1,0 +1,3247 @@
+{
+ "member_ids": {
+  "h|Aldrich, Glen|Belknap 06": "h-glen-aldrich",
+  "h|Alexander, Joe|Hillsborough 29": "h-joe-alexander",
+  "h|Almy, Susan|Grafton 17": "h-susan-almy",
+  "h|Ames, Dick|Cheshire 13": "h-dick-ames",
+  "h|Ammon, Keith|Hillsborough 42": "h-keith-ammon",
+  "h|Andrus, Louise|Merrimack 05": "h-louise-andrus",
+  "h|Ankarberg, Aidan|Strafford 07": "h-aidan-ankarberg",
+  "h|Aron, Judy|Sullivan 04": "h-judy-aron",
+  "h|Aron, Michael|Sullivan 08": "h-michael-aron",
+  "h|Aures, Cyril|Merrimack 13": "h-cyril-aures",
+  "h|Avellani, Lino|Carroll 04": "h-lino-avellani",
+  "h|Aylward, Deborah|Merrimack 05": "h-deborah-aylward",
+  "h|Bailey, Glenn|Strafford 02": "h-glenn-bailey",
+  "h|Balboni, Peggy|Rockingham 38": "h-peggy-balboni",
+  "h|Baldwin, Heather|Grafton 04": "h-heather-baldwin",
+  "h|Ball, Lorie|Rockingham 25": "h-lorie-ball",
+  "h|Barbour, Liz|Hillsborough 35": "h-liz-barbour",
+  "h|Barton, Joseph|Grafton 01": "h-joseph-barton",
+  "h|Bay, Luz|Strafford 21": "h-luz-bay",
+  "h|Bean, Harry|Belknap 06": "h-harry-bean",
+  "h|Beauchemin, Paige|Hillsborough 03": "h-paige-beauchemin",
+  "h|Beaulier, Calvin|Grafton 01": "h-calvin-beaulier",
+  "h|Belcher, Mike|Carroll 04": "h-mike-belcher",
+  "h|Bennett, Cindy|Rockingham 04": "h-cindy-bennett",
+  "h|Berch, Paul|Cheshire 06": "h-paul-berch",
+  "h|Berezhny, Lex|Grafton 11": "h-lex-berezhny",
+  "h|Bergeron, Dan|Hillsborough 16": "h-dan-bergeron",
+  "h|Bernardy, JD|Rockingham 36": "h-jd-bernardy",
+  "h|Berry, Ross|Hillsborough 44": "h-ross-berry",
+  "h|Bixby, Peter|Strafford 13": "h-peter-bixby",
+  "h|Bjelobrk, Marie Louise|Grafton 05": "h-marie-louise-bjelobrk",
+  "h|Boehm, Ralph|Hillsborough 38": "h-ralph-boehm",
+  "h|Bogert, Steven|Belknap 05": "h-steven-bogert",
+  "h|Bolton, Bill|Grafton 08": "h-bill-bolton",
+  "h|Booras, Efstathia|Hillsborough 08": "h-efstathia-booras",
+  "h|Bordes, Mike|Belknap 05": "h-mike-bordes",
+  "h|Bouchard, Donald|Hillsborough 24": "h-donald-bouchard",
+  "h|Boudman, Bobbi|Carroll 07": "h-bobbi-boudman",
+  "h|Boyd, Bill|Hillsborough 12": "h-bill-boyd",
+  "h|Boyd, Stephen|Merrimack 10": "h-stephen-boyd",
+  "h|Bricchi, Tracy|Merrimack 15": "h-tracy-bricchi",
+  "h|Bridle, Nicholas|Rockingham 29": "h-nicholas-bridle",
+  "h|Brown, Pam|Rockingham 14": "h-pam-brown",
+  "h|Brown, Richard|Carroll 08": "h-richard-brown",
+  "h|Bryer, Scott|Rockingham 01": "h-scott-bryer",
+  "h|Buco, Thomas|Carroll 01": "h-thomas-buco",
+  "h|Budathoki, Suraj|Hillsborough 40": "h-suraj-budathoki",
+  "h|Burnham, Claudine|Strafford 02": "h-claudine-burnham",
+  "h|Burroughs, Anita|Carroll 02": "h-anita-burroughs",
+  "h|Burton, Wayne|Strafford 10": "h-wayne-burton",
+  "h|Butler, Billie|Strafford 12": "h-billie-butler",
+  "h|Cahill, Michael|Rockingham 10": "h-michael-cahill",
+  "h|Cambrils, Jose|Merrimack 04": "h-jose-cambrils",
+  "h|Caplan, Tony|Merrimack 08": "h-tony-caplan",
+  "h|Chourasia, Manoj|Hillsborough 11": "h-manoj-chourasia",
+  "h|Chretien, Suzanne|Hillsborough 19": "h-suzanne-chretien",
+  "h|Cloutier, John|Sullivan 06": "h-john-cloutier",
+  "h|Coker, Matthew|Belknap 02": "h-matthew-coker",
+  "h|Colby, Eleana|Merrimack 09": "h-eleana-colby",
+  "h|Colcombe, Riché|Hillsborough 30": "h-riche-colcombe",
+  "h|Cole, Brian|Hillsborough 26": "h-brian-cole",
+  "h|Comtois, Barbara|Belknap 07": "h-barbara-comtois",
+  "h|Corcoran, Travis|Hillsborough 28": "h-travis-corcoran",
+  "h|Cordelli, Glenn|Carroll 07": "h-glenn-cordelli",
+  "h|Cormen, Thomas|Grafton 15": "h-thomas-cormen",
+  "h|Cornell, Patricia|Hillsborough 22": "h-patricia-cornell",
+  "h|Crawford, Karel|Carroll 03": "h-karel-crawford",
+  "h|Creighton, James|Hillsborough 30": "h-james-creighton",
+  "h|Damon, Hope|Sullivan 08": "h-hope-damon",
+  "h|Daniels, Gary|Hillsborough 43": "h-gary-daniels",
+  "h|Darby, Will|Hillsborough 11": "h-will-darby",
+  "h|Dargie, Paul|Hillsborough 43": "h-paul-dargie",
+  "h|Davis, Arnold|Coos 02": "h-arnold-davis",
+  "h|Davis, Fred|Hillsborough 03": "h-fred-davis",
+  "h|DeDe-Poulin, Denise|Strafford 06": "h-denise-dede-poulin",
+  "h|DeLemus, Susan|Strafford 01": "h-susan-delemus",
+  "h|DeRoy, Susan|Strafford 03": "h-susan-deroy",
+  "h|DeSimone, Debra|Rockingham 18": "h-debra-desimone",
+  "h|DeVito, Sayra|Rockingham 08": "h-sayra-devito",
+  "h|Devoid, Ricky|Merrimack 01": "h-ricky-devoid",
+  "h|DiSilvestro, Linda|Hillsborough 17": "h-linda-disilvestro",
+  "h|Dolan, Tom|Rockingham 16": "h-tom-dolan",
+  "h|Dolan, William|Hillsborough 09": "h-william-dolan",
+  "h|Donnelly, Tanya|Rockingham 25": "h-tanya-donnelly",
+  "h|Doucette, Fred|Rockingham 25": "h-fred-doucette",
+  "h|Drago, Mike|Rockingham 04": "h-mike-drago",
+  "h|Drew, Matt|Hillsborough 19": "h-matt-drew",
+  "h|Drye, Margaret|Sullivan 07": "h-margaret-drye",
+  "h|Dumais, Russell|Belknap 06": "h-russell-dumais",
+  "h|Dumont, Dillon|Hillsborough 13": "h-dillon-dumont",
+  "h|Dunn, Ron|Rockingham 16": "h-ron-dunn",
+  "h|Dupont, Pierre|Hillsborough 20": "h-pierre-dupont",
+  "h|Durkin, Sean|Coos 01": "h-sean-durkin",
+  "h|Ebel, Karen|Merrimack 07": "h-karen-ebel",
+  "h|Edgar, Michael|Rockingham 29": "h-michael-edgar",
+  "h|Edwards, Jess|Rockingham 31": "h-jess-edwards",
+  "h|Elberger, Susan|Hillsborough 05": "h-susan-elberger",
+  "h|England, Myles|Strafford 12": "h-myles-england",
+  "h|Erf, Keith|Hillsborough 28": "h-keith-erf",
+  "h|Farrington, Samuel|Strafford 08": "h-samuel-farrington",
+  "h|Faulkner, Barry|Cheshire 10": "h-barry-faulkner",
+  "h|Fedolfi, Jim|Hillsborough 30": "h-jim-fedolfi",
+  "h|Fellows, Sallie|Grafton 08": "h-sallie-fellows",
+  "h|Flanagan, Jack|Hillsborough 45": "h-jack-flanagan",
+  "h|Foote, Charles|Rockingham 13": "h-charles-foote",
+  "h|Ford, Mary|Rockingham 03": "h-mary-ford",
+  "h|Foss, Lily|Hillsborough 41": "h-lily-foss",
+  "h|Fox, Dru|Cheshire 02": "h-dru-fox",
+  "h|Foxx, Loren|Hillsborough 02": "h-loren-foxx",
+  "h|Fracht, David|Grafton 16": "h-david-fracht",
+  "h|Franz, Linda|Grafton 06": "h-linda-franz",
+  "h|Freeman, Lisa|Belknap 08": "h-lisa-freeman",
+  "h|Gagne, Larry|Hillsborough 16": "h-larry-gagne",
+  "h|Gallager, Eric|Merrimack 20": "h-eric-gallager",
+  "h|Georges, Mary|Hillsborough 23": "h-mary-georges",
+  "h|Germana, Dylan|Cheshire 01": "h-dylan-germana",
+  "h|Germana, Nicholas|Cheshire 15": "h-nicholas-germana",
+  "h|Giasson, Henry|Hillsborough 29": "h-henry-giasson",
+  "h|Gibbs, Merryl|Merrimack 23": "h-merryl-gibbs",
+  "h|Gilman, Julie|Rockingham 11": "h-julie-gilman",
+  "h|Gilmore, Gary|Strafford 16": "h-gary-gilmore",
+  "h|Girard, Dale|Sullivan 06": "h-dale-girard",
+  "h|Gonzalez, Ernesto|Merrimack 03": "h-ernesto-gonzalez",
+  "h|Gorski, Ted|Hillsborough 02": "h-ted-gorski",
+  "h|Gould, Linda|Hillsborough 02": "h-linda-gould",
+  "h|Granger, Michael|Strafford 02": "h-michael-granger",
+  "h|Grant, George|Sullivan 05": "h-george-grant",
+  "h|Gregg, Alicia|Hillsborough 07": "h-alicia-gregg",
+  "h|Griffin, Gerald|Hillsborough 42": "h-gerald-griffin",
+  "h|Grill, Jessica|Hillsborough 18": "h-jessica-grill",
+  "h|Grossman, Gaby|Rockingham 11": "h-gaby-grossman",
+  "h|Grote, Jaci|Rockingham 24": "h-jaci-grote",
+  "h|Gruber, James|Cheshire 16": "h-james-gruber",
+  "h|Grund, Stephanie|Hillsborough 34": "h-stephanie-grund",
+  "h|Guthrie, Joseph|Rockingham 15": "h-joseph-guthrie",
+  "h|Guzofski, James|Rockingham 01": "h-james-guzofski",
+  "h|Hakken-Phillips, Mary|Grafton 12": "h-mary-hakken-phillips",
+  "h|Hall, Muriel|Merrimack 09": "h-muriel-hall",
+  "h|Hall, Robley|Strafford 01": "h-robley-hall",
+  "h|Hamblen, Joseph|Carroll 03": "h-joseph-hamblen",
+  "h|Harb, Robert|Rockingham 20": "h-robert-harb",
+  "h|Harrington, Michael|Strafford 18": "h-michael-harrington",
+  "h|Harriott-Gathright, Linda|Hillsborough 10": "h-linda-harriott-gathright",
+  "h|Hartnett, Tim|Hillsborough 41": "h-tim-hartnett",
+  "h|Harvey, Cathryn|Cheshire 06": "h-cathryn-harvey",
+  "h|Harvey-Bolia, Juliet|Belknap 03": "h-juliet-harvey-bolia",
+  "h|Haskins, Linda|Rockingham 11": "h-linda-haskins",
+  "h|Hegner, Karen|Hillsborough 41": "h-karen-hegner",
+  "h|Hemingway, Wayne|Sullivan 06": "h-wayne-hemingway",
+  "h|Herbert, Christopher|Hillsborough 24": "h-christopher-herbert",
+  "h|Hicks, Matthew|Merrimack 24": "h-matthew-hicks",
+  "h|Hill, Gregory|Merrimack 02": "h-gregory-hill",
+  "h|Horrigan, Timothy|Strafford 10": "h-timothy-horrigan",
+  "h|Howard, Heath|Strafford 04": "h-heath-howard",
+  "h|Howard, Molly|Hillsborough 31": "h-molly-howard",
+  "h|Howland, Allan|Strafford 20": "h-allan-howland",
+  "h|Hunt, John|Cheshire 14": "h-john-hunt",
+  "h|Jack, Martin|Hillsborough 10": "h-martin-jack",
+  "h|Jacobs, Samantha|Cheshire 15": "h-samantha-jacobs",
+  "h|Janigian, John|Rockingham 25": "h-john-janigian",
+  "h|Jeudy, Jean|Hillsborough 23": "h-jean-jeudy",
+  "h|Johnson, Erik|Strafford 11": "h-erik-johnson",
+  "h|Jones, Philip|Cheshire 03": "h-philip-jones",
+  "h|Juris, Louis|Hillsborough 07": "h-louis-juris",
+  "h|Kaczynski, Thomas|Strafford 05": "h-thomas-kaczynski",
+  "h|Karasinski, Sly|Cheshire 10": "h-sly-karasinski",
+  "h|Katsakiores, Phyllis|Rockingham 13": "h-phyllis-katsakiores",
+  "h|Kelley, Diane|Hillsborough 32": "h-diane-kelley",
+  "h|Kelly, Eileen|Merrimack 08": "h-eileen-kelly",
+  "h|Kenny, Catherine|Hillsborough 13": "h-catherine-kenny",
+  "h|Kerwin, Erin|Hillsborough 40": "h-erin-kerwin",
+  "h|Kesselring, Steven|Hillsborough 18": "h-steven-kesselring",
+  "h|Khan, Aboul|Rockingham 30": "h-aboul-khan",
+  "h|King, Seth|Coos 04": "h-seth-king",
+  "h|Kluger, Lee Ann|Hillsborough 06": "h-lee-ann-kluger",
+  "h|Knab, Allison|Rockingham 12": "h-allison-knab",
+  "h|Kofalt, Jim|Hillsborough 32": "h-jim-kofalt",
+  "h|Korzen, Lori|Coos 07": "h-lori-korzen",
+  "h|Kuttab, Katelyn|Rockingham 17": "h-katelyn-kuttab",
+  "h|LaMontagne, Jessica|Strafford 17": "h-jessica-lamontagne",
+  "h|Labrie, Brian|Hillsborough 02": "h-brian-labrie",
+  "h|Ladd, Rick|Grafton 05": "h-rick-ladd",
+  "h|Lane, Connie|Merrimack 16": "h-connie-lane",
+  "h|Larochelle, John|Strafford 19": "h-john-larochelle",
+  "h|Lascelles, Richard|Hillsborough 14": "h-richard-lascelles",
+  "h|Layon, Erica|Rockingham 13": "h-erica-layon",
+  "h|LeClerc, Daniel|Hillsborough 34": "h-daniel-leclerc",
+  "h|Leapley, Nicole|Hillsborough 22": "h-nicole-leapley",
+  "h|Leavitt, John|Merrimack 10": "h-john-leavitt",
+  "h|Leishman, Peter|Hillsborough 33": "h-peter-leishman",
+  "h|Levesque, Cassandra|Strafford 04": "h-cassandra-levesque",
+  "h|Litchfield, Melissa|Rockingham 32": "h-melissa-litchfield",
+  "h|Lloyd, Christal|Hillsborough 08": "h-christal-lloyd",
+  "h|Long, Patrick|Hillsborough 26": "h-patrick-long",
+  "h|Louis, Darrell|Grafton 01": "h-darrell-louis",
+  "h|Love, David|Rockingham 13": "h-david-love",
+  "h|Lovett, Peter|Grafton 08": "h-peter-lovett",
+  "h|Lucas, Janet|Grafton 07": "h-janet-lucas",
+  "h|Lundgren, David|Rockingham 16": "h-david-lundgren",
+  "h|Luneau, David|Merrimack 09": "h-david-luneau",
+  "h|Lunney, Matthew|Belknap 02": "h-matthew-lunney",
+  "h|Lynn, Bob|Rockingham 17": "h-bob-lynn",
+  "h|MacDonald, John|Carroll 06": "h-john-macdonald",
+  "h|MacDonald, Wayne|Rockingham 16": "h-wayne-macdonald",
+  "h|MacKay, James|Merrimack 18": "h-james-mackay",
+  "h|MacKenzie, Mark|Hillsborough 40": "h-mark-mackenzie",
+  "h|Maggiore, Jim|Rockingham 23": "h-jim-maggiore",
+  "h|Malloy, Dennis|Rockingham 24": "h-dennis-malloy",
+  "h|Malone, Amy|Strafford 09": "h-amy-malone",
+  "h|Mandelbaum, Jennifer|Rockingham 21": "h-jennifer-mandelbaum",
+  "h|Mannion, Dennis|Rockingham 25": "h-dennis-mannion",
+  "h|Mannion, Tim|Hillsborough 01": "h-tim-mannion",
+  "h|Mannion, Tom|Hillsborough 01": "h-tom-mannion",
+  "h|Manohar, Sanjeev|Hillsborough 09": "h-sanjeev-manohar",
+  "h|Manos, Zoe|Rockingham 12": "h-zoe-manos",
+  "h|Markell, Jay|Rockingham 18": "h-jay-markell",
+  "h|Mattson, Rita|Cheshire 18": "h-rita-mattson",
+  "h|Mazur, Lisa|Hillsborough 44": "h-lisa-mazur",
+  "h|McAleer, Chris|Carroll 02": "h-chris-mcaleer",
+  "h|McDonnell, Valerie|Rockingham 25": "h-valerie-mcdonnell",
+  "h|McFarlane, Donald|Grafton 18": "h-donald-mcfarlane",
+  "h|McGhee, Kat|Hillsborough 35": "h-kat-mcghee",
+  "h|McGrath, Linda|Rockingham 40": "h-linda-mcgrath",
+  "h|McGuire, Carol|Merrimack 27": "h-carol-mcguire",
+  "h|McGuire, Dan|Merrimack 14": "h-dan-mcguire",
+  "h|McLean, Mark|Hillsborough 15": "h-mark-mclean",
+  "h|McMahon, Charles|Rockingham 17": "h-charles-mcmahon",
+  "h|Mehegan, Peter|Merrimack 12": "h-peter-mehegan",
+  "h|Melvin, Charles|Rockingham 20": "h-charles-melvin",
+  "h|Meuse, David|Rockingham 37": "h-david-meuse",
+  "h|Miles, Julie|Hillsborough 12": "h-julie-miles",
+  "h|Miller, Seth|Strafford 21": "h-seth-miller",
+  "h|Milz, David|Rockingham 13": "h-david-milz",
+  "h|Miner, Laurence|Rockingham 07": "h-laurence-miner",
+  "h|Minor, Sheri|Belknap 05": "h-sheri-minor",
+  "h|Moffett, Michael|Merrimack 04": "h-michael-moffett",
+  "h|Mooney, Maureen|Hillsborough 12": "h-maureen-mooney",
+  "h|Morency, Pete|Coos 05": "h-pete-morency",
+  "h|Morse, Bryan|Merrimack 03": "h-bryan-morse",
+  "h|Morton, Jonathan|Hillsborough 39": "h-jonathan-morton",
+  "h|Muirhead, Russell|Grafton 12": "h-russell-muirhead",
+  "h|Muns, Chris|Rockingham 29": "h-chris-muns",
+  "h|Murphy, Denis|Cheshire 11": "h-denis-murphy",
+  "h|Murphy, Mary|Hillsborough 27": "h-mary-murphy",
+  "h|Murphy, Michael|Coos 06": "h-michael-murphy",
+  "h|Murphy, Nancy|Hillsborough 12": "h-nancy-murphy",
+  "h|Murray, Alissandra|Hillsborough 20": "h-alissandra-murray",
+  "h|Murray, Kate|Rockingham 22": "h-kate-murray",
+  "h|Murray, Megan|Hillsborough 37": "h-megan-murray",
+  "h|Nadeau, Brian|Rockingham 04": "h-brian-nadeau",
+  "h|Nagel, David|Belknap 06": "h-david-nagel",
+  "h|Nalevanko, Rich|Cheshire 09": "h-rich-nalevanko",
+  "h|Nelson, Jodi|Rockingham 13": "h-jodi-nelson",
+  "h|Newell, Jodi|Cheshire 04": "h-jodi-newell",
+  "h|Newman, Ray|Hillsborough 04": "h-ray-newman",
+  "h|Newman, Sue|Hillsborough 04": "h-sue-newman",
+  "h|Newsom, James|Merrimack 09": "h-james-newsom",
+  "h|Noble, Kristin|Hillsborough 02": "h-kristin-noble",
+  "h|Notter, Jeanine|Hillsborough 12": "h-jeanine-notter",
+  "h|O'Rorke, Terri|Cheshire 07": "h-terri-o-rorke",
+  "h|Ohm, Bill|Hillsborough 10": "h-bill-ohm",
+  "h|Oppel, Thomas|Grafton 09": "h-thomas-oppel",
+  "h|Osborne, Jason|Rockingham 02": "h-jason-osborne",
+  "h|Ouellet, Mike|Coos 03": "h-mike-ouellet",
+  "h|Packard, Sherman|Rockingham 16": "h-sherman-packard",
+  "h|Paige, David|Carroll 01": "h-david-paige",
+  "h|Paige, Mark|Rockingham 11": "h-mark-paige",
+  "h|Palmer, William|Sullivan 02": "h-william-palmer",
+  "h|Panek, Sandra|Hillsborough 01": "h-sandra-panek",
+  "h|Paquette, Kathleen|Hillsborough 25": "h-kathleen-paquette",
+  "h|Parshall, Lucius|Cheshire 08": "h-lucius-parshall",
+  "h|Pauer, Diane|Hillsborough 36": "h-diane-pauer",
+  "h|Payeur, Stephanie|Merrimack 08": "h-stephanie-payeur",
+  "h|Pearson, Mark|Rockingham 34": "h-mark-pearson",
+  "h|Pearson, Stephen|Rockingham 13": "h-stephen-pearson",
+  "h|Pearson, Wayne|Strafford 12": "h-wayne-pearson",
+  "h|Peeples, Raymond|Hillsborough 14": "h-raymond-peeples",
+  "h|Perez, Kristine|Rockingham 16": "h-kristine-perez",
+  "h|Peternel, Katy|Carroll 06": "h-katy-peternel",
+  "h|Petrigno, Peter|Hillsborough 43": "h-peter-petrigno",
+  "h|Pitaro, Matthew|Merrimack 11": "h-matthew-pitaro",
+  "h|Plamondon, Marc|Hillsborough 03": "h-marc-plamondon",
+  "h|Plante, Raymond|Merrimack 27": "h-raymond-plante",
+  "h|Ploszaj, Tom|Belknap 01": "h-tom-ploszaj",
+  "h|Polozov, Yury|Merrimack 10": "h-yury-polozov",
+  "h|Popovici-Muller, Daniel|Rockingham 17": "h-daniel-popovici-muller",
+  "h|Porcelli, Susan|Rockingham 19": "h-susan-porcelli",
+  "h|Post, Lisa|Hillsborough 42": "h-lisa-post",
+  "h|Potenza, Kelley|Strafford 19": "h-kelley-potenza",
+  "h|Potucek, John|Rockingham 13": "h-john-potucek",
+  "h|Preece, David|Hillsborough 17": "h-david-preece",
+  "h|Presa, Adam|Hillsborough 12": "h-adam-presa",
+  "h|Proulx, Mark|Hillsborough 15": "h-mark-proulx",
+  "h|Prout, Andrew|Hillsborough 13": "h-andrew-prout",
+  "h|Prudhomme-O'Brien, Katherine|Rockingham 13": "h-katherine-prudhomme-o-brien",
+  "h|Qualey, James|Cheshire 18": "h-james-qualey",
+  "h|Raymond, Heather|Hillsborough 05": "h-heather-raymond",
+  "h|Raynolds, Ned|Rockingham 39": "h-ned-raynolds",
+  "h|Read, Ellen|Rockingham 10": "h-ellen-read",
+  "h|Reinfurt, Sherri|Hillsborough 29": "h-sherri-reinfurt",
+  "h|Rhodes, Jennifer|Cheshire 17": "h-jennifer-rhodes",
+  "h|Rice, Kimberly|Hillsborough 38": "h-kimberly-rice",
+  "h|Richards, Beth|Merrimack 17": "h-beth-richards",
+  "h|Rockmore, Ellen|Grafton 12": "h-ellen-rockmore",
+  "h|Roesener, James|Merrimack 22": "h-james-roesener",
+  "h|Rollins, Skip|Sullivan 03": "h-skip-rollins",
+  "h|Rombeau, Catherine|Hillsborough 02": "h-catherine-rombeau",
+  "h|Roy, Terry|Rockingham 31": "h-terry-roy",
+  "h|Rung, Rosemarie|Hillsborough 12": "h-rosemarie-rung",
+  "h|Ryan, Linda|Hillsborough 04": "h-linda-ryan",
+  "h|Sabourin dit Choinière, Matt|Rockingham 30": "h-matt-sabourin-dit-choiniere",
+  "h|Salvi, Santosh|Hillsborough 09": "h-santosh-salvi",
+  "h|Sargent, Gregory|Merrimack 07": "h-gregory-sargent",
+  "h|Schamberg, Thomas|Merrimack 06": "h-thomas-schamberg",
+  "h|Scherr, Buzz|Rockingham 26": "h-buzz-scherr",
+  "h|Schmidt, Peter|Strafford 14": "h-peter-schmidt",
+  "h|Schneller, John|Hillsborough 02": "h-john-schneller",
+  "h|Schultz, Kris|Merrimack 29": "h-kris-schultz",
+  "h|Scully, Kevin|Hillsborough 08": "h-kevin-scully",
+  "h|Seaworth, Brian|Merrimack 12": "h-brian-seaworth",
+  "h|See, Alvin|Merrimack 26": "h-alvin-see",
+  "h|Seibert, Christine|Hillsborough 21": "h-christine-seibert",
+  "h|Seidel, Sheila|Hillsborough 29": "h-sheila-seidel",
+  "h|Selby, Donald|Rockingham 09": "h-donald-selby",
+  "h|Selig, Loren|Strafford 10": "h-loren-selig",
+  "h|Sellers, John|Grafton 10": "h-john-sellers",
+  "h|Sheehan, Vanessa|Hillsborough 43": "h-vanessa-sheehan",
+  "h|Simpson, Alexis|Rockingham 33": "h-alexis-simpson",
+  "h|Sirois, Shane|Hillsborough 32": "h-shane-sirois",
+  "h|Slottje, Jeremy|Hillsborough 13": "h-jeremy-slottje",
+  "h|Smith, Geoffrey|Strafford 21": "h-geoffrey-smith",
+  "h|Smith, Jonathan|Carroll 05": "h-jonathan-smith",
+  "h|Smith, Marjorie|Strafford 10": "h-marjorie-smith",
+  "h|Smith, Steven|Sullivan 03": "h-steven-smith",
+  "h|Snodgrass, Jim|Merrimack 28": "h-jim-snodgrass",
+  "h|Sofikitis, Catherine|Hillsborough 07": "h-catherine-sofikitis",
+  "h|Sorensen, Carrie|Rockingham 28": "h-carrie-sorensen",
+  "h|Soti, Julius|Rockingham 35": "h-julius-soti",
+  "h|Soucy, Timothy|Merrimack 21": "h-timothy-soucy",
+  "h|Southworth, Thomas|Strafford 11": "h-thomas-southworth",
+  "h|Spahr, Terry|Grafton 12": "h-terry-spahr",
+  "h|Spier, Carry|Hillsborough 06": "h-carry-spier",
+  "h|Spillane, James|Rockingham 02": "h-james-spillane",
+  "h|Spilsbury, Walter|Sullivan 03": "h-walter-spilsbury",
+  "h|St. Clair, Charlie|Belknap 05": "h-charlie-st-clair",
+  "h|Staub, Kathy|Hillsborough 25": "h-kathy-staub",
+  "h|Stavis, Laurel|Grafton 13": "h-laurel-stavis",
+  "h|Stone, John|Strafford 12": "h-john-stone",
+  "h|Stringham, Jerry|Grafton 03": "h-jerry-stringham",
+  "h|Suiter, John|Hillsborough 36": "h-john-suiter",
+  "h|Sullivan, Brian|Sullivan 01": "h-brian-sullivan",
+  "h|Sullivan, Jared|Grafton 02": "h-jared-sullivan",
+  "h|Summers, James|Rockingham 20": "h-james-summers",
+  "h|Swanson, Dale|Hillsborough 05": "h-dale-swanson",
+  "h|Sweeney, Joe|Rockingham 25": "h-joe-sweeney",
+  "h|Sykes, George|Grafton 14": "h-george-sykes",
+  "h|Sytek, John|Rockingham 25": "h-john-sytek",
+  "h|Taylor, Brian|Carroll 08": "h-brian-taylor",
+  "h|Telerski, Laura|Hillsborough 11": "h-laura-telerski",
+  "h|Tellez, Trinidad|Hillsborough 40": "h-trinidad-tellez",
+  "h|Tenczar, Jeffrey|Hillsborough 01": "h-jeffrey-tenczar",
+  "h|Terry, Paul|Belknap 07": "h-paul-terry",
+  "h|Thackston, Dick|Cheshire 12": "h-dick-thackston",
+  "h|Thibault, James|Merrimack 25": "h-james-thibault",
+  "h|Thomas, Douglas|Rockingham 16": "h-douglas-thomas",
+  "h|Thomas, Wendy|Hillsborough 12": "h-wendy-thomas",
+  "h|Tierney, James|Coos 01": "h-james-tierney",
+  "h|Toner, Travis|Belknap 04": "h-travis-toner",
+  "h|Tremblay, Marc|Coos 05": "h-marc-tremblay",
+  "h|Tripp, Richard|Rockingham 13": "h-richard-tripp",
+  "h|Trottier, Douglas|Belknap 08": "h-douglas-trottier",
+  "h|Tudor, Paul|Rockingham 01": "h-paul-tudor",
+  "h|Turcotte, Len|Strafford 04": "h-len-turcotte",
+  "h|Turer, Eric|Rockingham 06": "h-eric-turer",
+  "h|Ulery, Jordan|Hillsborough 13": "h-jordan-ulery",
+  "h|Vail, Suzanne|Hillsborough 06": "h-suzanne-vail",
+  "h|Valerino, Brian|Coos 05": "h-brian-valerino",
+  "h|Vallone, Mark|Rockingham 05": "h-mark-vallone",
+  "h|Vandecasteele, Susan|Rockingham 25": "h-susan-vandecasteele",
+  "h|Varney, Peter|Belknap 07": "h-peter-varney",
+  "h|Veilleux, Daniel|Hillsborough 34": "h-daniel-veilleux",
+  "h|Verville, Kevin|Rockingham 02": "h-kevin-verville",
+  "h|Vose, Michael|Rockingham 05": "h-michael-vose",
+  "h|Wade, Alice|Strafford 15": "h-alice-wade",
+  "h|Walker, David|Strafford 19": "h-david-walker",
+  "h|Wall, Janet|Strafford 11": "h-janet-wall",
+  "h|Wallner, Mary Jane|Merrimack 19": "h-mary-jane-wallner",
+  "h|Walsh, Lilli|Rockingham 15": "h-lilli-walsh",
+  "h|Walsh, Thomas|Merrimack 10": "h-thomas-walsh",
+  "h|Ward, Gerald|Rockingham 27": "h-gerald-ward",
+  "h|Warden, Mark|Hillsborough 39": "h-mark-warden",
+  "h|Weber, Lucy|Cheshire 05": "h-lucy-weber",
+  "h|Weinstein, Toni|Rockingham 10": "h-toni-weinstein",
+  "h|Weyler, Kenneth|Rockingham 14": "h-kenneth-weyler",
+  "h|Wheeler, Jonah|Hillsborough 33": "h-jonah-wheeler",
+  "h|Wherry, Robert|Hillsborough 13": "h-robert-wherry",
+  "h|Wilhelm, Matthew|Hillsborough 21": "h-matthew-wilhelm",
+  "h|Wilson, Vicki|Rockingham 09": "h-vicki-wilson",
+  "h|Wood, Clayton|Merrimack 13": "h-clayton-wood",
+  "h|Woodcock, Stephen|Carroll 01": "h-stephen-woodcock",
+  "h|Woods, Gary|Merrimack 30": "h-gary-woods",
+  "h|de Vries, Erica|Rockingham 29": "h-erica-de-vries",
+  "s|Abbas, Daryl|22": "s-daryl-abbas",
+  "s|Altschiller, Debra|24": "s-debra-altschiller",
+  "s|Avard, Kevin|12": "s-kevin-avard",
+  "s|Birdsell, Regina|19": "s-regina-birdsell",
+  "s|Carson, Sharon|14": "s-sharon-carson",
+  "s|Fenton, Donovan|10": "s-donovan-fenton",
+  "s|Gannon, Bill|23": "s-bill-gannon",
+  "s|Gray, James|6": "s-james-gray",
+  "s|Innis, Daniel|7": "s-daniel-innis",
+  "s|Lang, Timothy|2": "s-timothy-lang",
+  "s|Long, Pat|20": "s-pat-long",
+  "s|McConkey, Mark|3": "s-mark-mcconkey",
+  "s|McGough, Tim|11": "s-tim-mcgough",
+  "s|Murphy, Keith|16": "s-keith-murphy",
+  "s|Pearl, Howard|17": "s-howard-pearl",
+  "s|Perkins Kwoka, Rebecca|21": "s-rebecca-perkins-kwoka",
+  "s|Prentiss, Suzanne|5": "s-suzanne-prentiss",
+  "s|Reardon, Tara|15": "s-tara-reardon",
+  "s|Ricciardi, Denise|9": "s-denise-ricciardi",
+  "s|Rochefort, David|1": "s-david-rochefort",
+  "s|Rosenwald, Cindy|13": "s-cindy-rosenwald",
+  "s|Sullivan, Victoria|18": "s-victoria-sullivan",
+  "s|Ward, Ruth|8": "s-ruth-ward",
+  "s|Watters, David|4": "s-david-watters"
+ },
+ "member_keys": {
+  "h|Aldrich, Glen|Belknap 06": "h-glen-aldrich",
+  "h|Alexander, Joe|Hillsborough 29": "h-joe-alexander",
+  "h|Almy, Susan|Grafton 17": "h-susan-almy",
+  "h|Ames, Dick|Cheshire 13": "h-dick-ames",
+  "h|Ammon, Keith|Hillsborough 42": "h-keith-ammon",
+  "h|Andrus, Louise|Merrimack 05": "h-louise-andrus",
+  "h|Ankarberg, Aidan|Strafford 07": "h-aidan-ankarberg",
+  "h|Aron, Judy|Sullivan 04": "h-judy-aron",
+  "h|Aron, Michael|Sullivan 08": "h-michael-aron",
+  "h|Aures, Cyril|Merrimack 13": "h-cyril-aures",
+  "h|Avellani, Lino|Carroll 04": "h-lino-avellani",
+  "h|Aylward, Deborah|Merrimack 05": "h-deborah-aylward",
+  "h|Bailey, Glenn|Strafford 02": "h-glenn-bailey",
+  "h|Balboni, Peggy|Rockingham 38": "h-peggy-balboni",
+  "h|Baldwin, Heather|Grafton 04": "h-heather-baldwin",
+  "h|Ball, Lorie|Rockingham 25": "h-lorie-ball",
+  "h|Barbour, Liz|Hillsborough 35": "h-liz-barbour",
+  "h|Barton, Joseph|Grafton 01": "h-joseph-barton",
+  "h|Bay, Luz|Strafford 21": "h-luz-bay",
+  "h|Bean, Harry|Belknap 06": "h-harry-bean",
+  "h|Beauchemin, Paige|Hillsborough 03": "h-paige-beauchemin",
+  "h|Beaulier, Calvin|Grafton 01": "h-calvin-beaulier",
+  "h|Belcher, Mike|Carroll 04": "h-mike-belcher",
+  "h|Bennett, Cindy|Rockingham 04": "h-cindy-bennett",
+  "h|Berch, Paul|Cheshire 06": "h-paul-berch",
+  "h|Berezhny, Lex|Grafton 11": "h-lex-berezhny",
+  "h|Bergeron, Dan|Hillsborough 16": "h-dan-bergeron",
+  "h|Bernardy, JD|Rockingham 36": "h-jd-bernardy",
+  "h|Berry, Ross|Hillsborough 44": "h-ross-berry",
+  "h|Bixby, Peter|Strafford 13": "h-peter-bixby",
+  "h|Bjelobrk, Marie Louise|Grafton 05": "h-marie-louise-bjelobrk",
+  "h|Boehm, Ralph|Hillsborough 38": "h-ralph-boehm",
+  "h|Bogert, Steven|Belknap 05": "h-steven-bogert",
+  "h|Bolton, Bill|Grafton 08": "h-bill-bolton",
+  "h|Booras, Efstathia|Hillsborough 08": "h-efstathia-booras",
+  "h|Bordes, Mike|Belknap 05": "h-mike-bordes",
+  "h|Bouchard, Donald|Hillsborough 24": "h-donald-bouchard",
+  "h|Boudman, Bobbi|Carroll 07": "h-bobbi-boudman",
+  "h|Boyd, Bill|Hillsborough 12": "h-bill-boyd",
+  "h|Boyd, Stephen|Merrimack 10": "h-stephen-boyd",
+  "h|Bricchi, Tracy|Merrimack 15": "h-tracy-bricchi",
+  "h|Bridle, Nicholas|Rockingham 29": "h-nicholas-bridle",
+  "h|Brown, Pam|Rockingham 14": "h-pam-brown",
+  "h|Brown, Richard|Carroll 08": "h-richard-brown",
+  "h|Bryer, Scott|Rockingham 01": "h-scott-bryer",
+  "h|Buco, Thomas|Carroll 01": "h-thomas-buco",
+  "h|Budathoki, Suraj|Hillsborough 40": "h-suraj-budathoki",
+  "h|Burnham, Claudine|Strafford 02": "h-claudine-burnham",
+  "h|Burroughs, Anita|Carroll 02": "h-anita-burroughs",
+  "h|Burton, Wayne|Strafford 10": "h-wayne-burton",
+  "h|Butler, Billie|Strafford 12": "h-billie-butler",
+  "h|Cahill, Michael|Rockingham 10": "h-michael-cahill",
+  "h|Cambrils, Jose|Merrimack 04": "h-jose-cambrils",
+  "h|Caplan, Tony|Merrimack 08": "h-tony-caplan",
+  "h|Chourasia, Manoj|Hillsborough 11": "h-manoj-chourasia",
+  "h|Chretien, Suzanne|Hillsborough 19": "h-suzanne-chretien",
+  "h|Cloutier, John|Sullivan 06": "h-john-cloutier",
+  "h|Coker, Matthew|Belknap 02": "h-matthew-coker",
+  "h|Colby, Eleana|Merrimack 09": "h-eleana-colby",
+  "h|Colcombe, Riché|Hillsborough 30": "h-riche-colcombe",
+  "h|Cole, Brian|Hillsborough 26": "h-brian-cole",
+  "h|Comtois, Barbara|Belknap 07": "h-barbara-comtois",
+  "h|Corcoran, Travis|Hillsborough 28": "h-travis-corcoran",
+  "h|Cordelli, Glenn|Carroll 07": "h-glenn-cordelli",
+  "h|Cormen, Thomas|Grafton 15": "h-thomas-cormen",
+  "h|Cornell, Patricia|Hillsborough 22": "h-patricia-cornell",
+  "h|Crawford, Karel|Carroll 03": "h-karel-crawford",
+  "h|Creighton, James|Hillsborough 30": "h-james-creighton",
+  "h|Damon, Hope|Sullivan 08": "h-hope-damon",
+  "h|Daniels, Gary|Hillsborough 43": "h-gary-daniels",
+  "h|Darby, Will|Hillsborough 11": "h-will-darby",
+  "h|Dargie, Paul|Hillsborough 43": "h-paul-dargie",
+  "h|Davis, Arnold|Coos 02": "h-arnold-davis",
+  "h|Davis, Fred|Hillsborough 03": "h-fred-davis",
+  "h|DeDe-Poulin, Denise|Strafford 06": "h-denise-dede-poulin",
+  "h|DeLemus, Susan|Strafford 01": "h-susan-delemus",
+  "h|DeRoy, Susan|Strafford 03": "h-susan-deroy",
+  "h|DeSimone, Debra|Rockingham 18": "h-debra-desimone",
+  "h|DeVito, Sayra|Rockingham 08": "h-sayra-devito",
+  "h|Devoid, Ricky|Merrimack 01": "h-ricky-devoid",
+  "h|DiSilvestro, Linda|Hillsborough 17": "h-linda-disilvestro",
+  "h|Dolan, Tom|Rockingham 16": "h-tom-dolan",
+  "h|Dolan, William|Hillsborough 09": "h-william-dolan",
+  "h|Donnelly, Tanya|Rockingham 25": "h-tanya-donnelly",
+  "h|Doucette, Fred|Rockingham 25": "h-fred-doucette",
+  "h|Drago, Mike|Rockingham 04": "h-mike-drago",
+  "h|Drew, Matt|Hillsborough 19": "h-matt-drew",
+  "h|Drye, Margaret|Sullivan 07": "h-margaret-drye",
+  "h|Dumais, Russell|Belknap 06": "h-russell-dumais",
+  "h|Dumont, Dillon|Hillsborough 13": "h-dillon-dumont",
+  "h|Dunn, Ron|Rockingham 16": "h-ron-dunn",
+  "h|Dupont, Pierre|Hillsborough 20": "h-pierre-dupont",
+  "h|Durkin, Sean|Coos 01": "h-sean-durkin",
+  "h|Ebel, Karen|Merrimack 07": "h-karen-ebel",
+  "h|Edgar, Michael|Rockingham 29": "h-michael-edgar",
+  "h|Edwards, Jess|Rockingham 31": "h-jess-edwards",
+  "h|Elberger, Susan|Hillsborough 05": "h-susan-elberger",
+  "h|England, Myles|Strafford 12": "h-myles-england",
+  "h|Erf, Keith|Hillsborough 28": "h-keith-erf",
+  "h|Farrington, Samuel|Strafford 08": "h-samuel-farrington",
+  "h|Faulkner, Barry|Cheshire 10": "h-barry-faulkner",
+  "h|Fedolfi, Jim|Hillsborough 30": "h-jim-fedolfi",
+  "h|Fellows, Sallie|Grafton 08": "h-sallie-fellows",
+  "h|Flanagan, Jack|Hillsborough 45": "h-jack-flanagan",
+  "h|Foote, Charles|Rockingham 13": "h-charles-foote",
+  "h|Ford, Mary|Rockingham 03": "h-mary-ford",
+  "h|Foss, Lily|Hillsborough 41": "h-lily-foss",
+  "h|Fox, Dru|Cheshire 02": "h-dru-fox",
+  "h|Foxx, Loren|Hillsborough 02": "h-loren-foxx",
+  "h|Fracht, David|Grafton 16": "h-david-fracht",
+  "h|Franz, Linda|Grafton 06": "h-linda-franz",
+  "h|Freeman, Lisa|Belknap 08": "h-lisa-freeman",
+  "h|Gagne, Larry|Hillsborough 16": "h-larry-gagne",
+  "h|Gallager, Eric|Merrimack 20": "h-eric-gallager",
+  "h|Georges, Mary|Hillsborough 23": "h-mary-georges",
+  "h|Germana, Dylan|Cheshire 01": "h-dylan-germana",
+  "h|Germana, Nicholas|Cheshire 15": "h-nicholas-germana",
+  "h|Giasson, Henry|Hillsborough 29": "h-henry-giasson",
+  "h|Gibbs, Merryl|Merrimack 23": "h-merryl-gibbs",
+  "h|Gilman, Julie|Rockingham 11": "h-julie-gilman",
+  "h|Gilmore, Gary|Strafford 16": "h-gary-gilmore",
+  "h|Girard, Dale|Sullivan 06": "h-dale-girard",
+  "h|Gonzalez, Ernesto|Merrimack 03": "h-ernesto-gonzalez",
+  "h|Gorski, Ted|Hillsborough 02": "h-ted-gorski",
+  "h|Gould, Linda|Hillsborough 02": "h-linda-gould",
+  "h|Granger, Michael|Strafford 02": "h-michael-granger",
+  "h|Grant, George|Sullivan 05": "h-george-grant",
+  "h|Gregg, Alicia|Hillsborough 07": "h-alicia-gregg",
+  "h|Griffin, Gerald|Hillsborough 42": "h-gerald-griffin",
+  "h|Grill, Jessica|Hillsborough 18": "h-jessica-grill",
+  "h|Grossman, Gaby|Rockingham 11": "h-gaby-grossman",
+  "h|Grote, Jaci|Rockingham 24": "h-jaci-grote",
+  "h|Gruber, James|Cheshire 16": "h-james-gruber",
+  "h|Grund, Stephanie|Hillsborough 34": "h-stephanie-grund",
+  "h|Guthrie, Joseph|Rockingham 15": "h-joseph-guthrie",
+  "h|Guzofski, James|Rockingham 01": "h-james-guzofski",
+  "h|Hakken-Phillips, Mary|Grafton 12": "h-mary-hakken-phillips",
+  "h|Hall, Muriel|Merrimack 09": "h-muriel-hall",
+  "h|Hall, Robley|Strafford 01": "h-robley-hall",
+  "h|Hamblen, Joseph|Carroll 03": "h-joseph-hamblen",
+  "h|Harb, Robert|Rockingham 20": "h-robert-harb",
+  "h|Harrington, Michael|Strafford 18": "h-michael-harrington",
+  "h|Harriott-Gathright, Linda|Hillsborough 10": "h-linda-harriott-gathright",
+  "h|Hartnett, Tim|Hillsborough 41": "h-tim-hartnett",
+  "h|Harvey, Cathryn|Cheshire 06": "h-cathryn-harvey",
+  "h|Harvey-Bolia, Juliet|Belknap 03": "h-juliet-harvey-bolia",
+  "h|Haskins, Linda|Rockingham 11": "h-linda-haskins",
+  "h|Hegner, Karen|Hillsborough 41": "h-karen-hegner",
+  "h|Hemingway, Wayne|Sullivan 06": "h-wayne-hemingway",
+  "h|Herbert, Christopher|Hillsborough 24": "h-christopher-herbert",
+  "h|Hicks, Matthew|Merrimack 24": "h-matthew-hicks",
+  "h|Hill, Gregory|Merrimack 02": "h-gregory-hill",
+  "h|Horrigan, Timothy|Strafford 10": "h-timothy-horrigan",
+  "h|Howard, Heath|Strafford 04": "h-heath-howard",
+  "h|Howard, Molly|Hillsborough 31": "h-molly-howard",
+  "h|Howland, Allan|Strafford 20": "h-allan-howland",
+  "h|Hunt, John|Cheshire 14": "h-john-hunt",
+  "h|Jack, Martin|Hillsborough 10": "h-martin-jack",
+  "h|Jacobs, Samantha|Cheshire 15": "h-samantha-jacobs",
+  "h|Janigian, John|Rockingham 25": "h-john-janigian",
+  "h|Jeudy, Jean|Hillsborough 23": "h-jean-jeudy",
+  "h|Johnson, Erik|Strafford 11": "h-erik-johnson",
+  "h|Jones, Philip|Cheshire 03": "h-philip-jones",
+  "h|Juris, Louis|Hillsborough 07": "h-louis-juris",
+  "h|Kaczynski, Thomas|Strafford 05": "h-thomas-kaczynski",
+  "h|Karasinski, Sly|Cheshire 10": "h-sly-karasinski",
+  "h|Katsakiores, Phyllis|Rockingham 13": "h-phyllis-katsakiores",
+  "h|Kelley, Diane|Hillsborough 32": "h-diane-kelley",
+  "h|Kelly, Eileen|Merrimack 08": "h-eileen-kelly",
+  "h|Kenny, Catherine|Hillsborough 13": "h-catherine-kenny",
+  "h|Kerwin, Erin|Hillsborough 40": "h-erin-kerwin",
+  "h|Kesselring, Steven|Hillsborough 18": "h-steven-kesselring",
+  "h|Khan, Aboul|Rockingham 30": "h-aboul-khan",
+  "h|King, Seth|Coos 04": "h-seth-king",
+  "h|Kluger, Lee Ann|Hillsborough 06": "h-lee-ann-kluger",
+  "h|Knab, Allison|Rockingham 12": "h-allison-knab",
+  "h|Kofalt, Jim|Hillsborough 32": "h-jim-kofalt",
+  "h|Korzen, Lori|Coos 07": "h-lori-korzen",
+  "h|Kuttab, Katelyn|Rockingham 17": "h-katelyn-kuttab",
+  "h|LaMontagne, Jessica|Strafford 17": "h-jessica-lamontagne",
+  "h|Labrie, Brian|Hillsborough 02": "h-brian-labrie",
+  "h|Ladd, Rick|Grafton 05": "h-rick-ladd",
+  "h|Lane, Connie|Merrimack 16": "h-connie-lane",
+  "h|Larochelle, John|Strafford 19": "h-john-larochelle",
+  "h|Lascelles, Richard|Hillsborough 14": "h-richard-lascelles",
+  "h|Layon, Erica|Rockingham 13": "h-erica-layon",
+  "h|LeClerc, Daniel|Hillsborough 34": "h-daniel-leclerc",
+  "h|Leapley, Nicole|Hillsborough 22": "h-nicole-leapley",
+  "h|Leavitt, John|Merrimack 10": "h-john-leavitt",
+  "h|Leishman, Peter|Hillsborough 33": "h-peter-leishman",
+  "h|Levesque, Cassandra|Strafford 04": "h-cassandra-levesque",
+  "h|Litchfield, Melissa|Rockingham 32": "h-melissa-litchfield",
+  "h|Lloyd, Christal|Hillsborough 08": "h-christal-lloyd",
+  "h|Long, Patrick|Hillsborough 26": "h-patrick-long",
+  "h|Louis, Darrell|Grafton 01": "h-darrell-louis",
+  "h|Love, David|Rockingham 13": "h-david-love",
+  "h|Lovett, Peter|Grafton 08": "h-peter-lovett",
+  "h|Lucas, Janet|Grafton 07": "h-janet-lucas",
+  "h|Lundgren, David|Rockingham 16": "h-david-lundgren",
+  "h|Luneau, David|Merrimack 09": "h-david-luneau",
+  "h|Lunney, Matthew|Belknap 02": "h-matthew-lunney",
+  "h|Lynn, Bob|Rockingham 17": "h-bob-lynn",
+  "h|MacDonald, John|Carroll 06": "h-john-macdonald",
+  "h|MacDonald, Wayne|Rockingham 16": "h-wayne-macdonald",
+  "h|MacKay, James|Merrimack 18": "h-james-mackay",
+  "h|MacKenzie, Mark|Hillsborough 40": "h-mark-mackenzie",
+  "h|Maggiore, Jim|Rockingham 23": "h-jim-maggiore",
+  "h|Malloy, Dennis|Rockingham 24": "h-dennis-malloy",
+  "h|Malone, Amy|Strafford 09": "h-amy-malone",
+  "h|Mandelbaum, Jennifer|Rockingham 21": "h-jennifer-mandelbaum",
+  "h|Mannion, Dennis|Rockingham 25": "h-dennis-mannion",
+  "h|Mannion, Tim|Hillsborough 01": "h-tim-mannion",
+  "h|Mannion, Tom|Hillsborough 01": "h-tom-mannion",
+  "h|Manohar, Sanjeev|Hillsborough 09": "h-sanjeev-manohar",
+  "h|Manos, Zoe|Rockingham 12": "h-zoe-manos",
+  "h|Markell, Jay|Rockingham 18": "h-jay-markell",
+  "h|Mattson, Rita|Cheshire 18": "h-rita-mattson",
+  "h|Mazur, Lisa|Hillsborough 44": "h-lisa-mazur",
+  "h|McAleer, Chris|Carroll 02": "h-chris-mcaleer",
+  "h|McDonnell, Valerie|Rockingham 25": "h-valerie-mcdonnell",
+  "h|McFarlane, Donald|Grafton 18": "h-donald-mcfarlane",
+  "h|McGhee, Kat|Hillsborough 35": "h-kat-mcghee",
+  "h|McGrath, Linda|Rockingham 40": "h-linda-mcgrath",
+  "h|McGuire, Carol|Merrimack 27": "h-carol-mcguire",
+  "h|McGuire, Dan|Merrimack 14": "h-dan-mcguire",
+  "h|McLean, Mark|Hillsborough 15": "h-mark-mclean",
+  "h|McMahon, Charles|Rockingham 17": "h-charles-mcmahon",
+  "h|Mehegan, Peter|Merrimack 12": "h-peter-mehegan",
+  "h|Melvin, Charles|Rockingham 20": "h-charles-melvin",
+  "h|Meuse, David|Rockingham 37": "h-david-meuse",
+  "h|Miles, Julie|Hillsborough 12": "h-julie-miles",
+  "h|Miller, Seth|Strafford 21": "h-seth-miller",
+  "h|Milz, David|Rockingham 13": "h-david-milz",
+  "h|Miner, Laurence|Rockingham 07": "h-laurence-miner",
+  "h|Minor, Sheri|Belknap 05": "h-sheri-minor",
+  "h|Moffett, Michael|Merrimack 04": "h-michael-moffett",
+  "h|Mooney, Maureen|Hillsborough 12": "h-maureen-mooney",
+  "h|Morency, Pete|Coos 05": "h-pete-morency",
+  "h|Morse, Bryan|Merrimack 03": "h-bryan-morse",
+  "h|Morton, Jonathan|Hillsborough 39": "h-jonathan-morton",
+  "h|Muirhead, Russell|Grafton 12": "h-russell-muirhead",
+  "h|Muns, Chris|Rockingham 29": "h-chris-muns",
+  "h|Murphy, Denis|Cheshire 11": "h-denis-murphy",
+  "h|Murphy, Mary|Hillsborough 27": "h-mary-murphy",
+  "h|Murphy, Michael|Coos 06": "h-michael-murphy",
+  "h|Murphy, Nancy|Hillsborough 12": "h-nancy-murphy",
+  "h|Murray, Alissandra|Hillsborough 20": "h-alissandra-murray",
+  "h|Murray, Kate|Rockingham 22": "h-kate-murray",
+  "h|Murray, Megan|Hillsborough 37": "h-megan-murray",
+  "h|Nadeau, Brian|Rockingham 04": "h-brian-nadeau",
+  "h|Nagel, David|Belknap 06": "h-david-nagel",
+  "h|Nalevanko, Rich|Cheshire 09": "h-rich-nalevanko",
+  "h|Nelson, Jodi|Rockingham 13": "h-jodi-nelson",
+  "h|Newell, Jodi|Cheshire 04": "h-jodi-newell",
+  "h|Newman, Ray|Hillsborough 04": "h-ray-newman",
+  "h|Newman, Sue|Hillsborough 04": "h-sue-newman",
+  "h|Newsom, James|Merrimack 09": "h-james-newsom",
+  "h|Noble, Kristin|Hillsborough 02": "h-kristin-noble",
+  "h|Notter, Jeanine|Hillsborough 12": "h-jeanine-notter",
+  "h|O'Rorke, Terri|Cheshire 07": "h-terri-o-rorke",
+  "h|Ohm, Bill|Hillsborough 10": "h-bill-ohm",
+  "h|Oppel, Thomas|Grafton 09": "h-thomas-oppel",
+  "h|Osborne, Jason|Rockingham 02": "h-jason-osborne",
+  "h|Ouellet, Mike|Coos 03": "h-mike-ouellet",
+  "h|Packard, Sherman|Rockingham 16": "h-sherman-packard",
+  "h|Paige, David|Carroll 01": "h-david-paige",
+  "h|Paige, Mark|Rockingham 11": "h-mark-paige",
+  "h|Palmer, William|Sullivan 02": "h-william-palmer",
+  "h|Panek, Sandra|Hillsborough 01": "h-sandra-panek",
+  "h|Paquette, Kathleen|Hillsborough 25": "h-kathleen-paquette",
+  "h|Parshall, Lucius|Cheshire 08": "h-lucius-parshall",
+  "h|Pauer, Diane|Hillsborough 36": "h-diane-pauer",
+  "h|Payeur, Stephanie|Merrimack 08": "h-stephanie-payeur",
+  "h|Pearson, Mark|Rockingham 34": "h-mark-pearson",
+  "h|Pearson, Stephen|Rockingham 13": "h-stephen-pearson",
+  "h|Pearson, Wayne|Strafford 12": "h-wayne-pearson",
+  "h|Peeples, Raymond|Hillsborough 14": "h-raymond-peeples",
+  "h|Perez, Kristine|Rockingham 16": "h-kristine-perez",
+  "h|Peternel, Katy|Carroll 06": "h-katy-peternel",
+  "h|Petrigno, Peter|Hillsborough 43": "h-peter-petrigno",
+  "h|Pitaro, Matthew|Merrimack 11": "h-matthew-pitaro",
+  "h|Plamondon, Marc|Hillsborough 03": "h-marc-plamondon",
+  "h|Plante, Raymond|Merrimack 27": "h-raymond-plante",
+  "h|Ploszaj, Tom|Belknap 01": "h-tom-ploszaj",
+  "h|Polozov, Yury|Merrimack 10": "h-yury-polozov",
+  "h|Popovici-Muller, Daniel|Rockingham 17": "h-daniel-popovici-muller",
+  "h|Porcelli, Susan|Rockingham 19": "h-susan-porcelli",
+  "h|Post, Lisa|Hillsborough 42": "h-lisa-post",
+  "h|Potenza, Kelley|Strafford 19": "h-kelley-potenza",
+  "h|Potucek, John|Rockingham 13": "h-john-potucek",
+  "h|Preece, David|Hillsborough 17": "h-david-preece",
+  "h|Presa, Adam|Hillsborough 12": "h-adam-presa",
+  "h|Proulx, Mark|Hillsborough 15": "h-mark-proulx",
+  "h|Prout, Andrew|Hillsborough 13": "h-andrew-prout",
+  "h|Prudhomme-O'Brien, Katherine|Rockingham 13": "h-katherine-prudhomme-o-brien",
+  "h|Qualey, James|Cheshire 18": "h-james-qualey",
+  "h|Raymond, Heather|Hillsborough 05": "h-heather-raymond",
+  "h|Raynolds, Ned|Rockingham 39": "h-ned-raynolds",
+  "h|Read, Ellen|Rockingham 10": "h-ellen-read",
+  "h|Reinfurt, Sherri|Hillsborough 29": "h-sherri-reinfurt",
+  "h|Rhodes, Jennifer|Cheshire 17": "h-jennifer-rhodes",
+  "h|Rice, Kimberly|Hillsborough 38": "h-kimberly-rice",
+  "h|Richards, Beth|Merrimack 17": "h-beth-richards",
+  "h|Rockmore, Ellen|Grafton 12": "h-ellen-rockmore",
+  "h|Roesener, James|Merrimack 22": "h-james-roesener",
+  "h|Rollins, Skip|Sullivan 03": "h-skip-rollins",
+  "h|Rombeau, Catherine|Hillsborough 02": "h-catherine-rombeau",
+  "h|Roy, Terry|Rockingham 31": "h-terry-roy",
+  "h|Rung, Rosemarie|Hillsborough 12": "h-rosemarie-rung",
+  "h|Ryan, Linda|Hillsborough 04": "h-linda-ryan",
+  "h|Sabourin dit Choinière, Matt|Rockingham 30": "h-matt-sabourin-dit-choiniere",
+  "h|Salvi, Santosh|Hillsborough 09": "h-santosh-salvi",
+  "h|Sargent, Gregory|Merrimack 07": "h-gregory-sargent",
+  "h|Schamberg, Thomas|Merrimack 06": "h-thomas-schamberg",
+  "h|Scherr, Buzz|Rockingham 26": "h-buzz-scherr",
+  "h|Schmidt, Peter|Strafford 14": "h-peter-schmidt",
+  "h|Schneller, John|Hillsborough 02": "h-john-schneller",
+  "h|Schultz, Kris|Merrimack 29": "h-kris-schultz",
+  "h|Scully, Kevin|Hillsborough 08": "h-kevin-scully",
+  "h|Seaworth, Brian|Merrimack 12": "h-brian-seaworth",
+  "h|See, Alvin|Merrimack 26": "h-alvin-see",
+  "h|Seibert, Christine|Hillsborough 21": "h-christine-seibert",
+  "h|Seidel, Sheila|Hillsborough 29": "h-sheila-seidel",
+  "h|Selby, Donald|Rockingham 09": "h-donald-selby",
+  "h|Selig, Loren|Strafford 10": "h-loren-selig",
+  "h|Sellers, John|Grafton 10": "h-john-sellers",
+  "h|Sheehan, Vanessa|Hillsborough 43": "h-vanessa-sheehan",
+  "h|Simpson, Alexis|Rockingham 33": "h-alexis-simpson",
+  "h|Sirois, Shane|Hillsborough 32": "h-shane-sirois",
+  "h|Slottje, Jeremy|Hillsborough 13": "h-jeremy-slottje",
+  "h|Smith, Geoffrey|Strafford 21": "h-geoffrey-smith",
+  "h|Smith, Jonathan|Carroll 05": "h-jonathan-smith",
+  "h|Smith, Marjorie|Strafford 10": "h-marjorie-smith",
+  "h|Smith, Steven|Sullivan 03": "h-steven-smith",
+  "h|Snodgrass, Jim|Merrimack 28": "h-jim-snodgrass",
+  "h|Sofikitis, Catherine|Hillsborough 07": "h-catherine-sofikitis",
+  "h|Sorensen, Carrie|Rockingham 28": "h-carrie-sorensen",
+  "h|Soti, Julius|Rockingham 35": "h-julius-soti",
+  "h|Soucy, Timothy|Merrimack 21": "h-timothy-soucy",
+  "h|Southworth, Thomas|Strafford 11": "h-thomas-southworth",
+  "h|Spahr, Terry|Grafton 12": "h-terry-spahr",
+  "h|Spier, Carry|Hillsborough 06": "h-carry-spier",
+  "h|Spillane, James|Rockingham 02": "h-james-spillane",
+  "h|Spilsbury, Walter|Sullivan 03": "h-walter-spilsbury",
+  "h|St. Clair, Charlie|Belknap 05": "h-charlie-st-clair",
+  "h|Staub, Kathy|Hillsborough 25": "h-kathy-staub",
+  "h|Stavis, Laurel|Grafton 13": "h-laurel-stavis",
+  "h|Stone, John|Strafford 12": "h-john-stone",
+  "h|Stringham, Jerry|Grafton 03": "h-jerry-stringham",
+  "h|Suiter, John|Hillsborough 36": "h-john-suiter",
+  "h|Sullivan, Brian|Sullivan 01": "h-brian-sullivan",
+  "h|Sullivan, Jared|Grafton 02": "h-jared-sullivan",
+  "h|Summers, James|Rockingham 20": "h-james-summers",
+  "h|Swanson, Dale|Hillsborough 05": "h-dale-swanson",
+  "h|Sweeney, Joe|Rockingham 25": "h-joe-sweeney",
+  "h|Sykes, George|Grafton 14": "h-george-sykes",
+  "h|Sytek, John|Rockingham 25": "h-john-sytek",
+  "h|Taylor, Brian|Carroll 08": "h-brian-taylor",
+  "h|Telerski, Laura|Hillsborough 11": "h-laura-telerski",
+  "h|Tellez, Trinidad|Hillsborough 40": "h-trinidad-tellez",
+  "h|Tenczar, Jeffrey|Hillsborough 01": "h-jeffrey-tenczar",
+  "h|Terry, Paul|Belknap 07": "h-paul-terry",
+  "h|Thackston, Dick|Cheshire 12": "h-dick-thackston",
+  "h|Thibault, James|Merrimack 25": "h-james-thibault",
+  "h|Thomas, Douglas|Rockingham 16": "h-douglas-thomas",
+  "h|Thomas, Wendy|Hillsborough 12": "h-wendy-thomas",
+  "h|Tierney, James|Coos 01": "h-james-tierney",
+  "h|Toner, Travis|Belknap 04": "h-travis-toner",
+  "h|Tremblay, Marc|Coos 05": "h-marc-tremblay",
+  "h|Tripp, Richard|Rockingham 13": "h-richard-tripp",
+  "h|Trottier, Douglas|Belknap 08": "h-douglas-trottier",
+  "h|Tudor, Paul|Rockingham 01": "h-paul-tudor",
+  "h|Turcotte, Len|Strafford 04": "h-len-turcotte",
+  "h|Turer, Eric|Rockingham 06": "h-eric-turer",
+  "h|Ulery, Jordan|Hillsborough 13": "h-jordan-ulery",
+  "h|Vail, Suzanne|Hillsborough 06": "h-suzanne-vail",
+  "h|Valerino, Brian|Coos 05": "h-brian-valerino",
+  "h|Vallone, Mark|Rockingham 05": "h-mark-vallone",
+  "h|Vandecasteele, Susan|Rockingham 25": "h-susan-vandecasteele",
+  "h|Varney, Peter|Belknap 07": "h-peter-varney",
+  "h|Veilleux, Daniel|Hillsborough 34": "h-daniel-veilleux",
+  "h|Verville, Kevin|Rockingham 02": "h-kevin-verville",
+  "h|Vose, Michael|Rockingham 05": "h-michael-vose",
+  "h|Wade, Alice|Strafford 15": "h-alice-wade",
+  "h|Walker, David|Strafford 19": "h-david-walker",
+  "h|Wall, Janet|Strafford 11": "h-janet-wall",
+  "h|Wallner, Mary Jane|Merrimack 19": "h-mary-jane-wallner",
+  "h|Walsh, Lilli|Rockingham 15": "h-lilli-walsh",
+  "h|Walsh, Thomas|Merrimack 10": "h-thomas-walsh",
+  "h|Ward, Gerald|Rockingham 27": "h-gerald-ward",
+  "h|Warden, Mark|Hillsborough 39": "h-mark-warden",
+  "h|Weber, Lucy|Cheshire 05": "h-lucy-weber",
+  "h|Weinstein, Toni|Rockingham 10": "h-toni-weinstein",
+  "h|Weyler, Kenneth|Rockingham 14": "h-kenneth-weyler",
+  "h|Wheeler, Jonah|Hillsborough 33": "h-jonah-wheeler",
+  "h|Wherry, Robert|Hillsborough 13": "h-robert-wherry",
+  "h|Wilhelm, Matthew|Hillsborough 21": "h-matthew-wilhelm",
+  "h|Wilson, Vicki|Rockingham 09": "h-vicki-wilson",
+  "h|Wood, Clayton|Merrimack 13": "h-clayton-wood",
+  "h|Woodcock, Stephen|Carroll 01": "h-stephen-woodcock",
+  "h|Woods, Gary|Merrimack 30": "h-gary-woods",
+  "h|de Vries, Erica|Rockingham 29": "h-erica-de-vries",
+  "s|Abbas, Daryl|22": "s-daryl-abbas",
+  "s|Altschiller, Debra|24": "s-debra-altschiller",
+  "s|Avard, Kevin|12": "s-kevin-avard",
+  "s|Birdsell, Regina|19": "s-regina-birdsell",
+  "s|Carson, Sharon|14": "s-sharon-carson",
+  "s|Fenton, Donovan|10": "s-donovan-fenton",
+  "s|Gannon, Bill|23": "s-bill-gannon",
+  "s|Gray, James|6": "s-james-gray",
+  "s|Innis, Daniel|7": "s-daniel-innis",
+  "s|Lang, Timothy|2": "s-timothy-lang",
+  "s|Long, Pat|20": "s-pat-long",
+  "s|McConkey, Mark|3": "s-mark-mcconkey",
+  "s|McGough, Tim|11": "s-tim-mcgough",
+  "s|Murphy, Keith|16": "s-keith-murphy",
+  "s|Pearl, Howard|17": "s-howard-pearl",
+  "s|Perkins Kwoka, Rebecca|21": "s-rebecca-perkins-kwoka",
+  "s|Prentiss, Suzanne|5": "s-suzanne-prentiss",
+  "s|Reardon, Tara|15": "s-tara-reardon",
+  "s|Ricciardi, Denise|9": "s-denise-ricciardi",
+  "s|Rochefort, David|1": "s-david-rochefort",
+  "s|Rosenwald, Cindy|13": "s-cindy-rosenwald",
+  "s|Sullivan, Victoria|18": "s-victoria-sullivan",
+  "s|Ward, Ruth|8": "s-ruth-ward",
+  "s|Watters, David|4": "s-david-watters"
+ },
+ "not_yet_named": 0,
+ "base": [
+  "Belknap 01",
+  "Belknap 02",
+  "Belknap 03",
+  "Belknap 04",
+  "Belknap 05",
+  "Belknap 06",
+  "Belknap 07",
+  "Carroll 01",
+  "Carroll 02",
+  "Carroll 03",
+  "Carroll 04",
+  "Carroll 05",
+  "Carroll 06",
+  "Cheshire 01",
+  "Cheshire 02",
+  "Cheshire 03",
+  "Cheshire 04",
+  "Cheshire 05",
+  "Cheshire 06",
+  "Cheshire 07",
+  "Cheshire 08",
+  "Cheshire 09",
+  "Cheshire 10",
+  "Cheshire 11",
+  "Cheshire 12",
+  "Cheshire 13",
+  "Cheshire 14",
+  "Coos 01",
+  "Coos 02",
+  "Coos 03",
+  "Coos 04",
+  "Coos 05",
+  "Coos 06",
+  "Grafton 01",
+  "Grafton 02",
+  "Grafton 03",
+  "Grafton 04",
+  "Grafton 05",
+  "Grafton 06",
+  "Grafton 07",
+  "Grafton 08",
+  "Grafton 09",
+  "Grafton 10",
+  "Grafton 11",
+  "Grafton 12",
+  "Grafton 13",
+  "Grafton 14",
+  "Grafton 15",
+  "Grafton 16",
+  "Hillsborough 01",
+  "Hillsborough 02",
+  "Hillsborough 03",
+  "Hillsborough 04",
+  "Hillsborough 05",
+  "Hillsborough 06",
+  "Hillsborough 07",
+  "Hillsborough 08",
+  "Hillsborough 09",
+  "Hillsborough 10",
+  "Hillsborough 11",
+  "Hillsborough 12",
+  "Hillsborough 13",
+  "Hillsborough 14",
+  "Hillsborough 15",
+  "Hillsborough 16",
+  "Hillsborough 17",
+  "Hillsborough 18",
+  "Hillsborough 19",
+  "Hillsborough 20",
+  "Hillsborough 21",
+  "Hillsborough 22",
+  "Hillsborough 23",
+  "Hillsborough 24",
+  "Hillsborough 25",
+  "Hillsborough 26",
+  "Hillsborough 27",
+  "Hillsborough 28",
+  "Hillsborough 29",
+  "Hillsborough 30",
+  "Hillsborough 31",
+  "Hillsborough 32",
+  "Hillsborough 33",
+  "Hillsborough 34",
+  "Hillsborough 35",
+  "Hillsborough 36",
+  "Hillsborough 42",
+  "Hillsborough 43",
+  "Merrimack 01",
+  "Merrimack 02",
+  "Merrimack 03",
+  "Merrimack 04",
+  "Merrimack 05",
+  "Merrimack 06",
+  "Merrimack 07",
+  "Merrimack 08",
+  "Merrimack 09",
+  "Merrimack 10",
+  "Merrimack 11",
+  "Merrimack 12",
+  "Merrimack 13",
+  "Merrimack 14",
+  "Merrimack 15",
+  "Merrimack 16",
+  "Merrimack 17",
+  "Merrimack 18",
+  "Merrimack 19",
+  "Merrimack 20",
+  "Merrimack 21",
+  "Merrimack 22",
+  "Merrimack 23",
+  "Merrimack 24",
+  "Rockingham 01",
+  "Rockingham 02",
+  "Rockingham 03",
+  "Rockingham 04",
+  "Rockingham 05",
+  "Rockingham 06",
+  "Rockingham 07",
+  "Rockingham 08",
+  "Rockingham 09",
+  "Rockingham 10",
+  "Rockingham 11",
+  "Rockingham 12",
+  "Rockingham 13",
+  "Rockingham 14",
+  "Rockingham 15",
+  "Rockingham 16",
+  "Rockingham 17",
+  "Rockingham 18",
+  "Rockingham 19",
+  "Rockingham 20",
+  "Rockingham 21",
+  "Rockingham 22",
+  "Rockingham 23",
+  "Rockingham 24",
+  "Rockingham 25",
+  "Rockingham 26",
+  "Rockingham 27",
+  "Rockingham 28",
+  "Rockingham 29",
+  "Rockingham 30",
+  "Strafford 01",
+  "Strafford 02",
+  "Strafford 03",
+  "Strafford 04",
+  "Strafford 05",
+  "Strafford 06",
+  "Strafford 07",
+  "Strafford 08",
+  "Strafford 09",
+  "Strafford 10",
+  "Strafford 11",
+  "Strafford 12",
+  "Strafford 13",
+  "Strafford 14",
+  "Strafford 15",
+  "Strafford 16",
+  "Strafford 17",
+  "Sullivan 01",
+  "Sullivan 02",
+  "Sullivan 03",
+  "Sullivan 04",
+  "Sullivan 05",
+  "Sullivan 06"
+ ],
+ "districts": {
+  "Belknap 01": {
+   "towns": [
+    "Center Harbor",
+    "New Hampton"
+   ],
+   "floterial": false
+  },
+  "Belknap 02": {
+   "towns": [
+    "Meredith"
+   ],
+   "floterial": false
+  },
+  "Belknap 03": {
+   "towns": [
+    "Sanbornton",
+    "Tilton"
+   ],
+   "floterial": false
+  },
+  "Belknap 04": {
+   "towns": [
+    "Belmont"
+   ],
+   "floterial": false
+  },
+  "Belknap 05": {
+   "towns": [
+    "Laconia Ward 1",
+    "Laconia Ward 3",
+    "Laconia Ward 4",
+    "Laconia Ward 5",
+    "Laconia Ward 6"
+   ],
+   "floterial": false
+  },
+  "Belknap 06": {
+   "towns": [
+    "Gilford",
+    "Gilmanton",
+    "Laconia Ward 2"
+   ],
+   "floterial": false
+  },
+  "Belknap 07": {
+   "towns": [
+    "Alton",
+    "Barnstead"
+   ],
+   "floterial": false
+  },
+  "Belknap 08": {
+   "towns": [
+    "Belmont",
+    "Sanbornton",
+    "Tilton"
+   ],
+   "floterial": true,
+   "over": [
+    "Belknap 03",
+    "Belknap 04"
+   ]
+  },
+  "Carroll 01": {
+   "towns": [
+    "Conway"
+   ],
+   "floterial": false
+  },
+  "Carroll 02": {
+   "towns": [
+    "Albany",
+    "Bartlett",
+    "Chatham",
+    "Hale's Location",
+    "Hart's Location",
+    "Jackson",
+    "Sandwich"
+   ],
+   "floterial": false
+  },
+  "Carroll 03": {
+   "towns": [
+    "Madison",
+    "Moultonborough",
+    "Tamworth"
+   ],
+   "floterial": false
+  },
+  "Carroll 04": {
+   "towns": [
+    "Brookfield",
+    "Eaton",
+    "Effingham",
+    "Freedom",
+    "Wakefield"
+   ],
+   "floterial": false
+  },
+  "Carroll 05": {
+   "towns": [
+    "Ossipee"
+   ],
+   "floterial": false
+  },
+  "Carroll 06": {
+   "towns": [
+    "Tuftonboro",
+    "Wolfeboro"
+   ],
+   "floterial": false
+  },
+  "Carroll 07": {
+   "towns": [
+    "Ossipee",
+    "Tuftonboro",
+    "Wolfeboro"
+   ],
+   "floterial": true,
+   "over": [
+    "Carroll 05",
+    "Carroll 06"
+   ]
+  },
+  "Carroll 08": {
+   "towns": [
+    "Brookfield",
+    "Eaton",
+    "Effingham",
+    "Freedom",
+    "Madison",
+    "Moultonborough",
+    "Tamworth",
+    "Wakefield"
+   ],
+   "floterial": true,
+   "over": [
+    "Carroll 03",
+    "Carroll 04"
+   ]
+  },
+  "Cheshire 01": {
+   "towns": [
+    "Keene Ward 1"
+   ],
+   "floterial": false
+  },
+  "Cheshire 02": {
+   "towns": [
+    "Keene Ward 3"
+   ],
+   "floterial": false
+  },
+  "Cheshire 03": {
+   "towns": [
+    "Keene Ward 5"
+   ],
+   "floterial": false
+  },
+  "Cheshire 04": {
+   "towns": [
+    "Keene Ward 4"
+   ],
+   "floterial": false
+  },
+  "Cheshire 05": {
+   "towns": [
+    "Surry",
+    "Walpole"
+   ],
+   "floterial": false
+  },
+  "Cheshire 06": {
+   "towns": [
+    "Chesterfield",
+    "Hinsdale",
+    "Westmoreland"
+   ],
+   "floterial": false
+  },
+  "Cheshire 07": {
+   "towns": [
+    "Keene Ward 2"
+   ],
+   "floterial": false
+  },
+  "Cheshire 08": {
+   "towns": [
+    "Harrisville",
+    "Marlborough",
+    "Nelson",
+    "Roxbury",
+    "Sullivan"
+   ],
+   "floterial": false
+  },
+  "Cheshire 09": {
+   "towns": [
+    "Alstead",
+    "Gilsum",
+    "Marlow",
+    "Stoddard"
+   ],
+   "floterial": false
+  },
+  "Cheshire 10": {
+   "towns": [
+    "Richmond",
+    "Swanzey"
+   ],
+   "floterial": false
+  },
+  "Cheshire 11": {
+   "towns": [
+    "Winchester"
+   ],
+   "floterial": false
+  },
+  "Cheshire 12": {
+   "towns": [
+    "Fitzwilliam",
+    "Troy"
+   ],
+   "floterial": false
+  },
+  "Cheshire 13": {
+   "towns": [
+    "Dublin",
+    "Jaffrey"
+   ],
+   "floterial": false
+  },
+  "Cheshire 14": {
+   "towns": [
+    "Rindge"
+   ],
+   "floterial": false
+  },
+  "Cheshire 15": {
+   "towns": [
+    "Chesterfield",
+    "Hinsdale",
+    "Keene Ward 1",
+    "Keene Ward 3",
+    "Keene Ward 4",
+    "Keene Ward 5",
+    "Surry",
+    "Walpole",
+    "Westmoreland"
+   ],
+   "floterial": true,
+   "over": [
+    "Cheshire 01",
+    "Cheshire 02",
+    "Cheshire 03",
+    "Cheshire 04",
+    "Cheshire 05",
+    "Cheshire 06"
+   ]
+  },
+  "Cheshire 16": {
+   "towns": [
+    "Alstead",
+    "Gilsum",
+    "Harrisville",
+    "Keene Ward 2",
+    "Marlborough",
+    "Marlow",
+    "Nelson",
+    "Roxbury",
+    "Stoddard",
+    "Sullivan"
+   ],
+   "floterial": true,
+   "over": [
+    "Cheshire 07",
+    "Cheshire 08",
+    "Cheshire 09"
+   ]
+  },
+  "Cheshire 17": {
+   "towns": [
+    "Fitzwilliam",
+    "Richmond",
+    "Swanzey",
+    "Troy",
+    "Winchester"
+   ],
+   "floterial": true,
+   "over": [
+    "Cheshire 10",
+    "Cheshire 11",
+    "Cheshire 12"
+   ]
+  },
+  "Cheshire 18": {
+   "towns": [
+    "Dublin",
+    "Jaffrey",
+    "Rindge"
+   ],
+   "floterial": true,
+   "over": [
+    "Cheshire 13",
+    "Cheshire 14"
+   ]
+  },
+  "Coos 01": {
+   "towns": [
+    "Dalton",
+    "Lancaster",
+    "Northumberland",
+    "Stratford"
+   ],
+   "floterial": false
+  },
+  "Coos 02": {
+   "towns": [
+    "Atkinson & Gilmanton Academy Grant",
+    "Cambridge",
+    "Clarksville",
+    "Dix's Grant",
+    "Dixville",
+    "Dummer",
+    "Errol",
+    "Milan",
+    "Millsfield",
+    "Odell",
+    "Pittsburg",
+    "Second College Grant",
+    "Stark",
+    "Wentworth's Location"
+   ],
+   "floterial": false
+  },
+  "Coos 03": {
+   "towns": [
+    "Colebrook",
+    "Columbia",
+    "Erving's Location",
+    "Stewartstown"
+   ],
+   "floterial": false
+  },
+  "Coos 04": {
+   "towns": [
+    "Carroll",
+    "Jefferson",
+    "Kilkenny",
+    "Whitefield"
+   ],
+   "floterial": false
+  },
+  "Coos 05": {
+   "towns": [
+    "Berlin"
+   ],
+   "floterial": false
+  },
+  "Coos 06": {
+   "towns": [
+    "Bean's Grant",
+    "Bean's Purchase",
+    "Chandler's Purchase",
+    "Crawford's Purchase",
+    "Cutt's Grant",
+    "Gorham",
+    "Green's Grant",
+    "Hadley's Purchase",
+    "Low and Burbank's Grant",
+    "Martin's Location",
+    "Pinkham's Grant",
+    "Randolph",
+    "Sargent's Purchase",
+    "Shelburne",
+    "Success",
+    "Thompson and",
+    "Meserve's Purchase"
+   ],
+   "floterial": false
+  },
+  "Coos 07": {
+   "towns": [
+    "Berlin",
+    "Carroll",
+    "Jefferson",
+    "Kilkenny",
+    "Whitefield"
+   ],
+   "floterial": true,
+   "over": [
+    "Coos 04",
+    "Coos 05"
+   ]
+  },
+  "Grafton 01": {
+   "towns": [
+    "Bath",
+    "Lisbon",
+    "Littleton",
+    "Lyman",
+    "Monroe",
+    "Sugar Hill"
+   ],
+   "floterial": false
+  },
+  "Grafton 02": {
+   "towns": [
+    "Bethlehem",
+    "Franconia"
+   ],
+   "floterial": false
+  },
+  "Grafton 03": {
+   "towns": [
+    "Easton",
+    "Lincoln",
+    "Livermore",
+    "Woodstock"
+   ],
+   "floterial": false
+  },
+  "Grafton 04": {
+   "towns": [
+    "Ellsworth",
+    "Thornton",
+    "Waterville Valley"
+   ],
+   "floterial": false
+  },
+  "Grafton 05": {
+   "towns": [
+    "Benton",
+    "Haverhill",
+    "Landaff",
+    "Piermont",
+    "Warren"
+   ],
+   "floterial": false
+  },
+  "Grafton 06": {
+   "towns": [
+    "Orford",
+    "Rumney",
+    "Wentworth"
+   ],
+   "floterial": false
+  },
+  "Grafton 07": {
+   "towns": [
+    "Campton"
+   ],
+   "floterial": false
+  },
+  "Grafton 08": {
+   "towns": [
+    "Ashland",
+    "Holderness",
+    "Plymouth"
+   ],
+   "floterial": false
+  },
+  "Grafton 09": {
+   "towns": [
+    "Canaan",
+    "Dorchester",
+    "Orange"
+   ],
+   "floterial": false
+  },
+  "Grafton 10": {
+   "towns": [
+    "Bridgewater",
+    "Bristol"
+   ],
+   "floterial": false
+  },
+  "Grafton 11": {
+   "towns": [
+    "Alexandria",
+    "Grafton",
+    "Groton",
+    "Hebron"
+   ],
+   "floterial": false
+  },
+  "Grafton 12": {
+   "towns": [
+    "Hanover",
+    "Lyme"
+   ],
+   "floterial": false
+  },
+  "Grafton 13": {
+   "towns": [
+    "Lebanon Ward 1"
+   ],
+   "floterial": false
+  },
+  "Grafton 14": {
+   "towns": [
+    "Lebanon Ward 2"
+   ],
+   "floterial": false
+  },
+  "Grafton 15": {
+   "towns": [
+    "Lebanon Ward 3"
+   ],
+   "floterial": false
+  },
+  "Grafton 16": {
+   "towns": [
+    "Enfield"
+   ],
+   "floterial": false
+  },
+  "Grafton 17": {
+   "towns": [
+    "Lebanon Ward 1",
+    "Lebanon Ward 2",
+    "Lebanon Ward 3"
+   ],
+   "floterial": true,
+   "over": [
+    "Grafton 13",
+    "Grafton 14",
+    "Grafton 15"
+   ]
+  },
+  "Grafton 18": {
+   "towns": [
+    "Alexandria",
+    "Bridgewater",
+    "Bristol",
+    "Canaan",
+    "Dorchester",
+    "Enfield",
+    "Grafton",
+    "Groton",
+    "Hebron",
+    "Orange"
+   ],
+   "floterial": true,
+   "over": [
+    "Grafton 09",
+    "Grafton 10",
+    "Grafton 11",
+    "Grafton 16"
+   ]
+  },
+  "Hillsborough 01": {
+   "towns": [
+    "Pelham"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 02": {
+   "towns": [
+    "Bedford"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 03": {
+   "towns": [
+    "Nashua Ward 4"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 04": {
+   "towns": [
+    "Nashua Ward 2"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 05": {
+   "towns": [
+    "Nashua Ward 1"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 06": {
+   "towns": [
+    "Nashua Ward 3"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 07": {
+   "towns": [
+    "Nashua Ward 7"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 08": {
+   "towns": [
+    "Nashua Ward 6"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 09": {
+   "towns": [
+    "Nashua Ward 5"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 10": {
+   "towns": [
+    "Nashua Ward 9"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 11": {
+   "towns": [
+    "Nashua Ward 8"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 12": {
+   "towns": [
+    "Merrimack"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 13": {
+   "towns": [
+    "Hudson"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 14": {
+   "towns": [
+    "Litchfield"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 15": {
+   "towns": [
+    "Manchester Ward 8"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 16": {
+   "towns": [
+    "Manchester Ward 6"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 17": {
+   "towns": [
+    "Manchester Ward 2"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 18": {
+   "towns": [
+    "Manchester Ward 12"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 19": {
+   "towns": [
+    "Manchester Ward 10"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 20": {
+   "towns": [
+    "Manchester Ward 9"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 21": {
+   "towns": [
+    "Manchester Ward 1"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 22": {
+   "towns": [
+    "Manchester Ward 11"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 23": {
+   "towns": [
+    "Manchester Ward 3"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 24": {
+   "towns": [
+    "Manchester Ward 4"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 25": {
+   "towns": [
+    "Manchester Ward 5"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 26": {
+   "towns": [
+    "Manchester Ward 7"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 27": {
+   "towns": [
+    "Deering",
+    "Francestown"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 28": {
+   "towns": [
+    "Weare"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 29": {
+   "towns": [
+    "Goffstown"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 30": {
+   "towns": [
+    "Antrim",
+    "Bennington",
+    "Hillsborough",
+    "Windsor"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 31": {
+   "towns": [
+    "Greenfield",
+    "Hancock"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 32": {
+   "towns": [
+    "New Ipswich",
+    "Temple",
+    "Wilton"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 33": {
+   "towns": [
+    "Peterborough",
+    "Sharon"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 34": {
+   "towns": [
+    "Amherst"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 35": {
+   "towns": [
+    "Hollis"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 36": {
+   "towns": [
+    "Brookline",
+    "Greenville",
+    "Mason"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 37": {
+   "towns": [
+    "Amherst",
+    "Milford"
+   ],
+   "floterial": true,
+   "over": [
+    "Hillsborough 34",
+    "Hillsborough 43"
+   ]
+  },
+  "Hillsborough 38": {
+   "towns": [
+    "Hudson",
+    "Litchfield"
+   ],
+   "floterial": true,
+   "over": [
+    "Hillsborough 13",
+    "Hillsborough 14"
+   ]
+  },
+  "Hillsborough 39": {
+   "towns": [
+    "Manchester Ward 6",
+    "Manchester Ward 8",
+    "Manchester Ward 9"
+   ],
+   "floterial": true,
+   "over": [
+    "Hillsborough 15",
+    "Hillsborough 16",
+    "Hillsborough 20"
+   ]
+  },
+  "Hillsborough 40": {
+   "towns": [
+    "Manchester Ward 1",
+    "Manchester Ward 3",
+    "Manchester Ward 10",
+    "Manchester Ward 11",
+    "Manchester Ward 12"
+   ],
+   "floterial": true,
+   "over": [
+    "Hillsborough 18",
+    "Hillsborough 19",
+    "Hillsborough 21",
+    "Hillsborough 22",
+    "Hillsborough 23"
+   ]
+  },
+  "Hillsborough 41": {
+   "towns": [
+    "Manchester Ward 2",
+    "Manchester Ward 4",
+    "Manchester Ward 5",
+    "Manchester Ward 7"
+   ],
+   "floterial": true,
+   "over": [
+    "Hillsborough 17",
+    "Hillsborough 24",
+    "Hillsborough 25",
+    "Hillsborough 26"
+   ]
+  },
+  "Hillsborough 42": {
+   "towns": [
+    "Lyndeborough",
+    "Mont Vernon",
+    "New Boston"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 43": {
+   "towns": [
+    "Milford"
+   ],
+   "floterial": false
+  },
+  "Hillsborough 44": {
+   "towns": [
+    "Goffstown",
+    "Weare"
+   ],
+   "floterial": true,
+   "over": [
+    "Hillsborough 28",
+    "Hillsborough 29"
+   ]
+  },
+  "Hillsborough 45": {
+   "towns": [
+    "Brookline",
+    "Greenville",
+    "Hollis",
+    "Mason"
+   ],
+   "floterial": true,
+   "over": [
+    "Hillsborough 35",
+    "Hillsborough 36"
+   ]
+  },
+  "Merrimack 01": {
+   "towns": [
+    "Boscawen"
+   ],
+   "floterial": false
+  },
+  "Merrimack 02": {
+   "towns": [
+    "Northfield"
+   ],
+   "floterial": false
+  },
+  "Merrimack 03": {
+   "towns": [
+    "Franklin Ward 1",
+    "Franklin Ward 2",
+    "Franklin Ward 3"
+   ],
+   "floterial": false
+  },
+  "Merrimack 04": {
+   "towns": [
+    "Canterbury",
+    "Loudon"
+   ],
+   "floterial": false
+  },
+  "Merrimack 05": {
+   "towns": [
+    "Andover",
+    "Danbury",
+    "Hill",
+    "Salisbury",
+    "Webster"
+   ],
+   "floterial": false
+  },
+  "Merrimack 06": {
+   "towns": [
+    "Sutton",
+    "Wilmot"
+   ],
+   "floterial": false
+  },
+  "Merrimack 07": {
+   "towns": [
+    "New London",
+    "Newbury"
+   ],
+   "floterial": false
+  },
+  "Merrimack 08": {
+   "towns": [
+    "Bradford",
+    "Henniker",
+    "Warner"
+   ],
+   "floterial": false
+  },
+  "Merrimack 09": {
+   "towns": [
+    "Bow",
+    "Hopkinton"
+   ],
+   "floterial": false
+  },
+  "Merrimack 10": {
+   "towns": [
+    "Dunbarton",
+    "Hooksett"
+   ],
+   "floterial": false
+  },
+  "Merrimack 11": {
+   "towns": [
+    "Allenstown"
+   ],
+   "floterial": false
+  },
+  "Merrimack 12": {
+   "towns": [
+    "Pembroke"
+   ],
+   "floterial": false
+  },
+  "Merrimack 13": {
+   "towns": [
+    "Chichester",
+    "Pittsfield"
+   ],
+   "floterial": false
+  },
+  "Merrimack 14": {
+   "towns": [
+    "Epsom"
+   ],
+   "floterial": false
+  },
+  "Merrimack 15": {
+   "towns": [
+    "Concord Ward 1"
+   ],
+   "floterial": false
+  },
+  "Merrimack 16": {
+   "towns": [
+    "Concord Ward 2"
+   ],
+   "floterial": false
+  },
+  "Merrimack 17": {
+   "towns": [
+    "Concord Ward 3"
+   ],
+   "floterial": false
+  },
+  "Merrimack 18": {
+   "towns": [
+    "Concord Ward 4"
+   ],
+   "floterial": false
+  },
+  "Merrimack 19": {
+   "towns": [
+    "Concord Ward 5"
+   ],
+   "floterial": false
+  },
+  "Merrimack 20": {
+   "towns": [
+    "Concord Ward 6"
+   ],
+   "floterial": false
+  },
+  "Merrimack 21": {
+   "towns": [
+    "Concord Ward 7"
+   ],
+   "floterial": false
+  },
+  "Merrimack 22": {
+   "towns": [
+    "Concord Ward 8"
+   ],
+   "floterial": false
+  },
+  "Merrimack 23": {
+   "towns": [
+    "Concord Ward 9"
+   ],
+   "floterial": false
+  },
+  "Merrimack 24": {
+   "towns": [
+    "Concord Ward 10"
+   ],
+   "floterial": false
+  },
+  "Merrimack 25": {
+   "towns": [
+    "Franklin Ward 1",
+    "Franklin Ward 2",
+    "Franklin Ward 3",
+    "Northfield"
+   ],
+   "floterial": true,
+   "over": [
+    "Merrimack 02",
+    "Merrimack 03"
+   ]
+  },
+  "Merrimack 26": {
+   "towns": [
+    "Andover",
+    "Boscawen",
+    "Canterbury",
+    "Danbury",
+    "Hill",
+    "Loudon",
+    "Salisbury",
+    "Webster"
+   ],
+   "floterial": true,
+   "over": [
+    "Merrimack 01",
+    "Merrimack 04",
+    "Merrimack 05"
+   ]
+  },
+  "Merrimack 27": {
+   "towns": [
+    "Allenstown",
+    "Dunbarton",
+    "Epsom",
+    "Hooksett"
+   ],
+   "floterial": true,
+   "over": [
+    "Merrimack 10",
+    "Merrimack 11",
+    "Merrimack 14"
+   ]
+  },
+  "Merrimack 28": {
+   "towns": [
+    "Concord Ward 1",
+    "Concord Ward 2",
+    "Concord Ward 3"
+   ],
+   "floterial": true,
+   "over": [
+    "Merrimack 15",
+    "Merrimack 16",
+    "Merrimack 17"
+   ]
+  },
+  "Merrimack 29": {
+   "towns": [
+    "Concord Ward 4",
+    "Concord Ward 9",
+    "Concord Ward 10"
+   ],
+   "floterial": true,
+   "over": [
+    "Merrimack 18",
+    "Merrimack 23",
+    "Merrimack 24"
+   ]
+  },
+  "Merrimack 30": {
+   "towns": [
+    "Concord Ward 5",
+    "Concord Ward 6",
+    "Concord Ward 7",
+    "Concord Ward 8"
+   ],
+   "floterial": true,
+   "over": [
+    "Merrimack 19",
+    "Merrimack 20",
+    "Merrimack 21",
+    "Merrimack 22"
+   ]
+  },
+  "Rockingham 01": {
+   "towns": [
+    "Northwood",
+    "Nottingham"
+   ],
+   "floterial": false
+  },
+  "Rockingham 02": {
+   "towns": [
+    "Auburn",
+    "Candia",
+    "Deerfield"
+   ],
+   "floterial": false
+  },
+  "Rockingham 03": {
+   "towns": [
+    "Chester"
+   ],
+   "floterial": false
+  },
+  "Rockingham 04": {
+   "towns": [
+    "Raymond"
+   ],
+   "floterial": false
+  },
+  "Rockingham 05": {
+   "towns": [
+    "Epping"
+   ],
+   "floterial": false
+  },
+  "Rockingham 06": {
+   "towns": [
+    "Brentwood"
+   ],
+   "floterial": false
+  },
+  "Rockingham 07": {
+   "towns": [
+    "Fremont"
+   ],
+   "floterial": false
+  },
+  "Rockingham 08": {
+   "towns": [
+    "Danville"
+   ],
+   "floterial": false
+  },
+  "Rockingham 09": {
+   "towns": [
+    "Sandown"
+   ],
+   "floterial": false
+  },
+  "Rockingham 10": {
+   "towns": [
+    "Newfields",
+    "Newmarket"
+   ],
+   "floterial": false
+  },
+  "Rockingham 11": {
+   "towns": [
+    "Exeter"
+   ],
+   "floterial": false
+  },
+  "Rockingham 12": {
+   "towns": [
+    "Stratham"
+   ],
+   "floterial": false
+  },
+  "Rockingham 13": {
+   "towns": [
+    "Derry"
+   ],
+   "floterial": false
+  },
+  "Rockingham 14": {
+   "towns": [
+    "E. Kingston",
+    "Kingston"
+   ],
+   "floterial": false
+  },
+  "Rockingham 15": {
+   "towns": [
+    "Hampstead"
+   ],
+   "floterial": false
+  },
+  "Rockingham 16": {
+   "towns": [
+    "Londonderry"
+   ],
+   "floterial": false
+  },
+  "Rockingham 17": {
+   "towns": [
+    "Windham"
+   ],
+   "floterial": false
+  },
+  "Rockingham 18": {
+   "towns": [
+    "Atkinson"
+   ],
+   "floterial": false
+  },
+  "Rockingham 19": {
+   "towns": [
+    "Hampton Falls",
+    "Kensington"
+   ],
+   "floterial": false
+  },
+  "Rockingham 20": {
+   "towns": [
+    "Newton",
+    "Plaistow",
+    "S. Hampton"
+   ],
+   "floterial": false
+  },
+  "Rockingham 21": {
+   "towns": [
+    "Newington",
+    "Portsmouth Ward 1"
+   ],
+   "floterial": false
+  },
+  "Rockingham 22": {
+   "towns": [
+    "New Castle",
+    "Portsmouth Ward 5"
+   ],
+   "floterial": false
+  },
+  "Rockingham 23": {
+   "towns": [
+    "N. Hampton"
+   ],
+   "floterial": false
+  },
+  "Rockingham 24": {
+   "towns": [
+    "Greenland",
+    "Rye"
+   ],
+   "floterial": false
+  },
+  "Rockingham 25": {
+   "towns": [
+    "Salem"
+   ],
+   "floterial": false
+  },
+  "Rockingham 26": {
+   "towns": [
+    "Portsmouth Ward 3"
+   ],
+   "floterial": false
+  },
+  "Rockingham 27": {
+   "towns": [
+    "Portsmouth Ward 4"
+   ],
+   "floterial": false
+  },
+  "Rockingham 28": {
+   "towns": [
+    "Portsmouth Ward 2"
+   ],
+   "floterial": false
+  },
+  "Rockingham 29": {
+   "towns": [
+    "Hampton"
+   ],
+   "floterial": false
+  },
+  "Rockingham 30": {
+   "towns": [
+    "Seabrook"
+   ],
+   "floterial": false
+  },
+  "Rockingham 31": {
+   "towns": [
+    "Auburn",
+    "Candia",
+    "Chester",
+    "Deerfield"
+   ],
+   "floterial": true,
+   "over": [
+    "Rockingham 02",
+    "Rockingham 03"
+   ]
+  },
+  "Rockingham 32": {
+   "towns": [
+    "Brentwood",
+    "Danville",
+    "Fremont"
+   ],
+   "floterial": true,
+   "over": [
+    "Rockingham 06",
+    "Rockingham 07",
+    "Rockingham 08"
+   ]
+  },
+  "Rockingham 33": {
+   "towns": [
+    "Exeter",
+    "Newfields",
+    "Newmarket",
+    "Stratham"
+   ],
+   "floterial": true,
+   "over": [
+    "Rockingham 10",
+    "Rockingham 11",
+    "Rockingham 12"
+   ]
+  },
+  "Rockingham 34": {
+   "towns": [
+    "E. Kingston",
+    "Hampstead",
+    "Kingston"
+   ],
+   "floterial": true,
+   "over": [
+    "Rockingham 14",
+    "Rockingham 15"
+   ]
+  },
+  "Rockingham 35": {
+   "towns": [
+    "Londonderry",
+    "Windham"
+   ],
+   "floterial": true,
+   "over": [
+    "Rockingham 16",
+    "Rockingham 17"
+   ]
+  },
+  "Rockingham 36": {
+   "towns": [
+    "Hampton Falls",
+    "Kensington",
+    "Newton",
+    "Plaistow",
+    "S. Hampton"
+   ],
+   "floterial": true,
+   "over": [
+    "Rockingham 19",
+    "Rockingham 20"
+   ]
+  },
+  "Rockingham 37": {
+   "towns": [
+    "New Castle",
+    "Newington",
+    "Portsmouth Ward 1",
+    "Portsmouth Ward 5"
+   ],
+   "floterial": true,
+   "over": [
+    "Rockingham 21",
+    "Rockingham 22"
+   ]
+  },
+  "Rockingham 38": {
+   "towns": [
+    "Greenland",
+    "N. Hampton",
+    "Rye"
+   ],
+   "floterial": true,
+   "over": [
+    "Rockingham 23",
+    "Rockingham 24"
+   ]
+  },
+  "Rockingham 39": {
+   "towns": [
+    "Portsmouth Ward 2",
+    "Portsmouth Ward 3",
+    "Portsmouth Ward 4"
+   ],
+   "floterial": true,
+   "over": [
+    "Rockingham 26",
+    "Rockingham 27",
+    "Rockingham 28"
+   ]
+  },
+  "Rockingham 40": {
+   "towns": [
+    "Hampton",
+    "Seabrook"
+   ],
+   "floterial": true,
+   "over": [
+    "Rockingham 29",
+    "Rockingham 30"
+   ]
+  },
+  "Strafford 01": {
+   "towns": [
+    "Farmington"
+   ],
+   "floterial": false
+  },
+  "Strafford 02": {
+   "towns": [
+    "Milton",
+    "Rochester Ward 5"
+   ],
+   "floterial": false
+  },
+  "Strafford 03": {
+   "towns": [
+    "Middleton",
+    "New Durham"
+   ],
+   "floterial": false
+  },
+  "Strafford 04": {
+   "towns": [
+    "Barrington",
+    "Strafford"
+   ],
+   "floterial": false
+  },
+  "Strafford 05": {
+   "towns": [
+    "Rochester Ward 1"
+   ],
+   "floterial": false
+  },
+  "Strafford 06": {
+   "towns": [
+    "Rochester Ward 2"
+   ],
+   "floterial": false
+  },
+  "Strafford 07": {
+   "towns": [
+    "Rochester Ward 3"
+   ],
+   "floterial": false
+  },
+  "Strafford 08": {
+   "towns": [
+    "Rochester Ward 4"
+   ],
+   "floterial": false
+  },
+  "Strafford 09": {
+   "towns": [
+    "Rochester Ward 6"
+   ],
+   "floterial": false
+  },
+  "Strafford 10": {
+   "towns": [
+    "Durham"
+   ],
+   "floterial": false
+  },
+  "Strafford 11": {
+   "towns": [
+    "Dover Ward 4",
+    "Lee",
+    "Madbury"
+   ],
+   "floterial": false
+  },
+  "Strafford 12": {
+   "towns": [
+    "Rollinsford",
+    "Somersworth Ward 1",
+    "Somersworth Ward 2",
+    "Somersworth Ward 3",
+    "Somersworth Ward 4",
+    "Somersworth Ward 5"
+   ],
+   "floterial": false
+  },
+  "Strafford 13": {
+   "towns": [
+    "Dover Ward 6"
+   ],
+   "floterial": false
+  },
+  "Strafford 14": {
+   "towns": [
+    "Dover Ward 1"
+   ],
+   "floterial": false
+  },
+  "Strafford 15": {
+   "towns": [
+    "Dover Ward 2"
+   ],
+   "floterial": false
+  },
+  "Strafford 16": {
+   "towns": [
+    "Dover Ward 3"
+   ],
+   "floterial": false
+  },
+  "Strafford 17": {
+   "towns": [
+    "Dover Ward 5"
+   ],
+   "floterial": false
+  },
+  "Strafford 18": {
+   "towns": [
+    "Barrington",
+    "Middleton",
+    "New Durham",
+    "Strafford"
+   ],
+   "floterial": true,
+   "over": [
+    "Strafford 03",
+    "Strafford 04"
+   ]
+  },
+  "Strafford 19": {
+   "towns": [
+    "Rochester Ward 1",
+    "Rochester Ward 2",
+    "Rochester Ward 3",
+    "Rochester Ward 4",
+    "Rochester Ward 6"
+   ],
+   "floterial": true,
+   "over": [
+    "Strafford 05",
+    "Strafford 06",
+    "Strafford 07",
+    "Strafford 08",
+    "Strafford 09"
+   ]
+  },
+  "Strafford 20": {
+   "towns": [
+    "Dover Ward 4",
+    "Durham",
+    "Lee",
+    "Madbury"
+   ],
+   "floterial": true,
+   "over": [
+    "Strafford 10",
+    "Strafford 11"
+   ]
+  },
+  "Strafford 21": {
+   "towns": [
+    "Dover Ward 1",
+    "Dover Ward 2",
+    "Dover Ward 3",
+    "Dover Ward 5",
+    "Dover Ward 6"
+   ],
+   "floterial": true,
+   "over": [
+    "Strafford 13",
+    "Strafford 14",
+    "Strafford 15",
+    "Strafford 16",
+    "Strafford 17"
+   ]
+  },
+  "Sullivan 01": {
+   "towns": [
+    "Grantham"
+   ],
+   "floterial": false
+  },
+  "Sullivan 02": {
+   "towns": [
+    "Cornish",
+    "Plainfield"
+   ],
+   "floterial": false
+  },
+  "Sullivan 03": {
+   "towns": [
+    "Charlestown",
+    "Newport",
+    "Unity"
+   ],
+   "floterial": false
+  },
+  "Sullivan 04": {
+   "towns": [
+    "Acworth",
+    "Goshen",
+    "Langdon",
+    "Lempster",
+    "Washington"
+   ],
+   "floterial": false
+  },
+  "Sullivan 05": {
+   "towns": [
+    "Springfield",
+    "Sunapee"
+   ],
+   "floterial": false
+  },
+  "Sullivan 06": {
+   "towns": [
+    "Claremont Ward 1",
+    "Claremont Ward 2",
+    "Claremont Ward 3",
+    "Croydon"
+   ],
+   "floterial": false
+  },
+  "Sullivan 07": {
+   "towns": [
+    "Charlestown",
+    "Cornish",
+    "Newport",
+    "Plainfield",
+    "Unity"
+   ],
+   "floterial": true,
+   "over": [
+    "Sullivan 02",
+    "Sullivan 03"
+   ]
+  },
+  "Sullivan 08": {
+   "towns": [
+    "Acworth",
+    "Claremont Ward 1",
+    "Claremont Ward 2",
+    "Claremont Ward 3",
+    "Croydon",
+    "Goshen",
+    "Langdon",
+    "Lempster",
+    "Springfield",
+    "Sunapee",
+    "Washington"
+   ],
+   "floterial": true,
+   "over": [
+    "Sullivan 04",
+    "Sullivan 05",
+    "Sullivan 06"
+   ]
+  }
+ },
+ "districts_read": "2026-12-10",
+ "bills_read": {
+  "2025": "2026-12-10",
+  "2026": "2026-12-10"
+ },
+ "bill_rcs": {
+  "2025:HB1": [
+   "2025H147",
+   "2025H148",
+   "2025H245",
+   "2025H247",
+   "2025H248",
+   "2025S114",
+   "2025S82",
+   "2025S83"
+  ],
+  "2025:HB2": [
+   "2025H149",
+   "2025H150",
+   "2025H151",
+   "2025H152",
+   "2025H153",
+   "2025H154",
+   "2025H156",
+   "2025H157",
+   "2025H158",
+   "2025H159",
+   "2025H160",
+   "2025H161",
+   "2025H162",
+   "2025H163",
+   "2025H164",
+   "2025H165",
+   "2025H166",
+   "2025H167",
+   "2025H168",
+   "2025H169",
+   "2025H170",
+   "2025H171",
+   "2025H172",
+   "2025H173",
+   "2025H174",
+   "2025H175",
+   "2025H249",
+   "2025H250",
+   "2025H251",
+   "2025S115",
+   "2025S84",
+   "2025S85",
+   "2025S86",
+   "2025S87",
+   "2025S88",
+   "2025S89",
+   "2025S90",
+   "2025S91",
+   "2025S92",
+   "2025S93",
+   "2025S94",
+   "2025S95",
+   "2025S96",
+   "2025S97",
+   "2025S98"
+  ],
+  "2025:SB113": [
+   "2025S8"
+  ],
+  "2025:SB20": [
+   "2025S2"
+  ],
+  "2025:SB4": [
+   "2025S1"
+  ],
+  "2025:SB13": [
+   "2025H198",
+   "2025S3"
+  ],
+  "2025:SB14": [
+   "2025H206",
+   "2025H207",
+   "2025H208",
+   "2025H209",
+   "2025H239",
+   "2025H240",
+   "2025H241",
+   "2025S4"
+  ],
+  "2025:SB62": [
+   "2025H182",
+   "2025H183",
+   "2025H184",
+   "2025S6",
+   "2025S64"
+  ],
+  "2025:SB72": [
+   "2025H202",
+   "2025H203",
+   "2025H204",
+   "2025H205",
+   "2025S10",
+   "2025S11",
+   "2025S34"
+  ],
+  "2025:SB100": [
+   "2025H221",
+   "2025S13"
+  ],
+  "2025:SB219": [
+   "2025S14"
+  ],
+  "2025:SB144": [
+   "2025S28"
+  ],
+  "2025:SB176": [
+   "2025S20"
+  ],
+  "2025:SB203": [
+   "2025S21"
+  ],
+  "2025:SB207": [
+   "2025S22"
+  ],
+  "2025:SB214": [
+   "2025S27"
+  ],
+  "2025:SB295": [
+   "2025H187",
+   "2025H188",
+   "2025H189",
+   "2025H218",
+   "2025H219",
+   "2025H220",
+   "2025S23",
+   "2025S24",
+   "2025S25",
+   "2025S26",
+   "2025S43"
+  ],
+  "2025:SB260": [
+   "2025S45"
+  ],
+  "2025:SB275": [
+   "2025S46"
+  ],
+  "2025:SB287": [
+   "2025H227",
+   "2025H228",
+   "2025S39"
+  ],
+  "2025:SB304": [
+   "2025S40"
+  ],
+  "2025:SB96": [
+   "2025H216",
+   "2025H217",
+   "2025S38"
+  ],
+  "2025:HB190": [
+   "2025S54"
+  ],
+  "2025:HB380": [
+   "2025H108",
+   "2025S55"
+  ],
+  "2025:HB381": [
+   "2025H34",
+   "2025S56",
+   "2025S57",
+   "2025S58"
+  ],
+  "2025:HB551": [
+   "2025H193",
+   "2025S59",
+   "2025S60"
+  ],
+  "2025:HB324": [
+   "2025H112",
+   "2025H257",
+   "2025S72",
+   "2025S73"
+  ],
+  "2025:HB511": [
+   "2025H145",
+   "2025H146",
+   "2025H4",
+   "2025S61"
+  ],
+  "2025:HB557": [
+   "2025S68"
+  ],
+  "2025:HB71": [
+   "2025H142",
+   "2025H5",
+   "2025S100",
+   "2025S110",
+   "2025S71"
+  ],
+  "2025:HB768": [
+   "2025H234",
+   "2025S67"
+  ],
+  "2025:HB771": [
+   "2025H233",
+   "2025H42",
+   "2025S75"
+  ],
+  "2025:SB105": [
+   "2025H191",
+   "2025S62"
+  ],
+  "2025:SB138": [
+   "2025S63"
+  ],
+  "2025:HB148": [
+   "2025H254",
+   "2025H255",
+   "2025H87",
+   "2025S81"
+  ],
+  "2025:HB446": [
+   "2025H260",
+   "2025S76",
+   "2025S77",
+   "2025S78"
+  ],
+  "2025:HB57": [
+   "2025S79",
+   "2025S80"
+  ],
+  "2025:HB361": [
+   "2025H114",
+   "2025S99"
+  ],
+  "2025:HB377": [
+   "2025H122",
+   "2025H123",
+   "2025H124",
+   "2025H244",
+   "2025S101",
+   "2025S111"
+  ],
+  "2025:HB506": [
+   "2025S105",
+   "2025S106",
+   "2025S112"
+  ],
+  "2025:HB712": [
+   "2025H127",
+   "2025H252",
+   "2025S102",
+   "2025S113"
+  ],
+  "2025:HB60": [
+   "2025H6",
+   "2025H7",
+   "2025H8",
+   "2025S109"
+  ]
+ },
+ "held": {
+  "2025rs-s-19": {
+   "session": "2025rs",
+   "ch": "s",
+   "seq": 19,
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/Roll_calls/billstatus_rcdetails.aspx?vs=19&sy=2025&lb=S",
+   "why": "the docket lists more than one bill with this day and tally, and the bills’ own lists do not settle which",
+   "label": "Senate roll call 19, March 6, 2025"
+  },
+  "2025rs-s-74": {
+   "session": "2025rs",
+   "ch": "s",
+   "seq": 74,
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/Roll_calls/billstatus_rcdetails.aspx?vs=74&sy=2025&lb=S",
+   "why": "the roll call shows no vote for Fenton, Donovan (the cell is blank)",
+   "label": "Senate roll call 74, May 15, 2025"
+  },
+  "2025rs-s-117": {
+   "session": "2025rs",
+   "ch": "s",
+   "seq": 117,
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/Roll_calls/billstatus_rcdetails.aspx?vs=117&sy=2025&lb=S",
+   "why": "the docket lists more than one bill with this day and tally, and the bills’ own lists do not settle which",
+   "label": "Senate roll call 117, June 26, 2025"
+  },
+  "2026rs-s-62": {
+   "session": "2026rs",
+   "ch": "s",
+   "seq": 62,
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/Roll_calls/billstatus_rcdetails.aspx?vs=62&sy=2026&lb=S",
+   "why": "the roll call shows no vote for Innis, Daniel (the cell is blank)",
+   "label": "Senate roll call 62, May 14, 2026"
+  }
+ },
+ "dnames": {
+  "hBelknap 01": "Belknap District 1",
+  "hBelknap 02": "Belknap District 2",
+  "hBelknap 03": "Belknap District 3",
+  "hBelknap 04": "Belknap District 4",
+  "hBelknap 05": "Belknap District 5",
+  "hBelknap 06": "Belknap District 6",
+  "hBelknap 07": "Belknap District 7",
+  "hBelknap 08": "Belknap District 8 (floterial)",
+  "hCarroll 01": "Carroll District 1",
+  "hCarroll 02": "Carroll District 2",
+  "hCarroll 03": "Carroll District 3",
+  "hCarroll 04": "Carroll District 4",
+  "hCarroll 05": "Carroll District 5",
+  "hCarroll 06": "Carroll District 6",
+  "hCarroll 07": "Carroll District 7 (floterial)",
+  "hCarroll 08": "Carroll District 8 (floterial)",
+  "hCheshire 01": "Cheshire District 1",
+  "hCheshire 02": "Cheshire District 2",
+  "hCheshire 03": "Cheshire District 3",
+  "hCheshire 04": "Cheshire District 4",
+  "hCheshire 05": "Cheshire District 5",
+  "hCheshire 06": "Cheshire District 6",
+  "hCheshire 07": "Cheshire District 7",
+  "hCheshire 08": "Cheshire District 8",
+  "hCheshire 09": "Cheshire District 9",
+  "hCheshire 10": "Cheshire District 10",
+  "hCheshire 11": "Cheshire District 11",
+  "hCheshire 12": "Cheshire District 12",
+  "hCheshire 13": "Cheshire District 13",
+  "hCheshire 14": "Cheshire District 14",
+  "hCheshire 15": "Cheshire District 15 (floterial)",
+  "hCheshire 16": "Cheshire District 16 (floterial)",
+  "hCheshire 17": "Cheshire District 17 (floterial)",
+  "hCheshire 18": "Cheshire District 18 (floterial)",
+  "hCoos 01": "Coos District 1",
+  "hCoos 02": "Coos District 2",
+  "hCoos 03": "Coos District 3",
+  "hCoos 04": "Coos District 4",
+  "hCoos 05": "Coos District 5",
+  "hCoos 06": "Coos District 6",
+  "hCoos 07": "Coos District 7 (floterial)",
+  "hGrafton 01": "Grafton District 1",
+  "hGrafton 02": "Grafton District 2",
+  "hGrafton 03": "Grafton District 3",
+  "hGrafton 04": "Grafton District 4",
+  "hGrafton 05": "Grafton District 5",
+  "hGrafton 06": "Grafton District 6",
+  "hGrafton 07": "Grafton District 7",
+  "hGrafton 08": "Grafton District 8",
+  "hGrafton 09": "Grafton District 9",
+  "hGrafton 10": "Grafton District 10",
+  "hGrafton 11": "Grafton District 11",
+  "hGrafton 12": "Grafton District 12",
+  "hGrafton 13": "Grafton District 13",
+  "hGrafton 14": "Grafton District 14",
+  "hGrafton 15": "Grafton District 15",
+  "hGrafton 16": "Grafton District 16",
+  "hGrafton 17": "Grafton District 17 (floterial)",
+  "hGrafton 18": "Grafton District 18 (floterial)",
+  "hHillsborough 01": "Hillsborough District 1",
+  "hHillsborough 02": "Hillsborough District 2",
+  "hHillsborough 03": "Hillsborough District 3",
+  "hHillsborough 04": "Hillsborough District 4",
+  "hHillsborough 05": "Hillsborough District 5",
+  "hHillsborough 06": "Hillsborough District 6",
+  "hHillsborough 07": "Hillsborough District 7",
+  "hHillsborough 08": "Hillsborough District 8",
+  "hHillsborough 09": "Hillsborough District 9",
+  "hHillsborough 10": "Hillsborough District 10",
+  "hHillsborough 11": "Hillsborough District 11",
+  "hHillsborough 12": "Hillsborough District 12",
+  "hHillsborough 13": "Hillsborough District 13",
+  "hHillsborough 14": "Hillsborough District 14",
+  "hHillsborough 15": "Hillsborough District 15",
+  "hHillsborough 16": "Hillsborough District 16",
+  "hHillsborough 17": "Hillsborough District 17",
+  "hHillsborough 18": "Hillsborough District 18",
+  "hHillsborough 19": "Hillsborough District 19",
+  "hHillsborough 20": "Hillsborough District 20",
+  "hHillsborough 21": "Hillsborough District 21",
+  "hHillsborough 22": "Hillsborough District 22",
+  "hHillsborough 23": "Hillsborough District 23",
+  "hHillsborough 24": "Hillsborough District 24",
+  "hHillsborough 25": "Hillsborough District 25",
+  "hHillsborough 26": "Hillsborough District 26",
+  "hHillsborough 27": "Hillsborough District 27",
+  "hHillsborough 28": "Hillsborough District 28",
+  "hHillsborough 29": "Hillsborough District 29",
+  "hHillsborough 30": "Hillsborough District 30",
+  "hHillsborough 31": "Hillsborough District 31",
+  "hHillsborough 32": "Hillsborough District 32",
+  "hHillsborough 33": "Hillsborough District 33",
+  "hHillsborough 34": "Hillsborough District 34",
+  "hHillsborough 35": "Hillsborough District 35",
+  "hHillsborough 36": "Hillsborough District 36",
+  "hHillsborough 37": "Hillsborough District 37 (floterial)",
+  "hHillsborough 38": "Hillsborough District 38 (floterial)",
+  "hHillsborough 39": "Hillsborough District 39 (floterial)",
+  "hHillsborough 40": "Hillsborough District 40 (floterial)",
+  "hHillsborough 41": "Hillsborough District 41 (floterial)",
+  "hHillsborough 42": "Hillsborough District 42",
+  "hHillsborough 43": "Hillsborough District 43",
+  "hHillsborough 44": "Hillsborough District 44 (floterial)",
+  "hHillsborough 45": "Hillsborough District 45 (floterial)",
+  "hMerrimack 01": "Merrimack District 1",
+  "hMerrimack 02": "Merrimack District 2",
+  "hMerrimack 03": "Merrimack District 3",
+  "hMerrimack 04": "Merrimack District 4",
+  "hMerrimack 05": "Merrimack District 5",
+  "hMerrimack 06": "Merrimack District 6",
+  "hMerrimack 07": "Merrimack District 7",
+  "hMerrimack 08": "Merrimack District 8",
+  "hMerrimack 09": "Merrimack District 9",
+  "hMerrimack 10": "Merrimack District 10",
+  "hMerrimack 11": "Merrimack District 11",
+  "hMerrimack 12": "Merrimack District 12",
+  "hMerrimack 13": "Merrimack District 13",
+  "hMerrimack 14": "Merrimack District 14",
+  "hMerrimack 15": "Merrimack District 15",
+  "hMerrimack 16": "Merrimack District 16",
+  "hMerrimack 17": "Merrimack District 17",
+  "hMerrimack 18": "Merrimack District 18",
+  "hMerrimack 19": "Merrimack District 19",
+  "hMerrimack 20": "Merrimack District 20",
+  "hMerrimack 21": "Merrimack District 21",
+  "hMerrimack 22": "Merrimack District 22",
+  "hMerrimack 23": "Merrimack District 23",
+  "hMerrimack 24": "Merrimack District 24",
+  "hMerrimack 25": "Merrimack District 25 (floterial)",
+  "hMerrimack 26": "Merrimack District 26 (floterial)",
+  "hMerrimack 27": "Merrimack District 27 (floterial)",
+  "hMerrimack 28": "Merrimack District 28 (floterial)",
+  "hMerrimack 29": "Merrimack District 29 (floterial)",
+  "hMerrimack 30": "Merrimack District 30 (floterial)",
+  "hRockingham 01": "Rockingham District 1",
+  "hRockingham 02": "Rockingham District 2",
+  "hRockingham 03": "Rockingham District 3",
+  "hRockingham 04": "Rockingham District 4",
+  "hRockingham 05": "Rockingham District 5",
+  "hRockingham 06": "Rockingham District 6",
+  "hRockingham 07": "Rockingham District 7",
+  "hRockingham 08": "Rockingham District 8",
+  "hRockingham 09": "Rockingham District 9",
+  "hRockingham 10": "Rockingham District 10",
+  "hRockingham 11": "Rockingham District 11",
+  "hRockingham 12": "Rockingham District 12",
+  "hRockingham 13": "Rockingham District 13",
+  "hRockingham 14": "Rockingham District 14",
+  "hRockingham 15": "Rockingham District 15",
+  "hRockingham 16": "Rockingham District 16",
+  "hRockingham 17": "Rockingham District 17",
+  "hRockingham 18": "Rockingham District 18",
+  "hRockingham 19": "Rockingham District 19",
+  "hRockingham 20": "Rockingham District 20",
+  "hRockingham 21": "Rockingham District 21",
+  "hRockingham 22": "Rockingham District 22",
+  "hRockingham 23": "Rockingham District 23",
+  "hRockingham 24": "Rockingham District 24",
+  "hRockingham 25": "Rockingham District 25",
+  "hRockingham 26": "Rockingham District 26",
+  "hRockingham 27": "Rockingham District 27",
+  "hRockingham 28": "Rockingham District 28",
+  "hRockingham 29": "Rockingham District 29",
+  "hRockingham 30": "Rockingham District 30",
+  "hRockingham 31": "Rockingham District 31 (floterial)",
+  "hRockingham 32": "Rockingham District 32 (floterial)",
+  "hRockingham 33": "Rockingham District 33 (floterial)",
+  "hRockingham 34": "Rockingham District 34 (floterial)",
+  "hRockingham 35": "Rockingham District 35 (floterial)",
+  "hRockingham 36": "Rockingham District 36 (floterial)",
+  "hRockingham 37": "Rockingham District 37 (floterial)",
+  "hRockingham 38": "Rockingham District 38 (floterial)",
+  "hRockingham 39": "Rockingham District 39 (floterial)",
+  "hRockingham 40": "Rockingham District 40 (floterial)",
+  "hStrafford 01": "Strafford District 1",
+  "hStrafford 02": "Strafford District 2",
+  "hStrafford 03": "Strafford District 3",
+  "hStrafford 04": "Strafford District 4",
+  "hStrafford 05": "Strafford District 5",
+  "hStrafford 06": "Strafford District 6",
+  "hStrafford 07": "Strafford District 7",
+  "hStrafford 08": "Strafford District 8",
+  "hStrafford 09": "Strafford District 9",
+  "hStrafford 10": "Strafford District 10",
+  "hStrafford 11": "Strafford District 11",
+  "hStrafford 12": "Strafford District 12",
+  "hStrafford 13": "Strafford District 13",
+  "hStrafford 14": "Strafford District 14",
+  "hStrafford 15": "Strafford District 15",
+  "hStrafford 16": "Strafford District 16",
+  "hStrafford 17": "Strafford District 17",
+  "hStrafford 18": "Strafford District 18 (floterial)",
+  "hStrafford 19": "Strafford District 19 (floterial)",
+  "hStrafford 20": "Strafford District 20 (floterial)",
+  "hStrafford 21": "Strafford District 21 (floterial)",
+  "hSullivan 01": "Sullivan District 1",
+  "hSullivan 02": "Sullivan District 2",
+  "hSullivan 03": "Sullivan District 3",
+  "hSullivan 04": "Sullivan District 4",
+  "hSullivan 05": "Sullivan District 5",
+  "hSullivan 06": "Sullivan District 6",
+  "hSullivan 07": "Sullivan District 7 (floterial)",
+  "hSullivan 08": "Sullivan District 8 (floterial)",
+  "s1": "Senate District 1",
+  "s10": "Senate District 10",
+  "s11": "Senate District 11",
+  "s12": "Senate District 12",
+  "s13": "Senate District 13",
+  "s14": "Senate District 14",
+  "s15": "Senate District 15",
+  "s16": "Senate District 16",
+  "s17": "Senate District 17",
+  "s18": "Senate District 18",
+  "s19": "Senate District 19",
+  "s2": "Senate District 2",
+  "s20": "Senate District 20",
+  "s21": "Senate District 21",
+  "s22": "Senate District 22",
+  "s23": "Senate District 23",
+  "s24": "Senate District 24",
+  "s3": "Senate District 3",
+  "s4": "Senate District 4",
+  "s5": "Senate District 5",
+  "s6": "Senate District 6",
+  "s7": "Senate District 7",
+  "s8": "Senate District 8",
+  "s9": "Senate District 9"
+ },
+ "last_checked": "2026-12-10T07:02:43+00:00",
+ "problems": []
+}
