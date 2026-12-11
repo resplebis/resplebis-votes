@@ -2723,8 +2723,8 @@
  },
  "districts_read": "2026-12-10",
  "bills_read": {
-  "2025": "2026-12-10",
-  "2026": "2026-12-10"
+  "2025": "2026-12-11",
+  "2026": "2026-12-11"
  },
  "bill_rcs": {
   "2025:HB1": [
@@ -3242,16 +3242,7 @@
   "s8": "Senate District 8",
   "s9": "Senate District 9"
  },
- "last_checked": "2026-12-10T19:51:14+00:00",
- "problems": [
-  "the roll call table could not be read (https://gc.nh.gov/dynamicdatadump/RollCallSummary.txt failed after 2 tries (URLError))",
-  "2026 H roll call 330 could not be read (https://gc.nh.gov/bill_status/legacy/bs2016/Roll_calls/billstatus_rcdetails.aspx?vs=330&sy=2026&lb=H failed after 2 tries (URLError))",
-  "2026 H roll call 331 could not be read (https://gc.nh.gov/bill_status/legacy/bs2016/Roll_calls/billstatus_rcdetails.aspx?vs=331&sy=2026&lb=H failed after 2 tries (URLError))",
-  "2026 H roll call 332 could not be read (https://gc.nh.gov/bill_status/legacy/bs2016/Roll_calls/billstatus_rcdetails.aspx?vs=332&sy=2026&lb=H failed after 2 tries (URLError))",
-  "2026 Senate roll calls not all read today; the rest are read on the next run",
-  "the member lists could not be read (gc.nh.gov did not answer earlier in this run); kept the saved members",
-  "the docket could not be read (gc.nh.gov did not answer earlier in this run); kept the saved votes",
-  "the General Court's website could not be read (gc.nh.gov did not answer earlier in this run); kept the saved votes"
- ],
+ "last_checked": "2026-12-11T11:57:56+00:00",
+ "problems": [],
  "lists_failed": "2026-12-10"
 }
