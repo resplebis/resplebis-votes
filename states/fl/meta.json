@@ -21,22 +21,22 @@
    "left": 0
   },
   "2026s6": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "votes": 11,
    "left": 0
   },
   "2026s5": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "votes": 54,
    "left": 0
   },
   "2026s4": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "votes": 5,
    "left": 0
   },
   "2026s0": {
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "votes": 0,
    "left": 0
   },
@@ -67,6 +67,6 @@
   }
  },
  "committees_checked": "2026-12-08",
- "last_checked": "2026-12-11T11:50:12+00:00",
+ "last_checked": "2026-12-12T11:25:51+00:00",
  "problems": []
 }
