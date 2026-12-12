@@ -67,6 +67,8 @@
   }
  },
  "committees_checked": "2026-12-08",
- "last_checked": "2026-12-12T11:25:51+00:00",
- "problems": []
+ "last_checked": "2026-12-12T21:02:19+00:00",
+ "problems": [
+  "the House of Representatives member list could not be read (HTTP 302 for https://www.flhouse.gov/Sections/Representatives/representatives.aspx?LegislativeTermId=92); kept the saved list"
+ ]
 }
