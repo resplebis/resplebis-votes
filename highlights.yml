@@ -24,6 +24,22 @@
 #   added      (required) the date you added it, YYYY-MM-DD
 #   hide       (optional) set to true to take a highlight off the page without deleting it
 
+- headline: Stock trading ban for Congress, the president and the Supreme Court
+  short: Stock trading ban
+  track: [H.R. 11235]
+  congress: 119
+  votes: ["House 2026 #345"]
+  summary: >-
+    The House passed Rep. Bryan Steil's (R-Wis.) Stop Insider Trading Act on Dec. 9,
+    296-126, under fast-track rules that required a two-thirds vote. The bill would bar
+    members of Congress, the president, the vice president and Supreme Court justices
+    from buying individual stocks. They could keep the stocks they already own but would
+    have to give public notice before selling. Republicans voted 212-1 for it and
+    Democrats split 83-125. Earlier that day, the House rejected Rep. Anna Paulina Luna's
+    (R-Fla.) broader ban, which also covered Cabinet secretaries and other top officials,
+    242-177. Steil's bill now goes to the Senate, where its path is unclear.
+  added: 2026-12-12
+
 - headline: U.S.-Saudi Arabia nuclear cooperation agreement
   short: Saudi nuclear agreement
   track: [S.J.Res. 221]
