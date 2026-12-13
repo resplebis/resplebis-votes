@@ -21,22 +21,22 @@
    "left": 0
   },
   "2026s6": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "votes": 11,
    "left": 0
   },
   "2026s5": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "votes": 54,
    "left": 0
   },
   "2026s4": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "votes": 5,
    "left": 0
   },
   "2026s0": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "votes": 0,
    "left": 0
   },
@@ -67,8 +67,6 @@
   }
  },
  "committees_checked": "2026-12-08",
- "last_checked": "2026-12-12T21:02:19+00:00",
- "problems": [
-  "the House of Representatives member list could not be read (HTTP 302 for https://www.flhouse.gov/Sections/Representatives/representatives.aspx?LegislativeTermId=92); kept the saved list"
- ]
+ "last_checked": "2026-12-13T11:38:16+00:00",
+ "problems": []
 }

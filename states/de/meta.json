@@ -1968,15 +1968,15 @@
  "held": {},
  "sessions": {
   "2025ga153": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "votes": 1820
   },
   "2027ga154": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "votes": 0
   }
  },
- "last_checked": "2026-12-12T21:05:35+00:00",
+ "last_checked": "2026-12-13T11:43:33+00:00",
  "problems": [],
  "ceremonial_rule": {
   "2025ga153": 2,

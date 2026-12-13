@@ -876,6 +876,8 @@
   "sWindham": "Windham District",
   "sWindsor": "Windsor District"
  },
- "last_checked": "2026-12-12T21:01:58+00:00",
- "problems": []
+ "last_checked": "2026-12-13T11:47:08+00:00",
+ "problems": [
+  "the 2025-2026 Journal lists could not be read (https://legislature.vermont.gov/senate/service/2026/journal failed after 2 tries (URLError)); kept the saved roll calls"
+ ]
 }
