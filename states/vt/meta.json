@@ -737,7 +737,7 @@
   ]
  },
  "acts_read": {
-  "2025rs": "2026-12-12"
+  "2025rs": "2026-12-14"
  },
  "held": {
   "2025rs-h-20260313-1": {
@@ -876,8 +876,6 @@
   "sWindham": "Windham District",
   "sWindsor": "Windsor District"
  },
- "last_checked": "2026-12-13T11:47:08+00:00",
- "problems": [
-  "the 2025-2026 Journal lists could not be read (https://legislature.vermont.gov/senate/service/2026/journal failed after 2 tries (URLError)); kept the saved roll calls"
- ]
+ "last_checked": "2026-12-14T12:09:26+00:00",
+ "problems": []
 }
