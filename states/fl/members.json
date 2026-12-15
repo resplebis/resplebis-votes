@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14",
+ "checked": "2026-12-15",
  "members": [
   {
    "id": "h4763",
@@ -30,13 +30,18 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Appropriations Committee",
+    "Transportation & Economic Development Appropriations Subcommittee (Chair)",
+    "Education & Employment Committee (Vice Chair)",
+    "Health & Human Services Committee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
    ],
    "phone": "(850) 717-5001",
-   "details_checked": "2026-12-08",
+   "details_checked": "2026-12-15",
    "photo_for": "2026"
   },
   {
@@ -89,8 +94,15 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
-   "details_checked": "2026-12-08",
+   "committees": [
+    "Advanced Technology & Digital Security Committee",
+    "Justice Appropriations Subcommittee",
+    "Economic Infrastructure Subcommittee",
+    "Student Academic Success Subcommittee",
+    "Judiciary Committee",
+    "Civil Justice & Claims Subcommittee"
+   ],
+   "details_checked": "2026-12-15",
    "photo_for": "2026"
   },
   {
@@ -122,13 +134,21 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Education Administration Subcommittee",
+    "Finance & Tax Committee",
+    "Children, Families & Seniors Subcommittee",
+    "Health Care Finance & Facilities Subcommittee",
+    "Civil Justice & Claims Subcommittee",
+    "State Affairs Committee",
+    "Government Operations Subcommittee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
    ],
    "phone": "(850) 717-5003",
-   "details_checked": "2026-12-08",
+   "details_checked": "2026-12-15",
    "photo_for": "2026"
   },
   {
@@ -186,13 +206,18 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Appropriations Committee",
+    "Justice Appropriations Subcommittee (Chair)",
+    "Judiciary Committee (Vice Chair)",
+    "Rules & Calendar Committee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
    ],
    "phone": "(850) 717-5004",
-   "details_checked": "2026-12-08",
+   "details_checked": "2026-12-15",
    "photo_for": "2026"
   },
   {
@@ -224,13 +249,20 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Health Care Appropriations Subcommittee",
+    "State Administration Appropriations Subcommittee",
+    "Health Care Finance & Facilities Subcommittee",
+    "Health Professions & Public Health Subcommittee (Vice Chair)",
+    "Judiciary Committee",
+    "Criminal Justice Subcommittee (Chair)"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
    ],
    "phone": "(850) 717-5005",
-   "details_checked": "2026-12-08",
+   "details_checked": "2026-12-15",
    "photo_for": "2026"
   },
   {
@@ -257,8 +289,16 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
-   "details_checked": "2026-12-08",
+   "committees": [
+    "Agriculture & Natural Resources Appropriations Subcommittee",
+    "Education & Employment Committee",
+    "Education Administration Subcommittee",
+    "Higher Education & Workforce Subcommittee",
+    "Children, Families & Seniors Subcommittee",
+    "Criminal Justice Subcommittee",
+    "Municipal, County & Federal Administration Subcommittee"
+   ],
+   "details_checked": "2026-12-15",
    "photo_for": "2026"
   },
   {
@@ -317,14 +357,15 @@
    "leader": null,
    "role": "",
    "committees": [
-    "Commerce Committee (Chair)"
+    "Commerce Committee (Chair)",
+    "Policy & Strategy Committee"
    ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
    ],
    "phone": "(850) 717-5007",
-   "details_checked": "2026-12-08",
+   "details_checked": "2026-12-15",
    "photo_for": "2026"
   },
   {
@@ -356,13 +397,17 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Health & Human Services Committee",
+    "Policy & Strategy Committee",
+    "Rules & Calendar Committee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
    ],
    "phone": "(850) 717-5008",
-   "details_checked": "2026-12-08",
+   "details_checked": "2026-12-15",
    "photo_for": "2026"
   },
   {
@@ -394,13 +439,18 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Appropriations Committee",
+    "Health & Human Services Committee",
+    "Policy & Strategy Committee",
+    "Rules & Calendar Committee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
    ],
    "phone": "(850) 717-5009",
-   "details_checked": "2026-12-08",
+   "details_checked": "2026-12-15",
    "photo_for": "2026"
   },
   {
@@ -453,8 +503,15 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
-   "details_checked": "2026-12-08",
+   "committees": [
+    "Agriculture & Natural Resources Appropriations Subcommittee",
+    "Transportation & Economic Development Appropriations Subcommittee",
+    "Education & Employment Committee",
+    "Higher Education & Workforce Subcommittee",
+    "Children, Families & Seniors Subcommittee",
+    "Government Operations Subcommittee"
+   ],
+   "details_checked": "2026-12-15",
    "photo_for": "2026"
   },
   {
@@ -492,7 +549,7 @@
     "Tallahassee, FL 32399-1300"
    ],
    "phone": "(850) 717-5011",
-   "details_checked": "2026-12-08",
+   "details_checked": "2026-12-15",
    "photo_for": "2026"
   },
   {
@@ -545,8 +602,15 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
-   "details_checked": "2026-12-08",
+   "committees": [
+    "Health Care Appropriations Subcommittee",
+    "Higher Education Appropriations Subcommittee",
+    "Education Administration Subcommittee",
+    "Children, Families & Seniors Subcommittee",
+    "State Affairs Committee",
+    "Municipal, County & Federal Administration Subcommittee"
+   ],
+   "details_checked": "2026-12-15",
    "photo_for": "2026"
   },
   {
@@ -573,8 +637,14 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
-   "details_checked": "2026-12-08",
+   "committees": [
+    "Health Care Appropriations Subcommittee",
+    "Agriculture & Community Affairs Subcommittee",
+    "Health & Human Services Committee",
+    "Children, Families & Seniors Subcommittee",
+    "Policy & Strategy Committee"
+   ],
+   "details_checked": "2026-12-15",
    "photo_for": "2026"
   },
   {
@@ -632,13 +702,19 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "PreK-12 Appropriations Subcommittee",
+    "Commerce Committee",
+    "Student Academic Success Subcommittee",
+    "Finance & Tax Committee",
+    "Civil Justice & Claims Subcommittee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
    ],
    "phone": "(850) 717-5014",
-   "details_checked": "2026-12-08",
+   "details_checked": "2026-12-15",
    "photo_for": "2026"
   },
   {
@@ -670,13 +746,21 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Agriculture & Natural Resources Appropriations Subcommittee",
+    "Education Administration Subcommittee (Vice Chair)",
+    "Student Academic Success Subcommittee",
+    "Finance & Tax Committee",
+    "Rules & Calendar Committee",
+    "State Affairs Committee",
+    "Government Operations Subcommittee (Chair)"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
    ],
    "phone": "(850) 717-5015",
-   "details_checked": "2026-12-08",
+   "details_checked": "2026-12-15",
    "photo_for": "2026"
   },
   {
@@ -708,13 +792,19 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "PreK-12 Appropriations Subcommittee",
+    "Higher Education & Workforce Subcommittee (Vice Chair)",
+    "Health & Human Services Committee (Vice Chair)",
+    "Health Professions & Public Health Subcommittee",
+    "Government Operations Subcommittee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
    ],
    "phone": "(850) 717-5016",
-   "details_checked": "2026-12-08",
+   "details_checked": "2026-12-15",
    "photo_for": "2026"
   },
   {
@@ -746,13 +836,20 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Appropriations Committee",
+    "Justice Appropriations Subcommittee",
+    "Health Professions & Public Health Subcommittee",
+    "Judiciary Committee",
+    "Civil Justice & Claims Subcommittee (Chair)",
+    "Rules & Calendar Committee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
    ],
    "phone": "(850) 717-5017",
-   "details_checked": "2026-12-08",
+   "details_checked": "2026-12-15",
    "photo_for": "2026"
   },
   {
@@ -784,13 +881,20 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Advanced Technology & Digital Security Committee",
+    "Higher Education Appropriations Subcommittee",
+    "Agriculture & Community Affairs Subcommittee",
+    "Insurance & Banking Subcommittee",
+    "Health Care Finance & Facilities Subcommittee (Vice Chair)",
+    "Water Management & Environment Subcommittee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
    ],
    "phone": "(850) 717-5018",
-   "details_checked": "2026-12-08",
+   "details_checked": "2026-12-15",
    "photo_for": "2026"
   },
   {
@@ -822,13 +926,20 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Advanced Technology & Digital Security Committee",
+    "Transportation & Economic Development Appropriations Subcommittee",
+    "Commerce Committee",
+    "Regulated Industries & Professions Subcommittee (Chair)",
+    "Civil Justice & Claims Subcommittee",
+    "Public Integrity Committee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
    ],
    "phone": "(850) 717-5019",
-   "details_checked": "2026-12-08",
+   "details_checked": "2026-12-15",
    "photo_for": "2026"
   },
   {
@@ -860,13 +971,20 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Advanced Technology & Digital Security Committee",
+    "Justice Appropriations Subcommittee",
+    "Transportation & Economic Development Appropriations Subcommittee (Vice Chair)",
+    "Regulated Industries & Professions Subcommittee",
+    "Health Care Finance & Facilities Subcommittee",
+    "Judiciary Committee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
    ],
    "phone": "(850) 717-5020",
-   "details_checked": "2026-12-08",
+   "details_checked": "2026-12-15",
    "photo_for": "2026"
   },
   {
@@ -919,8 +1037,14 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
-   "details_checked": "2026-12-08",
+   "committees": [
+    "Transportation & Economic Development Appropriations Subcommittee",
+    "Higher Education & Workforce Subcommittee",
+    "Finance & Tax Committee",
+    "State Affairs Committee",
+    "Municipal, County & Federal Administration Subcommittee"
+   ],
+   "details_checked": "2026-12-15",
    "photo_for": "2026"
   },
   {
@@ -973,8 +1097,14 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
-   "details_checked": "2026-12-08",
+   "committees": [
+    "Transportation & Economic Development Appropriations Subcommittee",
+    "Children, Families & Seniors Subcommittee",
+    "Health Care Finance & Facilities Subcommittee",
+    "Judiciary Committee",
+    "Criminal Justice Subcommittee"
+   ],
+   "details_checked": "2026-12-15",
    "photo_for": "2026"
   },
   {
@@ -1006,13 +1136,20 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Agriculture & Natural Resources Appropriations Subcommittee (Vice Chair)",
+    "Agriculture & Community Affairs Subcommittee",
+    "Student Academic Success Subcommittee",
+    "Health Care Finance & Facilities Subcommittee",
+    "Judiciary Committee",
+    "Criminal Justice Subcommittee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
    ],
    "phone": "(850) 717-5023",
-   "details_checked": "2026-12-08",
+   "details_checked": "2026-12-15",
    "photo_for": "2026"
   },
   {
@@ -1044,13 +1181,21 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Insurance & Banking Subcommittee",
+    "Education & Employment Committee",
+    "Education Administration Subcommittee",
+    "Student Academic Success Subcommittee (Vice Chair)",
+    "Finance & Tax Committee",
+    "Health Care Finance & Facilities Subcommittee",
+    "Government Operations Subcommittee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
    ],
    "phone": "(850) 717-5024",
-   "details_checked": "2026-12-08",
+   "details_checked": "2026-12-15",
    "photo_for": "2026"
   },
   {
@@ -1082,13 +1227,20 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Appropriations Committee",
+    "Higher Education Appropriations Subcommittee (Vice Chair)",
+    "Economic Infrastructure Subcommittee",
+    "Children, Families & Seniors Subcommittee",
+    "Judiciary Committee",
+    "Civil Justice & Claims Subcommittee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
    ],
    "phone": "(850) 717-5025",
-   "details_checked": "2026-12-08",
+   "details_checked": "2026-12-15",
    "photo_for": "2026"
   },
   {
@@ -1120,7 +1272,14 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Justice Appropriations Subcommittee (Vice Chair)",
+    "Education Administration Subcommittee",
+    "Children, Families & Seniors Subcommittee",
+    "Civil Justice & Claims Subcommittee",
+    "State Affairs Committee",
+    "Municipal, County & Federal Administration Subcommittee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -1158,7 +1317,14 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "State Administration Appropriations Subcommittee",
+    "Transportation & Economic Development Appropriations Subcommittee",
+    "Commerce Committee",
+    "Economic Infrastructure Subcommittee",
+    "Public Integrity Committee (Vice Chair)",
+    "Government Operations Subcommittee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -1196,7 +1362,13 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Transportation & Economic Development Appropriations Subcommittee",
+    "Economic Infrastructure Subcommittee (Vice Chair)",
+    "Judiciary Committee",
+    "Civil Justice & Claims Subcommittee",
+    "Water Management & Environment Subcommittee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -1234,7 +1406,12 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Agriculture & Natural Resources Appropriations Subcommittee",
+    "Judiciary Committee",
+    "State Affairs Committee",
+    "Water Management & Environment Subcommittee (Chair)"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -1272,7 +1449,14 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "PreK-12 Appropriations Subcommittee (Vice Chair)",
+    "Agriculture & Community Affairs Subcommittee",
+    "Finance & Tax Committee",
+    "Health & Human Services Committee",
+    "Children, Families & Seniors Subcommittee (Chair)",
+    "Criminal Justice Subcommittee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -1331,7 +1515,15 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "PreK-12 Appropriations Subcommittee",
+    "Insurance & Banking Subcommittee",
+    "Education & Employment Committee",
+    "Education Administration Subcommittee",
+    "Finance & Tax Committee",
+    "Criminal Justice Subcommittee",
+    "Water Management & Environment Subcommittee"
+   ],
    "details_checked": "2026-12-08",
    "photo_for": "2026"
   },
@@ -1364,7 +1556,14 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "PreK-12 Appropriations Subcommittee",
+    "Commerce Committee",
+    "Agriculture & Community Affairs Subcommittee",
+    "Higher Education & Workforce Subcommittee",
+    "Criminal Justice Subcommittee",
+    "Water Management & Environment Subcommittee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -1423,7 +1622,12 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Agriculture & Natural Resources Appropriations Subcommittee",
+    "Economic Infrastructure Subcommittee",
+    "Health & Human Services Committee",
+    "Health Professions & Public Health Subcommittee"
+   ],
    "details_checked": "2026-12-08",
    "photo_for": "2026"
   },
@@ -1482,7 +1686,14 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Appropriations Committee",
+    "Insurance & Banking Subcommittee (Vice Chair)",
+    "Judiciary Committee",
+    "Criminal Justice Subcommittee",
+    "Rules & Calendar Committee",
+    "Municipal, County & Federal Administration Subcommittee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -1541,7 +1752,12 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Transportation & Economic Development Appropriations Subcommittee",
+    "Health Care Finance & Facilities Subcommittee",
+    "Judiciary Committee",
+    "Criminal Justice Subcommittee"
+   ],
    "details_checked": "2026-12-08",
    "photo_for": "2026"
   },
@@ -1569,7 +1785,13 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "PreK-12 Appropriations Subcommittee",
+    "Higher Education & Workforce Subcommittee",
+    "Children, Families & Seniors Subcommittee",
+    "Judiciary Committee",
+    "Criminal Justice Subcommittee"
+   ],
    "details_checked": "2026-12-08",
    "photo_for": "2026"
   },
@@ -1623,7 +1845,13 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Higher Education Appropriations Subcommittee",
+    "Health & Human Services Committee",
+    "Health Professions & Public Health Subcommittee",
+    "Civil Justice & Claims Subcommittee",
+    "Water Management & Environment Subcommittee"
+   ],
    "details_checked": "2026-12-08",
    "photo_for": "2026"
   },
@@ -1677,7 +1905,13 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Justice Appropriations Subcommittee",
+    "Higher Education & Workforce Subcommittee",
+    "Health Care Finance & Facilities Subcommittee",
+    "Judiciary Committee",
+    "Criminal Justice Subcommittee"
+   ],
    "details_checked": "2026-12-08",
    "photo_for": "2026"
   },
@@ -1757,7 +1991,12 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Higher Education Appropriations Subcommittee",
+    "Education & Employment Committee",
+    "Higher Education & Workforce Subcommittee",
+    "Health Professions & Public Health Subcommittee"
+   ],
    "details_checked": "2026-12-08",
    "photo_for": "2026"
   },
@@ -1816,7 +2055,13 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Advanced Technology & Digital Security Committee",
+    "Higher Education Appropriations Subcommittee",
+    "Agriculture & Community Affairs Subcommittee",
+    "Higher Education & Workforce Subcommittee",
+    "Municipal, County & Federal Administration Subcommittee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -1854,7 +2099,13 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Advanced Technology & Digital Security Committee",
+    "State Administration Appropriations Subcommittee",
+    "Education Administration Subcommittee",
+    "Finance & Tax Committee",
+    "Civil Justice & Claims Subcommittee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -1913,7 +2164,13 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Advanced Technology & Digital Security Committee",
+    "Higher Education Appropriations Subcommittee",
+    "Economic Infrastructure Subcommittee",
+    "Finance & Tax Committee",
+    "Water Management & Environment Subcommittee"
+   ],
    "details_checked": "2026-12-08",
    "photo_for": "2026"
   },
@@ -1967,7 +2224,13 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Advanced Technology & Digital Security Committee",
+    "State Administration Appropriations Subcommittee",
+    "Insurance & Banking Subcommittee",
+    "Education Administration Subcommittee",
+    "Government Operations Subcommittee"
+   ],
    "details_checked": "2026-12-08",
    "photo_for": "2026"
   },
@@ -2000,7 +2263,12 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Justice Appropriations Subcommittee",
+    "Agriculture & Community Affairs Subcommittee",
+    "Health & Human Services Committee",
+    "Children, Families & Seniors Subcommittee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -2038,7 +2306,13 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Advanced Technology & Digital Security Committee",
+    "Transportation & Economic Development Appropriations Subcommittee",
+    "Commerce Committee",
+    "Regulated Industries & Professions Subcommittee",
+    "Rules & Calendar Committee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -2076,7 +2350,13 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Appropriations Committee",
+    "Transportation & Economic Development Appropriations Subcommittee",
+    "Public Integrity Committee",
+    "State Affairs Committee",
+    "Municipal, County & Federal Administration Subcommittee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -2109,7 +2389,13 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Agriculture & Natural Resources Appropriations Subcommittee",
+    "Regulated Industries & Professions Subcommittee",
+    "Student Academic Success Subcommittee",
+    "State Affairs Committee",
+    "Municipal, County & Federal Administration Subcommittee"
+   ],
    "details_checked": "2026-12-08",
    "photo_for": "2026"
   },
@@ -2168,7 +2454,15 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Agriculture & Natural Resources Appropriations Subcommittee",
+    "Regulated Industries & Professions Subcommittee",
+    "Health Professions & Public Health Subcommittee",
+    "Civil Justice & Claims Subcommittee",
+    "State Affairs Committee",
+    "Municipal, County & Federal Administration Subcommittee (Vice Chair)",
+    "Water Management & Environment Subcommittee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -2206,7 +2500,14 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "PreK-12 Appropriations Subcommittee",
+    "Insurance & Banking Subcommittee",
+    "Regulated Industries & Professions Subcommittee",
+    "Education & Employment Committee",
+    "Student Academic Success Subcommittee (Chair)",
+    "Health Professions & Public Health Subcommittee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -2279,7 +2580,12 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "PreK-12 Appropriations Subcommittee",
+    "Education & Employment Committee",
+    "Student Academic Success Subcommittee",
+    "Criminal Justice Subcommittee"
+   ],
    "details_checked": "2026-12-08",
    "photo_for": "2026"
   },
@@ -2364,7 +2670,15 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Advanced Technology & Digital Security Committee",
+    "Justice Appropriations Subcommittee",
+    "Regulated Industries & Professions Subcommittee",
+    "Children, Families & Seniors Subcommittee",
+    "Health Professions & Public Health Subcommittee",
+    "Judiciary Committee",
+    "Civil Justice & Claims Subcommittee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -2423,7 +2737,15 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Agriculture & Natural Resources Appropriations Subcommittee",
+    "Transportation & Economic Development Appropriations Subcommittee",
+    "Regulated Industries & Professions Subcommittee",
+    "Higher Education & Workforce Subcommittee",
+    "State Affairs Committee",
+    "Municipal, County & Federal Administration Subcommittee",
+    "Water Management & Environment Subcommittee"
+   ],
    "details_checked": "2026-12-08",
    "photo_for": "2026"
   },
@@ -2482,7 +2804,11 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Commerce Committee (Vice Chair)",
+    "Policy & Strategy Committee",
+    "Rules & Calendar Committee"
+   ],
    "office": [
     "402 South Monroe St",
     "Tallahassee, FL 32399-1300"
@@ -2515,7 +2841,15 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Agriculture & Community Affairs Subcommittee",
+    "Insurance & Banking Subcommittee",
+    "Finance & Tax Committee",
+    "Health Care Finance & Facilities Subcommittee",
+    "State Affairs Committee",
+    "Government Operations Subcommittee",
+    "Water Management & Environment Subcommittee"
+   ],
    "details_checked": "2026-12-08",
    "photo_for": "2026"
   },
@@ -2574,7 +2908,15 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Advanced Technology & Digital Security Committee",
+    "State Administration Appropriations Subcommittee",
+    "Regulated Industries & Professions Subcommittee",
+    "Finance & Tax Committee",
+    "Health & Human Services Committee",
+    "Health Professions & Public Health Subcommittee (Chair)",
+    "Civil Justice & Claims Subcommittee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -2612,7 +2954,14 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Insurance & Banking Subcommittee",
+    "Finance & Tax Committee (Chair)",
+    "Health & Human Services Committee",
+    "Criminal Justice Subcommittee",
+    "Policy & Strategy Committee",
+    "Rules & Calendar Committee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -2650,7 +2999,14 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Transportation & Economic Development Appropriations Subcommittee",
+    "Regulated Industries & Professions Subcommittee (Vice Chair)",
+    "Higher Education & Workforce Subcommittee",
+    "Student Academic Success Subcommittee",
+    "Health & Human Services Committee",
+    "Health Care Finance & Facilities Subcommittee (Chair)"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -2688,7 +3044,13 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Appropriations Committee",
+    "Health Care Appropriations Subcommittee (Vice Chair)",
+    "Commerce Committee",
+    "Economic Infrastructure Subcommittee (Chair)",
+    "Government Operations Subcommittee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -2747,7 +3109,12 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Advanced Technology & Digital Security Committee",
+    "Agriculture & Natural Resources Appropriations Subcommittee",
+    "Insurance & Banking Subcommittee",
+    "Municipal, County & Federal Administration Subcommittee"
+   ],
    "details_checked": "2026-12-08",
    "photo_for": "2026"
   },
@@ -2780,7 +3147,12 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Advanced Technology & Digital Security Committee",
+    "Appropriations Committee",
+    "State Administration Appropriations Subcommittee (Chair)",
+    "Insurance & Banking Subcommittee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -2813,7 +3185,13 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Justice Appropriations Subcommittee",
+    "Commerce Committee",
+    "Finance & Tax Committee",
+    "Health Professions & Public Health Subcommittee",
+    "Water Management & Environment Subcommittee"
+   ],
    "details_checked": "2026-12-08",
    "photo_for": "2026"
   },
@@ -2867,7 +3245,13 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "PreK-12 Appropriations Subcommittee",
+    "Children, Families & Seniors Subcommittee",
+    "Civil Justice & Claims Subcommittee",
+    "State Affairs Committee",
+    "Government Operations Subcommittee"
+   ],
    "details_checked": "2026-12-08",
    "photo_for": "2026"
   },
@@ -2921,7 +3305,13 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Agriculture & Natural Resources Appropriations Subcommittee",
+    "Insurance & Banking Subcommittee",
+    "Education Administration Subcommittee",
+    "State Affairs Committee",
+    "Government Operations Subcommittee"
+   ],
    "details_checked": "2026-12-08",
    "photo_for": "2026"
   },
@@ -2980,7 +3370,13 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "State Administration Appropriations Subcommittee",
+    "Education & Employment Committee",
+    "Education Administration Subcommittee (Chair)",
+    "Health Care Finance & Facilities Subcommittee",
+    "Government Operations Subcommittee (Vice Chair)"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -3019,7 +3415,8 @@
    "leader": null,
    "role": "",
    "committees": [
-    "Appropriations Committee (Chair)"
+    "Appropriations Committee (Chair)",
+    "Policy & Strategy Committee"
    ],
    "office": [
     "402 South Monroe Street",
@@ -3079,7 +3476,13 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Health Care Appropriations Subcommittee",
+    "Economic Infrastructure Subcommittee",
+    "Health & Human Services Committee",
+    "Children, Families & Seniors Subcommittee",
+    "Government Operations Subcommittee"
+   ],
    "details_checked": "2026-12-08",
    "photo_for": "2026"
   },
@@ -3107,7 +3510,14 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Advanced Technology & Digital Security Committee",
+    "Justice Appropriations Subcommittee",
+    "Agriculture & Community Affairs Subcommittee",
+    "Economic Infrastructure Subcommittee",
+    "Higher Education & Workforce Subcommittee",
+    "Government Operations Subcommittee"
+   ],
    "details_checked": "2026-12-08",
    "photo_for": "2026"
   },
@@ -3187,7 +3597,12 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "State Administration Appropriations Subcommittee",
+    "Education & Employment Committee",
+    "Civil Justice & Claims Subcommittee",
+    "Government Operations Subcommittee"
+   ],
    "details_checked": "2026-12-08",
    "photo_for": "2026"
   },
@@ -3220,7 +3635,15 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Justice Appropriations Subcommittee",
+    "Agriculture & Community Affairs Subcommittee (Vice Chair)",
+    "Economic Infrastructure Subcommittee",
+    "Student Academic Success Subcommittee",
+    "Finance & Tax Committee",
+    "Judiciary Committee",
+    "Civil Justice & Claims Subcommittee (Vice Chair)"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -3279,7 +3702,14 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Advanced Technology & Digital Security Committee",
+    "State Administration Appropriations Subcommittee",
+    "Regulated Industries & Professions Subcommittee",
+    "Education Administration Subcommittee",
+    "Higher Education & Workforce Subcommittee",
+    "Municipal, County & Federal Administration Subcommittee"
+   ],
    "details_checked": "2026-12-08",
    "photo_for": "2026"
   },
@@ -3312,7 +3742,14 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Transportation & Economic Development Appropriations Subcommittee",
+    "Economic Infrastructure Subcommittee",
+    "Higher Education & Workforce Subcommittee",
+    "State Affairs Committee",
+    "Government Operations Subcommittee",
+    "Water Management & Environment Subcommittee (Vice Chair)"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -3351,7 +3788,8 @@
    "leader": null,
    "role": "",
    "committees": [
-    "Education & Employment Committee (Chair)"
+    "Education & Employment Committee (Chair)",
+    "Policy & Strategy Committee"
    ],
    "office": [
     "402 South Monroe Street",
@@ -3411,7 +3849,14 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Health Care Appropriations Subcommittee",
+    "Higher Education Appropriations Subcommittee",
+    "Student Academic Success Subcommittee",
+    "Health Professions & Public Health Subcommittee",
+    "State Affairs Committee",
+    "Municipal, County & Federal Administration Subcommittee"
+   ],
    "details_checked": "2026-12-08",
    "photo_for": "2026"
   },
@@ -3444,7 +3889,14 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Higher Education Appropriations Subcommittee",
+    "Commerce Committee",
+    "Economic Infrastructure Subcommittee",
+    "Children, Families & Seniors Subcommittee",
+    "Health Professions & Public Health Subcommittee",
+    "Rules & Calendar Committee (Vice Chair)"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -3482,7 +3934,15 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Higher Education Appropriations Subcommittee",
+    "Student Academic Success Subcommittee",
+    "Finance & Tax Committee",
+    "Health & Human Services Committee",
+    "Public Integrity Committee",
+    "State Affairs Committee",
+    "Municipal, County & Federal Administration Subcommittee (Chair)"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -3520,7 +3980,14 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Appropriations Committee",
+    "Commerce Committee",
+    "Insurance & Banking Subcommittee (Chair)",
+    "Regulated Industries & Professions Subcommittee",
+    "Health Professions & Public Health Subcommittee",
+    "Water Management & Environment Subcommittee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -3553,7 +4020,15 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Advanced Technology & Digital Security Committee",
+    "Health Care Appropriations Subcommittee",
+    "Higher Education Appropriations Subcommittee",
+    "Commerce Committee",
+    "Economic Infrastructure Subcommittee",
+    "Health Professions & Public Health Subcommittee",
+    "Water Management & Environment Subcommittee"
+   ],
    "details_checked": "2026-12-08",
    "photo_for": "2026"
   },
@@ -3612,7 +4087,12 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Advanced Technology & Digital Security Committee (Chair)",
+    "Health & Human Services Committee",
+    "Policy & Strategy Committee",
+    "Public Integrity Committee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -3651,6 +4131,7 @@
    "leader": null,
    "role": "",
    "committees": [
+    "Policy & Strategy Committee",
     "Rules & Calendar Committee (Chair)"
    ],
    "office": [
@@ -3690,7 +4171,14 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Advanced Technology & Digital Security Committee",
+    "Health Care Appropriations Subcommittee",
+    "Regulated Industries & Professions Subcommittee",
+    "Health & Human Services Committee",
+    "Children, Families & Seniors Subcommittee (Vice Chair)",
+    "Municipal, County & Federal Administration Subcommittee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -3749,7 +4237,15 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Agriculture & Natural Resources Appropriations Subcommittee",
+    "PreK-12 Appropriations Subcommittee",
+    "Agriculture & Community Affairs Subcommittee",
+    "Insurance & Banking Subcommittee",
+    "Education & Employment Committee",
+    "Student Academic Success Subcommittee",
+    "Criminal Justice Subcommittee"
+   ],
    "details_checked": "2026-12-08",
    "photo_for": "2026"
   },
@@ -3783,7 +4279,8 @@
    "leader": null,
    "role": "",
    "committees": [
-    "Judiciary Committee (Chair)"
+    "Judiciary Committee (Chair)",
+    "Policy & Strategy Committee"
    ],
    "office": [
     "402 South Monroe Street",
@@ -3822,7 +4319,13 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Appropriations Committee (Vice Chair)",
+    "PreK-12 Appropriations Subcommittee (Chair)",
+    "Commerce Committee",
+    "Education & Employment Committee",
+    "Civil Justice & Claims Subcommittee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -3855,7 +4358,14 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Economic Infrastructure Subcommittee",
+    "Insurance & Banking Subcommittee",
+    "Education & Employment Committee",
+    "Education Administration Subcommittee",
+    "Finance & Tax Committee",
+    "Children, Families & Seniors Subcommittee"
+   ],
    "details_checked": "2026-12-08",
    "photo_for": "2026"
   },
@@ -3915,6 +4425,7 @@
    "leader": null,
    "role": "",
    "committees": [
+    "Policy & Strategy Committee",
     "State Affairs Committee (Chair)"
    ],
    "office": [
@@ -4001,7 +4512,14 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "PreK-12 Appropriations Subcommittee",
+    "State Administration Appropriations Subcommittee",
+    "Commerce Committee",
+    "Agriculture & Community Affairs Subcommittee",
+    "Insurance & Banking Subcommittee",
+    "Criminal Justice Subcommittee"
+   ],
    "details_checked": "2026-12-08",
    "photo_for": "2026"
   },
@@ -4034,7 +4552,13 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Advanced Technology & Digital Security Committee",
+    "Agriculture & Natural Resources Appropriations Subcommittee",
+    "Agriculture & Community Affairs Subcommittee",
+    "Health Care Finance & Facilities Subcommittee",
+    "Rules & Calendar Committee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -4072,7 +4596,13 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Health Care Appropriations Subcommittee",
+    "Student Academic Success Subcommittee",
+    "Finance & Tax Committee",
+    "Judiciary Committee",
+    "Criminal Justice Subcommittee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -4136,7 +4666,13 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Commerce Committee",
+    "Agriculture & Community Affairs Subcommittee",
+    "Regulated Industries & Professions Subcommittee",
+    "Finance & Tax Committee",
+    "Health Care Finance & Facilities Subcommittee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -4174,7 +4710,12 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Agriculture & Natural Resources Appropriations Subcommittee",
+    "Commerce Committee",
+    "Agriculture & Community Affairs Subcommittee",
+    "Criminal Justice Subcommittee (Vice Chair)"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -4212,7 +4753,13 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Health Care Appropriations Subcommittee",
+    "Commerce Committee",
+    "Health Care Finance & Facilities Subcommittee",
+    "Policy & Strategy Committee",
+    "Rules & Calendar Committee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -4271,7 +4818,12 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "State Administration Appropriations Subcommittee",
+    "Agriculture & Community Affairs Subcommittee",
+    "State Affairs Committee",
+    "Government Operations Subcommittee"
+   ],
    "details_checked": "2026-12-08",
    "photo_for": "2026"
   },
@@ -4299,7 +4851,13 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Justice Appropriations Subcommittee",
+    "PreK-12 Appropriations Subcommittee",
+    "Regulated Industries & Professions Subcommittee",
+    "Student Academic Success Subcommittee",
+    "State Affairs Committee"
+   ],
    "details_checked": "2026-12-08",
    "photo_for": "2026"
   },
@@ -4358,7 +4916,9 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Appropriations Committee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -4396,7 +4956,13 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Appropriations Committee",
+    "Commerce Committee",
+    "Policy & Strategy Committee",
+    "Public Integrity Committee",
+    "Rules & Calendar Committee"
+   ],
    "office": [
     "403 House Office Building",
     "402 South Monroe Street",
@@ -4435,7 +5001,13 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Appropriations Committee",
+    "Education & Employment Committee",
+    "Higher Education & Workforce Subcommittee",
+    "Health Professions & Public Health Subcommittee",
+    "Government Operations Subcommittee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -4473,7 +5045,13 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Health Care Appropriations Subcommittee",
+    "Regulated Industries & Professions Subcommittee",
+    "Health & Human Services Committee",
+    "Health Professions & Public Health Subcommittee",
+    "Municipal, County & Federal Administration Subcommittee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -4511,7 +5089,13 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Commerce Committee",
+    "Insurance & Banking Subcommittee",
+    "Student Academic Success Subcommittee",
+    "Finance & Tax Committee",
+    "Health Professions & Public Health Subcommittee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -4544,7 +5128,13 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Advanced Technology & Digital Security Committee",
+    "Justice Appropriations Subcommittee",
+    "Economic Infrastructure Subcommittee",
+    "Criminal Justice Subcommittee",
+    "Water Management & Environment Subcommittee"
+   ],
    "details_checked": "2026-12-08",
    "photo_for": "2026"
   },
@@ -4624,7 +5214,13 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Justice Appropriations Subcommittee",
+    "Agriculture & Community Affairs Subcommittee",
+    "Regulated Industries & Professions Subcommittee",
+    "Student Academic Success Subcommittee",
+    "Judiciary Committee"
+   ],
    "details_checked": "2026-12-08",
    "photo_for": "2026"
   },
@@ -4652,7 +5248,13 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Higher Education Appropriations Subcommittee",
+    "Insurance & Banking Subcommittee",
+    "Children, Families & Seniors Subcommittee",
+    "State Affairs Committee",
+    "Municipal, County & Federal Administration Subcommittee"
+   ],
    "details_checked": "2026-12-08",
    "photo_for": "2026"
   },
@@ -4711,7 +5313,12 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Appropriations Committee",
+    "Commerce Committee",
+    "Health Care Finance & Facilities Subcommittee",
+    "Policy & Strategy Committee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -4749,7 +5356,12 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "State Administration Appropriations Subcommittee",
+    "Economic Infrastructure Subcommittee",
+    "Education & Employment Committee",
+    "Policy & Strategy Committee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -4787,7 +5399,12 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Appropriations Committee",
+    "Education & Employment Committee",
+    "Education Administration Subcommittee",
+    "Policy & Strategy Committee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -4820,7 +5437,13 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Agriculture & Natural Resources Appropriations Subcommittee",
+    "Higher Education Appropriations Subcommittee",
+    "Commerce Committee",
+    "Higher Education & Workforce Subcommittee",
+    "Water Management & Environment Subcommittee"
+   ],
    "details_checked": "2026-12-08",
    "photo_for": "2026"
   },
@@ -4879,7 +5502,13 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "State Administration Appropriations Subcommittee",
+    "Insurance & Banking Subcommittee",
+    "Education & Employment Committee",
+    "Education Administration Subcommittee",
+    "Public Integrity Committee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -4912,7 +5541,13 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Health Care Appropriations Subcommittee",
+    "Economic Infrastructure Subcommittee",
+    "Education & Employment Committee",
+    "Education Administration Subcommittee",
+    "Water Management & Environment Subcommittee"
+   ],
    "details_checked": "2026-12-08",
    "photo_for": "2026"
   },
@@ -4966,7 +5601,13 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "PreK-12 Appropriations Subcommittee",
+    "Education Administration Subcommittee",
+    "Judiciary Committee",
+    "Civil Justice & Claims Subcommittee",
+    "Water Management & Environment Subcommittee"
+   ],
    "details_checked": "2026-12-08",
    "photo_for": "2026"
   },
@@ -5025,7 +5666,12 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Justice Appropriations Subcommittee",
+    "Commerce Committee",
+    "Finance & Tax Committee (Vice Chair)",
+    "Public Integrity Committee (Chair)"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -5063,7 +5709,12 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "State Administration Appropriations Subcommittee",
+    "Commerce Committee",
+    "Agriculture & Community Affairs Subcommittee (Chair)",
+    "Finance & Tax Committee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -5101,7 +5752,13 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Appropriations Committee",
+    "Higher Education Appropriations Subcommittee (Chair)",
+    "Education & Employment Committee",
+    "Higher Education & Workforce Subcommittee",
+    "Health Care Finance & Facilities Subcommittee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -5160,7 +5817,13 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Transportation & Economic Development Appropriations Subcommittee",
+    "Economic Infrastructure Subcommittee",
+    "Regulated Industries & Professions Subcommittee",
+    "Judiciary Committee",
+    "Civil Justice & Claims Subcommittee"
+   ],
    "details_checked": "2026-12-08",
    "photo_for": "2026"
   },
@@ -5194,7 +5857,8 @@
    "leader": null,
    "role": "",
    "committees": [
-    "Health & Human Services Committee (Chair)"
+    "Health & Human Services Committee (Chair)",
+    "Policy & Strategy Committee"
    ],
    "office": [
     "402 South Monroe Street",
@@ -5233,7 +5897,14 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Advanced Technology & Digital Security Committee (Vice Chair)",
+    "Health Care Appropriations Subcommittee",
+    "Higher Education Appropriations Subcommittee",
+    "Education Administration Subcommittee",
+    "Health & Human Services Committee",
+    "Health Care Finance & Facilities Subcommittee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -5292,7 +5963,14 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Health Care Appropriations Subcommittee",
+    "Student Academic Success Subcommittee",
+    "Health & Human Services Committee",
+    "Health Professions & Public Health Subcommittee",
+    "Criminal Justice Subcommittee",
+    "Municipal, County & Federal Administration Subcommittee"
+   ],
    "details_checked": "2026-12-08",
    "photo_for": "2026"
   },
@@ -5325,7 +6003,12 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Appropriations Committee",
+    "Agriculture & Natural Resources Appropriations Subcommittee",
+    "Commerce Committee",
+    "Insurance & Banking Subcommittee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -5364,7 +6047,10 @@
    "leader": null,
    "role": "",
    "committees": [
-    "Health Care Appropriations Subcommittee (Chair)"
+    "Appropriations Committee",
+    "Health Care Appropriations Subcommittee (Chair)",
+    "Health & Human Services Committee",
+    "Policy & Strategy Committee (Vice Chair)"
    ],
    "office": [
     "402 South Monroe Street",
@@ -5403,7 +6089,14 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "PreK-12 Appropriations Subcommittee",
+    "State Administration Appropriations Subcommittee (Vice Chair)",
+    "Regulated Industries & Professions Subcommittee",
+    "Education & Employment Committee",
+    "Higher Education & Workforce Subcommittee (Chair)",
+    "Rules & Calendar Committee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -5441,7 +6134,13 @@
    "current": true,
    "leader": null,
    "role": "",
-   "committees": [],
+   "committees": [
+    "Appropriations Committee",
+    "Agriculture & Natural Resources Appropriations Subcommittee (Chair)",
+    "Commerce Committee",
+    "State Affairs Committee (Vice Chair)",
+    "Municipal, County & Federal Administration Subcommittee"
+   ],
    "office": [
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
@@ -5488,9 +6187,15 @@
    "email": "gaetz.don.web@flsenate.gov",
    "committees": [
     "Education (Chair)",
-    "Health Policy (Vice Chair)"
+    "Health Policy (Vice Chair)",
+    "Appropriations Committee on Higher Education",
+    "Appropriations Committee on Pre-K - 12 Education",
+    "Children, Families, and Elder Affairs",
+    "Ethics and Elections",
+    "Fiscal Policy",
+    "Rules"
    ],
-   "details_checked": "2026-12-08",
+   "details_checked": "2026-12-15",
    "photo_for": "2026"
   },
   {
@@ -5531,9 +6236,14 @@
    "email": "trumbull.jay.web@flsenate.gov",
    "committees": [
     "Appropriations (Chair)",
+    "Finance and Tax",
+    "Regulated Industries",
+    "Rules",
+    "Joint Committee on Public Counsel Oversight",
+    "Joint Select Committee on Security & Threat Assessment",
     "Joint Legislative Budget Commission (Alternating Chair)"
    ],
-   "details_checked": "2026-12-08",
+   "details_checked": "2026-12-15",
    "photo_for": "2026"
   },
   {
@@ -5575,9 +6285,16 @@
    "email": "simon.corey.web@flsenate.gov",
    "committees": [
     "Appropriations Committee on Pre-K - 12 Education (Chair)",
-    "Education (Vice Chair)"
+    "Education (Vice Chair)",
+    "Appropriations",
+    "Appropriations Committee on Agriculture, Environment, and General Government",
+    "Commerce and Tourism",
+    "Criminal Justice",
+    "Regulated Industries",
+    "Rules",
+    "Joint Committee on Public Counsel Oversight"
    ],
-   "details_checked": "2026-12-08",
+   "details_checked": "2026-12-15",
    "photo_for": "2026"
   },
   {
@@ -5619,9 +6336,16 @@
    "email": "yarborough.clay.web@flsenate.gov",
    "committees": [
     "Commerce and Tourism (Chair)",
+    "Appropriations Committee on Criminal and Civil Justice",
+    "Appropriations Committee on Transportation, Tourism, and Economic Development",
+    "Education",
+    "Fiscal Policy",
+    "Health Policy",
+    "Judiciary",
+    "Rules",
     "Joint Legislative Auditing Committee (Alternating Chair)"
    ],
-   "details_checked": "2026-12-08",
+   "details_checked": "2026-12-15",
    "photo_for": "2026"
   },
   {
@@ -5662,9 +6386,16 @@
    "phone": "(850) 487-5005",
    "email": "davis.tracie.web@flsenate.gov",
    "committees": [
-    "Appropriations Committee on Higher Education (Vice Chair)"
+    "Appropriations Committee on Higher Education (Vice Chair)",
+    "Appropriations",
+    "Appropriations Committee on Pre-K - 12 Education",
+    "Health Policy",
+    "Judiciary",
+    "Rules",
+    "Joint Select Committee on Security & Threat Assessment",
+    "Joint Legislative Budget Commission"
    ],
-   "details_checked": "2026-12-08",
+   "details_checked": "2026-12-15",
    "photo_for": "2026"
   },
   {
@@ -5704,9 +6435,16 @@
    "phone": "(850) 487-5006",
    "email": "bradley.jennifer.web@flsenate.gov",
    "committees": [
-    "Appropriations Committee on Transportation, Tourism, and Economic Development (Chair)"
+    "Appropriations Committee on Transportation, Tourism, and Economic Development (Chair)",
+    "Appropriations",
+    "Appropriations Committee on Agriculture, Environment, and General Government",
+    "Children, Families, and Elder Affairs",
+    "Commerce and Tourism",
+    "Community Affairs",
+    "Criminal Justice",
+    "Rules"
    ],
-   "details_checked": "2026-12-08",
+   "details_checked": "2026-12-15",
    "photo_for": "2026"
   },
   {
@@ -5748,9 +6486,16 @@
    "committees": [
     "Regulated Industries (Chair)",
     "Banking and Insurance (Vice Chair)",
-    "Joint Committee on Public Counsel Oversight (Alternating Chair)"
+    "Appropriations Committee on Criminal and Civil Justice",
+    "Appropriations Committee on Health and Human Services",
+    "Community Affairs",
+    "Fiscal Policy",
+    "Health Policy",
+    "Rules",
+    "Joint Committee on Public Counsel Oversight (Alternating Chair)",
+    "Joint Select Committee on Collective Bargaining"
    ],
-   "details_checked": "2026-12-08",
+   "details_checked": "2026-12-15",
    "photo_for": "2026"
   },
   {
@@ -5786,9 +6531,15 @@
    "email": "johansson.jake.web@flsenate.gov",
    "committees": [
     "Military and Veterans Affairs, Space, and Domestic Security (Chair)",
-    "Community Affairs (Vice Chair)"
+    "Community Affairs (Vice Chair)",
+    "Appropriations Committee on Criminal and Civil Justice",
+    "Appropriations Committee on Transportation, Tourism, and Economic Development",
+    "Commerce and Tourism",
+    "Fiscal Policy",
+    "Transportation",
+    "Joint Legislative Auditing Committee"
    ],
-   "details_checked": "2026-12-08",
+   "details_checked": "2026-12-15",
    "photo_for": "2026"
   },
   {
