@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15",
+ "checked": "2026-12-16",
  "members": [
   {
    "id": "h-aboul-khan",
@@ -11735,9 +11735,9 @@
    "since": "2026-12-15",
    "since_exact": false,
    "url": "https://gc.nh.gov/senate/members/webpages/district12.aspx",
-   "first_seen": "2026-12-15",
    "photo_src": "https://gc.nh.gov/senate/images/senators/12.jpg",
-   "photo_saved": "https://gc.nh.gov/senate/images/senators/12.jpg"
+   "photo_saved": "https://gc.nh.gov/senate/images/senators/12.jpg",
+   "first_seen": "2026-12-15"
   },
   {
    "id": "s-cindy-rosenwald",
@@ -11749,12 +11749,12 @@
    "county": "Hillsborough",
    "d": "13",
    "link": "",
-   "current": true,
+   "current": false,
    "terms": [
     {
      "d": "13",
      "from": "2024-12-04",
-     "to": null
+     "to": "2026-08-19"
     }
    ],
    "since": "2024-12-04",
@@ -11762,16 +11762,8 @@
    "url": "https://gc.nh.gov/senate/members/webpages/district13.aspx",
    "photo_src": "https://gc.nh.gov/senate/images/senators/13.jpg",
    "photo_saved": "https://gc.nh.gov/senate/images/senators/13.jpg",
-   "email": "Cindy.Rosenwald@gc.nh.gov",
-   "phone": "(603) 271-3207",
-   "committees": [
-    "Finance",
-    "Ways and Means",
-    "Energy and Natural Resources",
-    "Rules and Enrolled Bills",
-    "Education Finance"
-   ],
-   "first_seen": "2026-12-10"
+   "first_seen": "2026-12-10",
+   "left": "2026-08-19"
   },
   {
    "id": "s-daniel-innis",
@@ -11783,12 +11775,12 @@
    "county": "Belknap",
    "d": "7",
    "link": "",
-   "current": true,
+   "current": false,
    "terms": [
     {
      "d": "7",
      "from": "2024-12-04",
-     "to": null
+     "to": "2026-08-19"
     }
    ],
    "since": "2024-12-04",
@@ -11796,14 +11788,8 @@
    "url": "https://gc.nh.gov/senate/members/webpages/district07.aspx",
    "photo_src": "https://gc.nh.gov/senate/images/senators/07.jpg",
    "photo_saved": "https://gc.nh.gov/senate/images/senators/07.jpg",
-   "email": "Daniel.Innis@gc.nh.gov",
-   "phone": "(603) 271-2609",
-   "committees": [
-    "Finance",
-    "Commerce",
-    "Education Finance"
-   ],
-   "first_seen": "2026-12-10"
+   "first_seen": "2026-12-10",
+   "left": "2026-08-19"
   },
   {
    "id": "s-daryl-abbas",
@@ -11980,9 +11966,9 @@
    "since": "2026-12-15",
    "since_exact": false,
    "url": "https://gc.nh.gov/senate/members/webpages/district16.aspx",
-   "first_seen": "2026-12-15",
    "photo_src": "https://gc.nh.gov/senate/images/senators/16.jpg",
-   "photo_saved": "https://gc.nh.gov/senate/images/senators/16.jpg"
+   "photo_saved": "https://gc.nh.gov/senate/images/senators/16.jpg",
+   "first_seen": "2026-12-15"
   },
   {
    "id": "s-donovan-fenton",
@@ -12102,9 +12088,9 @@
    "since": "2026-12-15",
    "since_exact": false,
    "url": "https://gc.nh.gov/senate/members/webpages/district08.aspx",
-   "first_seen": "2026-12-15",
    "photo_src": "https://gc.nh.gov/senate/images/senators/08.jpg",
-   "photo_saved": "https://gc.nh.gov/senate/images/senators/08.jpg"
+   "photo_saved": "https://gc.nh.gov/senate/images/senators/08.jpg",
+   "first_seen": "2026-12-15"
   },
   {
    "id": "s-keith-murphy",
@@ -12116,12 +12102,12 @@
    "county": "Hillsborough",
    "d": "16",
    "link": "",
-   "current": true,
+   "current": false,
    "terms": [
     {
      "d": "16",
      "from": "2024-12-04",
-     "to": null
+     "to": "2026-08-19"
     }
    ],
    "since": "2024-12-04",
@@ -12129,14 +12115,8 @@
    "url": "https://gc.nh.gov/senate/members/webpages/district16.aspx",
    "photo_src": "https://gc.nh.gov/senate/images/senators/16.jpg",
    "photo_saved": "https://gc.nh.gov/senate/images/senators/16.jpg",
-   "email": "Keith.Murphy@gc.nh.gov",
-   "phone": "(603) 271-4063",
-   "committees": [
-    "Ways and Means",
-    "Commerce",
-    "Education Finance"
-   ],
-   "first_seen": "2026-12-10"
+   "first_seen": "2026-12-10",
+   "left": "2026-08-19"
   },
   {
    "id": "s-kevin-avard",
@@ -12185,9 +12165,9 @@
    "since": "2026-12-15",
    "since_exact": false,
    "url": "https://gc.nh.gov/senate/members/webpages/district02.aspx",
-   "first_seen": "2026-12-15",
    "photo_src": "https://gc.nh.gov/senate/images/senators/02.jpg",
-   "photo_saved": "https://gc.nh.gov/senate/images/senators/02.jpg"
+   "photo_saved": "https://gc.nh.gov/senate/images/senators/02.jpg",
+   "first_seen": "2026-12-15"
   },
   {
    "id": "s-laura-telerski",
@@ -12210,9 +12190,9 @@
    "since": "2026-12-15",
    "since_exact": false,
    "url": "https://gc.nh.gov/senate/members/webpages/district13.aspx",
-   "first_seen": "2026-12-15",
    "photo_src": "https://gc.nh.gov/senate/images/senators/13.jpg",
-   "photo_saved": "https://gc.nh.gov/senate/images/senators/13.jpg"
+   "photo_saved": "https://gc.nh.gov/senate/images/senators/13.jpg",
+   "first_seen": "2026-12-15"
   },
   {
    "id": "s-leonard-bell",
@@ -12235,9 +12215,9 @@
    "since": "2026-12-15",
    "since_exact": false,
    "url": "https://gc.nh.gov/senate/members/webpages/district18.aspx",
-   "first_seen": "2026-12-15",
    "photo_src": "https://gc.nh.gov/senate/images/senators/18.jpg",
-   "photo_saved": "https://gc.nh.gov/senate/images/senators/18.jpg"
+   "photo_saved": "https://gc.nh.gov/senate/images/senators/18.jpg",
+   "first_seen": "2026-12-15"
   },
   {
    "id": "s-mark-mcconkey",
@@ -12292,9 +12272,9 @@
    "since": "2026-12-15",
    "since_exact": false,
    "url": "https://gc.nh.gov/senate/members/webpages/district09.aspx",
-   "first_seen": "2026-12-15",
    "photo_src": "https://gc.nh.gov/senate/images/senators/09.jpg",
-   "photo_saved": "https://gc.nh.gov/senate/images/senators/09.jpg"
+   "photo_saved": "https://gc.nh.gov/senate/images/senators/09.jpg",
+   "first_seen": "2026-12-15"
   },
   {
    "id": "s-pat-long",
@@ -12349,9 +12329,9 @@
    "since": "2026-12-15",
    "since_exact": false,
    "url": "https://gc.nh.gov/senate/members/webpages/district07.aspx",
-   "first_seen": "2026-12-15",
    "photo_src": "https://gc.nh.gov/senate/images/senators/07.jpg",
-   "photo_saved": "https://gc.nh.gov/senate/images/senators/07.jpg"
+   "photo_saved": "https://gc.nh.gov/senate/images/senators/07.jpg",
+   "first_seen": "2026-12-15"
   },
   {
    "id": "s-rebecca-perkins-kwoka",
@@ -12426,12 +12406,12 @@
    "county": "Cheshire",
    "d": "8",
    "link": "",
-   "current": true,
+   "current": false,
    "terms": [
     {
      "d": "8",
      "from": "2024-12-04",
-     "to": null
+     "to": "2026-08-19"
     }
    ],
    "since": "2024-12-04",
@@ -12439,15 +12419,8 @@
    "url": "https://gc.nh.gov/senate/members/webpages/district08.aspx",
    "photo_src": "https://gc.nh.gov/senate/images/senators/08.jpg",
    "photo_saved": "https://gc.nh.gov/senate/images/senators/08.jpg",
-   "email": "Ruth.Ward@gc.nh.gov",
-   "phone": "(603) 271-2609",
-   "committees": [
-    "Transportation",
-    "Education",
-    "Rules and Enrolled Bills",
-    "Education Finance"
-   ],
-   "first_seen": "2026-12-10"
+   "first_seen": "2026-12-10",
+   "left": "2026-08-19"
   },
   {
    "id": "s-shannon-chandley",
@@ -12470,9 +12443,9 @@
    "since": "2026-12-15",
    "since_exact": false,
    "url": "https://gc.nh.gov/senate/members/webpages/district11.aspx",
-   "first_seen": "2026-12-15",
    "photo_src": "https://gc.nh.gov/senate/images/senators/11.jpg",
-   "photo_saved": "https://gc.nh.gov/senate/images/senators/11.jpg"
+   "photo_saved": "https://gc.nh.gov/senate/images/senators/11.jpg",
+   "first_seen": "2026-12-15"
   },
   {
    "id": "s-sharon-carson",
@@ -12610,12 +12583,12 @@
    "county": "Belknap",
    "d": "2",
    "link": "",
-   "current": true,
+   "current": false,
    "terms": [
     {
      "d": "2",
      "from": "2024-12-04",
-     "to": null
+     "to": "2026-08-19"
     }
    ],
    "since": "2024-12-04",
@@ -12623,16 +12596,8 @@
    "url": "https://gc.nh.gov/senate/members/webpages/district02.aspx",
    "photo_src": "https://gc.nh.gov/senate/images/senators/02.jpg",
    "photo_saved": "https://gc.nh.gov/senate/images/senators/02.jpg",
-   "email": "Timothy.Lang@gc.nh.gov",
-   "phone": "(603) 271-2117",
-   "committees": [
-    "Executive Departments and Administration",
-    "Finance",
-    "Ways and Means",
-    "Election Law and Municipal Affairs",
-    "Education Finance"
-   ],
-   "first_seen": "2026-12-10"
+   "first_seen": "2026-12-10",
+   "left": "2026-08-19"
   },
   {
    "id": "s-victoria-sullivan",
@@ -12644,12 +12609,12 @@
    "county": "Hillsborough",
    "d": "18",
    "link": "",
-   "current": true,
+   "current": false,
    "terms": [
     {
      "d": "18",
      "from": "2024-12-04",
-     "to": null
+     "to": "2026-08-19"
     }
    ],
    "since": "2024-12-04",
@@ -12657,14 +12622,8 @@
    "url": "https://gc.nh.gov/senate/members/webpages/district18.aspx",
    "photo_src": "https://gc.nh.gov/senate/images/senators/18.jpg",
    "photo_saved": "https://gc.nh.gov/senate/images/senators/18.jpg",
-   "email": "victoria.sullivan@gc.nh.gov",
-   "phone": "(603) 271-3324",
-   "committees": [
-    "Ways and Means",
-    "Education",
-    "Children and Family Law"
-   ],
-   "first_seen": "2026-12-10"
+   "first_seen": "2026-12-10",
+   "left": "2026-08-19"
   }
  ]
 }

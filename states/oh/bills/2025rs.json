@@ -66,9 +66,9 @@
   "HB125": {
    "title": "Regards excused school absences for 4-H and FFA programs",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb125",
-   "status": "Sent to the governor",
+   "status": "Signed by the governor",
    "passed": true,
-   "over": false
+   "over": true
   },
   "HB126": {
    "title": "Prohibit certain public nuisance actions",
@@ -185,9 +185,9 @@
   "HB162": {
    "title": "Enact the My Child-My Chart Act",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb162",
-   "status": "Sent to the governor",
+   "status": "Signed by the governor",
    "passed": true,
-   "over": false
+   "over": true
   },
   "HB163": {
    "title": "Enact the Enhanced Cybersecurity for SNAP Act of 2025",
@@ -402,9 +402,9 @@
   "HB249": {
    "title": "Enact the Indecent Exposure Modernization Act",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb249",
-   "status": "Sent to the governor",
+   "status": "Signed by the governor",
    "passed": true,
-   "over": false
+   "over": true
   },
   "HB25": {
    "title": "Establish the Foster-to-College Scholarship Program",
@@ -423,9 +423,9 @@
   "HB252": {
    "title": "Modify offenses of burglary, breaking and entering, and trespass",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb252",
-   "status": "Sent to the governor",
+   "status": "Signed by the governor",
    "passed": true,
-   "over": false
+   "over": true
   },
   "HB253": {
    "title": "License advanced practice respiratory therapists",
@@ -717,9 +717,9 @@
   "HB372": {
    "title": "Enact the Larry Henderson Act",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb372",
-   "status": "Sent to the governor",
+   "status": "Signed by the governor",
    "passed": true,
-   "over": false
+   "over": true
   },
   "HB377": {
    "title": "Regards use of light-based medical devices for hair removal",
@@ -1004,9 +1004,9 @@
   "HB478": {
    "title": "Create jury tampering offense; revise court intimidation offenses",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb478",
-   "status": "Sent to the governor",
+   "status": "Signed by the governor",
    "passed": true,
-   "over": false
+   "over": true
   },
   "HB479": {
    "title": "Regards physician supervision of imaging contrast administration",
@@ -1032,16 +1032,16 @@
   "HB485": {
    "title": "Enact the Baby Olivia Act",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb485",
-   "status": "Sent to the governor",
+   "status": "Signed by the governor",
    "passed": true,
-   "over": false
+   "over": true
   },
   "HB486": {
    "title": "Enact the Charlie Kirk American Heritage Act",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb486",
-   "status": "Sent to the governor",
+   "status": "Signed by the governor",
    "passed": true,
-   "over": false
+   "over": true
   },
   "HB492": {
    "title": "Prohibit interfering with motor vehicle-related arrests",
@@ -1137,9 +1137,9 @@
   "HB532": {
    "title": "Regards custody of children who cannot be released to a parent",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb532",
-   "status": "Sent to the governor",
+   "status": "Signed by the governor",
    "passed": true,
-   "over": false
+   "over": true
   },
   "HB533": {
    "title": "Revise list of vehicles that can commit vehicular homicide",
@@ -1564,9 +1564,9 @@
   "HB852": {
    "title": "Require appointed police chief to complete officer basic training",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb852",
-   "status": "Sent to the governor",
+   "status": "Signed by the governor",
    "passed": true,
-   "over": false
+   "over": true
   },
   "HB86": {
    "title": "Enact the Gus Frangos Act",
@@ -6114,9 +6114,9 @@
   "SB181": {
    "title": "Regards limestone, dolomite mining; increase severance taxes",
    "url": "https://www.legislature.ohio.gov/legislation/136/sb181",
-   "status": "Sent to the governor",
+   "status": "Signed by the governor",
    "passed": true,
-   "over": false
+   "over": true
   },
   "SB182": {
    "title": "Designate John E. Gallagher Way",
@@ -6450,9 +6450,9 @@
   "SB306": {
    "title": "Regards insurance transactions, plans, and policies",
    "url": "https://www.legislature.ohio.gov/legislation/136/sb306",
-   "status": "Sent to the governor",
+   "status": "Signed by the governor",
    "passed": true,
-   "over": false
+   "over": true
   },
   "SB307": {
    "title": "Allow tax increment financing for police, firefighting facilities",
@@ -6513,9 +6513,9 @@
   "SB328": {
    "title": "Regards Education and Workforce Return on Investment Initiative",
    "url": "https://www.legislature.ohio.gov/legislation/136/sb328",
-   "status": "Sent to the governor",
+   "status": "Signed by the governor",
    "passed": true,
-   "over": false
+   "over": true
   },
   "SB33": {
    "title": "Allow employers to post certain labor law notices on the internet",
@@ -6730,9 +6730,9 @@
   "SB61": {
    "title": "Regards courts and court procedures",
    "url": "https://www.legislature.ohio.gov/legislation/136/sb61",
-   "status": "Sent to the governor",
+   "status": "Vetoed by the governor",
    "passed": true,
-   "over": false
+   "over": true
   },
   "SB63": {
    "title": "Prohibit use of ranked choice voting; withhold funding for use",
