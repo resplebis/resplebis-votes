@@ -1967,17 +1967,78 @@
    "B26-0885|2026-12-16|Final Reading, CC|Voice Vote": 1964,
    "B26-0887|2026-12-16|Final Reading|Voice Vote": 1965,
    "B26-0891|2026-12-16|Amendment (Allen)|Voice Vote": 1966,
-   "B26-0891|2026-12-16|Final Reading|Voice Vote": 1967
+   "B26-0891|2026-12-16|Final Reading|Voice Vote": 1967,
+   "B26-0903|2026-12-15|Final Reading|Voice Vote": 1968,
+   "B26-0480|2026-12-16|Final Reading, CC|Voice Vote": 1969,
+   "B26-0819|2026-12-16|Final Reading|Voice Vote": 1970,
+   "B26-0885|2026-12-16|Final Reading|Voice Vote": 1971
   }
  },
- "held": {},
+ "held": {
+  "2025cp26:c-823": {
+   "since": "2026-12-18",
+   "ch": "c",
+   "seq": 823,
+   "session": "2025cp26",
+   "url": "https://lims.dccouncil.gov/Legislation/PR26-0264",
+   "seen": true,
+   "why": "PR26-0264, Final Reading on 2025-12-02: the record lists a member twice",
+   "label": "PR26-0264 (2025-12-02)"
+  },
+  "2025cp26:c-1782": {
+   "since": "2026-12-18",
+   "ch": "c",
+   "seq": 1782,
+   "session": "2025cp26",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0624",
+   "seen": true,
+   "why": "B26-0624, Final Reading, CC on 2026-11-17: the record lists a member twice",
+   "label": "B26-0624 (2026-11-17)"
+  },
+  "2025cp26:c-1673": {
+   "since": "2026-12-18",
+   "ch": "c",
+   "seq": 1673,
+   "session": "2025cp26",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0624",
+   "seen": true,
+   "why": "B26-0624, First Reading, CC on 2026-10-20: the record lists a member twice",
+   "label": "B26-0624 (2026-10-20)"
+  },
+  "2025cp26:c-399": {
+   "since": "2026-12-18",
+   "ch": "c",
+   "seq": 399,
+   "session": "2025cp26",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0303",
+   "seen": true,
+   "why": "B26-0303, Final Reading on 2025-07-01: the record lists a member twice",
+   "label": "B26-0303 (2025-07-01)"
+  },
+  "2025cp26:c-10": {
+   "since": "2026-12-18",
+   "ch": "c",
+   "seq": 10,
+   "session": "2025cp26",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0003",
+   "seen": true,
+   "why": "B26-0003, First Reading on 2025-01-07: the record lists a member twice",
+   "label": "B26-0003 (2025-01-07)"
+  }
+ },
  "sessions": {
   "2025cp26": {
-   "votes": 1671,
-   "checked": "2026-12-17"
+   "votes": 1669,
+   "checked": "2026-12-18"
   }
  },
  "unknown_members": [],
- "last_checked": "2026-12-17T10:57:18+00:00",
- "problems": []
+ "last_checked": "2026-12-18T10:57:53+00:00",
+ "problems": [
+  "PR26-0264 Final Reading on 2025-12-02: the Council's record lists a member twice; left out and listed on the page",
+  "B26-0624 Final Reading, CC on 2026-11-17: the Council's record lists a member twice; left out and listed on the page",
+  "B26-0624 First Reading, CC on 2026-10-20: the Council's record lists a member twice; left out and listed on the page",
+  "B26-0303 Final Reading on 2025-07-01: the Council's record lists a member twice; left out and listed on the page",
+  "B26-0003 First Reading on 2025-01-07: the Council's record lists a member twice; left out and listed on the page"
+ ]
 }
