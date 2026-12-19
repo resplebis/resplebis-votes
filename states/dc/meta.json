@@ -1971,74 +1971,99 @@
    "B26-0903|2026-12-15|Final Reading|Voice Vote": 1968,
    "B26-0480|2026-12-16|Final Reading, CC|Voice Vote": 1969,
    "B26-0819|2026-12-16|Final Reading|Voice Vote": 1970,
-   "B26-0885|2026-12-16|Final Reading|Voice Vote": 1971
+   "B26-0885|2026-12-16|Final Reading|Voice Vote": 1971,
+   "B26-0332|2026-12-15|Final Reading|Voice Vote": 1972,
+   "B26-0403|2026-12-15|Final Reading|Voice Vote": 1973,
+   "B26-0425|2026-12-15|Final Reading|Voice Vote": 1974,
+   "B26-0495|2026-12-15|Final Reading|Voice Vote": 1975,
+   "B26-0530|2026-12-15|Amendment (White)|Roll Call": 1976,
+   "B26-0530|2026-12-15|Final Reading|Voice Vote": 1977,
+   "B26-0603|2026-12-15|Final Reading|Voice Vote": 1978,
+   "B26-0648|2026-12-15|Final Reading|Voice Vote": 1979,
+   "B26-0655|2026-12-15|Final Reading|Voice Vote": 1980,
+   "B26-0702|2026-12-15|Final Reading|Voice Vote": 1981,
+   "B26-0818|2026-12-15|Final Reading|Voice Vote": 1982,
+   "B26-0861|2026-12-15|Final Reading|Voice Vote": 1983,
+   "B26-0892|2026-12-15|Final Reading, CC|Voice Vote": 1984,
+   "B26-0893|2026-12-15|Final Reading|Voice Vote": 1985,
+   "B26-0895|2026-12-15|Final Reading|Voice Vote": 1986,
+   "B26-0896|2026-12-15|Final Reading|Voice Vote": 1987,
+   "B26-0901|2026-12-15|Final Reading|Voice Vote": 1988,
+   "B26-0904|2026-12-15|Final Reading|Voice Vote": 1989,
+   "B26-0905|2026-12-15|Final Reading|Voice Vote": 1990,
+   "B26-0911|2026-12-15|Final Reading|Voice Vote": 1991,
+   "PR26-0843|2026-12-15|Final Reading|Voice Vote": 1992,
+   "PR26-0850|2026-12-15|Final Reading, CC|Voice Vote": 1993,
+   "PR26-0853|2026-12-15|Final Reading|Voice Vote": 1994,
+   "PR26-0858|2026-12-15|Final Reading|Voice Vote": 1995,
+   "PR26-0868|2026-12-15|Final Reading|Voice Vote": 1996
   }
  },
  "held": {
-  "2025cp26:c-823": {
-   "since": "2026-12-18",
+  "2025cp26:c-828": {
+   "since": "2026-12-19",
    "ch": "c",
-   "seq": 823,
+   "seq": 828,
    "session": "2025cp26",
-   "url": "https://lims.dccouncil.gov/Legislation/PR26-0264",
+   "url": "https://lims.dccouncil.gov/Legislation/PR26-0272",
    "seen": true,
-   "why": "PR26-0264, Final Reading on 2025-12-02: the record lists a member twice",
-   "label": "PR26-0264 (2025-12-02)"
+   "why": "PR26-0272, Final Reading on 2025-12-02: the record lists a member twice",
+   "label": "PR26-0272 (2025-12-02)"
   },
-  "2025cp26:c-1782": {
-   "since": "2026-12-18",
+  "2025cp26:c-1811": {
+   "since": "2026-12-19",
    "ch": "c",
-   "seq": 1782,
+   "seq": 1811,
    "session": "2025cp26",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0624",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0324",
    "seen": true,
-   "why": "B26-0624, Final Reading, CC on 2026-11-17: the record lists a member twice",
-   "label": "B26-0624 (2026-11-17)"
+   "why": "B26-0324, First Reading, CC on 2026-12-01: the record lists a member twice",
+   "label": "B26-0324 (2026-12-01)"
   },
-  "2025cp26:c-1673": {
-   "since": "2026-12-18",
+  "2025cp26:c-1903": {
+   "since": "2026-12-19",
    "ch": "c",
-   "seq": 1673,
+   "seq": 1903,
    "session": "2025cp26",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0624",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0324",
    "seen": true,
-   "why": "B26-0624, First Reading, CC on 2026-10-20: the record lists a member twice",
-   "label": "B26-0624 (2026-10-20)"
+   "why": "B26-0324, Final Reading, CC on 2026-12-15: the record lists a member twice",
+   "label": "B26-0324 (2026-12-15)"
   },
-  "2025cp26:c-399": {
-   "since": "2026-12-18",
+  "2025cp26:c-1804": {
+   "since": "2026-12-19",
    "ch": "c",
-   "seq": 399,
+   "seq": 1804,
    "session": "2025cp26",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0303",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0026",
    "seen": true,
-   "why": "B26-0303, Final Reading on 2025-07-01: the record lists a member twice",
-   "label": "B26-0303 (2025-07-01)"
+   "why": "B26-0026, First Reading, CC on 2026-12-01: the record lists a member twice",
+   "label": "B26-0026 (2026-12-01)"
   },
-  "2025cp26:c-10": {
-   "since": "2026-12-18",
+  "2025cp26:c-1902": {
+   "since": "2026-12-19",
    "ch": "c",
-   "seq": 10,
+   "seq": 1902,
    "session": "2025cp26",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0003",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0026",
    "seen": true,
-   "why": "B26-0003, First Reading on 2025-01-07: the record lists a member twice",
-   "label": "B26-0003 (2025-01-07)"
+   "why": "B26-0026, Final Reading, CC on 2026-12-15: the record lists a member twice",
+   "label": "B26-0026 (2026-12-15)"
   }
  },
  "sessions": {
   "2025cp26": {
-   "votes": 1669,
-   "checked": "2026-12-18"
+   "votes": 1694,
+   "checked": "2026-12-19"
   }
  },
  "unknown_members": [],
- "last_checked": "2026-12-18T10:57:53+00:00",
+ "last_checked": "2026-12-19T10:48:54+00:00",
  "problems": [
-  "PR26-0264 Final Reading on 2025-12-02: the Council's record lists a member twice; left out and listed on the page",
-  "B26-0624 Final Reading, CC on 2026-11-17: the Council's record lists a member twice; left out and listed on the page",
-  "B26-0624 First Reading, CC on 2026-10-20: the Council's record lists a member twice; left out and listed on the page",
-  "B26-0303 Final Reading on 2025-07-01: the Council's record lists a member twice; left out and listed on the page",
-  "B26-0003 First Reading on 2025-01-07: the Council's record lists a member twice; left out and listed on the page"
+  "PR26-0272 Final Reading on 2025-12-02: the Council's record lists a member twice; left out and listed on the page",
+  "B26-0324 First Reading, CC on 2026-12-01: the Council's record lists a member twice; left out and listed on the page",
+  "B26-0324 Final Reading, CC on 2026-12-15: the Council's record lists a member twice; left out and listed on the page",
+  "B26-0026 First Reading, CC on 2026-12-01: the Council's record lists a member twice; left out and listed on the page",
+  "B26-0026 Final Reading, CC on 2026-12-15: the Council's record lists a member twice; left out and listed on the page"
  ]
 }

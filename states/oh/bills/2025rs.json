@@ -80,7 +80,7 @@
   "HB127": {
    "title": "Permit schools to withhold directory information",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb127",
-   "status": "Senate: Passed (Dec. 16, 2026)",
+   "status": "House: Concurred in Senate amendments (Dec. 16, 2026)",
    "passed": false,
    "over": false
   },
@@ -234,7 +234,7 @@
   "HB176": {
    "title": "Establish a universal regulatory sandbox program",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb176",
-   "status": "Senate: Passed - Amended (Dec. 16, 2026)",
+   "status": "House: Concurred in Senate amendments (Dec. 16, 2026)",
    "passed": false,
    "over": false
   },
@@ -262,7 +262,7 @@
   "HB188": {
    "title": "Create the Ohio Israel Trade and Innovation Partnership",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb188",
-   "status": "Senate: Passed (Dec. 16, 2026)",
+   "status": "House: Concurred in Senate amendments (Dec. 16, 2026)",
    "passed": false,
    "over": false
   },
@@ -339,7 +339,7 @@
   "HB220": {
    "title": "Regards health insurance, Medicaid prior authorization",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb220",
-   "status": "Senate: Passed (Dec. 16, 2026)",
+   "status": "House: Concurred in Senate amendments (Dec. 16, 2026)",
    "passed": false,
    "over": false
   },
@@ -493,7 +493,7 @@
   "HB284": {
    "title": "Require US-produced iron, steel be used on state-funded projects",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb284",
-   "status": "Senate: Passed (Dec. 16, 2026)",
+   "status": "House: Concurred in Senate amendments (Dec. 16, 2026)",
    "passed": false,
    "over": false
   },
@@ -549,7 +549,7 @@
   "HB3": {
    "title": "Enact the School Bus Safety Act",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb3",
-   "status": "Senate: Conference report agreed to (Dec. 16, 2026)",
+   "status": "House: Conference report agreed to (Dec. 16, 2026)",
    "passed": false,
    "over": false
   },
@@ -1053,7 +1053,7 @@
   "HB5": {
    "title": "Enact the Repeat Offender Act",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb5",
-   "status": "Senate: Passed (Dec. 16, 2026)",
+   "status": "House: Concurred in Senate amendments (Dec. 16, 2026)",
    "passed": false,
    "over": false
   },
@@ -1088,7 +1088,7 @@
   "HB507": {
    "title": "Prohibit a person from receiving proceeds of prostitution",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb507",
-   "status": "Senate: Passed (Dec. 16, 2026)",
+   "status": "House: Concurred in Senate amendments (Dec. 16, 2026)",
    "passed": false,
    "over": false
   },
@@ -1228,7 +1228,7 @@
   "HB582": {
    "title": "Regards embalmers, funeral directors, and crematories",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb582",
-   "status": "Senate: Reported - Amended (Dec. 16, 2026)",
+   "status": "House: Concurred in Senate amendments (Dec. 16, 2026)",
    "passed": false,
    "over": false
   },
@@ -1256,7 +1256,7 @@
   "HB603": {
    "title": "Prohibit certain clauses from conservancy district contracts",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb603",
-   "status": "Senate: Passed (Dec. 16, 2026)",
+   "status": "House: Concurred in Senate amendments (Dec. 16, 2026)",
    "passed": false,
    "over": false
   },
@@ -1270,7 +1270,7 @@
   "HB630": {
    "title": "Regards police escorts for farm equipment, agricultural vehicles",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb630",
-   "status": "Senate: Passed (Dec. 16, 2026)",
+   "status": "House: Concurred in Senate amendments (Dec. 16, 2026)",
    "passed": false,
    "over": false
   },
@@ -1403,7 +1403,7 @@
   "HB689": {
    "title": "Align and modernize fingerprinting and disposition reporting",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb689",
-   "status": "Senate: Passed (Dec. 16, 2026)",
+   "status": "House: Concurred in Senate amendments (Dec. 16, 2026)",
    "passed": false,
    "over": false
   },
@@ -1452,7 +1452,7 @@
   "HB732": {
    "title": "Create the Ohio, The Heart of It All Pass program",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb732",
-   "status": "Senate: Passed (Dec. 16, 2026)",
+   "status": "House: Concurred in Senate amendments (Dec. 16, 2026)",
    "passed": false,
    "over": false
   },
@@ -1578,7 +1578,7 @@
   "HB860": {
    "title": "Adopt the Zebra Swallowtail as the state butterfly",
    "url": "https://www.legislature.ohio.gov/legislation/136/hb860",
-   "status": "Senate: Referred to committee (Dec. 16, 2026)",
+   "status": "House: Concurred in Senate amendments (Dec. 16, 2026)",
    "passed": false,
    "over": false
   },
@@ -5278,6 +5278,13 @@
    "passed": false,
    "over": false
   },
+  "HR565": {
+   "title": "In memory of Kenneth R. Cox.",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hr565",
+   "status": "",
+   "passed": false,
+   "over": false
+  },
   "HR566": {
    "title": "In memory of I. Ray Miller, Jr.",
    "url": "https://www.legislature.ohio.gov/legislation/136/hr566",
@@ -5558,9 +5565,72 @@
    "passed": false,
    "over": false
   },
+  "HR602": {
+   "title": "Honoring the Dayton Chapter of Hadassah on its One Hundredth Anniversary.",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hr602",
+   "status": "",
+   "passed": false,
+   "over": false
+  },
+  "HR603": {
+   "title": "Honoring the Ironton High School football team on winning the 2026 Division V State Championship.",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hr603",
+   "status": "",
+   "passed": false,
+   "over": false
+  },
+  "HR604": {
+   "title": "Honoring the Dalton High School girls volleyball team as the 2026 Division VI State Champion.",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hr604",
+   "status": "",
+   "passed": false,
+   "over": false
+  },
+  "HR605": {
+   "title": "Honoring Tina McElroy as a 2026 American Quarter Horse Association World Champion.",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hr605",
+   "status": "",
+   "passed": false,
+   "over": false
+  },
+  "HR608": {
+   "title": "Honoring the Liberty Center High School football team as the 2026 Division VI State Champion.",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hr608",
+   "status": "",
+   "passed": false,
+   "over": false
+  },
+  "HR609": {
+   "title": "Honoring the Kent State University-Tuscarawas women’s volleyball team on winning the 2026 USCAA Division II National Championship.",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hr609",
+   "status": "",
+   "passed": false,
+   "over": false
+  },
   "HR61": {
    "title": "Honoring the Vandalia-Butler High School girls bowling team on securing the 2025 Division I State Championship.",
    "url": "https://www.legislature.ohio.gov/legislation/136/hr61",
+   "status": "",
+   "passed": false,
+   "over": false
+  },
+  "HR610": {
+   "title": "Honoring Kevin S. Reardon on his retirement as the Ohio State Fire Marshal.",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hr610",
+   "status": "",
+   "passed": false,
+   "over": false
+  },
+  "HR611": {
+   "title": "Honoring the Tippecanoe High School football team on winning the 2026 Division III State Championship.",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hr611",
+   "status": "",
+   "passed": false,
+   "over": false
+  },
+  "HR612": {
+   "title": "Honoring the Heath High School cheerleading team as the 2026 OHSAA and OASSA Division IV Fall GameDay-Style State Champion.",
+   "url": "https://www.legislature.ohio.gov/legislation/136/hr612",
    "status": "",
    "passed": false,
    "over": false
@@ -5869,7 +5939,7 @@
   "SB102": {
    "title": "Enact the Gus Frangos Act",
    "url": "https://www.legislature.ohio.gov/legislation/136/sb102",
-   "status": "House: Referred to committee (Nov. 10, 2026)",
+   "status": "House: Reported (Dec. 16, 2026)",
    "passed": false,
    "over": false
   },
@@ -5890,7 +5960,7 @@
   "SB111": {
    "title": "Designate Henrietta Lacks Day",
    "url": "https://www.legislature.ohio.gov/legislation/136/sb111",
-   "status": "Senate: Concurred in House amendments (Dec. 16, 2026)",
+   "status": "House: Passed (Dec. 16, 2026)",
    "passed": false,
    "over": false
   },
@@ -5918,7 +5988,7 @@
   "SB120": {
    "title": "Establish the Urban Farmer Youth Initiative Pilot Program",
    "url": "https://www.legislature.ohio.gov/legislation/136/sb120",
-   "status": "House: Reported - Re-referred to Finance (Dec. 2, 2026)",
+   "status": "House: Passed (Dec. 16, 2026)",
    "passed": false,
    "over": false
   },
@@ -6079,7 +6149,7 @@
   "SB174": {
    "title": "Regards allocation of parenting responsibilities",
    "url": "https://www.legislature.ohio.gov/legislation/136/sb174",
-   "status": "Senate: Concurred in House amendments (Dec. 16, 2026)",
+   "status": "House: Reported - Substitute (Dec. 16, 2026)",
    "passed": false,
    "over": false
   },
@@ -6233,7 +6303,7 @@
   "SB224": {
    "title": "Make changes to the telemarketing law",
    "url": "https://www.legislature.ohio.gov/legislation/136/sb224",
-   "status": "House: Referred to committee (Nov. 12, 2025)",
+   "status": "House: Reported - Substitute (Dec. 16, 2026)",
    "passed": false,
    "over": false
   },
@@ -6261,7 +6331,7 @@
   "SB230": {
    "title": "Authorize pharmacists to test, treat certain health conditions",
    "url": "https://www.legislature.ohio.gov/legislation/136/sb230",
-   "status": "House: Referred to committee (Nov. 10, 2026)",
+   "status": "House: Reported - Substitute (Dec. 16, 2026)",
    "passed": false,
    "over": false
   },
@@ -6380,14 +6450,14 @@
   "SB280": {
    "title": "Allow registration of a humvee as a historical motor vehicle",
    "url": "https://www.legislature.ohio.gov/legislation/136/sb280",
-   "status": "Senate: Concurred in House amendments (Dec. 16, 2026)",
+   "status": "House: Reported - Substitute (Dec. 16, 2026)",
    "passed": false,
    "over": false
   },
   "SB281": {
    "title": "Allow county comm to award a franchise for public transit system",
    "url": "https://www.legislature.ohio.gov/legislation/136/sb281",
-   "status": "House: Referred to committee (May 27, 2026)",
+   "status": "House: Failed passage (Dec. 16, 2026)",
    "passed": false,
    "over": false
   },
@@ -6457,7 +6527,7 @@
   "SB307": {
    "title": "Allow tax increment financing for police, firefighting facilities",
    "url": "https://www.legislature.ohio.gov/legislation/136/sb307",
-   "status": "Senate: Concurred in House amendments (Dec. 16, 2026)",
+   "status": "House: Reported - Amended (Dec. 16, 2026)",
    "passed": false,
    "over": false
   },
@@ -6527,7 +6597,7 @@
   "SB331": {
    "title": "Allow certain public hospitality employees to accept gratuities",
    "url": "https://www.legislature.ohio.gov/legislation/136/sb331",
-   "status": "House: Referred to committee (June 9, 2026)",
+   "status": "House: Passed (Dec. 16, 2026)",
    "passed": false,
    "over": false
   },
@@ -6583,7 +6653,7 @@
   "SB354": {
    "title": "Enact the Interstate Podiatric Medical Licensure Compact",
    "url": "https://www.legislature.ohio.gov/legislation/136/sb354",
-   "status": "Senate: Concurred in House amendments (Dec. 16, 2026)",
+   "status": "House: Reported - Substitute (Dec. 16, 2026)",
    "passed": false,
    "over": false
   },

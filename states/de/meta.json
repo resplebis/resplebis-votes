@@ -1988,12 +1988,14 @@
    "votes": 1820
   },
   "2027ga154": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "votes": 0
   }
  },
- "last_checked": "2026-12-18T11:00:50+00:00",
- "problems": [],
+ "last_checked": "2026-12-19T10:49:35+00:00",
+ "problems": [
+  "bill list for GA 153 could not be read (/json/AllLegislation/GetAllLegislation answered with its error page); kept the saved votes"
+ ],
  "ceremonial_rule": {
   "2025ga153": 2,
   "2027ga154": 2
