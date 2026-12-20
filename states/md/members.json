@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-19",
+ "checked": "2026-12-20",
  "members": [
   {
    "id": "acevero01",
@@ -13,7 +13,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/acevero01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Appropriations Committee"
    ],
@@ -28,7 +28,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "adams01",
@@ -42,7 +42,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/adams01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Economic Matters Committee"
    ],
@@ -57,7 +57,7 @@
    "since": "2015-01-14",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "addison01",
@@ -71,7 +71,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/addison01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Ways and Means Committee"
    ],
@@ -86,7 +86,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "allen01",
@@ -100,7 +100,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/allen01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Ways and Means Committee"
    ],
@@ -115,7 +115,7 @@
    "since": "2023-01-11",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "alston01",
@@ -129,10 +129,8 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/alston01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
-   "committees": [
-    "Health Committee"
-   ],
+   "last_seen": "2026-12-20",
+   "committees": [],
    "office": [
     "219 Lowe House Office Building",
     "6 Bladen Street",
@@ -144,7 +142,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "amprey01",
@@ -158,7 +156,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/amprey01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Economic Matters Committee"
    ],
@@ -173,7 +171,7 @@
    "since": "2021-01-13",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "anderson01",
@@ -187,10 +185,8 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/anderson01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
-   "committees": [
-    "Environment and Transportation Committee"
-   ],
+   "last_seen": "2026-12-20",
+   "committees": [],
    "office": [
     "309 Lowe House Office Building",
     "6 Bladen Street",
@@ -202,7 +198,7 @@
    "since": "2025-12-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "arentz01",
@@ -216,7 +212,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/arentz01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Economic Matters Committee"
    ],
@@ -231,7 +227,7 @@
    "since": "2013-11-19",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "arikan01",
@@ -245,7 +241,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/arikan01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Judiciary Committee"
    ],
@@ -260,7 +256,7 @@
    "since": "2019-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "bagnall01",
@@ -274,7 +270,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/bagnall01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Health Committee (Chair)",
     "Rules and Executive Nominations Committee"
@@ -290,7 +286,7 @@
    "since": "2019-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "baker04",
@@ -304,7 +300,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/baker04.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Appropriations Committee"
    ],
@@ -319,7 +315,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "barnes",
@@ -333,7 +329,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/barnes.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Appropriations Committee (Chair)",
     "Rules and Executive Nominations Committee"
@@ -349,7 +345,7 @@
    "since": "2007-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "bartlett02",
@@ -363,7 +359,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/bartlett02.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Judiciary Committee (Chair)",
     "Rules and Executive Nominations Committee"
@@ -379,7 +375,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "beauchamp01",
@@ -393,10 +389,8 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/beauchamp01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
-   "committees": [
-    "Appropriations Committee"
-   ],
+   "last_seen": "2026-12-20",
+   "committees": [],
    "office": [
     "310 Lowe House Office Building",
     "6 Bladen Street",
@@ -408,7 +402,7 @@
    "since": "2024-09-10",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "behler01",
@@ -422,7 +416,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/behler01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Environment and Transportation Committee"
    ],
@@ -437,7 +431,7 @@
    "since": "2025-02-06",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "bhandari01",
@@ -451,7 +445,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/bhandari01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Economic Matters Committee"
    ],
@@ -466,7 +460,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "boafo01",
@@ -480,10 +474,8 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/boafo01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
-   "committees": [
-    "Economic Matters Committee"
-   ],
+   "last_seen": "2026-12-20",
+   "committees": [],
    "office": [
     "225 Lowe House Office Building",
     "6 Bladen Street",
@@ -495,7 +487,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "bouchat01",
@@ -509,10 +501,8 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/bouchat01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
-   "committees": [
-    "Judiciary Committee"
-   ],
+   "last_seen": "2026-12-20",
+   "committees": [],
    "office": [
     "321 Lowe House Office Building",
     "6 Bladen Street",
@@ -524,7 +514,7 @@
    "since": "2023-01-11",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "boyce01",
@@ -538,7 +528,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/boyce01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Appropriations Committee"
    ],
@@ -553,7 +543,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "buckel01",
@@ -567,7 +557,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/buckel01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Environment and Transportation Committee",
     "Rules and Executive Nominations Committee"
@@ -583,7 +573,7 @@
    "since": "2015-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "cardin01",
@@ -597,7 +587,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/cardin01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Judiciary Committee"
    ],
@@ -612,7 +602,7 @@
    "since": "2003-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "chang01",
@@ -626,10 +616,8 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/chang01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
-   "committees": [
-    "Appropriations Committee"
-   ],
+   "last_seen": "2026-12-20",
+   "committees": [],
    "office": [
     "160 Lowe House Office Building",
     "6 Bladen Street",
@@ -641,7 +629,7 @@
    "since": "2015-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "charkoudian01",
@@ -655,7 +643,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/charkoudian01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Economic Matters Committee (Vice Chair)",
     "Rules and Executive Nominations Committee"
@@ -671,7 +659,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "chisholm01",
@@ -685,7 +673,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/chisholm01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Ways and Means Committee"
    ],
@@ -700,7 +688,7 @@
    "since": "2019-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "ciliberti01",
@@ -714,10 +702,8 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/ciliberti01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
-   "committees": [
-    "Government, Labor, and Elections Committee"
-   ],
+   "last_seen": "2026-12-20",
+   "committees": [],
    "office": [
     "226 Lowe House Office Building",
     "6 Bladen Street",
@@ -729,7 +715,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "clippinger",
@@ -743,7 +729,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/clippinger.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Government, Labor, and Elections Committee",
     "Rules and Executive Nominations Committee"
@@ -759,7 +745,7 @@
    "since": "2011-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "coley01",
@@ -773,7 +759,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/coley01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Ways and Means Committee"
    ],
@@ -788,7 +774,7 @@
    "since": "2026-01-13",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "conaway",
@@ -802,10 +788,8 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/conaway.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
-   "committees": [
-    "Judiciary Committee"
-   ],
+   "last_seen": "2026-12-20",
+   "committees": [],
    "office": [
     "315 Lowe House Office Building",
     "6 Bladen Street",
@@ -817,7 +801,7 @@
    "since": "2007-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "crosby01",
@@ -831,10 +815,8 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/crosby01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
-   "committees": [
-    "Economic Matters Committee"
-   ],
+   "last_seen": "2026-12-20",
+   "committees": [],
    "office": [
     "220 Lowe House Office Building",
     "6 Bladen Street",
@@ -846,7 +828,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "crutchfield01",
@@ -860,7 +842,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/crutchfield01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Government, Labor, and Elections Committee"
    ],
@@ -875,7 +857,7 @@
    "since": "2019-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "cullison",
@@ -889,9 +871,8 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/cullison.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
-    "Health Committee (Vice Chair)",
     "Rules and Executive Nominations Committee"
    ],
    "office": [
@@ -905,7 +886,7 @@
    "since": "2011-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "davis02",
@@ -919,7 +900,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/davis02.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Judiciary Committee (Vice Chair)",
     "Rules and Executive Nominations Committee"
@@ -935,7 +916,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "ebersole01",
@@ -949,7 +930,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/ebersole01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Ways and Means Committee"
    ],
@@ -964,7 +945,7 @@
    "since": "2015-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "edelson01",
@@ -978,7 +959,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/edelson01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Appropriations Committee"
    ],
@@ -993,7 +974,7 @@
    "since": "2023-01-11",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "embry01",
@@ -1007,7 +988,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/embry01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Judiciary Committee"
    ],
@@ -1022,7 +1003,7 @@
    "since": "2023-01-11",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "fair01",
@@ -1036,7 +1017,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/fair01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Government, Labor, and Elections Committee"
    ],
@@ -1051,7 +1032,7 @@
    "since": "2023-01-11",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "feldmark01",
@@ -1065,7 +1046,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/feldmark01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Ways and Means Committee (Vice Chair)",
     "Rules and Executive Nominations Committee"
@@ -1081,7 +1062,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "fennell01",
@@ -1095,7 +1076,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/fennell01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Economic Matters Committee"
    ],
@@ -1110,7 +1091,7 @@
    "since": "2015-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "fisher",
@@ -1124,7 +1105,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/fisher.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Judiciary Committee"
    ],
@@ -1139,7 +1120,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "foley01",
@@ -1153,7 +1134,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/foley01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Environment and Transportation Committee"
    ],
@@ -1168,7 +1149,7 @@
    "since": "2021-12-17",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "forbes01",
@@ -1182,7 +1163,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/forbes01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Appropriations Committee"
    ],
@@ -1197,7 +1178,7 @@
    "since": "2019-10-29",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "fraser01",
@@ -1211,7 +1192,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/fraser01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Environment and Transportation Committee"
    ],
@@ -1226,7 +1207,7 @@
    "since": "2015-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "ghrist01",
@@ -1240,7 +1221,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/ghrist01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Appropriations Committee",
     "Rules and Executive Nominations Committee"
@@ -1256,7 +1237,7 @@
    "since": "2015-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "grammer01",
@@ -1270,7 +1251,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/grammer01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Government, Labor, and Elections Committee"
    ],
@@ -1285,7 +1266,7 @@
    "since": "2015-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "griffith02",
@@ -1299,7 +1280,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/griffith02.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Ways and Means Committee"
    ],
@@ -1314,7 +1295,7 @@
    "since": "2020-01-07",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "guyton01",
@@ -1328,7 +1309,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/guyton01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Environment and Transportation Committee (Vice Chair)",
     "Rules and Executive Nominations Committee"
@@ -1344,7 +1325,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "guzzone01",
@@ -1358,7 +1339,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/guzzone01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Health Committee"
    ],
@@ -1373,7 +1354,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "harlan01",
@@ -1387,10 +1368,8 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/harlan01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
-   "committees": [
-    "Judiciary Committee"
-   ],
+   "last_seen": "2026-12-20",
+   "committees": [],
    "office": [
     "320 Lowe House Office Building",
     "6 Bladen Street",
@@ -1402,7 +1381,7 @@
    "since": "2026-08-03",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "harrison01",
@@ -1416,7 +1395,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/harrison01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Appropriations Committee"
    ],
@@ -1431,7 +1410,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "hartman01",
@@ -1445,7 +1424,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/hartman01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Ways and Means Committee"
    ],
@@ -1460,7 +1439,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "healey",
@@ -1474,11 +1453,8 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/healey.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
-   "committees": [
-    "Rules and Executive Nominations Committee (Chair)",
-    "Environment and Transportation Committee"
-   ],
+   "last_seen": "2026-12-20",
+   "committees": [],
    "office": [
     "361 Taylor House Office Building",
     "6 Bladen Street",
@@ -1490,7 +1466,7 @@
    "since": "1991-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "hill02",
@@ -1504,7 +1480,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/hill02.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Health Committee (Vice Chair)"
    ],
@@ -1519,7 +1495,7 @@
    "since": "2015-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "hinebaugh01",
@@ -1533,10 +1509,8 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/hinebaugh01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
-   "committees": [
-    "Appropriations Committee"
-   ],
+   "last_seen": "2026-12-20",
+   "committees": [],
    "office": [
     "323 Lowe House Office Building",
     "6 Bladen Street",
@@ -1548,7 +1522,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "holmes",
@@ -1562,9 +1536,9 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/holmes.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
-    "Rules and Executive Nominations Committee (Vice Chair)",
+    "Rules and Executive Nominations Committee (Chair)",
     "Environment and Transportation Committee"
    ],
    "office": [
@@ -1578,7 +1552,7 @@
    "since": "2003-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "hornberger01",
@@ -1592,10 +1566,8 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/hornberger01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
-   "committees": [
-    "Ways and Means Committee"
-   ],
+   "last_seen": "2026-12-20",
+   "committees": [],
    "office": [
     "325 Lowe House Office Building",
     "6 Bladen Street",
@@ -1607,7 +1579,7 @@
    "since": "2015-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "howard01",
@@ -1621,7 +1593,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/howard01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Government, Labor, and Elections Committee"
    ],
@@ -1636,7 +1608,7 @@
    "since": "2015-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "hutchinson01",
@@ -1650,7 +1622,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/hutchinson01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Health Committee"
    ],
@@ -1665,7 +1637,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "ivey01",
@@ -1679,7 +1651,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/ivey01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Appropriations Committee"
    ],
@@ -1694,7 +1666,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "jacobs%20j",
@@ -1708,7 +1680,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/jacobs%20j.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Environment and Transportation Committee"
    ],
@@ -1723,7 +1695,7 @@
    "since": "2011-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "johnson02",
@@ -1737,7 +1709,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/johnson02.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Economic Matters Committee"
    ],
@@ -1752,7 +1724,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "johnson01",
@@ -1766,7 +1738,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/johnson01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Health Committee"
    ],
@@ -1781,7 +1753,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "jones",
@@ -1795,7 +1767,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/jones.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [],
    "office": [
     "350 Taylor House Office Building",
@@ -1808,7 +1780,7 @@
    "since": "1997-10-21",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "jones01",
@@ -1822,7 +1794,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/jones01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Appropriations Committee"
    ],
@@ -1837,7 +1809,7 @@
    "since": "2020-05-01",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "kaiser",
@@ -1851,7 +1823,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/kaiser.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Appropriations Committee (Vice Chair)",
     "Rules and Executive Nominations Committee"
@@ -1867,7 +1839,7 @@
    "since": "2003-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "kaufman01",
@@ -1881,7 +1853,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/kaufman01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Health Committee"
    ],
@@ -1896,7 +1868,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "kerr01",
@@ -1910,7 +1882,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/kerr01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Government, Labor, and Elections Committee (Vice Chair)",
     "Rules and Executive Nominations Committee"
@@ -1926,7 +1898,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "kipke",
@@ -1940,7 +1912,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/kipke.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Rules and Executive Nominations Committee"
    ],
@@ -1955,7 +1927,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "korman01",
@@ -1969,7 +1941,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/korman01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Environment and Transportation Committee (Chair)",
     "Rules and Executive Nominations Committee"
@@ -1985,7 +1957,7 @@
    "since": "2015-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "lehman01",
@@ -1999,7 +1971,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/lehman01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Government, Labor, and Elections Committee"
    ],
@@ -2014,7 +1986,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "lewis01",
@@ -2028,7 +2000,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/lewis01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Environment and Transportation Committee"
    ],
@@ -2043,7 +2015,7 @@
    "since": "2017-01-10",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "long02",
@@ -2057,7 +2029,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/long02.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Environment and Transportation Committee"
    ],
@@ -2072,7 +2044,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "long01",
@@ -2086,7 +2058,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/long01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Ways and Means Committee"
    ],
@@ -2101,7 +2073,7 @@
    "since": "2015-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "lopez01",
@@ -2115,7 +2087,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/lopez01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Health Committee"
    ],
@@ -2130,7 +2102,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "martinez01",
@@ -2144,7 +2116,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/martinez01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Health Committee"
    ],
@@ -2159,7 +2131,7 @@
    "since": "2023-02-24",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "mccaskill01",
@@ -2173,7 +2145,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/mccaskill01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Appropriations Committee"
    ],
@@ -2188,7 +2160,7 @@
    "since": "2023-01-11",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "mccomas",
@@ -2202,10 +2174,8 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/mccomas.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
-   "committees": [
-    "Judiciary Committee"
-   ],
+   "last_seen": "2026-12-20",
+   "committees": [],
    "office": [
     "411 Lowe House Office Building",
     "6 Bladen Street",
@@ -2217,7 +2187,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "metzgar01",
@@ -2231,7 +2201,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/metzgar01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Appropriations Committee"
    ],
@@ -2246,7 +2216,7 @@
    "since": "2015-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "miller03",
@@ -2260,10 +2230,8 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/miller03.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
-   "committees": [
-    "Ways and Means Committee"
-   ],
+   "last_seen": "2026-12-20",
+   "committees": [],
    "office": [
     "226 Lowe House Office Building",
     "6 Bladen Street",
@@ -2275,7 +2243,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "mireku01",
@@ -2289,7 +2257,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/mireku01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Ways and Means Committee"
    ],
@@ -2304,7 +2272,7 @@
    "since": "2023-01-11",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "moon01",
@@ -2318,7 +2286,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/moon01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Judiciary Committee",
     "Rules and Executive Nominations Committee"
@@ -2334,7 +2302,7 @@
    "since": "2015-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "moreno01",
@@ -2348,7 +2316,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/moreno01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Judiciary Committee"
    ],
@@ -2363,7 +2331,7 @@
    "since": "2026-01-13",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "morgan02",
@@ -2377,7 +2345,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/morgan02.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Ways and Means Committee"
    ],
@@ -2392,7 +2360,7 @@
    "since": "2015-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "morgan03",
@@ -2406,7 +2374,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/morgan03.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Environment and Transportation Committee"
    ],
@@ -2421,7 +2389,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "nawrocki01",
@@ -2435,7 +2403,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/nawrocki01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Environment and Transportation Committee"
    ],
@@ -2450,7 +2418,7 @@
    "since": "2023-01-11",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "nkongolo01",
@@ -2464,7 +2432,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/nkongolo01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Judiciary Committee"
    ],
@@ -2479,7 +2447,7 @@
    "since": "2025-01-10",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "odom01",
@@ -2493,7 +2461,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/odom01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Judiciary Committee"
    ],
@@ -2508,7 +2476,7 @@
    "since": "2026-01-13",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "palakovich01",
@@ -2522,7 +2490,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/palakovich01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Ways and Means Committee"
    ],
@@ -2537,7 +2505,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "pasteur01",
@@ -2551,7 +2519,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/pasteur01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Ways and Means Committee"
    ],
@@ -2566,7 +2534,7 @@
    "since": "2023-01-11",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "patterson02",
@@ -2580,7 +2548,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/patterson02.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Ways and Means Committee"
    ],
@@ -2595,7 +2563,7 @@
    "since": "2015-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "pena",
@@ -2609,7 +2577,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/pena.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [],
    "office": [
     "H-101 State House",
@@ -2622,7 +2590,7 @@
    "since": "2007-01-01",
    "since_exact": false,
    "leader": "h",
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "phillips02",
@@ -2636,7 +2604,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/phillips02.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Judiciary Committee"
    ],
@@ -2651,7 +2619,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "pippy01",
@@ -2665,7 +2633,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/pippy01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Economic Matters Committee",
     "Rules and Executive Nominations Committee"
@@ -2681,7 +2649,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "pruski01",
@@ -2695,7 +2663,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/pruski01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Appropriations Committee"
    ],
@@ -2710,7 +2678,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "qi01",
@@ -2724,7 +2692,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/qi01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Economic Matters Committee"
    ],
@@ -2739,7 +2707,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "queen01",
@@ -2753,10 +2721,8 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/queen01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
-   "committees": [
-    "Economic Matters Committee"
-   ],
+   "last_seen": "2026-12-20",
+   "committees": [],
    "office": [
     "427 Lowe House Office Building",
     "6 Bladen Street",
@@ -2768,7 +2734,7 @@
    "since": "2016-02-26",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "reilly01",
@@ -2782,7 +2748,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/reilly01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Health Committee",
     "Rules and Executive Nominations Committee"
@@ -2798,7 +2764,7 @@
    "since": "2015-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "roberson01",
@@ -2812,7 +2778,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/roberson01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Environment and Transportation Committee"
    ],
@@ -2827,7 +2793,7 @@
    "since": "2023-05-30",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "roberts01",
@@ -2841,7 +2807,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/roberts01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Economic Matters Committee"
    ],
@@ -2856,7 +2822,7 @@
    "since": "2024-01-08",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "rogers01",
@@ -2870,7 +2836,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/rogers01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Economic Matters Committee"
    ],
@@ -2885,7 +2851,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "rose01",
@@ -2899,7 +2865,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/rose01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Economic Matters Committee"
    ],
@@ -2914,7 +2880,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "rosenberg",
@@ -2928,7 +2894,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/rosenberg.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Appropriations Committee"
    ],
@@ -2943,7 +2909,7 @@
    "since": "1983-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "ross01",
@@ -2957,7 +2923,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/ross01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Health Committee"
    ],
@@ -2972,7 +2938,7 @@
    "since": "2025-03-03",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "ruff01",
@@ -2986,10 +2952,8 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/ruff01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
-   "committees": [
-    "Appropriations Committee"
-   ],
+   "last_seen": "2026-12-20",
+   "committees": [],
    "office": [
     "314 Lowe House Office Building",
     "6 Bladen Street",
@@ -3001,7 +2965,7 @@
    "since": "2023-07-06",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "ruth01",
@@ -3015,7 +2979,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/ruth01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Government, Labor, and Elections Committee"
    ],
@@ -3030,7 +2994,7 @@
    "since": "2020-01-31",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "sample01",
@@ -3044,7 +3008,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/sample01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Government, Labor, and Elections Committee"
    ],
@@ -3059,7 +3023,7 @@
    "since": "2015-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "schindler01",
@@ -3073,7 +3037,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/schindler01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Government, Labor, and Elections Committee"
    ],
@@ -3088,7 +3052,7 @@
    "since": "2025-01-07",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "schmidt01",
@@ -3102,10 +3066,8 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/schmidt01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
-   "committees": [
-    "Government, Labor, and Elections Committee"
-   ],
+   "last_seen": "2026-12-20",
+   "committees": [],
    "office": [
     "157 Lowe House Office Building",
     "6 Bladen Street",
@@ -3117,7 +3079,7 @@
    "since": "2023-01-11",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "shetty01",
@@ -3131,8 +3093,9 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/shetty01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
+    "Rules and Executive Nominations Committee (Vice Chair)",
     "Appropriations Committee",
     "Rules and Executive Nominations Committee"
    ],
@@ -3147,7 +3110,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "simmons01",
@@ -3161,7 +3124,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/simmons01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Judiciary Committee"
    ],
@@ -3176,7 +3139,7 @@
    "since": "2023-01-11",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "simpson01",
@@ -3190,7 +3153,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/simpson01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Judiciary Committee"
    ],
@@ -3205,7 +3168,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "smith03",
@@ -3219,10 +3182,8 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/smith03.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
-   "committees": [
-    "Appropriations Committee"
-   ],
+   "last_seen": "2026-12-20",
+   "committees": [],
    "office": [
     "307 Lowe House Office Building",
     "6 Bladen Street",
@@ -3234,7 +3195,7 @@
    "since": "2019-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "solomon01",
@@ -3248,7 +3209,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/solomon01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Government, Labor, and Elections Committee"
    ],
@@ -3263,7 +3224,7 @@
    "since": "2019-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "spiegel01",
@@ -3277,7 +3238,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/spiegel01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Appropriations Committee"
    ],
@@ -3292,7 +3253,7 @@
    "since": "2023-07-06",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "stein",
@@ -3306,7 +3267,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/stein.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Environment and Transportation Committee"
    ],
@@ -3321,7 +3282,7 @@
    "since": "2007-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "stewart01",
@@ -3335,7 +3296,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/stewart01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Economic Matters Committee"
    ],
@@ -3350,7 +3311,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "stinnett01",
@@ -3364,7 +3325,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/stinnett01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Government, Labor, and Elections Committee"
    ],
@@ -3379,7 +3340,7 @@
    "since": "2025-03-03",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "stonko01",
@@ -3393,10 +3354,8 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/stonko01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
-   "committees": [
-    "Appropriations Committee"
-   ],
+   "last_seen": "2026-12-20",
+   "committees": [],
    "office": [
     "215 Lowe House Office Building",
     "6 Bladen Street",
@@ -3408,7 +3367,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "szeliga",
@@ -3422,7 +3381,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/szeliga.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Health Committee",
     "Rules and Executive Nominations Committee"
@@ -3438,7 +3397,7 @@
    "since": "2011-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "taveras01",
@@ -3452,7 +3411,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/taveras01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Health Committee"
    ],
@@ -3467,7 +3426,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "taylor03",
@@ -3481,7 +3440,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/taylor03.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Judiciary Committee"
    ],
@@ -3496,7 +3455,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "terrasa01",
@@ -3510,10 +3469,8 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/terrasa01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
-   "committees": [
-    "Government, Labor, and Elections Committee"
-   ],
+   "last_seen": "2026-12-20",
+   "committees": [],
    "office": [
     "217 Lowe House Office Building",
     "6 Bladen Street",
@@ -3525,7 +3482,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "toles01",
@@ -3539,7 +3496,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/toles01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Appropriations Committee"
    ],
@@ -3554,7 +3511,7 @@
    "since": "2022-01-12",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "tomlinson01",
@@ -3568,7 +3525,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/tomlinson01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Government, Labor, and Elections Committee"
    ],
@@ -3583,7 +3540,7 @@
    "since": "2023-01-11",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "turner01",
@@ -3597,7 +3554,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/turner01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Health Committee"
    ],
@@ -3612,7 +3569,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "valderrama",
@@ -3626,7 +3583,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/valderrama.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Economic Matters Committee (Chair)",
     "Rules and Executive Nominations Committee"
@@ -3642,7 +3599,7 @@
    "since": "2007-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "valentine01",
@@ -3656,7 +3613,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/valentine01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Judiciary Committee"
    ],
@@ -3671,7 +3628,7 @@
    "since": "2023-01-11",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "vogel01",
@@ -3685,7 +3642,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/vogel01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Ways and Means Committee"
    ],
@@ -3700,7 +3657,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "watson02",
@@ -3714,7 +3671,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/watson02.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Appropriations Committee"
    ],
@@ -3729,7 +3686,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "wells02",
@@ -3743,7 +3700,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/wells02.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Government, Labor, and Elections Committee (Chair)",
     "Rules and Executive Nominations Committee"
@@ -3759,7 +3716,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "white01",
@@ -3773,7 +3730,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/white01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Health Committee"
    ],
@@ -3788,7 +3745,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "wilkins01",
@@ -3802,7 +3759,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/wilkins01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Ways and Means Committee (Chair)",
     "Rules and Executive Nominations Committee"
@@ -3818,7 +3775,7 @@
    "since": "2017-01-25",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "williams01",
@@ -3832,10 +3789,8 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/williams01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
-   "committees": [
-    "Judiciary Committee"
-   ],
+   "last_seen": "2026-12-20",
+   "committees": [],
    "office": [
     "207 Lowe House Office Building",
     "6 Bladen Street",
@@ -3847,7 +3802,7 @@
    "since": "2019-12-06",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "wilson",
@@ -3861,9 +3816,8 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/wilson.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
-    "Government, Labor, and Elections Committee",
     "Rules and Executive Nominations Committee"
    ],
    "office": [
@@ -3877,7 +3831,7 @@
    "since": "2011-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "wims01",
@@ -3891,7 +3845,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/wims01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Ways and Means Committee"
    ],
@@ -3906,7 +3860,7 @@
    "since": "2023-05-02",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "wivell01",
@@ -3920,7 +3874,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/wivell01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Economic Matters Committee"
    ],
@@ -3935,7 +3889,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "wolek01",
@@ -3949,7 +3903,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/wolek01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Economic Matters Committee"
    ],
@@ -3964,7 +3918,7 @@
    "since": "2023-04-03",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "woods01",
@@ -3978,7 +3932,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/woods01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Judiciary Committee"
    ],
@@ -3993,7 +3947,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "woorman01",
@@ -4007,7 +3961,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/woorman01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Health Committee"
    ],
@@ -4022,7 +3976,7 @@
    "since": "2024-08-12",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "wu01",
@@ -4036,7 +3990,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/wu01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Government, Labor, and Elections Committee"
    ],
@@ -4051,7 +4005,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "young05",
@@ -4065,7 +4019,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/young05.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Ways and Means Committee"
    ],
@@ -4080,7 +4034,7 @@
    "since": "2023-01-11",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "ziegler01",
@@ -4094,7 +4048,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/ziegler01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Environment and Transportation Committee"
    ],
@@ -4109,7 +4063,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "attar02",
@@ -4123,7 +4077,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/attar02.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Education, Energy, and the Environment Committee"
    ],
@@ -4138,7 +4092,7 @@
    "since": "2025-01-24",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "augustine01",
@@ -4152,7 +4106,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/augustine01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Budget and Taxation Committee",
     "Executive Nominations Committee"
@@ -4168,7 +4122,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "bailey01",
@@ -4182,7 +4136,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/bailey01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Budget and Taxation Committee"
    ],
@@ -4197,7 +4151,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "beidle01",
@@ -4211,7 +4165,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/beidle01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Finance Committee (Chair)",
     "Executive Nominations Committee",
@@ -4228,7 +4182,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "benson",
@@ -4242,7 +4196,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/benson.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Budget and Taxation Committee"
    ],
@@ -4257,7 +4211,7 @@
    "since": "2011-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "brooks02",
@@ -4271,7 +4225,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/brooks02.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Executive Nominations Committee (Chair)",
     "Education, Energy, and the Environment Committee",
@@ -4288,7 +4242,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "carozza02",
@@ -4302,7 +4256,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/carozza02.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Education, Energy, and the Environment Committee",
     "Executive Nominations Committee"
@@ -4318,7 +4272,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "charles02",
@@ -4332,7 +4286,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/charles02.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Judicial Proceedings Committee"
    ],
@@ -4347,7 +4301,7 @@
    "since": "2023-12-05",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "corderman02",
@@ -4361,7 +4315,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/corderman02.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Budget and Taxation Committee"
    ],
@@ -4376,7 +4330,7 @@
    "since": "2020-09-01",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "ellis01",
@@ -4390,7 +4344,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/ellis01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Rules Committee (Vice Chair)",
     "Finance Committee"
@@ -4406,7 +4360,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "feldman",
@@ -4420,7 +4374,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/feldman.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Education, Energy, and the Environment Committee (Chair)",
     "Executive Nominations Committee",
@@ -4437,7 +4391,7 @@
    "since": "2013-09-17",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "ferguson",
@@ -4451,7 +4405,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/ferguson.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Executive Nominations Committee",
     "Rules Committee"
@@ -4467,7 +4421,7 @@
    "since": "2011-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "folden02",
@@ -4481,7 +4435,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/folden02.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Judicial Proceedings Committee"
    ],
@@ -4496,7 +4450,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "gallion01",
@@ -4510,7 +4464,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/gallion01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Education, Energy, and the Environment Committee"
    ],
@@ -4525,7 +4479,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "gile01",
@@ -4539,7 +4493,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/gile01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Finance Committee"
    ],
@@ -4554,7 +4508,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "guzzone",
@@ -4568,7 +4522,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/guzzone.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Budget and Taxation Committee (Chair)",
     "Executive Nominations Committee",
@@ -4585,7 +4539,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "harris03",
@@ -4599,7 +4553,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/harris03.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Education, Energy, and the Environment Committee"
    ],
@@ -4614,7 +4568,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "hayes02",
@@ -4628,7 +4582,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/hayes02.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Finance Committee (Vice Chair)",
     "Executive Nominations Committee"
@@ -4644,7 +4598,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "henson02",
@@ -4658,7 +4612,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/henson02.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Judicial Proceedings Committee"
    ],
@@ -4673,7 +4627,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "hershey",
@@ -4687,7 +4641,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/hershey.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Executive Nominations Committee",
     "Finance Committee",
@@ -4704,7 +4658,7 @@
    "since": "2015-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "hester01",
@@ -4718,7 +4672,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/hester01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Rules Committee (Chair)",
     "Education, Energy, and the Environment Committee"
@@ -4734,7 +4688,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "hettleman02",
@@ -4748,7 +4702,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/hettleman02.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Budget and Taxation Committee"
    ],
@@ -4763,7 +4717,7 @@
    "since": "2020-02-03",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "jackson04",
@@ -4777,7 +4731,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/jackson04.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Finance Committee"
    ],
@@ -4792,7 +4746,7 @@
    "since": "2025-02-05",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "james01",
@@ -4806,7 +4760,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/james01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Executive Nominations Committee",
     "Judicial Proceedings Committee"
@@ -4822,7 +4776,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "jennings",
@@ -4836,7 +4790,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/jennings.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Budget and Taxation Committee",
     "Rules Committee"
@@ -4852,7 +4806,7 @@
    "since": "2011-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "kagan01",
@@ -4896,7 +4850,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/king.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Budget and Taxation Committee",
     "Executive Nominations Committee",
@@ -4913,7 +4867,7 @@
    "since": "2007-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "kramer02",
@@ -4927,7 +4881,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/kramer02.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Finance Committee"
    ],
@@ -4942,7 +4896,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "lam02",
@@ -4956,7 +4910,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/lam02.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Finance Committee"
    ],
@@ -4971,7 +4925,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "young04",
@@ -4985,7 +4939,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/young04.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Budget and Taxation Committee"
    ],
@@ -5000,7 +4954,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "love02",
@@ -5014,7 +4968,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/love02.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Judicial Proceedings Committee"
    ],
@@ -5029,7 +4983,7 @@
    "since": "2024-06-13",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "mautz02",
@@ -5043,7 +4997,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/mautz02.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Finance Committee"
    ],
@@ -5058,7 +5012,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "mccray02",
@@ -5072,7 +5026,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/mccray02.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Budget and Taxation Committee",
     "Executive Nominations Committee"
@@ -5088,7 +5042,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "mckay02",
@@ -5102,7 +5056,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/mckay02.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Executive Nominations Committee",
     "Judicial Proceedings Committee"
@@ -5118,7 +5072,7 @@
    "since": "2023-01-11",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "muse01",
@@ -5132,7 +5086,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/muse01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Executive Nominations Committee (Vice Chair)",
     "Judicial Proceedings Committee"
@@ -5148,7 +5102,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "ready01",
@@ -5162,7 +5116,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/ready01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Executive Nominations Committee",
     "Finance Committee",
@@ -5179,7 +5133,7 @@
    "since": "2015-02-02",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "rosapepe",
@@ -5193,7 +5147,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/rosapepe.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Budget and Taxation Committee (Vice Chair)",
     "Executive Nominations Committee"
@@ -5209,7 +5163,7 @@
    "since": "2007-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "salling01",
@@ -5223,7 +5177,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/salling01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Budget and Taxation Committee"
    ],
@@ -5238,7 +5192,7 @@
    "since": "2015-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "simonaire",
@@ -5252,7 +5206,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/simonaire.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Education, Energy, and the Environment Committee"
    ],
@@ -5267,7 +5221,7 @@
    "since": "2007-01-01",
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "smith02",
@@ -5281,7 +5235,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/smith02.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Judicial Proceedings Committee (Chair)",
     "Executive Nominations Committee",
@@ -5298,7 +5252,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "sydnor02",
@@ -5312,7 +5266,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/sydnor02.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Executive Nominations Committee",
     "Judicial Proceedings Committee"
@@ -5328,7 +5282,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "waldstreicher1",
@@ -5342,7 +5296,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/waldstreicher1.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Judicial Proceedings Committee (Vice Chair)"
    ],
@@ -5357,7 +5311,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "washington02",
@@ -5371,7 +5325,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/washington02.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Finance Committee"
    ],
@@ -5386,7 +5340,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "washington01",
@@ -5400,7 +5354,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/washington01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Education, Energy, and the Environment Committee"
    ],
@@ -5415,7 +5369,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "watson04",
@@ -5429,7 +5383,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/watson04.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Education, Energy, and the Environment Committee"
    ],
@@ -5444,7 +5398,7 @@
    "since": "2021-08-31",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "west02",
@@ -5458,7 +5412,7 @@
    "party": "R",
    "img": "https://mgaleg.maryland.gov/2027RS/images/west02.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Judicial Proceedings Committee"
    ],
@@ -5473,7 +5427,7 @@
    "since": "2019-01-09",
    "since_exact": true,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   },
   {
    "id": "zucker01",
@@ -5487,7 +5441,7 @@
    "party": "D",
    "img": "https://mgaleg.maryland.gov/2027RS/images/zucker01.jpg",
    "current": true,
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "committees": [
     "Budget and Taxation Committee",
     "Executive Nominations Committee"
@@ -5503,7 +5457,7 @@
    "since": null,
    "since_exact": false,
    "leader": null,
-   "details_checked": "2026-12-13"
+   "details_checked": "2026-12-20"
   }
  ]
 }
