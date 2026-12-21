@@ -1984,18 +1984,16 @@
  "held": {},
  "sessions": {
   "2025ga153": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-21",
    "votes": 1820
   },
   "2027ga154": {
-   "checked": "2026-12-20",
+   "checked": "2026-12-21",
    "votes": 0
   }
  },
- "last_checked": "2026-12-20T10:52:45+00:00",
- "problems": [
-  "bill list for GA 153 could not be read (/json/AllLegislation/GetAllLegislation answered with its error page); kept the saved votes"
- ],
+ "last_checked": "2026-12-21T11:13:14+00:00",
+ "problems": [],
  "ceremonial_rule": {
   "2025ga153": 2,
   "2027ga154": 2
