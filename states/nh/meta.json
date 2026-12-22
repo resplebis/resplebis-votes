@@ -1,14 +1,20 @@
 {
  "member_ids": {
+  "h|Abuhav, Jake|Grafton 11": "h-jake-abuhav",
+  "h|Ahlborn-Hsu, Tom|Cheshire 13": "h-tom-ahlborn-hsu",
+  "h|Aho, Ethan|Hillsborough 43": "h-ethan-aho",
   "h|Aldrich, Glen|Belknap 06": "h-glen-aldrich",
   "h|Alexander, Joe|Hillsborough 29": "h-joe-alexander",
+  "h|Allen, W. Gordon|Hillsborough 30": "h-w-gordon-allen",
   "h|Almy, Susan|Grafton 17": "h-susan-almy",
   "h|Ames, Dick|Cheshire 13": "h-dick-ames",
   "h|Ammon, Keith|Hillsborough 42": "h-keith-ammon",
   "h|Andrus, Louise|Merrimack 05": "h-louise-andrus",
   "h|Ankarberg, Aidan|Strafford 07": "h-aidan-ankarberg",
+  "h|Anthony, Frank|Hillsborough 24": "h-frank-anthony",
   "h|Aron, Judy|Sullivan 04": "h-judy-aron",
   "h|Aron, Michael|Sullivan 08": "h-michael-aron",
+  "h|Audet, Rebecca|Rockingham 22": "h-rebecca-audet",
   "h|Aures, Cyril|Merrimack 13": "h-cyril-aures",
   "h|Avellani, Lino|Carroll 04": "h-lino-avellani",
   "h|Aylward, Deborah|Merrimack 05": "h-deborah-aylward",
@@ -457,15 +463,21 @@
   "s|Webber, Kurt|2": "s-kurt-webber"
  },
  "member_keys": {
+  "h|Abuhav, Jake|Grafton 11": "h-jake-abuhav",
+  "h|Ahlborn-Hsu, Tom|Cheshire 13": "h-tom-ahlborn-hsu",
+  "h|Aho, Ethan|Hillsborough 43": "h-ethan-aho",
   "h|Aldrich, Glen|Belknap 06": "h-glen-aldrich",
   "h|Alexander, Joe|Hillsborough 29": "h-joe-alexander",
+  "h|Allen, W. Gordon|Hillsborough 30": "h-w-gordon-allen",
   "h|Almy, Susan|Grafton 17": "h-susan-almy",
   "h|Ames, Dick|Cheshire 13": "h-dick-ames",
   "h|Ammon, Keith|Hillsborough 42": "h-keith-ammon",
   "h|Andrus, Louise|Merrimack 05": "h-louise-andrus",
   "h|Ankarberg, Aidan|Strafford 07": "h-aidan-ankarberg",
+  "h|Anthony, Frank|Hillsborough 24": "h-frank-anthony",
   "h|Aron, Judy|Sullivan 04": "h-judy-aron",
   "h|Aron, Michael|Sullivan 08": "h-michael-aron",
+  "h|Audet, Rebecca|Rockingham 22": "h-rebecca-audet",
   "h|Aures, Cyril|Merrimack 13": "h-cyril-aures",
   "h|Avellani, Lino|Carroll 04": "h-lino-avellani",
   "h|Aylward, Deborah|Merrimack 05": "h-deborah-aylward",
@@ -913,7 +925,7 @@
   "s|Watters, David|4": "s-david-watters",
   "s|Webber, Kurt|2": "s-kurt-webber"
  },
- "not_yet_named": 29,
+ "not_yet_named": 35,
  "base": [
   "Belknap 01",
   "Belknap 02",
@@ -2781,8 +2793,8 @@
  },
  "districts_read": "2026-12-10",
  "bills_read": {
-  "2025": "2026-12-21",
-  "2026": "2026-12-21"
+  "2025": "2026-12-22",
+  "2026": "2026-12-22"
  },
  "bill_rcs": {
   "2025:HB1": [
@@ -3284,7 +3296,7 @@
   "s8": "Senate District 8",
   "s9": "Senate District 9"
  },
- "last_checked": "2026-12-21T11:24:11+00:00",
+ "last_checked": "2026-12-22T11:19:01+00:00",
  "problems": [],
  "lists_failed": "2026-12-10"
 }

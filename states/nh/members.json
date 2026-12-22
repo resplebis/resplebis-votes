@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21",
+ "checked": "2026-12-22",
  "members": [
   {
    "id": "h-aboul-khan",
@@ -2985,6 +2985,32 @@
    "left": "2026-08-19"
   },
   {
+   "id": "h-ethan-aho",
+   "ch": "h",
+   "name": "Ethan Aho",
+   "last": "Aho",
+   "first": "Ethan",
+   "party": "D",
+   "county": "Hillsborough",
+   "d": "Hillsborough 43",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Hillsborough 43",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Ethan.Aho@gc.nh.gov",
+   "phone": "",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-frances-nutter-upham",
    "ch": "h",
    "name": "Frances Nutter-Upham",
@@ -3009,6 +3035,32 @@
    "phone": "(603) 889-8806",
    "committees": [],
    "first_seen": "2026-12-15"
+  },
+  {
+   "id": "h-frank-anthony",
+   "ch": "h",
+   "name": "Frank Anthony",
+   "last": "Anthony",
+   "first": "Frank",
+   "party": "D",
+   "county": "Hillsborough",
+   "d": "Hillsborough 24",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Hillsborough 24",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Frank.Anthony@gc.nh.gov",
+   "phone": "",
+   "committees": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "h-fred-davis",
@@ -3675,6 +3727,32 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/376936.jpg",
    "first_seen": "2026-12-10",
    "left": "2026-08-19"
+  },
+  {
+   "id": "h-jake-abuhav",
+   "ch": "h",
+   "name": "Jake Abuhav",
+   "last": "Abuhav",
+   "first": "Jake",
+   "party": "R",
+   "county": "Grafton",
+   "d": "Grafton 11",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Grafton 11",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Jake.Abuhav@gc.nh.gov",
+   "phone": "",
+   "committees": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "h-james-creighton",
@@ -8927,6 +9005,32 @@
    "left": "2026-08-19"
   },
   {
+   "id": "h-rebecca-audet",
+   "ch": "h",
+   "name": "Rebecca Audet",
+   "last": "Audet",
+   "first": "Rebecca",
+   "party": "D",
+   "county": "Rockingham",
+   "d": "Rockingham 22",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Rockingham 22",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Rebecca.Audet@gc.nh.gov",
+   "phone": "(603) 770-6633",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-rich-nalevanko",
    "ch": "h",
    "name": "Rich Nalevanko",
@@ -10805,6 +10909,32 @@
    "first_seen": "2026-12-10"
   },
   {
+   "id": "h-tom-ahlborn-hsu",
+   "ch": "h",
+   "name": "Tom Ahlborn-Hsu",
+   "last": "Ahlborn-Hsu",
+   "first": "Tom",
+   "party": "D",
+   "county": "Cheshire",
+   "d": "Cheshire 13",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Cheshire 13",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Tom.AhlbornHsu@gc.nh.gov",
+   "phone": "(603) 933-8343",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-tom-dolan",
    "ch": "h",
    "name": "Tom Dolan",
@@ -11127,6 +11257,32 @@
    "photo_missing": "2026-12-10",
    "first_seen": "2026-12-10",
    "left": "2026-08-19"
+  },
+  {
+   "id": "h-w-gordon-allen",
+   "ch": "h",
+   "name": "W. Gordon Allen",
+   "last": "Allen",
+   "first": "W. Gordon",
+   "party": "D",
+   "county": "Hillsborough",
+   "d": "Hillsborough 30",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Hillsborough 30",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Gordon.Allen@gc.nh.gov",
+   "phone": "(603) 588-2742",
+   "committees": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "h-walter-spilsbury",
