@@ -72,7 +72,7 @@ def main() -> int:
     with ThreadPoolExecutor(max_workers=max(1, len(slow))) as pool:
         waiting = [pool.submit(one, st) for st in slow]
         problems = sum(one(st) for st in todo if st not in slow) + sum(w.result() for w in waiting)
-    held = {CONNECTORS[st].CONFIG["name"]: (read_json(Path(args.data) / "states" / CONNECTORS[st].CONFIG["slug"] / "meta.json", {}) or {}).get("held") or {}
+    held = {CONNECTORS[st].CONFIG["name"]: (read_json(Path(args.data) / "states" / st.lower() / "meta.json", {}) or {}).get("held") or {}
             for st in todo}
     alerts.note(Path(args.data), found, today, held)
     return 2 if problems else 0
