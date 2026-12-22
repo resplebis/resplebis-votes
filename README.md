@@ -54,6 +54,7 @@ lookup vintage to `LINES` in `site/assets/app.js`), then commit the map files.
 ## State legislatures
 
 ```
+pipeline/alerts.py          decides when trouble with a source is worth an email (alerts.json on the data branch keeps count)
 pipeline/states_update.py   runs each state's data connection (pipeline/state_md.py, state_va.py;
                             listed in pipeline/state_connectors.py)
                             -> states/<st>/ on the "data" branch
@@ -89,7 +90,7 @@ D.C. Council sources:
 
 | What | Source |
 |---|---|
-| Votes, legislation | LIMS public API (`lims.dccouncil.gov/api/v2/PublicData`): `LegislationVoteDetails` (every member's vote, paged 5,000 rows at a time; the page number counts from 0), `BulkData/{1,6}/{period}` (bills, resolutions), `CouncilPeriods`. Needs a free developer key, sent as a Bearer token from the `DC_LIMS_API_KEY` secret. The LIMS website's robots.txt disallows crawling, so only the API is used. Votes have no id in LIMS; each (legislation, date, action, type, result) gets a stable number kept in `meta.json`. |
+| Votes, legislation | LIMS public API (`lims.dccouncil.gov/api/v2/PublicData`): `LegislationVoteDetails/{rows}/0` (every member's vote; at most 25,000 rows an answer, and rows change order between pages, so votes are read half a year at a time with `voteStartDate` and `voteEndDate`; votes on the start date itself are not included), `BulkData/{1,6}/{period}` (bills, resolutions), `CouncilPeriods`. Needs a free developer key, sent as a Bearer token from the `DC_LIMS_API_KEY` secret. The LIMS website's robots.txt disallows crawling, so only the API is used. Votes have no id in LIMS; each (legislation, date, action, type, result) gets a stable number kept in `meta.json`. |
 | Members | dccouncil.gov Councilmember pages; members who left before the pipeline first ran are in `FORMER` in `state_dc.py` |
 | Ward map, lookup | Census TIGERweb 500K (D.C. wards are the Census "upper" districts), Census geocoder; backup "use my location" uses DC GIS Ward 2022 |
 
@@ -124,7 +125,7 @@ New York sources:
 
 | What | Source |
 |---|---|
-| Members (both houses), bills, Senate floor votes | Senate Open Legislation API `legislation.nysenate.gov/api/3` with `?key=` from the `NY_OPENLEG_API_KEY` secret (redacted in logs by `common._redact`; 10 requests/second, no daily quota). `/members/{year}?full=true` (memberId, chamber, incumbent, session short names as printed on roll calls, district; senators' portraits at `/static/img/business_assets/members/mini/{imgName}`), `/bills/{year}/search?term=votes.items.voteType:FLOOR` (first run) then `/bills/updates/{from}?filter=vote&detail=true` (daily), `/bills/{year}/{printNo}?view=no_fulltext` (title, status, actions, FLOOR votes with every senator by memberId). Outcomes from the bill's actions in that house on that day ("PASSED SENATE", "PASSED ASSEMBLY"). |
+| Members (both houses), bills, Senate floor votes | Senate Open Legislation API `legislation.nysenate.gov/api/3` with `?key=` from the `NY_OPENLEG_API_KEY` secret (redacted in logs by `common._redact`; 10 requests/second, no daily quota). `/members/{year}?full=true` (memberId, chamber, incumbent, session short names as printed on roll calls, district; from the November election to December 31 `incumbent` is false for members who are not returning, so those saved as current are kept until January 1; senators' portraits at `/static/img/business_assets/members/mini/{imgName}`), `/bills/{year}/search?term=votes.items.voteType:FLOOR` (first run) then `/bills/updates/{from}?filter=vote&detail=true` (daily), `/bills/{year}/{printNo}?view=no_fulltext` (title, status, actions, FLOOR votes with every senator by memberId). Outcomes from the bill's actions in that house on that day ("PASSED SENATE", "PASSED ASSEMBLY"). |
 | Assembly floor votes | nyassembly.gov (no data service): `POST /leg/?sh=advanced` lists the floor vote days and the bills voted each day; each bill's page (`/leg/?bn=A02612&term=2025&Floor%26nbspVotes=Y`) lists each vote's date, "YEA/NAY" totals and every member by short name (matched to the session's Assembly short names; long names are cut at 15 characters; "Mr. Speaker"). Days already read are kept in `meta.json` (`asm_dates`); a bill whose page does not show that day's vote yet is retried for two weeks (`asm_pending`). |
 | Assembly contacts | `nyassembly.gov/mem/` (email, LOB office, phone, portrait by district); the Speaker from `/mem/leadership/`; a seat Open Legislation has no current member for is filled from this directory. |
 | Map, lookup | Census TIGERweb 500K Assembly and Senate layers, `make_state_map.py NY --separate`; Census geocoder |

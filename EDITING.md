@@ -737,13 +737,16 @@ Go to https://github.com/resplebis/resplebis-votes/actions/workflows/update.yml,
 - The site keeps showing the last good version, so readers are never shown broken data.
 - Open the failed run from the email and read the red step. "Not published" means a typo
   in highlights.yml, topics.yml, states.yml or a file in states/; the message names the line.
-  "Some sources had problems" usually means Congress.gov, Senate.gov or the General Assembly's
-  site was briefly down, or a Maryland tally was held back (see above); the next run catches
-  up on its own.
+  "The site was updated, but a source needs attention" means the site is fine. It is sent when
+  Congress or one state has had trouble for three days in a row, when a vote is still left off
+  the page on the third day, or when something needs a correction; the message says which. The
+  same trouble is emailed at most once a week. An official website that is down for a morning
+  is only noted in the run's log ("Decide whether to email about source problems"), and the
+  next run catches up on its own.
 - If a message starting with "Georgia" asks you to add, correct or check something in a file in
   states/ga/, please do it (or ask Claude), even if the next run is green: some of these
   messages are sent only once or once a week.
-- If it fails two days in a row, ask Claude to look at it.
+- If you get one of these emails and it does not say what to correct, ask Claude to look at it.
 
 ## 6. Keep in mind
 
