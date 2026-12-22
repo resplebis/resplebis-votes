@@ -38,8 +38,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 120
     outputs:
-      fetch_code: ${{ steps.fetch.outputs.code }}
-      states_code: ${{ steps.fetch_states.outputs.code }}
+      alert: ${{ steps.alerts.outputs.alert }}
+      why: ${{ steps.alerts.outputs.why }}
     steps:
       - name: Get the code
         uses: actions/checkout@v7
@@ -69,8 +69,7 @@ jobs:
           set +e
           python pipeline/update.py --data data $([ "$EMAIL_RUN" = true ] && echo --email-run)
           code=$?
-          echo "code=$code" >> "$GITHUB_OUTPUT"
-          # 2 = some sources had problems; keep going and publish what worked, then flag it at the end
+          # 2 = some sources had problems; keep going and publish what worked (see "Decide whether to email")
           if [ "$code" -ne 0 ] && [ "$code" -ne 2 ]; then exit "$code"; fi
 
       - name: Fetch new state legislature votes
@@ -83,9 +82,15 @@ jobs:
           set +e
           python pipeline/states_update.py --data data $([ "$EMAIL_RUN" = true ] && echo --email-run)
           code=$?
-          echo "code=$code" >> "$GITHUB_OUTPUT"
-          # 2 = some sources had problems; keep going and publish what worked, then flag it at the end
+          # 2 = some sources had problems; keep going and publish what worked (see "Decide whether to email")
           if [ "$code" -ne 0 ] && [ "$code" -ne 2 ]; then exit "$code"; fi
+
+      # Sites that are down for a morning are only noted here; pipeline/alerts.py says what is worth an email.
+      - name: Decide whether to email about source problems
+        id: alerts
+        run: |
+          # If this step itself breaks, the votes are still saved and published, and the email goes out.
+          python pipeline/alerts.py --data data || printf 'alert=true\nwhy=The step that decides about emails did not work.\n' >> "$GITHUB_OUTPUT"
 
       - name: Save the vote data
         working-directory: data
@@ -130,12 +135,16 @@ jobs:
         id: deploy
         uses: actions/deploy-pages@v5
 
+  # Fails on purpose, so that GitHub sends an email: only for trouble that has lasted or needs a correction.
   report:
+    name: The site was updated, but a source needs attention
     needs: [update, publish]
-    if: needs.update.outputs.fetch_code == '2' || needs.update.outputs.states_code == '2'
+    if: needs.update.outputs.alert == 'true'
     runs-on: ubuntu-latest
     steps:
-      - name: Flag source problems
+      - name: What needs attention
+        env:
+          WHY: ${{ needs.update.outputs.why }}
         run: |
-          echo "::error::Some sources had problems. The site was still updated with everything that worked. See the 'Fetch new votes' and 'Fetch new state legislature votes' steps for details."
+          echo "::error::The site was still updated with everything that worked. $WHY"
           exit 1

@@ -18,6 +18,8 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import alerts  # noqa: E402
+from common import read_json  # noqa: E402
 from state_connectors import CONNECTORS  # noqa: E402
 from states_common import ROOT, StatesError, load_states  # noqa: E402
 
@@ -39,15 +41,21 @@ def main() -> int:
         states = load_states(ROOT / "states.yml", CONNECTORS)
     except StatesError as e:      # reported, but the day's Congress data is still saved
         print(f"::error::{e}")
+        alerts.note(Path(args.data), {"The list of states": [f"states.yml: {e}"]}, today)
         return 2
+
+    found: dict[str, list[str]] = {"The list of states": []}
 
     def one(st: str) -> int:
         """Update one state; how many problems it had."""
+        name = CONNECTORS[st].CONFIG["name"]
         try:
             run = CONNECTORS[st].update(Path(args.data), today, args)
         except Exception as e:     # one state's trouble must never stop the Congress update
             print(f"PROBLEM ({st}): the update stopped: {type(e).__name__}: {e}", flush=True)
+            found[name] = [f"the update stopped: {type(e).__name__}: {e}"]
             return 1
+        found[name] = list(run.problems)
         print(f"{st}: {len(run.changed)} new roll calls, {len(run.problems)} problems", flush=True)
         return len(run.problems)
 
@@ -64,6 +72,9 @@ def main() -> int:
     with ThreadPoolExecutor(max_workers=max(1, len(slow))) as pool:
         waiting = [pool.submit(one, st) for st in slow]
         problems = sum(one(st) for st in todo if st not in slow) + sum(w.result() for w in waiting)
+    held = {CONNECTORS[st].CONFIG["name"]: (read_json(Path(args.data) / "states" / CONNECTORS[st].CONFIG["slug"] / "meta.json", {}) or {}).get("held") or {}
+            for st in todo}
+    alerts.note(Path(args.data), found, today, held)
     return 2 if problems else 0
 
 

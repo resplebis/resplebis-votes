@@ -412,30 +412,41 @@ def council_periods(run: Run) -> list[tuple[int, str]]:
     return sorted(out)
 
 
-def vote_rows(run: Run, cp: int) -> tuple[list, int]:
-    """Every member's vote this Council Period. One request when LIMS allows it (its pages are not
-    always in the same order, so rows could repeat or go missing across pages); otherwise 5,000 rows
-    a page, counted from page 0."""
-    for big in (50000, 25000):
-        whole = api(run, f"/LegislationVoteDetails/{big}/0", body={"councilPeriodId": cp})
-        total = int((whole[0].get("totalCount") if whole else 0) or 0)
-        if whole and len(whole) >= total:
-            print(f"  read {len(whole)} member votes in one request", flush=True)
-            return whole, total
-    size, rows, page, total = 5000, [], 0, None
-    while True:
-        got = api(run, f"/LegislationVoteDetails/{size}/{page}", body={"councilPeriodId": cp})
-        if total is None:
-            total = int((got[0].get("totalCount") if got else 0) or 0)
-            if got and page == 0:
-                # Find out whether the second number counts rows or pages (the help page does not say).
-                probe = api(run, f"/LegislationVoteDetails/{size}/{size}", body={"councilPeriodId": cp}) if total > size else []
-                step = size if probe else 1
-        rows += got
-        if not got or len(rows) >= total or len(got) < size:
-            break
-        page += step
-        if page > 400 * step:
+LIMS_ROWS = 25000          # the most rows LIMS sends in one answer (asked for more, it sends none)
+
+
+def vote_rows(run: Run, cp: int, year: int) -> tuple[list, int]:
+    """Every member's vote this Council Period (which starts in `year`), and how many LIMS says there are.
+    Read by date, half a year at a time and each part in one answer: LIMS does not keep its rows in the same order
+    from one page to the next, so over several pages some rows repeat and others go missing."""
+    asked = 0
+
+    def ask(rows: int, dates: dict) -> tuple[list, int]:
+        nonlocal asked
+        asked += 1
+        if asked > 60:
+            raise FetchError("too many requests for one Council Period")
+        got = api(run, f"/LegislationVoteDetails/{rows}/0", body={"councilPeriodId": cp, **dates}) or []
+        return got, int((got[0].get("totalCount") if got else 0) or 0)
+
+    def span(after: dt.date, to: dt.date) -> list:
+        """The votes later than `after`, up to and including `to` (how LIMS reads its start and end dates)."""
+        got, n = ask(LIMS_ROWS, {"voteStartDate": after.isoformat(), "voteEndDate": to.isoformat()})
+        if any(not after.isoformat() < str(r.get("voteDateForSearch") or "")[:10] <= to.isoformat() for r in got):
+            raise FetchError("LIMS sent votes from other dates than asked")
+        if len(got) >= n:
+            return got
+        if (to - after).days < 2:
+            raise FetchError(f"{n} rows on {to}, more than LIMS sends in one answer")
+        mid = after + (to - after) // 2
+        return span(after, mid) + span(mid, to)
+
+    ends = [dt.date(year - 1, 1, 1), dt.date(year, 6, 30), dt.date(year, 12, 31), dt.date(year + 1, 6, 30), dt.date(year + 2, 12, 31)]
+    for attempt in range(2):          # once more if LIMS added votes while they were read
+        rows = [r for after, to in zip(ends, ends[1:]) for r in span(after, to)]
+        total = ask(1, {})[1]
+        if len(rows) == total:
+            print(f"  read {total} member votes in {asked} requests", flush=True)
             break
     return rows, total
 
@@ -490,11 +501,11 @@ def update_votes(run: Run, members: dict, meta: dict) -> None:
     for cp, session in periods:
         bills = update_bill_info(run, cp, session)
         try:
-            rows, total = vote_rows(run, cp)
+            rows, total = vote_rows(run, cp, int(session[:4]))
         except Exception as e:
             run.problem(f"Council Period {cp} votes could not be read ({type(e).__name__}); kept the saved votes")
             continue
-        if total and len(rows) < total:
+        if len(rows) != total:
             run.problem(f"Council Period {cp}: {len(rows)} of {total} vote records read; kept the saved votes")
             continue
         if not rows and run.today.isoformat() >= f"{session[:4]}-03-01":

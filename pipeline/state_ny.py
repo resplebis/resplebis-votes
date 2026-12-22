@@ -412,8 +412,16 @@ def update_members(run: Run, yr: int) -> dict:
     members = {m["id"]: m for m in doc.get("members", [])}
     for m in members.values():          # saved before members listed their sessions: the session of that list
         m.setdefault("sessions", [session_start(int((doc.get("checked") or str(yr))[:4]))])
+    # After the November election the list marks everyone who is not returning as no longer incumbent, although they
+    # serve until the new session starts on January 1. Once the next session's list is filled in, the members saved as
+    # current stay current until then (so a resignation in those last weeks shows on January 1).
+    staying = set()
     try:
         items = run.api_all(f"/members/{yr}", full=True)
+        if run.today.year == yr + 1 and run.today.month >= 11:
+            ahead = [it for it in run.api_all(f"/members/{yr + 2}", full=True) if it.get("incumbent") and not it.get("alternate")]
+            if len(ahead) >= 213 * 0.85:
+                staying = {mid for mid, m in members.items() if m.get("current")}
     except FetchError as e:
         run.problem(f"the Senate's member list could not be read ({e}); kept the saved list")
         return members
@@ -439,7 +447,7 @@ def update_members(run: Run, yr: int) -> dict:
         d = str((sess[-1] if sess else it).get("districtCode") or it.get("districtCode") or "")
         m = {"id": mid, "ch": ch, "name": person.get("fullName") or it.get("fullName") or "", "last": person.get("lastName") or "",
              "d": d, "party": "", "shorts": sorted({x["shortName"] for x in sess if x.get("shortName")} | {it.get("shortName") or ""} - {""}),
-             "current": bool(it.get("incumbent"))}
+             "current": bool(it.get("incumbent")) or mid in staying}
         if ch == "s":
             m.update({"leader": None, "role": "", "url": f"{SENATE_SITE}/district/{d}", "email": person.get("email") or ""})
             img = it.get("imgName") or person.get("imgName") or ""

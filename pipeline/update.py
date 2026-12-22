@@ -34,6 +34,7 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import alerts  # noqa: E402
 from common import (BILL_TYPES, CongressAPI, FetchError, bill_key, congress_for, fetch,  # noqa: E402
                     measure_display, now_utc, parse_measure, read_json, session_year, vote_code,
                     write_json)
@@ -687,6 +688,7 @@ def main() -> int:
                                        "emailed": args.email_run, "sent": sorted(sent)}, pretty=True)
     print(f"Done: {len(run.changed)} votes new or updated, {api.calls} Congress.gov calls, "
           f"{len(run.problems)} problems.", flush=True)
+    alerts.note(data, {"Congress": run.problems}, run.today)
     return 2 if run.problems else 0
 
 
