@@ -30,6 +30,58 @@
    "first_seen": "2026-12-10"
   },
   {
+   "id": "h-adam-haverstock",
+   "ch": "h",
+   "name": "Adam Haverstock",
+   "last": "Haverstock",
+   "first": "Adam",
+   "party": "R",
+   "county": "Hillsborough",
+   "d": "Hillsborough 38",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Hillsborough 38",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Adam.Haverstock@gc.nh.gov",
+   "phone": "",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "h-adam-heard",
+   "ch": "h",
+   "name": "Adam Heard",
+   "last": "Heard",
+   "first": "Adam",
+   "party": "D",
+   "county": "Carroll",
+   "d": "Carroll 02",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Carroll 02",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Adam.Heard@gc.nh.gov",
+   "phone": "",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-adam-presa",
    "ch": "h",
    "name": "Adam Presa",
@@ -80,6 +132,32 @@
    "photo_missing": "2026-12-10",
    "first_seen": "2026-12-10",
    "left": "2026-08-19"
+  },
+  {
+   "id": "h-alan-gross",
+   "ch": "h",
+   "name": "Alan Gross",
+   "last": "Gross",
+   "first": "Alan",
+   "party": "D",
+   "county": "Cheshire",
+   "d": "Cheshire 10",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Cheshire 10",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Alan.Gross@gc.nh.gov",
+   "phone": "(603) 209-7506",
+   "committees": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "h-alexis-simpson",
@@ -274,6 +352,32 @@
    "first_seen": "2026-12-10"
   },
   {
+   "id": "h-allen-davis",
+   "ch": "h",
+   "name": "Allen Davis",
+   "last": "Davis",
+   "first": "Allen",
+   "party": "D",
+   "county": "Cheshire",
+   "d": "Cheshire 18",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Cheshire 18",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Allen.Davis@gc.nh.gov",
+   "phone": "(603) 563-8428",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-allison-knab",
    "ch": "h",
    "name": "Allison Knab",
@@ -356,6 +460,32 @@
    "left": "2026-08-19"
   },
   {
+   "id": "h-andrew-dorsett",
+   "ch": "h",
+   "name": "Andrew Dorsett",
+   "last": "Dorsett",
+   "first": "Andrew",
+   "party": "R",
+   "county": "Grafton",
+   "d": "Grafton 01",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Grafton 01",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Andrew.Dorsett@gc.nh.gov",
+   "phone": "(603) 968-6398",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-andrew-prout",
    "ch": "h",
    "name": "Andrew Prout",
@@ -380,6 +510,32 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/408359.jpg",
    "first_seen": "2026-12-10",
    "left": "2026-08-19"
+  },
+  {
+   "id": "h-andy-dow",
+   "ch": "h",
+   "name": "Andy Dow",
+   "last": "Dow",
+   "first": "Andy",
+   "party": "R",
+   "county": "Strafford",
+   "d": "Strafford 01",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Strafford 01",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Andy.Dow@gc.nh.gov",
+   "phone": "(603) 970-1488",
+   "committees": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "h-anita-burroughs",
@@ -408,6 +564,32 @@
    "phone": "(603) 986-6216",
    "committees": [],
    "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-anna-howard",
+   "ch": "h",
+   "name": "Anna Howard",
+   "last": "Howard",
+   "first": "Anna",
+   "party": "D",
+   "county": "Rockingham",
+   "d": "Rockingham 21",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Rockingham 21",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Anna.Howard@gc.nh.gov",
+   "phone": "",
+   "committees": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "h-arnold-davis",
@@ -492,6 +674,32 @@
    "left": "2026-08-19"
   },
   {
+   "id": "h-becky-berk",
+   "ch": "h",
+   "name": "Becky Berk",
+   "last": "Berk",
+   "first": "Becky",
+   "party": "I",
+   "county": "Merrimack",
+   "d": "Merrimack 13",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Merrimack 13",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Becky.Berk@gc.nh.gov",
+   "phone": "",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-ben-ming",
    "ch": "h",
    "name": "Ben Ming",
@@ -516,6 +724,58 @@
    "phone": "",
    "committees": [],
    "first_seen": "2026-12-15"
+  },
+  {
+   "id": "h-benjamin-baroody",
+   "ch": "h",
+   "name": "Benjamin Baroody",
+   "last": "Baroody",
+   "first": "Benjamin",
+   "party": "D",
+   "county": "Hillsborough",
+   "d": "Hillsborough 16",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Hillsborough 16",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Ben.Baroody@gc.nh.gov",
+   "phone": "(603) 627-1122",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "h-benjamin-colbath",
+   "ch": "h",
+   "name": "Benjamin Colbath",
+   "last": "Colbath",
+   "first": "Benjamin",
+   "party": "D",
+   "county": "Carroll",
+   "d": "Carroll 01",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Carroll 01",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Benjamin.Colbath@gc.nh.gov",
+   "phone": "(603) 986-7062",
+   "committees": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "h-beth-richards",
@@ -654,6 +914,32 @@
    "first_seen": "2026-12-10"
   },
   {
+   "id": "h-bob-cote",
+   "ch": "h",
+   "name": "Bob Cote",
+   "last": "Cote",
+   "first": "Bob",
+   "party": "D",
+   "county": "Rockingham",
+   "d": "Rockingham 16",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Rockingham 16",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Bob.Cote@gc.nh.gov",
+   "phone": "",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-bob-lynn",
    "ch": "h",
    "name": "Bob Lynn",
@@ -713,7 +999,7 @@
    "name": "Brian Chirichiello",
    "last": "Chirichiello",
    "first": "Brian",
-   "party": "r",
+   "party": "R",
    "county": "Rockingham",
    "d": "Rockingham 13",
    "link": "",
@@ -1223,6 +1509,32 @@
    "first_seen": "2026-12-10"
   },
   {
+   "id": "h-charlene-bangs-pedersen",
+   "ch": "h",
+   "name": "Charlene Bangs Pedersen",
+   "last": "Bangs Pedersen",
+   "first": "Charlene",
+   "party": "D",
+   "county": "Hillsborough",
+   "d": "Hillsborough 07",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Hillsborough 07",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Charlene.Pedersen@gc.nh.gov",
+   "phone": "(818) 326-5878",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-charles-foote",
    "ch": "h",
    "name": "Charles Foote",
@@ -1334,7 +1646,7 @@
    "name": "Charlotte DiLorenzo",
    "last": "DiLorenzo",
    "first": "Charlotte",
-   "party": "d",
+   "party": "D",
    "county": "Rockingham",
    "d": "Rockingham 10",
    "link": "",
@@ -1353,6 +1665,58 @@
    "phone": "(603) 659-2140",
    "committees": [],
    "first_seen": "2026-12-15"
+  },
+  {
+   "id": "h-chris-cogswell",
+   "ch": "h",
+   "name": "Chris Cogswell",
+   "last": "Cogswell",
+   "first": "Chris",
+   "party": "D",
+   "county": "Sullivan",
+   "d": "Sullivan 06",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Sullivan 06",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Chris.Cogswell@gc.nh.gov",
+   "phone": "(603) 558-5534",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "h-chris-conroy",
+   "ch": "h",
+   "name": "Chris Conroy",
+   "last": "Conroy",
+   "first": "Chris",
+   "party": "D",
+   "county": "Hillsborough",
+   "d": "Hillsborough 44",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Hillsborough 44",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Chris.Conroy@gc.nh.gov",
+   "phone": "(603) 351-1572",
+   "committees": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "h-chris-mcaleer",
@@ -1467,6 +1831,32 @@
    "first_seen": "2026-12-10"
   },
   {
+   "id": "h-christopher-calhoun",
+   "ch": "h",
+   "name": "Christopher Calhoun",
+   "last": "Calhoun",
+   "first": "Christopher",
+   "party": "D",
+   "county": "Hillsborough",
+   "d": "Hillsborough 29",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Hillsborough 29",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Christopher.Calhoun@gc.nh.gov",
+   "phone": "",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-christopher-herbert",
    "ch": "h",
    "name": "Christopher Herbert",
@@ -1519,6 +1909,32 @@
    "phone": "(603) 493-8265",
    "committees": [],
    "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-claire-holston",
+   "ch": "h",
+   "name": "Claire Holston",
+   "last": "Holston",
+   "first": "Claire",
+   "party": "D",
+   "county": "Hillsborough",
+   "d": "Hillsborough 43",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Hillsborough 43",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Claire.Holston@gc.nh.gov",
+   "phone": "(603) 321-5701",
+   "committees": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "h-claudine-burnham",
@@ -1610,7 +2026,7 @@
    "name": "Corinne Cascadden",
    "last": "Cascadden",
    "first": "Corinne",
-   "party": "d",
+   "party": "D",
    "county": "Coos",
    "d": "Coos 07",
    "link": "",
@@ -1655,6 +2071,32 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/409061.jpg",
    "first_seen": "2026-12-10",
    "left": "2026-08-19"
+  },
+  {
+   "id": "h-dale-fincher",
+   "ch": "h",
+   "name": "Dale Fincher",
+   "last": "Fincher",
+   "first": "Dale",
+   "party": "R",
+   "county": "Carroll",
+   "d": "Carroll 07",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Carroll 07",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Dale.Fincher@gc.nh.gov",
+   "phone": "(603) 261-2121",
+   "committees": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "h-dale-girard",
@@ -1768,7 +2210,7 @@
    "name": "Daniel Fitzpatrick",
    "last": "Fitzpatrick",
    "first": "Daniel",
-   "party": "d",
+   "party": "D",
    "county": "Strafford",
    "d": "Strafford 06",
    "link": "",
@@ -2547,6 +2989,32 @@
    "left": "2026-08-19"
   },
   {
+   "id": "h-donna-danis",
+   "ch": "h",
+   "name": "Donna Danis",
+   "last": "Danis",
+   "first": "Donna",
+   "party": "D",
+   "county": "Rockingham",
+   "d": "Rockingham 01",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Rockingham 01",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Donna.Danis@gc.nh.gov",
+   "phone": "",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-douglas-thomas",
    "ch": "h",
    "name": "Douglas Thomas",
@@ -2636,19 +3104,21 @@
    "county": "Cheshire",
    "d": "Cheshire 01",
    "link": "",
-   "current": false,
+   "current": true,
    "terms": [
     {
      "d": "Cheshire 01",
      "from": "2024-12-04",
-     "to": "2026-01-08"
+     "to": null
     }
    ],
    "since": "2024-12-04",
    "since_exact": false,
    "url": "https://gc.nh.gov/house/members/",
-   "first_seen": "2026-12-10",
-   "left": "2026-01-08"
+   "email": "Dylan.Germana@gc.nh.gov",
+   "phone": "(603) 762-8423",
+   "committees": [],
+   "first_seen": "2026-12-10"
   },
   {
    "id": "h-efstathia-booras",
@@ -2737,6 +3207,58 @@
    "first_seen": "2026-12-10"
   },
   {
+   "id": "h-ella-barrett",
+   "ch": "h",
+   "name": "Ella Barrett",
+   "last": "Barrett",
+   "first": "Ella",
+   "party": "D",
+   "county": "Grafton",
+   "d": "Grafton 09",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Grafton 09",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Ella.Barrett@gc.nh.gov",
+   "phone": "(603) 660-2949",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "h-ellen-boudreau",
+   "ch": "h",
+   "name": "Ellen Boudreau",
+   "last": "Boudreau",
+   "first": "Ellen",
+   "party": "D",
+   "county": "Hillsborough",
+   "d": "Hillsborough 39",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Hillsborough 39",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Ellen.Boudreau@gc.nh.gov",
+   "phone": "",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-ellen-read",
    "ch": "h",
    "name": "Ellen Read",
@@ -2793,6 +3315,32 @@
    "first_seen": "2026-12-10"
   },
   {
+   "id": "h-enna-grazier",
+   "ch": "h",
+   "name": "Enna Grazier",
+   "last": "Grazier",
+   "first": "Enna",
+   "party": "D",
+   "county": "Rockingham",
+   "d": "Rockingham 11",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Rockingham 11",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Enna.Grazier@gc.nh.gov",
+   "phone": "(617) 817-0698",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-eric-gallager",
    "ch": "h",
    "name": "Eric Gallager",
@@ -2817,6 +3365,32 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/409026.jpg",
    "first_seen": "2026-12-10",
    "left": "2026-08-19"
+  },
+  {
+   "id": "h-eric-hoffman",
+   "ch": "h",
+   "name": "Eric Hoffman",
+   "last": "Hoffman",
+   "first": "Eric",
+   "party": "D",
+   "county": "Belknap",
+   "d": "Belknap 05",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Belknap 05",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Eric.Hoffman@gc.nh.gov",
+   "phone": "(603) 803-3425",
+   "committees": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "h-eric-turer",
@@ -3275,6 +3849,32 @@
    "left": "2026-08-19"
   },
   {
+   "id": "h-george-kassas",
+   "ch": "h",
+   "name": "George Kassas",
+   "last": "Kassas",
+   "first": "George",
+   "party": "R",
+   "county": "Rockingham",
+   "d": "Rockingham 25",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Rockingham 25",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "George.Kassas@gc.nh.gov",
+   "phone": "",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-george-sykes",
    "ch": "h",
    "name": "George Sykes",
@@ -3433,6 +4033,32 @@
    "left": "2025-06-26"
   },
   {
+   "id": "h-greg-erskine",
+   "ch": "h",
+   "name": "Greg Erskine",
+   "last": "Erskine",
+   "first": "Greg",
+   "party": "D",
+   "county": "Hillsborough",
+   "d": "Hillsborough 22",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Hillsborough 22",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Greg.Erskine@gc.nh.gov",
+   "phone": "",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-gregory-hill",
    "ch": "h",
    "name": "Gregory Hill",
@@ -3515,6 +4141,32 @@
    "first_seen": "2026-12-15"
   },
   {
+   "id": "h-haley-carreau",
+   "ch": "h",
+   "name": "Haley Carreau",
+   "last": "Carreau",
+   "first": "Haley",
+   "party": "D",
+   "county": "Rockingham",
+   "d": "Rockingham 13",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Rockingham 13",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Haley.Carreau@gc.nh.gov",
+   "phone": "",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-harry-bean",
    "ch": "h",
    "name": "Harry Bean",
@@ -3593,6 +4245,32 @@
    "first_seen": "2026-12-10"
   },
   {
+   "id": "h-heather-deiner",
+   "ch": "h",
+   "name": "Heather Deiner",
+   "last": "Deiner",
+   "first": "Heather",
+   "party": "D",
+   "county": "Hillsborough",
+   "d": "Hillsborough 25",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Hillsborough 25",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Heather.Deiner@gc.nh.gov",
+   "phone": "(425) 327-1005",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-heather-raymond",
    "ch": "h",
    "name": "Heather Raymond",
@@ -3623,6 +4301,32 @@
    "first_seen": "2026-12-10"
   },
   {
+   "id": "h-heidi-jakoby",
+   "ch": "h",
+   "name": "Heidi Jakoby",
+   "last": "Jakoby",
+   "first": "Heidi",
+   "party": "D",
+   "county": "Hillsborough",
+   "d": "Hillsborough 38",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Hillsborough 38",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Heidi.Jakoby@gc.nh.gov",
+   "phone": "(603) 595-2069",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-henry-giasson",
    "ch": "h",
    "name": "Henry Giasson",
@@ -3647,6 +4351,32 @@
    "photo_missing": "2026-12-10",
    "first_seen": "2026-12-10",
    "left": "2026-08-19"
+  },
+  {
+   "id": "h-hollie-hesse",
+   "ch": "h",
+   "name": "Hollie Hesse",
+   "last": "Hesse",
+   "first": "Hollie",
+   "party": "D",
+   "county": "Rockingham",
+   "d": "Rockingham 13",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Rockingham 13",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Hollie.Hesse@gc.nh.gov",
+   "phone": "",
+   "committees": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "h-hope-damon",
@@ -3677,6 +4407,32 @@
     "Education Funding"
    ],
    "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-isaac-fernandez",
+   "ch": "h",
+   "name": "Isaac Fernandez",
+   "last": "Fernandez",
+   "first": "Isaac",
+   "party": "D",
+   "county": "Rockingham",
+   "d": "Rockingham 16",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Rockingham 16",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Isaac.Fernandez@gc.nh.gov",
+   "phone": "(603) 296-8800",
+   "committees": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "h-jaci-grote",
@@ -3751,6 +4507,32 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Jake.Abuhav@gc.nh.gov",
    "phone": "",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "h-james-caron",
+   "ch": "h",
+   "name": "James Caron",
+   "last": "Caron",
+   "first": "James",
+   "party": "D",
+   "county": "Hillsborough",
+   "d": "Hillsborough 13",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Hillsborough 13",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "James.Caron@gc.nh.gov",
+   "phone": "(603) 930-1985",
    "committees": [],
    "first_seen": "2026-12-22"
   },
@@ -4075,6 +4857,32 @@
    "left": "2026-08-19"
   },
   {
+   "id": "h-jamie-carreau",
+   "ch": "h",
+   "name": "Jamie Carreau",
+   "last": "Carreau",
+   "first": "Jamie",
+   "party": "D",
+   "county": "Rockingham",
+   "d": "Rockingham 13",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Rockingham 13",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Jamie.Carreau@gc.nh.gov",
+   "phone": "",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-jane-beaulieu",
    "ch": "h",
    "name": "Jane Beaulieu",
@@ -4099,6 +4907,32 @@
    "phone": "(603) 203-8440",
    "committees": [],
    "first_seen": "2026-12-15"
+  },
+  {
+   "id": "h-jane-cooper",
+   "ch": "h",
+   "name": "Jane Cooper",
+   "last": "Cooper",
+   "first": "Jane",
+   "party": "D",
+   "county": "Rockingham",
+   "d": "Rockingham 16",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Rockingham 16",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Jane.Cooper@gc.nh.gov",
+   "phone": "(603) 965-3113",
+   "committees": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "h-janet-lucas",
@@ -4196,7 +5030,7 @@
    "name": "Jason Janvrin",
    "last": "Janvrin",
    "first": "Jason",
-   "party": "r",
+   "party": "R",
    "county": "Rockingham",
    "d": "Rockingham 30",
    "link": "",
@@ -4357,6 +5191,60 @@
    "left": "2026-08-19"
   },
   {
+   "id": "h-jeff-kerr",
+   "ch": "h",
+   "name": "Jeff Kerr",
+   "last": "Kerr",
+   "first": "Jeff",
+   "party": "D",
+   "county": "Hillsborough",
+   "d": "Hillsborough 02",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Hillsborough 02",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Jeff.Kerr@gc.nh.gov",
+   "phone": "",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "h-jeffrey-goley",
+   "ch": "h",
+   "name": "Jeffrey Goley",
+   "last": "Goley",
+   "first": "Jeffrey",
+   "party": "D",
+   "county": "Hillsborough",
+   "d": "Hillsborough 21",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Hillsborough 21",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Jeff.Goley@gc.nh.gov",
+   "phone": "",
+   "committees": [
+    "Executive Departments and Administration"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-jeffrey-tenczar",
    "ch": "h",
    "name": "Jeffrey Tenczar",
@@ -4383,6 +5271,32 @@
    "phone": "",
    "committees": [],
    "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-jennie-gomarlo",
+   "ch": "h",
+   "name": "Jennie Gomarlo",
+   "last": "Gomarlo",
+   "first": "Jennie",
+   "party": "D",
+   "county": "Cheshire",
+   "d": "Cheshire 17",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Cheshire 17",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Jennie.Gomarlo@gc.nh.gov",
+   "phone": "(603) 313-3083",
+   "committees": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "h-jennifer-mandelbaum",
@@ -4829,6 +5743,32 @@
     "Public Works and Highways"
    ],
    "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-john-fitzgerald",
+   "ch": "h",
+   "name": "John Fitzgerald",
+   "last": "Fitzgerald",
+   "first": "John",
+   "party": "D",
+   "county": "Hillsborough",
+   "d": "Hillsborough 02",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Hillsborough 02",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "John.Fitzgerald@gc.nh.gov",
+   "phone": "",
+   "committees": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "h-john-hunt",
@@ -5607,6 +6547,32 @@
    "left": "2026-08-19"
   },
   {
+   "id": "h-karyn-battey",
+   "ch": "h",
+   "name": "Karyn Battey",
+   "last": "Battey",
+   "first": "Karyn",
+   "party": "D",
+   "county": "Hillsborough",
+   "d": "Hillsborough 29",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Hillsborough 29",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Karyn.Battey@gc.nh.gov",
+   "phone": "(603) 660-1079",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-kat-mcghee",
    "ch": "h",
    "name": "Kat McGhee",
@@ -5635,6 +6601,32 @@
     "Science, Technology and Energy"
    ],
    "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-kate-cook",
+   "ch": "h",
+   "name": "Kate Cook",
+   "last": "Cook",
+   "first": "Kate",
+   "party": "D",
+   "county": "Rockingham",
+   "d": "Rockingham 37",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Rockingham 37",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Kate.Cook@gc.nh.gov",
+   "phone": "(603) 205-1679",
+   "committees": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "h-kate-murray",
@@ -5739,6 +6731,32 @@
    "photo_missing": "2026-12-10",
    "first_seen": "2026-12-10",
    "left": "2026-08-19"
+  },
+  {
+   "id": "h-kathryn-brennan",
+   "ch": "h",
+   "name": "Kathryn Brennan",
+   "last": "Brennan",
+   "first": "Kathryn",
+   "party": "D",
+   "county": "Grafton",
+   "d": "Grafton 14",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Grafton 14",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Kathryn.Brennan@gc.nh.gov",
+   "phone": "",
+   "committees": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "h-kathy-staub",
@@ -6059,6 +7077,32 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/409150.jpg",
    "first_seen": "2026-12-10",
    "left": "2026-08-19"
+  },
+  {
+   "id": "h-larry-brown",
+   "ch": "h",
+   "name": "Larry Brown",
+   "last": "Brown",
+   "first": "Larry",
+   "party": "D",
+   "county": "Strafford",
+   "d": "Strafford 02",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Strafford 02",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Larry.Brown@gc.nh.gov",
+   "phone": "(603) 652-4306",
+   "committees": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "h-larry-gagne",
@@ -6521,6 +7565,58 @@
    "first_seen": "2026-12-10"
   },
   {
+   "id": "h-lisa-beaudoin",
+   "ch": "h",
+   "name": "Lisa Beaudoin",
+   "last": "Beaudoin",
+   "first": "Lisa",
+   "party": "D",
+   "county": "Merrimack",
+   "d": "Merrimack 18",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Merrimack 18",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Lisa.Beaudoin@gc.nh.gov",
+   "phone": "(603) 878-0459",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "h-lisa-brown",
+   "ch": "h",
+   "name": "Lisa Brown",
+   "last": "Brown",
+   "first": "Lisa",
+   "party": "D",
+   "county": "Merrimack",
+   "d": "Merrimack 28",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Merrimack 28",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Lisa.Brown@gc.nh.gov",
+   "phone": "(603) 496-2446",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-lisa-freeman",
    "ch": "h",
    "name": "Lisa Freeman",
@@ -6547,6 +7643,32 @@
    "phone": "",
    "committees": [],
    "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-lisa-gosselin",
+   "ch": "h",
+   "name": "Lisa Gosselin",
+   "last": "Gosselin",
+   "first": "Lisa",
+   "party": "D",
+   "county": "Sullivan",
+   "d": "Sullivan 06",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Sullivan 06",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Lisa.Gosselin@gc.nh.gov",
+   "phone": "(603) 748-0822",
+   "committees": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "h-lisa-mazur",
@@ -6737,12 +7859,38 @@
    "first_seen": "2026-12-10"
   },
   {
+   "id": "h-lorna-carlisle",
+   "ch": "h",
+   "name": "Lorna Carlisle",
+   "last": "Carlisle",
+   "first": "Lorna",
+   "party": "D",
+   "county": "Merrimack",
+   "d": "Merrimack 05",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Merrimack 05",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Lorna.Carlisle@gc.nh.gov",
+   "phone": "(603) 731-9579",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-lorrie-carey",
    "ch": "h",
    "name": "Lorrie Carey",
    "last": "Carey",
    "first": "Lorrie",
-   "party": "d",
+   "party": "D",
    "county": "Merrimack",
    "d": "Merrimack 01",
    "link": "",
@@ -6815,6 +7963,32 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/409020.jpg",
    "first_seen": "2026-12-10",
    "left": "2026-08-19"
+  },
+  {
+   "id": "h-lucas-coriaty",
+   "ch": "h",
+   "name": "Lucas Coriaty",
+   "last": "Coriaty",
+   "first": "Lucas",
+   "party": "D",
+   "county": "Merrimack",
+   "d": "Merrimack 10",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Merrimack 10",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Lucas.Coriaty@gc.nh.gov",
+   "phone": "",
+   "committees": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "h-lucius-parshall",
@@ -6954,6 +8128,32 @@
    "first_seen": "2026-12-10"
   },
   {
+   "id": "h-marc-bourassa",
+   "ch": "h",
+   "name": "Marc Bourassa",
+   "last": "Bourassa",
+   "first": "Marc",
+   "party": "D",
+   "county": "Grafton",
+   "d": "Grafton 10",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Grafton 10",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Marc.Bourassa@gc.nh.gov",
+   "phone": "(978) 968-0742",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-marc-plamondon",
    "ch": "h",
    "name": "Marc Plamondon",
@@ -7004,6 +8204,32 @@
    "photo_missing": "2026-12-10",
    "first_seen": "2026-12-10",
    "left": "2026-08-19"
+  },
+  {
+   "id": "h-marcia-hayward",
+   "ch": "h",
+   "name": "Marcia Hayward",
+   "last": "Hayward",
+   "first": "Marcia",
+   "party": "D",
+   "county": "Belknap",
+   "d": "Belknap 05",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Belknap 05",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Marcia.Hayward@gc.nh.gov",
+   "phone": "",
+   "committees": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "h-margaret-drye",
@@ -7058,6 +8284,32 @@
    "first_seen": "2026-12-15"
   },
   {
+   "id": "h-mariana-beer",
+   "ch": "h",
+   "name": "Mariana Beer",
+   "last": "Beer",
+   "first": "Mariana",
+   "party": "D",
+   "county": "Merrimack",
+   "d": "Merrimack 12",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Merrimack 12",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Mariana.Beer@gc.nh.gov",
+   "phone": "(603) 858-9494",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-marie-louise-bjelobrk",
    "ch": "h",
    "name": "Marie Louise Bjelobrk",
@@ -7110,6 +8362,32 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/376166.jpg",
    "first_seen": "2026-12-10",
    "left": "2026-08-19"
+  },
+  {
+   "id": "h-mark-evans",
+   "ch": "h",
+   "name": "Mark Evans",
+   "last": "Evans",
+   "first": "Mark",
+   "party": "R",
+   "county": "Coos",
+   "d": "Coos 05",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Coos 05",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Mark.Evans@gc.nh.gov",
+   "phone": "(603) 752-3800",
+   "committees": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "h-mark-mackenzie",
@@ -7360,6 +8638,32 @@
    "first_seen": "2026-12-10"
   },
   {
+   "id": "h-mary-freitas",
+   "ch": "h",
+   "name": "Mary Freitas",
+   "last": "Freitas",
+   "first": "Mary",
+   "party": "D",
+   "county": "Hillsborough",
+   "d": "Hillsborough 26",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Hillsborough 26",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Mary.Freitas@gc.nh.gov",
+   "phone": "(603) 622-9056",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-mary-georges",
    "ch": "h",
    "name": "Mary Georges",
@@ -7528,6 +8832,58 @@
    "left": "2026-08-19"
   },
   {
+   "id": "h-matthew-brooks",
+   "ch": "h",
+   "name": "Matthew Brooks",
+   "last": "Brooks",
+   "first": "Matthew",
+   "party": "R",
+   "county": "Rockingham",
+   "d": "Rockingham 09",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Rockingham 09",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Matthew.Brooks@gc.nh.gov",
+   "phone": "(339) 440-3048",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "h-matthew-brown",
+   "ch": "h",
+   "name": "Matthew Brown",
+   "last": "Brown",
+   "first": "Matthew",
+   "party": "D",
+   "county": "Hillsborough",
+   "d": "Hillsborough 12",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Hillsborough 12",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Matthew.Brown@gc.nh.gov",
+   "phone": "(603) 402-8850",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-matthew-coker",
    "ch": "h",
    "name": "Matthew Coker",
@@ -7554,6 +8910,32 @@
    "phone": "",
    "committees": [],
    "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-matthew-glavin",
+   "ch": "h",
+   "name": "Matthew Glavin",
+   "last": "Glavin",
+   "first": "Matthew",
+   "party": "D",
+   "county": "Rockingham",
+   "d": "Rockingham 13",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Rockingham 13",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Matthew.Glavin@gc.nh.gov",
+   "phone": "",
+   "committees": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "h-matthew-hicks",
@@ -7874,6 +9256,58 @@
    "left": "2026-08-19"
   },
   {
+   "id": "h-michael-farley",
+   "ch": "h",
+   "name": "Michael Farley",
+   "last": "Farley",
+   "first": "Michael",
+   "party": "D",
+   "county": "Hillsborough",
+   "d": "Hillsborough 15",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Hillsborough 15",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Michael.Farley@gc.nh.gov",
+   "phone": "(603) 396-6622",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "h-michael-fitzell",
+   "ch": "h",
+   "name": "Michael Fitzell",
+   "last": "Fitzell",
+   "first": "Michael",
+   "party": "D",
+   "county": "Hillsborough",
+   "d": "Hillsborough 15",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Hillsborough 15",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Michael.Fitzell@gc.nh.gov",
+   "phone": "",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-michael-granger",
    "ch": "h",
    "name": "Michael Granger",
@@ -7928,6 +9362,32 @@
    "phone": "(603) 942-8691",
    "committees": [],
    "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-michael-joseph",
+   "ch": "h",
+   "name": "Michael Joseph",
+   "last": "Joseph",
+   "first": "Michael",
+   "party": "D",
+   "county": "Hillsborough",
+   "d": "Hillsborough 03",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Hillsborough 03",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Michael.Joseph@gc.nh.gov",
+   "phone": "",
+   "committees": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "h-michael-moffett",
@@ -8004,6 +9464,58 @@
    "url": "https://gc.nh.gov/house/members/",
    "first_seen": "2026-12-10",
    "left": "2026-08-19"
+  },
+  {
+   "id": "h-michela-hites",
+   "ch": "h",
+   "name": "Michela Hites",
+   "last": "Hites",
+   "first": "Michela",
+   "party": "D",
+   "county": "Rockingham",
+   "d": "Rockingham 16",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Rockingham 16",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Michela.Hites@gc.nh.gov",
+   "phone": "(603) 548-1993",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "h-michele-buckley",
+   "ch": "h",
+   "name": "Michele Buckley",
+   "last": "Buckley",
+   "first": "Michele",
+   "party": "D",
+   "county": "Hillsborough",
+   "d": "Hillsborough 06",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Hillsborough 06",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Michele.Buckley@gc.nh.gov",
+   "phone": "",
+   "committees": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "h-mike-belcher",
@@ -8232,6 +9744,32 @@
    "first_seen": "2026-12-10"
   },
   {
+   "id": "h-nathan-giffard",
+   "ch": "h",
+   "name": "Nathan Giffard",
+   "last": "Giffard",
+   "first": "Nathan",
+   "party": "D",
+   "county": "Merrimack",
+   "d": "Merrimack 20",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Merrimack 20",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Nathan.Giffard@gc.nh.gov",
+   "phone": "(802) 444-1427",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-ned-raynolds",
    "ch": "h",
    "name": "Ned Raynolds",
@@ -8256,6 +9794,32 @@
    "photo_missing": "2026-12-10",
    "first_seen": "2026-12-10",
    "left": "2026-08-19"
+  },
+  {
+   "id": "h-nevin-dexter",
+   "ch": "h",
+   "name": "Nevin Dexter",
+   "last": "Dexter",
+   "first": "Nevin",
+   "party": "D",
+   "county": "Strafford",
+   "d": "Strafford 09",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Strafford 09",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Nevin.Dexter@gc.nh.gov",
+   "phone": "",
+   "committees": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "h-nicholas-bridle",
@@ -8507,6 +10071,32 @@
    "phone": "(603) 233-5888",
    "committees": [],
    "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-paul-goundrey",
+   "ch": "h",
+   "name": "Paul Goundrey",
+   "last": "Goundrey",
+   "first": "Paul",
+   "party": "D",
+   "county": "Grafton",
+   "d": "Grafton 06",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Grafton 06",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Paul.Goundrey@gc.nh.gov",
+   "phone": "(603) 667-1551",
+   "committees": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "h-paul-terry",
@@ -9031,6 +10621,58 @@
    "first_seen": "2026-12-22"
   },
   {
+   "id": "h-rebecca-boutin",
+   "ch": "h",
+   "name": "Rebecca Boutin",
+   "last": "Boutin",
+   "first": "Rebecca",
+   "party": "D",
+   "county": "Hillsborough",
+   "d": "Hillsborough 12",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Hillsborough 12",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Rebecca.Boutin@gc.nh.gov",
+   "phone": "",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "h-rich-green",
+   "ch": "h",
+   "name": "Rich Green",
+   "last": "Green",
+   "first": "Rich",
+   "party": "D",
+   "county": "Hillsborough",
+   "d": "Hillsborough 09",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Hillsborough 09",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Rich.Green@gc.nh.gov",
+   "phone": "(603) 809-7315",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-rich-nalevanko",
    "ch": "h",
    "name": "Rich Nalevanko",
@@ -9163,6 +10805,32 @@
    "left": "2026-08-19"
   },
   {
+   "id": "h-rick-faulconer",
+   "ch": "h",
+   "name": "Rick Faulconer",
+   "last": "Faulconer",
+   "first": "Rick",
+   "party": "D",
+   "county": "Rockingham",
+   "d": "Rockingham 20",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Rockingham 20",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Rick.Faulconer@gc.nh.gov",
+   "phone": "(617) 595-6140",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-rick-ladd",
    "ch": "h",
    "name": "Rick Ladd",
@@ -9239,6 +10907,32 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/409264.jpg",
    "first_seen": "2026-12-10",
    "left": "2026-08-19"
+  },
+  {
+   "id": "h-rob-fox",
+   "ch": "h",
+   "name": "Rob Fox",
+   "last": "Fox",
+   "first": "Rob",
+   "party": "D",
+   "county": "Hillsborough",
+   "d": "Hillsborough 17",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Hillsborough 17",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Rob.Fox@gc.nh.gov",
+   "phone": "",
+   "committees": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "h-robert-harb",
@@ -9513,6 +11207,58 @@
    "first_seen": "2026-12-10"
   },
   {
+   "id": "h-samuel-chouinard",
+   "ch": "h",
+   "name": "Samuel Chouinard",
+   "last": "Chouinard",
+   "first": "Samuel",
+   "party": "D",
+   "county": "Strafford",
+   "d": "Strafford 15",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Strafford 15",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Samuel.Chouinard@gc.nh.gov",
+   "phone": "(603) 988-8389",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "h-samuel-deering",
+   "ch": "h",
+   "name": "Samuel Deering",
+   "last": "Deering",
+   "first": "Samuel",
+   "party": "D",
+   "county": "Sullivan",
+   "d": "Sullivan 08",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Sullivan 08",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Samuel.Deering@gc.nh.gov",
+   "phone": "(859) 760-3151",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-samuel-farrington",
    "ch": "h",
    "name": "Samuel Farrington",
@@ -9537,6 +11283,32 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/409229.jpg",
    "first_seen": "2026-12-10",
    "left": "2026-08-19"
+  },
+  {
+   "id": "h-samuel-hoehn",
+   "ch": "h",
+   "name": "Samuel Hoehn",
+   "last": "Hoehn",
+   "first": "Samuel",
+   "party": "R",
+   "county": "Coos",
+   "d": "Coos 01",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Coos 01",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Sam.Hoehn@gc.nh.gov",
+   "phone": "(603) 307-8878",
+   "committees": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "h-sandra-panek",
@@ -9673,6 +11445,32 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/409214.jpg",
    "first_seen": "2026-12-10",
    "left": "2026-08-19"
+  },
+  {
+   "id": "h-scott-burns",
+   "ch": "h",
+   "name": "Scott Burns",
+   "last": "Burns",
+   "first": "Scott",
+   "party": "D",
+   "county": "Merrimack",
+   "d": "Merrimack 03",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Merrimack 03",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Scott.Burns@gc.nh.gov",
+   "phone": "(603) 203-7727",
+   "committees": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "h-sean-durkin",
@@ -10131,6 +11929,58 @@
    "left": "2026-08-19"
   },
   {
+   "id": "h-steven-brown",
+   "ch": "h",
+   "name": "Steven Brown",
+   "last": "Brown",
+   "first": "Steven",
+   "party": "R",
+   "county": "Carroll",
+   "d": "Carroll 05",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Carroll 05",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Steven.Brown@gc.nh.gov",
+   "phone": "(603) 387-3517",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "h-steven-jones",
+   "ch": "h",
+   "name": "Steven Jones",
+   "last": "Jones",
+   "first": "Steven",
+   "party": "D",
+   "county": "Rockingham",
+   "d": "Rockingham 11",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Rockingham 11",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Steven.Jones@gc.nh.gov",
+   "phone": "(603) 418-8660",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-steven-kesselring",
    "ch": "h",
    "name": "Steven Kesselring",
@@ -10401,6 +12251,32 @@
    "first_seen": "2026-12-10"
   },
   {
+   "id": "h-suzanne-beaulieu",
+   "ch": "h",
+   "name": "Suzanne Beaulieu",
+   "last": "Beaulieu",
+   "first": "Suzanne",
+   "party": "D",
+   "county": "Hillsborough",
+   "d": "Hillsborough 03",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Hillsborough 03",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Suzanne.Beaulieu@gc.nh.gov",
+   "phone": "(603) 493-8656",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-suzanne-chretien",
    "ch": "h",
    "name": "Suzanne Chretien",
@@ -10477,6 +12353,32 @@
    "left": "2026-08-19"
   },
   {
+   "id": "h-ted-combes",
+   "ch": "h",
+   "name": "Ted Combes",
+   "last": "Combes",
+   "first": "Ted",
+   "party": "D",
+   "county": "Rockingham",
+   "d": "Rockingham 16",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Rockingham 16",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Ted.Combes@gc.nh.gov",
+   "phone": "(603) 867-2017",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-ted-gorski",
    "ch": "h",
    "name": "Ted Gorski",
@@ -10501,6 +12403,32 @@
    "photo_missing": "2026-12-10",
    "first_seen": "2026-12-10",
    "left": "2026-08-19"
+  },
+  {
+   "id": "h-teri-harkins",
+   "ch": "h",
+   "name": "Teri Harkins",
+   "last": "Harkins",
+   "first": "Teri",
+   "party": "D",
+   "county": "Hillsborough",
+   "d": "Hillsborough 42",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Hillsborough 42",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Teri.Harkins@gc.nh.gov",
+   "phone": "",
+   "committees": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "h-terri-o-rorke",
@@ -10851,6 +12779,34 @@
    "left": "2026-08-19"
   },
   {
+   "id": "h-timothy-egan",
+   "ch": "h",
+   "name": "Timothy Egan",
+   "last": "Egan",
+   "first": "Timothy",
+   "party": "D",
+   "county": "Grafton",
+   "d": "Grafton 01",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Grafton 01",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Timothy.Egan@gc.nh.gov",
+   "phone": "(617) 201-6462",
+   "committees": [
+    "Fish and Game and Marine Resources"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-timothy-horrigan",
    "ch": "h",
    "name": "Timothy Horrigan",
@@ -10907,6 +12863,32 @@
     "Labor, Industrial and Rehabilitative Services"
    ],
    "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-todd-fahey",
+   "ch": "h",
+   "name": "Todd Fahey",
+   "last": "Fahey",
+   "first": "Todd",
+   "party": "D",
+   "county": "Hillsborough",
+   "d": "Hillsborough 02",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Hillsborough 02",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Todd.Fahey@gc.nh.gov",
+   "phone": "(603) 738-0346",
+   "committees": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "h-tom-ahlborn-hsu",
@@ -11013,6 +12995,32 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/408962.jpg",
    "first_seen": "2026-12-10",
    "left": "2026-08-19"
+  },
+  {
+   "id": "h-tommy-katsiantonis",
+   "ch": "h",
+   "name": "Tommy Katsiantonis",
+   "last": "Katsiantonis",
+   "first": "Tommy",
+   "party": "D",
+   "county": "Hillsborough",
+   "d": "Hillsborough 39",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Hillsborough 39",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Tommy.Katsiantonis@gc.nh.gov",
+   "phone": "(603) 627-9652",
+   "committees": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "h-toni-weinstein",
@@ -11259,6 +13267,32 @@
    "left": "2026-08-19"
   },
   {
+   "id": "h-vivian-hall",
+   "ch": "h",
+   "name": "Vivian Hall",
+   "last": "Hall",
+   "first": "Vivian",
+   "party": "D",
+   "county": "Merrimack",
+   "d": "Merrimack 03",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Merrimack 03",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "",
+   "phone": "(503) 849-6370",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-w-gordon-allen",
    "ch": "h",
    "name": "W. Gordon Allen",
@@ -11281,6 +13315,32 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Gordon.Allen@gc.nh.gov",
    "phone": "(603) 588-2742",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "h-w-packy-campbell",
+   "ch": "h",
+   "name": "W Packy Campbell",
+   "last": "Campbell",
+   "first": "W Packy",
+   "party": "R",
+   "county": "Strafford",
+   "d": "Strafford 01",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Strafford 01",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Packy.Campbell@gc.nh.gov",
+   "phone": "(603) 765-9101",
    "committees": [],
    "first_seen": "2026-12-22"
   },
@@ -11311,6 +13371,32 @@
    "phone": "",
    "committees": [],
    "first_seen": "2026-12-10"
+  },
+  {
+   "id": "h-ward-galanis",
+   "ch": "h",
+   "name": "Ward Galanis",
+   "last": "Galanis",
+   "first": "Ward",
+   "party": "D",
+   "county": "Rockingham",
+   "d": "Rockingham 29",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Rockingham 29",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Ward.Galanis@gc.nh.gov",
+   "phone": "(603) 892-1169",
+   "committees": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "h-wayne-burton",
@@ -11479,6 +13565,58 @@
    "first_seen": "2026-12-10"
   },
   {
+   "id": "h-will-huebner",
+   "ch": "h",
+   "name": "Will Huebner",
+   "last": "Huebner",
+   "first": "Will",
+   "party": "R",
+   "county": "Rockingham",
+   "d": "Rockingham 02",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Rockingham 02",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Will.Huebner@gc.nh.gov",
+   "phone": "(443) 350-1141",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "h-will-hurley",
+   "ch": "h",
+   "name": "Will Hurley",
+   "last": "Hurley",
+   "first": "Will",
+   "party": "D",
+   "county": "Strafford",
+   "d": "Strafford 12",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Strafford 12",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Will.Hurley@gc.nh.gov",
+   "phone": "",
+   "committees": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "h-william-dolan",
    "ch": "h",
    "name": "William Dolan",
@@ -11503,6 +13641,32 @@
    "photo_missing": "2026-12-10",
    "first_seen": "2026-12-10",
    "left": "2026-08-19"
+  },
+  {
+   "id": "h-william-fessenden",
+   "ch": "h",
+   "name": "William Fessenden",
+   "last": "Fessenden",
+   "first": "William",
+   "party": "D",
+   "county": "Strafford",
+   "d": "Strafford 05",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Strafford 05",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "William.Fessenden@gc.nh.gov",
+   "phone": "(603) 682-1123",
+   "committees": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "h-william-palmer",
@@ -11555,6 +13719,32 @@
    "photo_missing": "2026-12-10",
    "first_seen": "2026-12-10",
    "left": "2026-08-19"
+  },
+  {
+   "id": "h-zoe-hill",
+   "ch": "h",
+   "name": "Zoe Hill",
+   "last": "Hill",
+   "first": "Zoe",
+   "party": "D",
+   "county": "Grafton",
+   "d": "Grafton 15",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Grafton 15",
+     "from": "2026-12-22",
+     "to": null
+    }
+   ],
+   "since": "2026-12-22",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Zoe.Hill@gc.nh.gov",
+   "phone": "(603) 276-0335",
+   "committees": [],
+   "first_seen": "2026-12-22"
   },
   {
    "id": "h-zoe-manos",

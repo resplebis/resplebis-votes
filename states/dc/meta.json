@@ -1999,58 +1999,14 @@
    "PR26-0868|2026-12-15|Final Reading|Voice Vote": 1996
   }
  },
- "held": {
-  "2025cp26:c-828": {
-   "since": "2026-12-19",
-   "ch": "c",
-   "seq": 828,
-   "session": "2025cp26",
-   "url": "https://lims.dccouncil.gov/Legislation/PR26-0272",
-   "seen": true,
-   "why": "PR26-0272, Final Reading on 2025-12-02: the record lists a member twice",
-   "label": "PR26-0272 (2025-12-02)"
-  },
-  "2025cp26:c-1804": {
-   "since": "2026-12-21",
-   "ch": "c",
-   "seq": 1804,
-   "session": "2025cp26",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0026",
-   "seen": true,
-   "why": "B26-0026, First Reading, CC on 2026-12-01: the record lists a member twice",
-   "label": "B26-0026 (2026-12-01)"
-  },
-  "2025cp26:c-1903": {
-   "since": "2026-12-22",
-   "ch": "c",
-   "seq": 1903,
-   "session": "2025cp26",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0324",
-   "seen": true,
-   "why": "B26-0324, Final Reading, CC on 2026-12-15: the record lists a member twice",
-   "label": "B26-0324 (2026-12-15)"
-  },
-  "2025cp26:c-1902": {
-   "since": "2026-12-22",
-   "ch": "c",
-   "seq": 1902,
-   "session": "2025cp26",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0026",
-   "seen": true,
-   "why": "B26-0026, Final Reading, CC on 2026-12-15: the record lists a member twice",
-   "label": "B26-0026 (2026-12-15)"
-  }
- },
+ "held": {},
  "sessions": {
   "2025cp26": {
-   "votes": 1695,
+   "votes": 1699,
    "checked": "2026-12-22"
   }
  },
  "unknown_members": [],
- "last_checked": "2026-12-22T11:00:28+00:00",
- "problems": [
-  "B26-0324 Final Reading, CC on 2026-12-15: the Council's record lists a member twice; left out and listed on the page",
-  "B26-0026 Final Reading, CC on 2026-12-15: the Council's record lists a member twice; left out and listed on the page"
- ]
+ "last_checked": "2026-12-22T14:55:27+00:00",
+ "problems": []
 }
