@@ -6250,11 +6250,12 @@
    "position": "",
    "url": "https://www.palegis.us/house/members/bio/2020/rep-k-harris",
    "photo_url": "https://www.palegis.us/resources/images/members/300/2020.jpg",
-   "current": true,
+   "current": false,
    "last_seen": "2026-12-22",
    "photo_from": "https://www.palegis.us/resources/images/members/300/2020.jpg",
    "details_checked": "2026-12-16",
-   "title": null
+   "title": null,
+   "left": "2026-12-22"
   },
   {
    "id": "h2073",

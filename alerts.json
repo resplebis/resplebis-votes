@@ -1,5 +1,146 @@
 {
  "sources": {},
- "held": {},
+ "held": {
+  "Maryland": {},
+  "Virginia": {},
+  "D.C.": {},
+  "Delaware": {},
+  "New Jersey": {},
+  "Pennsylvania": {},
+  "New York": {},
+  "North Carolina": {},
+  "South Carolina": {},
+  "Georgia": {},
+  "Florida": {
+   "2026rs:h-2026-03-13-14:29-399": {
+    "since": "2026-12-22",
+    "label": "House vote on HB 399, March 13, 2026 (73–27)",
+    "told": true
+   }
+  },
+  "Connecticut": {},
+  "Rhode Island": {
+   "2026s5": {
+    "since": "2026-12-22",
+    "label": "Senate roll call 5 on S 2067, Jan. 13, 2026",
+    "told": true
+   },
+   "2026s449": {
+    "since": "2026-12-22",
+    "label": "Senate roll call 449 on H 7127, June 9, 2026",
+    "told": true
+   },
+   "2026s452": {
+    "since": "2026-12-22",
+    "label": "Senate roll call 452 on H 7127, June 9, 2026",
+    "told": true
+   },
+   "2026s500": {
+    "since": "2026-12-22",
+    "label": "Senate roll call 500 on S 3339, June 9, 2026",
+    "told": true
+   },
+   "2026s502": {
+    "since": "2026-12-22",
+    "label": "Senate roll call 502 on H 7265, June 9, 2026",
+    "told": true
+   },
+   "2026s685": {
+    "since": "2026-12-22",
+    "label": "Senate roll call 685 on H 7434, June 11, 2026",
+    "told": true
+   },
+   "2025s16": {
+    "since": "2026-12-22",
+    "label": "Senate roll call 16 on S 12, Jan. 28, 2025",
+    "told": true
+   },
+   "2025h202": {
+    "since": "2026-12-22",
+    "label": "House roll call 202 on H 6306, May 22, 2025",
+    "told": true
+   },
+   "2025s356": {
+    "since": "2026-12-22",
+    "label": "Senate roll call 356 on S 615, June 10, 2025",
+    "told": true
+   },
+   "2025h426": {
+    "since": "2026-12-22",
+    "label": "House roll call 426 on H 5076, June 17, 2025",
+    "told": true
+   },
+   "2025s517": {
+    "since": "2026-12-22",
+    "label": "Senate roll call 517 on S 359, June 20, 2025",
+    "told": true
+   }
+  },
+  "Massachusetts": {},
+  "Maine": {},
+  "Vermont": {
+   "2025rs-h-20260313-1": {
+    "since": "2026-12-22",
+    "label": "House Journal, March 13, 2026, roll call 1",
+    "told": true
+   }
+  },
+  "New Hampshire": {
+   "2025rs-s-74": {
+    "since": "2026-12-22",
+    "label": "Senate roll call 74, May 15, 2025",
+    "told": true
+   },
+   "2026rs-s-62": {
+    "since": "2026-12-22",
+    "label": "Senate roll call 62, May 14, 2026",
+    "told": true
+   }
+  },
+  "West Virginia": {
+   "2025rs-h-525": {
+    "since": "2026-12-22",
+    "label": "House roll call 525, April 11, 2025",
+    "told": true
+   },
+   "2025rs-s-512": {
+    "since": "2026-12-22",
+    "label": "Senate roll call 512, April 11, 2025",
+    "told": true
+   },
+   "2026rs-h-168": {
+    "since": "2026-12-22",
+    "label": "House roll call 168, Feb. 24, 2026",
+    "told": true
+   },
+   "2026rs-h-575": {
+    "since": "2026-12-22",
+    "label": "House roll call 575, March 13, 2026",
+    "told": true
+   },
+   "2026rs-h-695": {
+    "since": "2026-12-22",
+    "label": "House roll call 695, March 14, 2026",
+    "told": true
+   },
+   "2026rs-s-286": {
+    "since": "2026-12-22",
+    "label": "Senate roll call 286, March 2, 2026",
+    "told": true
+   },
+   "2026rs-s-576": {
+    "since": "2026-12-22",
+    "label": "Senate roll call 576, March 13, 2026",
+    "told": true
+   }
+  },
+  "Ohio": {
+   "2025rs-s-hb519-20260930": {
+    "since": "2026-12-22",
+    "label": "Senate vote on HB 519, Sept. 30, 2026",
+    "told": true
+   }
+  }
+ },
  "told": {}
 }
