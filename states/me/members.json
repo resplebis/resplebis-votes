@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23",
+ "checked": "2026-12-22",
  "members": [
   {
    "id": "h-lucien-daigle",
@@ -42,7 +42,7 @@
    "legs": [
     133
    ],
-   "name": "Theriault, Austin L.",
+   "name": "Austin Theriault",
    "party": "R",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1453",
    "committees": [
@@ -81,7 +81,7 @@
     132,
     133
    ],
-   "name": "Albert, Roger C.",
+   "name": "Roger Albert",
    "party": "R",
    "town": "Madawaska",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1454",
@@ -175,42 +175,6 @@
    "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/d459a446-cfe0-45cf-9120-e4c5bb2f84d9_BernardNEW.jpg"
   },
   {
-   "id": "h-bernard-sue",
-   "ch": "h",
-   "first_seen": "2026-12-23",
-   "dist": {
-    "133": "3"
-   },
-   "legs": [
-    133
-   ],
-   "name": "Bernard, Sue",
-   "party": "R",
-   "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1445",
-   "committees": [
-    "Appropriations and Financial Affairs"
-   ],
-   "town": "Fort Fairfield",
-   "county": "",
-   "email": "sue.bernard@legislature.maine.gov",
-   "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/d459a446-cfe0-45cf-9120-e4c5bb2f84d9_BernardNEW.jpg",
-   "terms": [
-    {
-     "d": "3",
-     "from": "2026-12-23",
-     "to": null
-    }
-   ],
-   "current": true,
-   "d": "3",
-   "since": "2026-12-23",
-   "since_exact": false,
-   "last": "Sue",
-   "role": "",
-   "phone": "(207) 210-0518",
-   "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/d459a446-cfe0-45cf-9120-e4c5bb2f84d9_BernardNEW.jpg"
-  },
-  {
    "id": "h-timothy-guerrette",
    "ch": "h",
    "first_seen": "2026-12-09",
@@ -223,7 +187,7 @@
     132,
     133
    ],
-   "name": "Guerrette, Timothy C.",
+   "name": "Timothy Guerrette",
    "party": "R",
    "town": "Caribou",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1456",
@@ -290,7 +254,7 @@
    "legs": [
     133
    ],
-   "name": "Carlisle, Douglas C. Jr.",
+   "name": "Douglas Carlisle",
    "party": "R",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3143",
    "committees": [
@@ -328,7 +292,7 @@
     132,
     133
    ],
-   "name": "Ardell, Donald J.",
+   "name": "Donald Ardell",
    "party": "R",
    "town": "Monticello",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1457",
@@ -397,7 +361,7 @@
    "legs": [
     133
    ],
-   "name": "Craine, Jantzen S.",
+   "name": "Jantzen Craine",
    "party": "R",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3144",
    "committees": [
@@ -436,7 +400,7 @@
     132,
     133
    ],
-   "name": "Quint, Tracy L.",
+   "name": "Tracy Quint",
    "party": "R",
    "town": "Hodgdon",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1443",
@@ -476,7 +440,7 @@
     132,
     133
    ],
-   "name": "Mingo, Arthur K.",
+   "name": "Arthur Mingo",
    "party": "R",
    "town": "Calais",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3107",
@@ -515,7 +479,7 @@
     132,
     133
    ],
-   "name": "Tuell, William R.",
+   "name": "William Tuell",
    "party": "R",
    "town": "East Machias",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/49",
@@ -583,42 +547,6 @@
    "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/0cea9b69-973d-411d-bbd7-b5c6e1e6d559_TSTROUT.jpg"
   },
   {
-   "id": "h-strout-tiffany",
-   "ch": "h",
-   "first_seen": "2026-12-23",
-   "dist": {
-    "133": "11"
-   },
-   "legs": [
-    133
-   ],
-   "name": "Strout, Tiffany",
-   "party": "R",
-   "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1459",
-   "committees": [
-    "(Ranking) Marine Resources"
-   ],
-   "town": "Harrington",
-   "county": "",
-   "email": "tiffany.strout@legislature.maine.gov",
-   "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/0cea9b69-973d-411d-bbd7-b5c6e1e6d559_TSTROUT.jpg",
-   "terms": [
-    {
-     "d": "11",
-     "from": "2026-12-23",
-     "to": null
-    }
-   ],
-   "current": true,
-   "d": "11",
-   "since": "2026-12-23",
-   "since_exact": false,
-   "last": "Tiffany",
-   "role": "",
-   "phone": "(207) 598-7043",
-   "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/0cea9b69-973d-411d-bbd7-b5c6e1e6d559_TSTROUT.jpg"
-  },
-  {
    "id": "h-billy-bob-faulkingham",
    "ch": "h",
    "first_seen": "2026-12-09",
@@ -659,7 +587,7 @@
    "legs": [
     133
    ],
-   "name": "Hart, Thomas A. Jr.",
+   "name": "Thomas Hart",
    "party": "R",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3145",
    "committees": [
@@ -698,7 +626,7 @@
     132,
     133
    ],
-   "name": "White, Russell P.",
+   "name": "Russell White",
    "party": "R",
    "town": "Ellsworth",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3108",
@@ -765,42 +693,6 @@
    "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/7f48b5b1-9cba-448b-9e34-82e1b8f3faae_Friedmann-2024.jpg"
   },
   {
-   "id": "h-friedmann-gary",
-   "ch": "h",
-   "first_seen": "2026-12-23",
-   "dist": {
-    "133": "14"
-   },
-   "legs": [
-    133
-   ],
-   "name": "Friedmann, Gary",
-   "party": "D",
-   "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3109",
-   "committees": [
-    "Taxation"
-   ],
-   "town": "Bar Harbor",
-   "county": "",
-   "email": "gary.friedmann@legislature.maine.gov",
-   "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/7f48b5b1-9cba-448b-9e34-82e1b8f3faae_Friedmann-2024.jpg",
-   "terms": [
-    {
-     "d": "14",
-     "from": "2026-12-23",
-     "to": null
-    }
-   ],
-   "current": true,
-   "d": "14",
-   "since": "2026-12-23",
-   "since_exact": false,
-   "last": "Gary",
-   "role": "",
-   "phone": "(207) 460-7362",
-   "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/7f48b5b1-9cba-448b-9e34-82e1b8f3faae_Friedmann-2024.jpg"
-  },
-  {
    "id": "h-holly-eaton",
    "ch": "h",
    "first_seen": "2026-12-09",
@@ -813,7 +705,7 @@
     132,
     133
    ],
-   "name": "Eaton, Holly R.",
+   "name": "Holly Eaton",
    "party": "D",
    "town": "Deer Isle",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1461",
@@ -853,7 +745,7 @@
     132,
     133
    ],
-   "name": "Milliken, Nina A.",
+   "name": "Nina Milliken",
    "party": "D",
    "town": "Blue Hill",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1462",
@@ -892,7 +784,7 @@
     132,
     133
    ],
-   "name": "Bishop, Steven M.",
+   "name": "Steven Bishop",
    "party": "R",
    "town": "Bucksport",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3110",
@@ -931,7 +823,7 @@
     132,
     133
    ],
-   "name": "McIntyre, Mathew D.",
+   "name": "Mathew McIntyre",
    "party": "R",
    "town": "Lowell",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3111",
@@ -971,7 +863,7 @@
     132,
     133
    ],
-   "name": "Campbell, Richard H.",
+   "name": "Richard Campbell",
    "party": "R",
    "town": "Orrington",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/21",
@@ -1038,42 +930,6 @@
    "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/a31122dd-471d-4559-87f1-10116dfd5bfb_OHalloran-2024.jpg"
   },
   {
-   "id": "h-o-halloran-dani-l",
-   "ch": "h",
-   "first_seen": "2026-12-23",
-   "dist": {
-    "133": "20"
-   },
-   "legs": [
-    133
-   ],
-   "name": "O'Halloran, Dani L.",
-   "party": "D",
-   "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3112",
-   "committees": [
-    "Judiciary"
-   ],
-   "town": "Brewer",
-   "county": "",
-   "email": "Dani.OHalloran@legislature.maine.gov",
-   "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/a31122dd-471d-4559-87f1-10116dfd5bfb_OHalloran-2024.jpg",
-   "terms": [
-    {
-     "d": "20",
-     "from": "2026-12-23",
-     "to": null
-    }
-   ],
-   "current": true,
-   "d": "20",
-   "since": "2026-12-23",
-   "since_exact": false,
-   "last": "L.",
-   "role": "",
-   "phone": "(207) 745-4499",
-   "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/a31122dd-471d-4559-87f1-10116dfd5bfb_OHalloran-2024.jpg"
-  },
-  {
    "id": "h-ambureen-rana",
    "ch": "h",
    "first_seen": "2026-12-09",
@@ -1113,42 +969,6 @@
    "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/1f89f046-4256-4341-9236-68c67e6efd77_ARANA.jpg"
   },
   {
-   "id": "h-rana-ambureen",
-   "ch": "h",
-   "first_seen": "2026-12-23",
-   "dist": {
-    "133": "21"
-   },
-   "legs": [
-    133
-   ],
-   "name": "Rana, Ambureen",
-   "party": "D",
-   "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1464",
-   "committees": [
-    "(Chair) Elections"
-   ],
-   "town": "Bangor",
-   "county": "",
-   "email": "ambureen.rana@legislature.maine.gov",
-   "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/1f89f046-4256-4341-9236-68c67e6efd77_ARANA.jpg",
-   "terms": [
-    {
-     "d": "21",
-     "from": "2026-12-23",
-     "to": null
-    }
-   ],
-   "current": true,
-   "d": "21",
-   "since": "2026-12-23",
-   "since_exact": false,
-   "last": "Ambureen",
-   "role": "",
-   "phone": "(207) 350-5081",
-   "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/1f89f046-4256-4341-9236-68c67e6efd77_ARANA.jpg"
-  },
-  {
    "id": "h-laura-supica",
    "ch": "h",
    "first_seen": "2026-12-09",
@@ -1161,7 +981,7 @@
     132,
     133
    ],
-   "name": "Supica, Laura D.",
+   "name": "Laura Supica",
    "party": "D",
    "town": "Bangor",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1438",
@@ -1228,7 +1048,7 @@
    "legs": [
     133
    ],
-   "name": "Kornfield, Victoria P.",
+   "name": "Victoria Kornfield",
    "party": "D",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/97",
    "committees": [
@@ -1295,42 +1115,6 @@
    "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/2c8093b5-54a4-4729-881d-dfa0a55451b2_Faircloth-S-2026.jpg"
   },
   {
-   "id": "h-faircloth-sean",
-   "ch": "h",
-   "first_seen": "2026-12-23",
-   "dist": {
-    "133": "24"
-   },
-   "legs": [
-    133
-   ],
-   "name": "Faircloth, Sean",
-   "party": "D",
-   "url": "https://legislature.maine.gov/house/MemberProfiles/Details/430",
-   "committees": [
-    "(Chair) Taxation"
-   ],
-   "town": "Bangor",
-   "county": "",
-   "email": "Sean.Faircloth@legislature.maine.gov",
-   "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/2c8093b5-54a4-4729-881d-dfa0a55451b2_Faircloth-S-2026.jpg",
-   "terms": [
-    {
-     "d": "24",
-     "from": "2026-12-23",
-     "to": null
-    }
-   ],
-   "current": true,
-   "d": "24",
-   "since": "2026-12-23",
-   "since_exact": false,
-   "last": "Sean",
-   "role": "",
-   "phone": "(207) 307-9868",
-   "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/2c8093b5-54a4-4729-881d-dfa0a55451b2_Faircloth-S-2026.jpg"
-  },
-  {
    "id": "h-laurie-osher",
    "ch": "h",
    "first_seen": "2026-12-09",
@@ -1371,43 +1155,6 @@
    "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/381582f2-ad50-485e-aafb-46652020e404_losher-2024.jpg"
   },
   {
-   "id": "h-osher-laurie",
-   "ch": "h",
-   "first_seen": "2026-12-23",
-   "dist": {
-    "133": "25"
-   },
-   "legs": [
-    133
-   ],
-   "name": "Osher, Laurie",
-   "party": "D",
-   "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1436",
-   "committees": [
-    "Energy, Utilities and Technology",
-    "Environment and Natural Resources"
-   ],
-   "town": "Orono",
-   "county": "",
-   "email": "Laurie.Osher@legislature.maine.gov",
-   "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/381582f2-ad50-485e-aafb-46652020e404_losher-2024.jpg",
-   "terms": [
-    {
-     "d": "25",
-     "from": "2026-12-23",
-     "to": null
-    }
-   ],
-   "current": true,
-   "d": "25",
-   "since": "2026-12-23",
-   "since_exact": false,
-   "last": "Laurie",
-   "role": "",
-   "phone": "(207) 944-6743",
-   "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/381582f2-ad50-485e-aafb-46652020e404_losher-2024.jpg"
-  },
-  {
    "id": "h-james-dill",
    "ch": "h",
    "first_seen": "2026-12-09",
@@ -1420,7 +1167,7 @@
     132,
     133
    ],
-   "name": "Dill, James F.",
+   "name": "James Dill",
    "party": "D",
    "town": "Old Town",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/253",
@@ -1515,41 +1262,6 @@
    "phone": "(207) 360-9051"
   },
   {
-   "id": "h-giles-david",
-   "ch": "h",
-   "first_seen": "2026-12-23",
-   "dist": {
-    "133": "27"
-   },
-   "legs": [
-    133
-   ],
-   "name": "Giles, David",
-   "party": "R",
-   "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3146",
-   "committees": [
-    "Judiciary"
-   ],
-   "town": "Corinth",
-   "county": "",
-   "email": "david.giles@legislature.maine.gov",
-   "photo_src": "",
-   "terms": [
-    {
-     "d": "27",
-     "from": "2026-12-23",
-     "to": null
-    }
-   ],
-   "current": true,
-   "d": "27",
-   "since": "2026-12-23",
-   "since_exact": false,
-   "last": "David",
-   "role": "",
-   "phone": "(207) 360-9051"
-  },
-  {
    "id": "h-irene-gifford",
    "ch": "h",
    "first_seen": "2026-12-09",
@@ -1562,7 +1274,7 @@
     132,
     133
    ],
-   "name": "Gifford, Irene A.",
+   "name": "Irene Gifford",
    "party": "R",
    "town": "Lincoln",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1465",
@@ -1632,7 +1344,7 @@
     132,
     133
    ],
-   "name": "Theriault, Nancy J.",
+   "name": "Nancy Theriault",
    "party": "R",
    "town": "Millinocket",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3142",
@@ -1671,7 +1383,7 @@
     132,
     133
    ],
-   "name": "White, James L.",
+   "name": "James White",
    "party": "R",
    "town": "Guilford",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1466",
@@ -1739,7 +1451,7 @@
    "legs": [
     133
    ],
-   "name": "Torbett, Andrew R.",
+   "name": "Andrew Torbett",
    "party": "R",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3147",
    "committees": [
@@ -1806,7 +1518,7 @@
    "legs": [
     133
    ],
-   "name": "Lancaster, Shawn L.",
+   "name": "Shawn Lancaster",
    "party": "R",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3148",
    "committees": [
@@ -1845,7 +1557,7 @@
     132,
     133
    ],
-   "name": "Fredette, Kenneth W.",
+   "name": "Kenneth Fredette",
    "party": "R",
    "town": "Newport",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/65",
@@ -1912,7 +1624,7 @@
    "legs": [
     133
    ],
-   "name": "Guerin, Stacey K.",
+   "name": "Stacey Guerin",
    "party": "R",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/76",
    "committees": [
@@ -1951,7 +1663,7 @@
     132,
     133
    ],
-   "name": "Thorne, James E.",
+   "name": "James Thorne",
    "party": "R",
    "town": "Carmel",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1431",
@@ -1991,7 +1703,7 @@
     132,
     133
    ],
-   "name": "Haggan, Kimberly M.",
+   "name": "Kimberly Haggan",
    "party": "R",
    "town": "Hampden",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3113",
@@ -2031,7 +1743,7 @@
     132,
     133
    ],
-   "name": "Paul, Reagan L.",
+   "name": "Reagan Paul",
    "party": "R",
    "town": "Winterport",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1496",
@@ -2070,7 +1782,7 @@
     132,
     133
    ],
-   "name": "Hymes, Benjamin C.",
+   "name": "Benjamin Hymes",
    "party": "R",
    "town": "Waldo",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1497",
@@ -2137,7 +1849,7 @@
    "legs": [
     133
    ],
-   "name": "Cook, Madison C.",
+   "name": "Madison Cook",
    "party": "D",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3149",
    "committees": [
@@ -2147,7 +1859,7 @@
    "town": "Belfast",
    "county": "",
    "email": "madison.cook@legislature.maine.gov",
-   "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/8aca0fe2-6860-473a-bac5-39bcb2d36ec0_CookMadnew.jpg",
+   "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/3b60c6bf-3a08-4266-8cf0-761f6d72ee2c_COOKMAD.jpg",
    "terms": [
     {
      "d": "39",
@@ -2162,7 +1874,7 @@
    "last": "Cook",
    "role": "",
    "phone": "(207) 505-1506",
-   "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/8aca0fe2-6860-473a-bac5-39bcb2d36ec0_CookMadnew.jpg"
+   "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/3b60c6bf-3a08-4266-8cf0-761f6d72ee2c_COOKMAD.jpg"
   },
   {
    "id": "h-michael-ray",
@@ -2200,43 +1912,6 @@
    "since": "2024-12-04",
    "since_exact": false,
    "last": "Ray",
-   "role": "",
-   "phone": "(207) 930-0371",
-   "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/04fcb490-e6d6-4ad4-b187-28ea59f216bf_Ray-2024.jpg"
-  },
-  {
-   "id": "h-ray-michael",
-   "ch": "h",
-   "first_seen": "2026-12-23",
-   "dist": {
-    "133": "40"
-   },
-   "legs": [
-    133
-   ],
-   "name": "Ray, Michael",
-   "party": "D",
-   "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3114",
-   "committees": [
-    "Elections",
-    "Transportation"
-   ],
-   "town": "Lincolnville",
-   "county": "",
-   "email": "michael.ray@legislature.maine.gov",
-   "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/04fcb490-e6d6-4ad4-b187-28ea59f216bf_Ray-2024.jpg",
-   "terms": [
-    {
-     "d": "40",
-     "from": "2026-12-23",
-     "to": null
-    }
-   ],
-   "current": true,
-   "d": "40",
-   "since": "2026-12-23",
-   "since_exact": false,
-   "last": "Michael",
    "role": "",
    "phone": "(207) 930-0371",
    "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/04fcb490-e6d6-4ad4-b187-28ea59f216bf_Ray-2024.jpg"
@@ -2282,7 +1957,7 @@
    "legs": [
     133
    ],
-   "name": "Gerritsen, Joshua D.",
+   "name": "Joshua Gerritsen",
    "party": "D",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3150",
    "committees": [
@@ -2321,7 +1996,7 @@
     132,
     133
    ],
-   "name": "Geiger, Valli D.",
+   "name": "Valli Geiger",
    "party": "D",
    "town": "Rockland",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1430",
@@ -2389,7 +2064,7 @@
    "legs": [
     133
    ],
-   "name": "Hampson, Rhiannon C.",
+   "name": "Rhiannon Hampson",
    "party": "D",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3151",
    "committees": [
@@ -2484,42 +2159,6 @@
    "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/61198d58-0d5c-4e38-9bad-e7d359dbce37_Saindon.jpg"
   },
   {
-   "id": "h-saindon-shawn",
-   "ch": "h",
-   "first_seen": "2026-12-23",
-   "dist": {
-    "133": "44"
-   },
-   "legs": [
-    133
-   ],
-   "name": "Saindon, Shawn",
-   "party": "I",
-   "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3152",
-   "committees": [
-    "Health Coverage, Insurance and Financial Services"
-   ],
-   "town": "Warren",
-   "county": "",
-   "email": "shawn.saindon@legislature.maine.gov",
-   "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/61198d58-0d5c-4e38-9bad-e7d359dbce37_Saindon.jpg",
-   "terms": [
-    {
-     "d": "44",
-     "from": "2026-12-23",
-     "to": null
-    }
-   ],
-   "current": true,
-   "d": "44",
-   "since": "2026-12-23",
-   "since_exact": false,
-   "last": "Shawn",
-   "role": "",
-   "phone": "(207) 278-5521",
-   "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/61198d58-0d5c-4e38-9bad-e7d359dbce37_Saindon.jpg"
-  },
-  {
    "id": "h-abden-simmons",
    "ch": "h",
    "first_seen": "2026-12-09",
@@ -2560,7 +2199,7 @@
    "legs": [
     133
    ],
-   "name": "Collamore, Clinton E. Sr.",
+   "name": "Clinton Collamore",
    "party": "I",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1498",
    "committees": [
@@ -2628,7 +2267,7 @@
    "legs": [
     133
    ],
-   "name": "Mayher, Jennifer F.",
+   "name": "Jennifer Mayher",
    "party": "D",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3153",
    "committees": [
@@ -2668,7 +2307,7 @@
     132,
     133
    ],
-   "name": "Farrin, Wayne K.",
+   "name": "Wayne Farrin",
    "party": "D",
    "town": "Jefferson",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3115",
@@ -2763,42 +2402,6 @@
    "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/9d5e78bf-c16b-471a-a984-53832020479b_Nutt.jpg"
   },
   {
-   "id": "h-nutt-charlotte",
-   "ch": "h",
-   "first_seen": "2026-12-23",
-   "dist": {
-    "133": "48"
-   },
-   "legs": [
-    133
-   ],
-   "name": "Nutt, Charlotte",
-   "party": "D",
-   "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3154",
-   "committees": [
-    "Housing and Community Planning"
-   ],
-   "town": "Edgecomb",
-   "county": "",
-   "email": "charlotte.nutt@legislature.maine.gov",
-   "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/9d5e78bf-c16b-471a-a984-53832020479b_Nutt.jpg",
-   "terms": [
-    {
-     "d": "48",
-     "from": "2026-12-23",
-     "to": null
-    }
-   ],
-   "current": true,
-   "d": "48",
-   "since": "2026-12-23",
-   "since_exact": false,
-   "last": "Charlotte",
-   "role": "",
-   "phone": "(207) 751-1326",
-   "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/9d5e78bf-c16b-471a-a984-53832020479b_Nutt.jpg"
-  },
-  {
    "id": "h-allison-hepler",
    "ch": "h",
    "first_seen": "2026-12-09",
@@ -2839,7 +2442,7 @@
    "legs": [
     133
    ],
-   "name": "Vellella, Trent E.",
+   "name": "Trent Vellella",
    "party": "D",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3155",
    "committees": [
@@ -2879,7 +2482,7 @@
     132,
     133
    ],
-   "name": "Sinclair, David A.",
+   "name": "David Sinclair",
    "party": "D",
    "town": "Bath",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1508",
@@ -2918,7 +2521,7 @@
     132,
     133
    ],
-   "name": "Macias, Rafael L.",
+   "name": "Rafael Macias",
    "party": "D",
    "town": "Topsham",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3116",
@@ -2957,7 +2560,7 @@
     132,
     133
    ],
-   "name": "Cluchey, Sally J.",
+   "name": "Sally Cluchey",
    "party": "D",
    "town": "Bowdoinham",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1501",
@@ -2997,7 +2600,7 @@
     132,
     133
    ],
-   "name": "Lemelin, Michael H.",
+   "name": "Michael Lemelin",
    "party": "R",
    "town": "Chelsea",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1428",
@@ -3036,7 +2639,7 @@
     132,
     133
    ],
-   "name": "Montell, Karen L.",
+   "name": "Karen Montell",
    "party": "D",
    "town": "Gardiner",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1502",
@@ -3131,43 +2734,6 @@
    "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/bfaecad0-ab41-4555-94b2-e7f9209f007c_AuCoin.jpg"
   },
   {
-   "id": "h-aucoin-maureen",
-   "ch": "h",
-   "first_seen": "2026-12-23",
-   "dist": {
-    "133": "55"
-   },
-   "legs": [
-    133
-   ],
-   "name": "AuCoin, Maureen",
-   "party": "D",
-   "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3156",
-   "committees": [
-    "Bills in the Second Reading",
-    "Housing and Community Planning"
-   ],
-   "town": "Hallowell",
-   "county": "",
-   "email": "maureen.aucoin@legislature.maine.gov",
-   "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/bfaecad0-ab41-4555-94b2-e7f9209f007c_AuCoin.jpg",
-   "terms": [
-    {
-     "d": "55",
-     "from": "2026-12-23",
-     "to": null
-    }
-   ],
-   "current": true,
-   "d": "55",
-   "since": "2026-12-23",
-   "since_exact": false,
-   "last": "Maureen",
-   "role": "",
-   "phone": "(207) 446-3479",
-   "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/bfaecad0-ab41-4555-94b2-e7f9209f007c_AuCoin.jpg"
-  },
-  {
    "id": "h-randall-greenwood",
    "ch": "h",
    "first_seen": "2026-12-09",
@@ -3180,7 +2746,7 @@
     132,
     133
    ],
-   "name": "Greenwood, Randall A.",
+   "name": "Randall Greenwood",
    "party": "R",
    "town": "Wales",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/208",
@@ -3221,7 +2787,7 @@
     132,
     133
    ],
-   "name": "Hasenfus, Tavis R.",
+   "name": "Tavis Hasenfus",
    "party": "D",
    "town": "Readfield",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1427",
@@ -3261,7 +2827,7 @@
     132,
     133
    ],
-   "name": "Frost, Sharon C.",
+   "name": "Sharon Frost",
    "party": "I",
    "town": "Belgrade",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3117",
@@ -3357,43 +2923,6 @@
    "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/4649414b-b41a-4def-a957-f228ca22ca31_RAY-SAULIS.jpg"
   },
   {
-   "id": "h-ray-saulis-katrina",
-   "ch": "h",
-   "first_seen": "2026-12-23",
-   "dist": {
-    "133": "59"
-   },
-   "legs": [
-    133
-   ],
-   "name": "Ray-Saulis, Katrina",
-   "party": "D",
-   "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3157",
-   "committees": [
-    "Bills in the Second Reading",
-    "Labor"
-   ],
-   "town": "Augusta",
-   "county": "",
-   "email": "katrina.ray-saulis@legislature.maine.gov",
-   "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/4649414b-b41a-4def-a957-f228ca22ca31_RAY-SAULIS.jpg",
-   "terms": [
-    {
-     "d": "59",
-     "from": "2026-12-23",
-     "to": null
-    }
-   ],
-   "current": true,
-   "d": "59",
-   "since": "2026-12-23",
-   "since_exact": false,
-   "last": "Katrina",
-   "role": "",
-   "phone": "(207) 357-5599",
-   "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/4649414b-b41a-4def-a957-f228ca22ca31_RAY-SAULIS.jpg"
-  },
-  {
    "id": "h-william-bridgeo",
    "ch": "h",
    "first_seen": "2026-12-09",
@@ -3406,7 +2935,7 @@
     132,
     133
    ],
-   "name": "Bridgeo, William R.",
+   "name": "William Bridgeo",
    "party": "D",
    "town": "Augusta",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1504",
@@ -3476,46 +3005,6 @@
    "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/2b1ddb59-32b2-4167-bdcc-0b4b594f30cd_Collins-2024.jpg"
   },
   {
-   "id": "h-collins-alicia",
-   "ch": "h",
-   "first_seen": "2026-12-23",
-   "dist": {
-    "133": "61"
-   },
-   "legs": [
-    133
-   ],
-   "name": "Collins, Alicia",
-   "party": "R",
-   "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3119",
-   "committees": [
-    "(Ranking) Joint Select Committee on Joint Rules",
-    "(Ranking) Leaves of Absence",
-    "(Ranking) Rules and Business of the House",
-    "Ethics",
-    "Taxation"
-   ],
-   "town": "Sidney",
-   "county": "",
-   "email": "Alicia.Collins@legislature.maine.gov",
-   "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/2b1ddb59-32b2-4167-bdcc-0b4b594f30cd_Collins-2024.jpg",
-   "terms": [
-    {
-     "d": "61",
-     "from": "2026-12-23",
-     "to": null
-    }
-   ],
-   "current": true,
-   "d": "61",
-   "since": "2026-12-23",
-   "since_exact": false,
-   "last": "Alicia",
-   "role": "",
-   "phone": "(207) 751-4736",
-   "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/2b1ddb59-32b2-4167-bdcc-0b4b594f30cd_Collins-2024.jpg"
-  },
-  {
    "id": "h-katrina-smith",
    "ch": "h",
    "first_seen": "2026-12-09",
@@ -3528,7 +3017,7 @@
     132,
     133
    ],
-   "name": "Smith, Katrina J.",
+   "name": "Katrina Smith",
    "party": "R",
    "town": "Palermo",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1505",
@@ -3568,7 +3057,7 @@
     132,
     133
    ],
-   "name": "Flynn, Paul R.",
+   "name": "Paul Flynn",
    "party": "R",
    "town": "Albion",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3120",
@@ -3608,7 +3097,7 @@
     132,
     133
    ],
-   "name": "DeBrito, Flavia M.",
+   "name": "Flavia DeBrito",
    "party": "D",
    "town": "Waterville",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3121",
@@ -3617,7 +3106,7 @@
    ],
    "county": "",
    "email": "Flavia.DeBrito@legislature.maine.gov",
-   "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/2772e40a-2334-4a1c-b844-a9d552019486_DEBRITO.jpg",
+   "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/f2ad41fc-1f8e-46e8-9213-66196587b924_DeBrito-2024.jpg",
    "terms": [
     {
      "d": "64",
@@ -3632,7 +3121,7 @@
    "last": "DeBrito",
    "role": "",
    "phone": "(207) 660-7212",
-   "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/2772e40a-2334-4a1c-b844-a9d552019486_DEBRITO.jpg"
+   "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/f2ad41fc-1f8e-46e8-9213-66196587b924_DeBrito-2024.jpg"
   },
   {
    "id": "h-cassie-julia",
@@ -3669,42 +3158,6 @@
    "since": "2024-12-04",
    "since_exact": false,
    "last": "Julia",
-   "role": "",
-   "phone": "(207) 649-5110",
-   "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/4b99f8ea-e986-426a-8a6c-b2cca2997921_cjulia-2024.jpg"
-  },
-  {
-   "id": "h-julia-cassie",
-   "ch": "h",
-   "first_seen": "2026-12-23",
-   "dist": {
-    "133": "65"
-   },
-   "legs": [
-    133
-   ],
-   "name": "Julia, Cassie",
-   "party": "D",
-   "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3122",
-   "committees": [
-    "Veterans and Business Affairs"
-   ],
-   "town": "Waterville",
-   "county": "",
-   "email": "cassie.julia@legislature.maine.gov",
-   "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/4b99f8ea-e986-426a-8a6c-b2cca2997921_cjulia-2024.jpg",
-   "terms": [
-    {
-     "d": "65",
-     "from": "2026-12-23",
-     "to": null
-    }
-   ],
-   "current": true,
-   "d": "65",
-   "since": "2026-12-23",
-   "since_exact": false,
-   "last": "Cassie",
    "role": "",
    "phone": "(207) 649-5110",
    "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/4b99f8ea-e986-426a-8a6c-b2cca2997921_cjulia-2024.jpg"
@@ -3750,7 +3203,7 @@
    "legs": [
     133
    ],
-   "name": "Perkins, Michael D.",
+   "name": "Michael Perkins",
    "party": "R",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/125",
    "committees": [
@@ -3817,7 +3270,7 @@
    "legs": [
     133
    ],
-   "name": "Dixon, Shawn M.",
+   "name": "Shawn Dixon",
    "party": "R",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3158",
    "committees": [
@@ -3856,7 +3309,7 @@
     132,
     133
    ],
-   "name": "Collamore, Amanda N.",
+   "name": "Amanda Collamore",
    "party": "R",
    "town": "Pittsfield",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1432",
@@ -3895,7 +3348,7 @@
     132,
     133
    ],
-   "name": "Cray, Dean A.",
+   "name": "Dean Cray",
    "party": "R",
    "town": "Palmyra",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/249",
@@ -3935,7 +3388,7 @@
     132,
     133
    ],
-   "name": "Poirier, Jennifer L.",
+   "name": "Jennifer Poirier",
    "party": "R",
    "town": "Skowhegan",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1433",
@@ -4001,42 +3454,6 @@
    "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/749ff1a1-9b20-4ba1-ad45-c7c071ec2dda_DUCHARME.jpg"
   },
   {
-   "id": "h-ducharme-jack",
-   "ch": "h",
-   "first_seen": "2026-12-23",
-   "dist": {
-    "133": "71"
-   },
-   "legs": [
-    133
-   ],
-   "name": "Ducharme, Jack",
-   "party": "R",
-   "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1434",
-   "committees": [
-    "(Ranking) Taxation"
-   ],
-   "town": "Madison",
-   "county": "",
-   "email": "jack.ducharme@legislature.maine.gov",
-   "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/749ff1a1-9b20-4ba1-ad45-c7c071ec2dda_DUCHARME.jpg",
-   "terms": [
-    {
-     "d": "71",
-     "from": "2026-12-23",
-     "to": null
-    }
-   ],
-   "current": true,
-   "d": "71",
-   "since": "2026-12-23",
-   "since_exact": false,
-   "last": "Jack",
-   "role": "",
-   "phone": "(207) 431-0775",
-   "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/749ff1a1-9b20-4ba1-ad45-c7c071ec2dda_DUCHARME.jpg"
-  },
-  {
    "id": "h-elizabeth-caruso",
    "ch": "h",
    "first_seen": "2026-12-09",
@@ -4077,7 +3494,7 @@
    "legs": [
     133
    ],
-   "name": "Thomas, Doug A.",
+   "name": "Doug Thomas",
    "party": "R",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/404",
    "committees": [
@@ -4144,43 +3561,6 @@
    "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/cb4e1505-8bc4-478c-a23c-d677f2d58e50_MSOBOLESKI.jpg"
   },
   {
-   "id": "h-soboleski-michael",
-   "ch": "h",
-   "first_seen": "2026-12-23",
-   "dist": {
-    "133": "73"
-   },
-   "legs": [
-    133
-   ],
-   "name": "Soboleski, Michael",
-   "party": "R",
-   "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1482",
-   "committees": [
-    "Elections",
-    "Environment and Natural Resources"
-   ],
-   "town": "Phillips",
-   "county": "",
-   "email": "michael.soboleski@legislature.maine.gov",
-   "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/cb4e1505-8bc4-478c-a23c-d677f2d58e50_MSOBOLESKI.jpg",
-   "terms": [
-    {
-     "d": "73",
-     "from": "2026-12-23",
-     "to": null
-    }
-   ],
-   "current": true,
-   "d": "73",
-   "since": "2026-12-23",
-   "since_exact": false,
-   "last": "Michael",
-   "role": "",
-   "phone": "(207) 400-7233",
-   "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/cb4e1505-8bc4-478c-a23c-d677f2d58e50_MSOBOLESKI.jpg"
-  },
-  {
    "id": "h-randall-hall",
    "ch": "h",
    "first_seen": "2026-12-09",
@@ -4221,7 +3601,7 @@
    "legs": [
     133
    ],
-   "name": "Black, Russell J.",
+   "name": "Russell Black",
    "party": "R",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/22",
    "committees": [
@@ -4318,44 +3698,6 @@
    "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/ad2ddc98-f4b5-4f4f-9594-bb0a5c89fabc_landry.jpg"
   },
   {
-   "id": "h-landry-h-s-jr",
-   "ch": "h",
-   "first_seen": "2026-12-23",
-   "dist": {
-    "133": "75"
-   },
-   "legs": [
-    133
-   ],
-   "name": "Landry, H. S. Jr.",
-   "party": "D",
-   "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1374",
-   "committees": [
-    "(Chair) Bills in the Second Reading",
-    "Agriculture, Conservation and Forestry",
-    "Inland Fisheries and Wildlife"
-   ],
-   "town": "Farmington",
-   "county": "",
-   "email": "scott.landry@legislature.maine.gov",
-   "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/ad2ddc98-f4b5-4f4f-9594-bb0a5c89fabc_landry.jpg",
-   "terms": [
-    {
-     "d": "75",
-     "from": "2026-12-23",
-     "to": null
-    }
-   ],
-   "current": true,
-   "d": "75",
-   "since": "2026-12-23",
-   "since_exact": false,
-   "last": "S.",
-   "role": "",
-   "phone": "(207) 491-9041",
-   "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/ad2ddc98-f4b5-4f4f-9594-bb0a5c89fabc_landry.jpg"
-  },
-  {
    "id": "h-sheila-lyman",
    "ch": "h",
    "first_seen": "2026-12-09",
@@ -4368,7 +3710,7 @@
     132,
     133
    ],
-   "name": "Lyman, Sheila A.",
+   "name": "Sheila Lyman",
    "party": "R",
    "town": "Livermore Falls",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1424",
@@ -4434,42 +3776,6 @@
    "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/e4972e01-96b7-4b3d-b4fa-95d2f50d06e9_SCHMERSAL-BURGESS.jpg"
   },
   {
-   "id": "h-schmersal-burgess-tammy-l",
-   "ch": "h",
-   "first_seen": "2026-12-23",
-   "dist": {
-    "133": "77"
-   },
-   "legs": [
-    133
-   ],
-   "name": "Schmersal-Burgess, Tammy L.",
-   "party": "R",
-   "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1483",
-   "committees": [
-    "Environment and Natural Resources"
-   ],
-   "town": "Mexico",
-   "county": "",
-   "email": "tammy.schmersal-burgess@legislature.maine.gov",
-   "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/e4972e01-96b7-4b3d-b4fa-95d2f50d06e9_SCHMERSAL-BURGESS.jpg",
-   "terms": [
-    {
-     "d": "77",
-     "from": "2026-12-23",
-     "to": null
-    }
-   ],
-   "current": true,
-   "d": "77",
-   "since": "2026-12-23",
-   "since_exact": false,
-   "last": "L.",
-   "role": "",
-   "phone": "(207) 357-7179",
-   "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/e4972e01-96b7-4b3d-b4fa-95d2f50d06e9_SCHMERSAL-BURGESS.jpg"
-  },
-  {
    "id": "h-rachel-henderson",
    "ch": "h",
    "first_seen": "2026-12-09",
@@ -4482,7 +3788,7 @@
     132,
     133
    ],
-   "name": "Henderson, Rachel A.",
+   "name": "Rachel Henderson",
    "party": "R",
    "town": "Rumford",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1484",
@@ -4522,7 +3828,7 @@
     132,
     133
    ],
-   "name": "Lance, Michael J.",
+   "name": "Michael Lance",
    "party": "R",
    "town": "Paris",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3125",
@@ -4589,7 +3895,7 @@
    "legs": [
     133
    ],
-   "name": "Fitts, Ernest M. IV",
+   "name": "Ernest Fitts",
    "party": "R",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3159",
    "committees": [
@@ -4656,7 +3962,7 @@
    "legs": [
     133
    ],
-   "name": "Easton, Christopher A.",
+   "name": "Christopher Easton",
    "party": "D",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3160",
    "committees": [
@@ -4724,7 +4030,7 @@
    "legs": [
     133
    ],
-   "name": "Lewey, Christopher A.",
+   "name": "Christopher Lewey",
    "party": "D",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3161",
    "committees": [
@@ -4791,7 +4097,7 @@
    "legs": [
     133
    ],
-   "name": "Becker, Timothy J.",
+   "name": "Timothy Becker",
    "party": "D",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3162",
    "committees": [
@@ -4853,42 +4159,6 @@
    "since": "2024-12-04",
    "since_exact": false,
    "last": "Walker",
-   "role": "",
-   "phone": "(207) 272-2728",
-   "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/006156d6-d589-47bc-a865-871a85279134_MWALKER.jpg"
-  },
-  {
-   "id": "h-walker-mark",
-   "ch": "h",
-   "first_seen": "2026-12-23",
-   "dist": {
-    "133": "84"
-   },
-   "legs": [
-    133
-   ],
-   "name": "Walker, Mark",
-   "party": "R",
-   "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1487",
-   "committees": [
-    "Health Coverage, Insurance and Financial Services"
-   ],
-   "town": "Naples",
-   "county": "",
-   "email": "mark.walker@legislature.maine.gov",
-   "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/006156d6-d589-47bc-a865-871a85279134_MWALKER.jpg",
-   "terms": [
-    {
-     "d": "84",
-     "from": "2026-12-23",
-     "to": null
-    }
-   ],
-   "current": true,
-   "d": "84",
-   "since": "2026-12-23",
-   "since_exact": false,
-   "last": "Mark",
    "role": "",
    "phone": "(207) 272-2728",
    "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/006156d6-d589-47bc-a865-871a85279134_MWALKER.jpg"
@@ -4961,42 +4231,6 @@
    "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/4fef3eb1-126e-445f-a4f4-1ed8e03c0b61_VOLPE.jpg"
   },
   {
-   "id": "h-volpe-adrienne",
-   "ch": "h",
-   "first_seen": "2026-12-23",
-   "dist": {
-    "133": "85"
-   },
-   "legs": [
-    133
-   ],
-   "name": "Volpe, Adrienne",
-   "party": "R",
-   "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3163",
-   "committees": [
-    "Governance and Elections"
-   ],
-   "town": "Standish",
-   "county": "",
-   "email": "adrienne.volpe@legislature.maine.gov",
-   "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/4fef3eb1-126e-445f-a4f4-1ed8e03c0b61_VOLPE.jpg",
-   "terms": [
-    {
-     "d": "85",
-     "from": "2026-12-23",
-     "to": null
-    }
-   ],
-   "current": true,
-   "d": "85",
-   "since": "2026-12-23",
-   "since_exact": false,
-   "last": "Adrienne",
-   "role": "",
-   "phone": "(207) 636-6160",
-   "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/4fef3eb1-126e-445f-a4f4-1ed8e03c0b61_VOLPE.jpg"
-  },
-  {
    "id": "h-rolf-olsen",
    "ch": "h",
    "first_seen": "2026-12-09",
@@ -5037,7 +4271,7 @@
    "legs": [
     133
    ],
-   "name": "Geer, Abigail N.",
+   "name": "Abigail Geer",
    "party": "D",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3164",
    "committees": [
@@ -5076,7 +4310,7 @@
     132,
     133
    ],
-   "name": "Boyer, David W. Jr.",
+   "name": "David Boyer",
    "party": "R",
    "town": "Poland",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1489",
@@ -5143,7 +4377,7 @@
    "legs": [
     133
    ],
-   "name": "Staples, Dana N.",
+   "name": "Dana Staples",
    "party": "D",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3165",
    "committees": [
@@ -5182,7 +4416,7 @@
     132,
     133
    ],
-   "name": "Lee, Adam R.",
+   "name": "Adam Lee",
    "party": "D",
    "town": "Auburn",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1491",
@@ -5251,7 +4485,7 @@
    "legs": [
     133
    ],
-   "name": "Hart, Pamela B.",
+   "name": "Pamela Hart",
    "party": "D",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3166",
    "committees": [
@@ -5318,7 +4552,7 @@
    "legs": [
     133
    ],
-   "name": "Timberlake, Jeffrey L.",
+   "name": "Jeffrey Timberlake",
    "party": "R",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/52",
    "committees": [
@@ -5358,7 +4592,7 @@
     132,
     133
    ],
-   "name": "Wood, Stephen J.",
+   "name": "Stephen Wood",
    "party": "R",
    "town": "Greene",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/40",
@@ -5398,7 +4632,7 @@
     132,
     133
    ],
-   "name": "McCabe, Julia A.G.",
+   "name": "Julia McCabe",
    "party": "D",
    "town": "Lewiston",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3130",
@@ -5495,42 +4729,6 @@
    "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/ddd48478-638e-42c1-93e2-0353f0175cad_Harriman-S-2026.jpg"
   },
   {
-   "id": "h-harriman-scott",
-   "ch": "h",
-   "first_seen": "2026-12-23",
-   "dist": {
-    "133": "94"
-   },
-   "legs": [
-    133
-   ],
-   "name": "Harriman, Scott",
-   "party": "D",
-   "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3141",
-   "committees": [
-    "Taxation"
-   ],
-   "town": "Lewiston",
-   "county": "",
-   "email": "scott.harriman@legislature.maine.gov",
-   "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/ddd48478-638e-42c1-93e2-0353f0175cad_Harriman-S-2026.jpg",
-   "terms": [
-    {
-     "d": "94",
-     "from": "2026-12-23",
-     "to": null
-    }
-   ],
-   "current": true,
-   "d": "94",
-   "since": "2026-12-23",
-   "since_exact": false,
-   "last": "Scott",
-   "role": "",
-   "phone": "(207) 613-6785",
-   "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/ddd48478-638e-42c1-93e2-0353f0175cad_Harriman-S-2026.jpg"
-  },
-  {
    "id": "h-mana-abdi",
    "ch": "h",
    "first_seen": "2026-12-09",
@@ -5598,42 +4796,6 @@
    "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/daf13b20-72ce-4954-a2e1-e0565df76c36_MajerusCollins.jpg"
   },
   {
-   "id": "h-majerus-collins-kiernan-i",
-   "ch": "h",
-   "first_seen": "2026-12-23",
-   "dist": {
-    "133": "95"
-   },
-   "legs": [
-    133
-   ],
-   "name": "Majerus-Collins, Kiernan I.",
-   "party": "D",
-   "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3167",
-   "committees": [
-    "Taxation"
-   ],
-   "town": "Lewiston",
-   "county": "",
-   "email": "kiernan.majerus-collins@legislature.maine.gov",
-   "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/daf13b20-72ce-4954-a2e1-e0565df76c36_MajerusCollins.jpg",
-   "terms": [
-    {
-     "d": "95",
-     "from": "2026-12-23",
-     "to": null
-    }
-   ],
-   "current": true,
-   "d": "95",
-   "since": "2026-12-23",
-   "since_exact": false,
-   "last": "I.",
-   "role": "",
-   "phone": "(207) 513-2885",
-   "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/daf13b20-72ce-4954-a2e1-e0565df76c36_MajerusCollins.jpg"
-  },
-  {
    "id": "h-michel-lajoie",
    "ch": "h",
    "first_seen": "2026-12-09",
@@ -5674,7 +4836,7 @@
    "legs": [
     133
    ],
-   "name": "Clement, Kerryl L.",
+   "name": "Kerryl Clement",
    "party": "R",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3168",
    "committees": [
@@ -5741,7 +4903,7 @@
    "legs": [
     133
    ],
-   "name": "Crafts, Dale J.",
+   "name": "Dale Crafts",
    "party": "R",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/199",
    "committees": [
@@ -5780,7 +4942,7 @@
     132,
     133
    ],
-   "name": "Webb, Kilton M.",
+   "name": "Kilton Webb",
    "party": "D",
    "town": "Durham",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3131",
@@ -5819,7 +4981,7 @@
     132,
     133
    ],
-   "name": "Golek, Cheryl A.",
+   "name": "Cheryl Golek",
    "party": "D",
    "town": "Harpswell",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1494",
@@ -5859,7 +5021,7 @@
     132,
     133
    ],
-   "name": "Ankeles, Daniel J.",
+   "name": "Daniel Ankeles",
    "party": "D",
    "town": "Brunswick",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1495",
@@ -5925,42 +5087,6 @@
    "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/e67bda1d-1bd9-46a4-8dca-4c3616a20dfa_ArfordNEW.jpg"
   },
   {
-   "id": "h-arford-poppy",
-   "ch": "h",
-   "first_seen": "2026-12-23",
-   "dist": {
-    "133": "101"
-   },
-   "legs": [
-    133
-   ],
-   "name": "Arford, Poppy",
-   "party": "D",
-   "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1421",
-   "committees": [
-    "Health Coverage, Insurance and Financial Services"
-   ],
-   "town": "Brunswick",
-   "county": "",
-   "email": "Poppy.Arford@legislature.maine.gov",
-   "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/e67bda1d-1bd9-46a4-8dca-4c3616a20dfa_ArfordNEW.jpg",
-   "terms": [
-    {
-     "d": "101",
-     "from": "2026-12-23",
-     "to": null
-    }
-   ],
-   "current": true,
-   "d": "101",
-   "since": "2026-12-23",
-   "since_exact": false,
-   "last": "Poppy",
-   "role": "",
-   "phone": "(207) 522-1997",
-   "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/e67bda1d-1bd9-46a4-8dca-4c3616a20dfa_ArfordNEW.jpg"
-  },
-  {
    "id": "h-melanie-sachs",
    "ch": "h",
    "first_seen": "2026-12-09",
@@ -6001,7 +5127,7 @@
    "legs": [
     133
    ],
-   "name": "Pillsbury, Maura H.",
+   "name": "Maura Pillsbury",
    "party": "D",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3169",
    "committees": [
@@ -6096,42 +5222,6 @@
    "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/6be24f65-25bd-4d9d-9a56-bd38da8f8225_ORENSTEIN.jpg"
   },
   {
-   "id": "h-orenstein-karin",
-   "ch": "h",
-   "first_seen": "2026-12-23",
-   "dist": {
-    "133": "103"
-   },
-   "legs": [
-    133
-   ],
-   "name": "Orenstein, Karin",
-   "party": "D",
-   "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3170",
-   "committees": [
-    "Criminal Justice and Public Safety"
-   ],
-   "town": "Yarmouth",
-   "county": "",
-   "email": "karin.orenstein@legislature.maine.gov",
-   "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/6be24f65-25bd-4d9d-9a56-bd38da8f8225_ORENSTEIN.jpg",
-   "terms": [
-    {
-     "d": "103",
-     "from": "2026-12-23",
-     "to": null
-    }
-   ],
-   "current": true,
-   "d": "103",
-   "since": "2026-12-23",
-   "since_exact": false,
-   "last": "Karin",
-   "role": "",
-   "phone": "(207) 383-8393",
-   "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/6be24f65-25bd-4d9d-9a56-bd38da8f8225_ORENSTEIN.jpg"
-  },
-  {
    "id": "h-amy-arata",
    "ch": "h",
    "first_seen": "2026-12-09",
@@ -6199,42 +5289,6 @@
    "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/6a1963da-f11e-406d-b643-5b28932bef1f_Winslow.jpg"
   },
   {
-   "id": "h-winslow-r-m",
-   "ch": "h",
-   "first_seen": "2026-12-23",
-   "dist": {
-    "133": "104"
-   },
-   "legs": [
-    133
-   ],
-   "name": "Winslow, R. M.",
-   "party": "R",
-   "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3171",
-   "committees": [
-    "Health and Human Services"
-   ],
-   "town": "New Gloucester",
-   "county": "",
-   "email": "r.winslow@legislature.maine.gov",
-   "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/6a1963da-f11e-406d-b643-5b28932bef1f_Winslow.jpg",
-   "terms": [
-    {
-     "d": "104",
-     "from": "2026-12-23",
-     "to": null
-    }
-   ],
-   "current": true,
-   "d": "104",
-   "since": "2026-12-23",
-   "since_exact": false,
-   "last": "M.",
-   "role": "",
-   "phone": "(207) 330-5474",
-   "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/6a1963da-f11e-406d-b643-5b28932bef1f_Winslow.jpg"
-  },
-  {
    "id": "h-anne-graham",
    "ch": "h",
    "first_seen": "2026-12-09",
@@ -6247,7 +5301,7 @@
     132,
     133
    ],
-   "name": "Graham, Anne P.",
+   "name": "Anne Graham",
    "party": "D",
    "town": "North Yarmouth",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/259",
@@ -6316,7 +5370,7 @@
    "legs": [
     133
    ],
-   "name": "Youngs, Bradley M.",
+   "name": "Bradley Youngs",
    "party": "D",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3172",
    "committees": [
@@ -6384,7 +5438,7 @@
    "legs": [
     133
    ],
-   "name": "Campbell, Joseph A.",
+   "name": "Joseph Campbell",
    "party": "D",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3173",
    "committees": [
@@ -6423,7 +5477,7 @@
     132,
     133
    ],
-   "name": "Terry, Parnell W.",
+   "name": "Parnell Terry",
    "party": "D",
    "town": "Gorham",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3133",
@@ -6491,7 +5545,7 @@
    "legs": [
     133
    ],
-   "name": "Siegel, Seven R.",
+   "name": "Seven Siegel",
    "party": "D",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3174",
    "committees": [
@@ -6530,7 +5584,7 @@
     132,
     133
    ],
-   "name": "Mitchell, Christina R.C.",
+   "name": "Christina Mitchell",
    "party": "D",
    "town": "Cumberland",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3135",
@@ -6569,7 +5623,7 @@
     132,
     133
    ],
-   "name": "Kuhn, Amy D.",
+   "name": "Amy Kuhn",
    "party": "D",
    "town": "Falmouth",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1474",
@@ -6637,7 +5691,7 @@
    "legs": [
     133
    ],
-   "name": "Mahoney, Sean M.",
+   "name": "Sean Mahoney",
    "party": "D",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3175",
    "committees": [
@@ -6677,7 +5731,7 @@
     132,
     133
    ],
-   "name": "Lookner, Grayson B.",
+   "name": "Grayson Lookner",
    "party": "D",
    "town": "Portland",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1416",
@@ -6745,7 +5799,7 @@
    "legs": [
     133
    ],
-   "name": "Fournier, April D.",
+   "name": "April Fournier",
    "party": "D",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3176",
    "committees": [
@@ -6812,7 +5866,7 @@
    "legs": [
     133
    ],
-   "name": "Zarro, Andrew J.",
+   "name": "Andrew Zarro",
    "party": "D",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3177",
    "committees": [
@@ -6851,7 +5905,7 @@
     132,
     133
    ],
-   "name": "Zager, Samuel L.",
+   "name": "Samuel Zager",
    "party": "D",
    "town": "Portland",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1418",
@@ -6918,43 +5972,6 @@
    "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/5ce2da1b-2227-407f-8f25-9cc5647cf4c5_moonen.jpg"
   },
   {
-   "id": "h-moonen-matt",
-   "ch": "h",
-   "first_seen": "2026-12-23",
-   "dist": {
-    "133": "117"
-   },
-   "legs": [
-    133
-   ],
-   "name": "Moonen, Matt",
-   "party": "D",
-   "url": "https://legislature.maine.gov/house/MemberProfiles/Details/118",
-   "committees": [
-    "(Chair) Joint Select Committee on Joint Rules",
-    "Rules and Business of the House"
-   ],
-   "town": "Portland",
-   "county": "",
-   "email": "Matt.Moonen@legislature.maine.gov",
-   "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/5ce2da1b-2227-407f-8f25-9cc5647cf4c5_moonen.jpg",
-   "terms": [
-    {
-     "d": "117",
-     "from": "2026-12-23",
-     "to": null
-    }
-   ],
-   "current": true,
-   "d": "117",
-   "since": "2026-12-23",
-   "since_exact": false,
-   "last": "Matt",
-   "role": "",
-   "phone": "(207) 287-1430",
-   "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/5ce2da1b-2227-407f-8f25-9cc5647cf4c5_moonen.jpg"
-  },
-  {
    "id": "h-yusuf-yusuf",
    "ch": "h",
    "first_seen": "2026-12-09",
@@ -6967,7 +5984,7 @@
     132,
     133
    ],
-   "name": "Yusuf, Yusuf M.",
+   "name": "Yusuf Yusuf",
    "party": "D",
    "town": "Portland",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3137",
@@ -7034,7 +6051,7 @@
    "legs": [
     133
    ],
-   "name": "Dixon, Michael P.",
+   "name": "Michael Dixon",
    "party": "D",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3178",
    "committees": [
@@ -7102,7 +6119,7 @@
    "legs": [
     133
    ],
-   "name": "Shedlock, Jason J.",
+   "name": "Jason Shedlock",
    "party": "D",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3179",
    "committees": [
@@ -7169,7 +6186,7 @@
    "legs": [
     133
    ],
-   "name": "Perkins, Lucy L.",
+   "name": "Lucy Perkins",
    "party": "D",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3180",
    "committees": [
@@ -7208,7 +6225,7 @@
     132,
     133
    ],
-   "name": "Beck, Matthew D.",
+   "name": "Matthew Beck",
    "party": "D",
    "town": "South Portland",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1509",
@@ -7247,7 +6264,7 @@
     132,
     133
    ],
-   "name": "Boyer, Michelle N.",
+   "name": "Michelle Boyer",
    "party": "D",
    "town": "Cape Elizabeth",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3138",
@@ -7314,7 +6331,7 @@
    "legs": [
     133
    ],
-   "name": "Nathanson, Eric J.",
+   "name": "Eric Nathanson",
    "party": "D",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3181",
    "committees": [
@@ -7353,7 +6370,7 @@
     132,
     133
    ],
-   "name": "Murphy, Kelly N.",
+   "name": "Kelly Murphy",
    "party": "D",
    "town": "Scarborough",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1477",
@@ -7419,42 +6436,6 @@
    "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/a5278ffe-f50e-4998-83fb-cad702fc9659_gattam.jpg"
   },
   {
-   "id": "h-gattine-drew",
-   "ch": "h",
-   "first_seen": "2026-12-23",
-   "dist": {
-    "133": "126"
-   },
-   "legs": [
-    133
-   ],
-   "name": "Gattine, Drew",
-   "party": "D",
-   "url": "https://legislature.maine.gov/house/MemberProfiles/Details/68",
-   "committees": [
-    "(Chair) Appropriations and Financial Affairs"
-   ],
-   "town": "Westbrook",
-   "county": "",
-   "email": "andrew.gattine@legislature.maine.gov",
-   "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/a5278ffe-f50e-4998-83fb-cad702fc9659_gattam.jpg",
-   "terms": [
-    {
-     "d": "126",
-     "from": "2026-12-23",
-     "to": null
-    }
-   ],
-   "current": true,
-   "d": "126",
-   "since": "2026-12-23",
-   "since_exact": false,
-   "last": "Drew",
-   "role": "",
-   "phone": "(207) 409-3477",
-   "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/a5278ffe-f50e-4998-83fb-cad702fc9659_gattam.jpg"
-  },
-  {
    "id": "h-morgan-rielly",
    "ch": "h",
    "first_seen": "2026-12-09",
@@ -7467,7 +6448,7 @@
     132,
     133
    ],
-   "name": "Rielly, Morgan J.",
+   "name": "Morgan Rielly",
    "party": "D",
    "town": "Westbrook",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1414",
@@ -7507,7 +6488,7 @@
     132,
     133
    ],
-   "name": "Salisbury, Suzanne M.",
+   "name": "Suzanne Salisbury",
    "party": "D",
    "town": "Westbrook",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1415",
@@ -7546,7 +6527,7 @@
     132,
     133
    ],
-   "name": "Archer, Marshall F.",
+   "name": "Marshall Archer",
    "party": "D",
    "town": "Saco",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3139",
@@ -7585,7 +6566,7 @@
     132,
     133
    ],
-   "name": "Copeland, Lynn H.",
+   "name": "Lynn Copeland",
    "party": "D",
    "town": "Saco",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1410",
@@ -7652,7 +6633,7 @@
    "legs": [
     133
    ],
-   "name": "Kelly, Robert J.",
+   "name": "Robert Kelly",
    "party": "D",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3182",
    "committees": [
@@ -7691,7 +6672,7 @@
     132,
     133
    ],
-   "name": "Fecteau, Ryan D.",
+   "name": "Ryan Fecteau",
    "party": "D",
    "town": "Biddeford",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/63",
@@ -7731,7 +6712,7 @@
     132,
     133
    ],
-   "name": "Malon, Marc G. II",
+   "name": "Marc Malon",
    "party": "D",
    "town": "Biddeford",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1478",
@@ -7797,42 +6778,6 @@
    "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/593607d8-2dcf-4adc-8351-ebf61eeda842_Gere2021.jpg"
   },
   {
-   "id": "h-gere-traci",
-   "ch": "h",
-   "first_seen": "2026-12-23",
-   "dist": {
-    "133": "134"
-   },
-   "legs": [
-    133
-   ],
-   "name": "Gere, Traci",
-   "party": "D",
-   "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1408",
-   "committees": [
-    "Appropriations and Financial Affairs"
-   ],
-   "town": "Kennebunkport",
-   "county": "",
-   "email": "Traci.Gere@legislature.maine.gov",
-   "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/593607d8-2dcf-4adc-8351-ebf61eeda842_Gere2021.jpg",
-   "terms": [
-    {
-     "d": "134",
-     "from": "2026-12-23",
-     "to": null
-    }
-   ],
-   "current": true,
-   "d": "134",
-   "since": "2026-12-23",
-   "since_exact": false,
-   "last": "Traci",
-   "role": "",
-   "phone": "(207) 710-3557",
-   "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/593607d8-2dcf-4adc-8351-ebf61eeda842_Gere2021.jpg"
-  },
-  {
    "id": "h-daniel-sayre",
    "ch": "h",
    "first_seen": "2026-12-09",
@@ -7873,7 +6818,7 @@
    "legs": [
     133
    ],
-   "name": "Pratt, Lisa J.",
+   "name": "Lisa Pratt",
    "party": "D",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3183",
    "committees": [
@@ -7912,7 +6857,7 @@
     132,
     133
    ],
-   "name": "Eder, John M.",
+   "name": "John Eder",
    "party": "R",
    "town": "Waterboro",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/490",
@@ -7980,7 +6925,7 @@
    "legs": [
     133
    ],
-   "name": "Tilburg, Charles E.",
+   "name": "Charles Tilburg",
    "party": "D",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3184",
    "committees": [
@@ -8047,7 +6992,7 @@
    "legs": [
     133
    ],
-   "name": "Kinney, Jonathan L.",
+   "name": "Jonathan Kinney",
    "party": "R",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/95",
    "committees": [
@@ -8115,7 +7060,7 @@
    "legs": [
     133
    ],
-   "name": "Newton, Jamie K.",
+   "name": "Jamie Newton",
    "party": "R",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3185",
    "committees": [
@@ -8155,7 +7100,7 @@
     132,
     133
    ],
-   "name": "Parry, Wayne R.",
+   "name": "Wayne Parry",
    "party": "R",
    "town": "Arundel",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/124",
@@ -8222,7 +7167,7 @@
    "legs": [
     133
    ],
-   "name": "Boisse, Marc A.",
+   "name": "Marc Boisse",
    "party": "R",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3186",
    "committees": [
@@ -8289,7 +7234,7 @@
    "legs": [
     133
    ],
-   "name": "Hanselmann, Ayn M.",
+   "name": "Ayn Hanselmann",
    "party": "D",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3187",
    "committees": [
@@ -8356,7 +7301,7 @@
    "legs": [
     133
    ],
-   "name": "Henkelman, John R.",
+   "name": "John Henkelman",
    "party": "D",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3188",
    "committees": [
@@ -8423,7 +7368,7 @@
    "legs": [
     133
    ],
-   "name": "Gerrish, Karen A.",
+   "name": "Karen Gerrish",
    "party": "R",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/69",
    "committees": [
@@ -8490,7 +7435,7 @@
    "legs": [
     133
    ],
-   "name": "Davis, Kristin T.",
+   "name": "Kristin Davis",
    "party": "D",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3189",
    "committees": [
@@ -8529,7 +7474,7 @@
     132,
     133
    ],
-   "name": "Runte, Walter G. Jr.",
+   "name": "Walter Runte",
    "party": "D",
    "town": "York",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1470",
@@ -8569,7 +7514,7 @@
     132,
     133
    ],
-   "name": "Sargent, Holly T.",
+   "name": "Holly Sargent",
    "party": "D",
    "town": "York",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1471",
@@ -8637,7 +7582,7 @@
    "legs": [
     133
    ],
-   "name": "Tasker, Marissa L.",
+   "name": "Marissa Tasker",
    "party": "D",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3190",
    "committees": [
@@ -8704,7 +7649,7 @@
    "legs": [
     133
    ],
-   "name": "Cook, Mallory A.",
+   "name": "Mallory Cook",
    "party": "D",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3191",
    "committees": [
@@ -8801,43 +7746,6 @@
    "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/d01aceb7-f05d-48ae-a7ce-c2c592631d71_Orestis2.jpg"
   },
   {
-   "id": "h-orestis-alexandros",
-   "ch": "h",
-   "first_seen": "2026-12-23",
-   "dist": {
-    "133": "150"
-   },
-   "legs": [
-    133
-   ],
-   "name": "Orestis, Alexandros",
-   "party": "D",
-   "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3192",
-   "committees": [
-    "Governance and Elections",
-    "Veterans and Business Affairs"
-   ],
-   "town": "Eliot",
-   "county": "",
-   "email": "alexandros.orestis@legislature.maine.gov",
-   "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/d01aceb7-f05d-48ae-a7ce-c2c592631d71_Orestis2.jpg",
-   "terms": [
-    {
-     "d": "150",
-     "from": "2026-12-23",
-     "to": null
-    }
-   ],
-   "current": true,
-   "d": "150",
-   "since": "2026-12-23",
-   "since_exact": false,
-   "last": "Alexandros",
-   "role": "",
-   "phone": "",
-   "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/d01aceb7-f05d-48ae-a7ce-c2c592631d71_Orestis2.jpg"
-  },
-  {
    "id": "h-kristi-mathieson",
    "ch": "h",
    "first_seen": "2026-12-09",
@@ -8850,7 +7758,7 @@
     132,
     133
    ],
-   "name": "Mathieson, Kristi M.",
+   "name": "Kristi Mathieson",
    "party": "D",
    "town": "Kittery",
    "url": "https://legislature.maine.gov/house/MemberProfiles/Details/1406",
@@ -10375,7 +9283,7 @@
    "legs": [
     133
    ],
-   "name": "Sophie B. Warren",
+   "name": "Sophia B. Warren",
    "party": "D",
    "url": "https://legislature.maine.gov/District30",
    "committees": [],
