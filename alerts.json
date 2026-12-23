@@ -1,11 +1,12 @@
 {
  "sources": {
-  "Georgia": {
+  "Connecticut": {
    "since": "2026-12-23",
    "days": 1,
    "last": "2026-12-23",
    "problems": [
-    "the House’s list of members could not be read (FetchError: https://www.legis.ga.gov/api/document/docs/default-source/house-document-library/housemember_publicinfo.xls failed after 2 tries (URLError)); its details were kept as they were"
+    "the 2026 votes were not checked today: out of time",
+    "the 2025 votes were not checked today: out of time"
    ]
   }
  },

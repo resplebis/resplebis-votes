@@ -1,8 +1,11 @@
 {
  "data_year": 2026,
  "held": {},
- "last_checked": "2026-12-23T22:03:20+00:00",
- "problems": [],
+ "last_checked": "2026-12-23T23:37:11+00:00",
+ "problems": [
+  "the 2026 votes were not checked today: out of time",
+  "the 2025 votes were not checked today: out of time"
+ ],
  "bills": {
   "2026": {
    "checked": "2026-12-23",

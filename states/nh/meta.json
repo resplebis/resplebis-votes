@@ -419,6 +419,7 @@
   "h|Paone, Paul|Rockingham 14": "h-paul-paone",
   "h|Paquette, Kathleen|Hillsborough 25": "h-kathleen-paquette",
   "h|Parr, Sean|Hillsborough 17": "h-sean-parr",
+  "h|Parshall, Christine|Cheshire 08": "h-christine-parshall",
   "h|Parshall, Lucius|Cheshire 08": "h-lucius-parshall",
   "h|Parshall, Lucius|Cheshire 16": "h-lucius-parshall-2",
   "h|Pattison, Camille|Hillsborough 04": "h-camille-pattison",
@@ -1061,6 +1062,7 @@
   "h|Paone, Paul|Rockingham 14": "h-paul-paone",
   "h|Paquette, Kathleen|Hillsborough 25": "h-kathleen-paquette",
   "h|Parr, Sean|Hillsborough 17": "h-sean-parr",
+  "h|Parshall, Christine|Cheshire 08": "h-christine-parshall",
   "h|Parshall, Lucius|Cheshire 08": "h-lucius-parshall",
   "h|Parshall, Lucius|Cheshire 16": "h-lucius-parshall-2",
   "h|Pattison, Camille|Hillsborough 04": "h-camille-pattison",
@@ -1283,7 +1285,7 @@
   "s|Watters, David|4": "s-david-watters",
   "s|Webber, Kurt|2": "s-kurt-webber"
  },
- "not_yet_named": 214,
+ "not_yet_named": 215,
  "base": [
   "Belknap 01",
   "Belknap 02",
@@ -3654,7 +3656,7 @@
   "s8": "Senate District 8",
   "s9": "Senate District 9"
  },
- "last_checked": "2026-12-23T22:05:24+00:00",
+ "last_checked": "2026-12-23T23:39:14+00:00",
  "problems": [],
  "lists_failed": "2026-12-10"
 }

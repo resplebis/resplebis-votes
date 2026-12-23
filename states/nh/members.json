@@ -2087,6 +2087,32 @@
    "first_seen": "2026-12-10"
   },
   {
+   "id": "h-christine-parshall",
+   "ch": "h",
+   "name": "Christine Parshall",
+   "last": "Parshall",
+   "first": "Christine",
+   "party": "D",
+   "county": "Cheshire",
+   "d": "Cheshire 08",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Cheshire 08",
+     "from": "2026-12-23",
+     "to": null
+    }
+   ],
+   "since": "2026-12-23",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "email": "Christine.Parshall@gc.nh.gov",
+   "phone": "",
+   "committees": [],
+   "first_seen": "2026-12-23"
+  },
+  {
    "id": "h-christine-seibert",
    "ch": "h",
    "name": "Christine Seibert",
@@ -9430,12 +9456,12 @@
    "county": "Cheshire",
    "d": "Cheshire 08",
    "link": "408976",
-   "current": true,
+   "current": false,
    "terms": [
     {
      "d": "Cheshire 08",
      "from": "2024-12-04",
-     "to": null
+     "to": "2026-08-19"
     }
    ],
    "since": "2024-12-04",
@@ -9443,10 +9469,8 @@
    "url": "https://gc.nh.gov/house/members/member.aspx?member=408976",
    "photo_src": "https://gc.nh.gov/house/images/memberpics/408976.jpg",
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/408976.jpg",
-   "email": "Lucius.Parshall@gc.nh.gov",
-   "phone": "(603) 400-0342",
-   "committees": [],
-   "first_seen": "2026-12-10"
+   "first_seen": "2026-12-10",
+   "left": "2026-08-19"
   },
   {
    "id": "h-lucius-parshall-2",
