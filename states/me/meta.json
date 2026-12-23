@@ -2509,11 +2509,11 @@
    ]
   },
   "133": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-23",
    "h": [
     {
      "name": "Austin Theriault",
-     "sort": "Theriault, Austin",
+     "sort": "Theriault, Austin L.",
      "party": "R",
      "d": "1",
      "town": "Fort Kent",
@@ -2527,7 +2527,7 @@
     },
     {
      "name": "William Tuell",
-     "sort": "Tuell, William",
+     "sort": "Tuell, William R.",
      "party": "R",
      "d": "10",
      "town": "East Machias",
@@ -2543,7 +2543,7 @@
     },
     {
      "name": "Daniel Ankeles",
-     "sort": "Ankeles, Daniel",
+     "sort": "Ankeles, Daniel J.",
      "party": "D",
      "d": "100",
      "town": "Brunswick",
@@ -2571,7 +2571,7 @@
     },
     {
      "name": "Maura Pillsbury",
-     "sort": "Pillsbury, Maura",
+     "sort": "Pillsbury, Maura H.",
      "party": "D",
      "d": "102",
      "town": "Freeport",
@@ -2600,11 +2600,11 @@
     },
     {
      "name": "R. Winslow",
-     "sort": "Winslow, R.",
+     "sort": "Winslow, R. M.",
      "party": "R",
      "d": "104",
      "town": "New Gloucester",
-     "email": "r.winslow@legislature.maine.gov",
+     "email": "melissa.winslow@legislature.maine.gov",
      "committees": [
       "Health and Human Services"
      ],
@@ -2614,7 +2614,7 @@
     },
     {
      "name": "Anne Graham",
-     "sort": "Graham, Anne",
+     "sort": "Graham, Anne P.",
      "party": "D",
      "d": "105",
      "town": "North Yarmouth",
@@ -2630,7 +2630,7 @@
     },
     {
      "name": "Bradley Youngs",
-     "sort": "Youngs, Bradley",
+     "sort": "Youngs, Bradley M.",
      "party": "D",
      "d": "106",
      "town": "Windham",
@@ -2645,7 +2645,7 @@
     },
     {
      "name": "Joseph Campbell",
-     "sort": "Campbell, Joseph",
+     "sort": "Campbell, Joseph A.",
      "party": "D",
      "d": "107",
      "town": "Windham",
@@ -2659,7 +2659,7 @@
     },
     {
      "name": "Parnell Terry",
-     "sort": "Terry, Parnell",
+     "sort": "Terry, Parnell W.",
      "party": "D",
      "d": "108",
      "town": "Gorham",
@@ -2674,7 +2674,7 @@
     },
     {
      "name": "Seven Siegel",
-     "sort": "Siegel, Seven",
+     "sort": "Siegel, Seven R.",
      "party": "D",
      "d": "109",
      "town": "Gorham",
@@ -2702,7 +2702,7 @@
     },
     {
      "name": "Christina Mitchell",
-     "sort": "Mitchell, Christina",
+     "sort": "Mitchell, Christina R.C.",
      "party": "D",
      "d": "110",
      "town": "Cumberland",
@@ -2716,7 +2716,7 @@
     },
     {
      "name": "Amy Kuhn",
-     "sort": "Kuhn, Amy",
+     "sort": "Kuhn, Amy D.",
      "party": "D",
      "d": "111",
      "town": "Falmouth",
@@ -2731,7 +2731,7 @@
     },
     {
      "name": "Sean Mahoney",
-     "sort": "Mahoney, Sean",
+     "sort": "Mahoney, Sean M.",
      "party": "D",
      "d": "112",
      "town": "Falmouth",
@@ -2746,7 +2746,7 @@
     },
     {
      "name": "Grayson Lookner",
-     "sort": "Lookner, Grayson",
+     "sort": "Lookner, Grayson B.",
      "party": "D",
      "d": "113",
      "town": "Portland",
@@ -2761,7 +2761,7 @@
     },
     {
      "name": "April Fournier",
-     "sort": "Fournier, April",
+     "sort": "Fournier, April D.",
      "party": "D",
      "d": "114",
      "town": "Portland",
@@ -2775,7 +2775,7 @@
     },
     {
      "name": "Andrew Zarro",
-     "sort": "Zarro, Andrew",
+     "sort": "Zarro, Andrew J.",
      "party": "D",
      "d": "115",
      "town": "Portland",
@@ -2789,7 +2789,7 @@
     },
     {
      "name": "Samuel Zager",
-     "sort": "Zager, Samuel",
+     "sort": "Zager, Samuel L.",
      "party": "D",
      "d": "116",
      "town": "Portland",
@@ -2818,7 +2818,7 @@
     },
     {
      "name": "Yusuf Yusuf",
-     "sort": "Yusuf, Yusuf",
+     "sort": "Yusuf, Yusuf M.",
      "party": "D",
      "d": "118",
      "town": "Portland",
@@ -2832,7 +2832,7 @@
     },
     {
      "name": "Michael Dixon",
-     "sort": "Dixon, Michael",
+     "sort": "Dixon, Michael P.",
      "party": "D",
      "d": "119",
      "town": "Portland",
@@ -2847,7 +2847,7 @@
     },
     {
      "name": "Thomas Hart",
-     "sort": "Hart, Thomas",
+     "sort": "Hart, Thomas A. Jr.",
      "party": "R",
      "d": "12",
      "town": "Gouldsboro",
@@ -2862,7 +2862,7 @@
     },
     {
      "name": "Jason Shedlock",
-     "sort": "Shedlock, Jason",
+     "sort": "Shedlock, Jason J.",
      "party": "D",
      "d": "120",
      "town": "South Portland",
@@ -2876,7 +2876,7 @@
     },
     {
      "name": "Lucy Perkins",
-     "sort": "Perkins, Lucy",
+     "sort": "Perkins, Lucy L.",
      "party": "D",
      "d": "121",
      "town": "South Portland",
@@ -2890,7 +2890,7 @@
     },
     {
      "name": "Matthew Beck",
-     "sort": "Beck, Matthew",
+     "sort": "Beck, Matthew D.",
      "party": "D",
      "d": "122",
      "town": "South Portland",
@@ -2904,7 +2904,7 @@
     },
     {
      "name": "Michelle Boyer",
-     "sort": "Boyer, Michelle",
+     "sort": "Boyer, Michelle N.",
      "party": "D",
      "d": "123",
      "town": "Cape Elizabeth",
@@ -2918,7 +2918,7 @@
     },
     {
      "name": "Eric Nathanson",
-     "sort": "Nathanson, Eric",
+     "sort": "Nathanson, Eric J.",
      "party": "D",
      "d": "124",
      "town": "Scarborough",
@@ -2932,7 +2932,7 @@
     },
     {
      "name": "Kelly Murphy",
-     "sort": "Murphy, Kelly",
+     "sort": "Murphy, Kelly N.",
      "party": "D",
      "d": "125",
      "town": "Scarborough",
@@ -2960,7 +2960,7 @@
     },
     {
      "name": "Morgan Rielly",
-     "sort": "Rielly, Morgan",
+     "sort": "Rielly, Morgan J.",
      "party": "D",
      "d": "127",
      "town": "Westbrook",
@@ -2975,7 +2975,7 @@
     },
     {
      "name": "Suzanne Salisbury",
-     "sort": "Salisbury, Suzanne",
+     "sort": "Salisbury, Suzanne M.",
      "party": "D",
      "d": "128",
      "town": "Westbrook",
@@ -2989,7 +2989,7 @@
     },
     {
      "name": "Marshall Archer",
-     "sort": "Archer, Marshall",
+     "sort": "Archer, Marshall F.",
      "party": "D",
      "d": "129",
      "town": "Saco",
@@ -3003,7 +3003,7 @@
     },
     {
      "name": "Russell White",
-     "sort": "White, Russell",
+     "sort": "White, Russell P.",
      "party": "R",
      "d": "13",
      "town": "Ellsworth",
@@ -3018,7 +3018,7 @@
     },
     {
      "name": "Lynn Copeland",
-     "sort": "Copeland, Lynn",
+     "sort": "Copeland, Lynn H.",
      "party": "D",
      "d": "130",
      "town": "Saco",
@@ -3032,7 +3032,7 @@
     },
     {
      "name": "Robert Kelly",
-     "sort": "Kelly, Robert",
+     "sort": "Kelly, Robert J.",
      "party": "D",
      "d": "131",
      "town": "Old Orchard Beach",
@@ -3046,7 +3046,7 @@
     },
     {
      "name": "Ryan Fecteau",
-     "sort": "Fecteau, Ryan",
+     "sort": "Fecteau, Ryan D.",
      "party": "D",
      "d": "132",
      "town": "Biddeford",
@@ -3061,7 +3061,7 @@
     },
     {
      "name": "Marc Malon",
-     "sort": "Malon, Marc",
+     "sort": "Malon, Marc G. II",
      "party": "D",
      "d": "133",
      "town": "Biddeford",
@@ -3089,7 +3089,7 @@
     },
     {
      "name": "Lisa Pratt",
-     "sort": "Pratt, Lisa",
+     "sort": "Pratt, Lisa J.",
      "party": "D",
      "d": "135",
      "town": "Kennebunk",
@@ -3103,7 +3103,7 @@
     },
     {
      "name": "John Eder",
-     "sort": "Eder, John",
+     "sort": "Eder, John M.",
      "party": "R",
      "d": "136",
      "town": "Waterboro",
@@ -3118,7 +3118,7 @@
     },
     {
      "name": "Charles Tilburg",
-     "sort": "Tilburg, Charles",
+     "sort": "Tilburg, Charles E.",
      "party": "D",
      "d": "137",
      "town": "Buxton",
@@ -3132,7 +3132,7 @@
     },
     {
      "name": "Jonathan Kinney",
-     "sort": "Kinney, Jonathan",
+     "sort": "Kinney, Jonathan L.",
      "party": "R",
      "d": "138",
      "town": "Buxton",
@@ -3147,7 +3147,7 @@
     },
     {
      "name": "Jamie Newton",
-     "sort": "Newton, Jamie",
+     "sort": "Newton, Jamie K.",
      "party": "R",
      "d": "139",
      "town": "Waterboro",
@@ -3176,7 +3176,7 @@
     },
     {
      "name": "Wayne Parry",
-     "sort": "Parry, Wayne",
+     "sort": "Parry, Wayne R.",
      "party": "R",
      "d": "140",
      "town": "Arundel",
@@ -3190,7 +3190,7 @@
     },
     {
      "name": "Marc Boisse",
-     "sort": "Boisse, Marc",
+     "sort": "Boisse, Marc A.",
      "party": "R",
      "d": "141",
      "town": "Shapleigh",
@@ -3204,7 +3204,7 @@
     },
     {
      "name": "Ayn Hanselmann",
-     "sort": "Hanselmann, Ayn",
+     "sort": "Hanselmann, Ayn M.",
      "party": "D",
      "d": "142",
      "town": "Sanford",
@@ -3218,7 +3218,7 @@
     },
     {
      "name": "John Henkelman",
-     "sort": "Henkelman, John",
+     "sort": "Henkelman, John R.",
      "party": "D",
      "d": "143",
      "town": "Sanford",
@@ -3232,7 +3232,7 @@
     },
     {
      "name": "Karen Gerrish",
-     "sort": "Gerrish, Karen",
+     "sort": "Gerrish, Karen A.",
      "party": "R",
      "d": "144",
      "town": "Lebanon",
@@ -3246,7 +3246,7 @@
     },
     {
      "name": "Kristin Davis",
-     "sort": "Davis, Kristin",
+     "sort": "Davis, Kristin T.",
      "party": "D",
      "d": "145",
      "town": "Wells",
@@ -3260,7 +3260,7 @@
     },
     {
      "name": "Walter Runte",
-     "sort": "Runte, Walter",
+     "sort": "Runte, Walter G. Jr.",
      "party": "D",
      "d": "146",
      "town": "York",
@@ -3275,7 +3275,7 @@
     },
     {
      "name": "Holly Sargent",
-     "sort": "Sargent, Holly",
+     "sort": "Sargent, Holly T.",
      "party": "D",
      "d": "147",
      "town": "York",
@@ -3290,7 +3290,7 @@
     },
     {
      "name": "Marissa Tasker",
-     "sort": "Tasker, Marissa",
+     "sort": "Tasker, Marissa L.",
      "party": "D",
      "d": "148",
      "town": "Berwick",
@@ -3304,7 +3304,7 @@
     },
     {
      "name": "Mallory Cook",
-     "sort": "Cook, Mallory",
+     "sort": "Cook, Mallory A.",
      "party": "D",
      "d": "149",
      "town": "South Berwick",
@@ -3320,7 +3320,7 @@
     },
     {
      "name": "Holly Eaton",
-     "sort": "Eaton, Holly",
+     "sort": "Eaton, Holly R.",
      "party": "D",
      "d": "15",
      "town": "Deer Isle",
@@ -3350,7 +3350,7 @@
     },
     {
      "name": "Kristi Mathieson",
-     "sort": "Mathieson, Kristi",
+     "sort": "Mathieson, Kristi M.",
      "party": "D",
      "d": "151",
      "town": "Kittery",
@@ -3364,7 +3364,7 @@
     },
     {
      "name": "Nina Milliken",
-     "sort": "Milliken, Nina",
+     "sort": "Milliken, Nina A.",
      "party": "D",
      "d": "16",
      "town": "Blue Hill",
@@ -3378,7 +3378,7 @@
     },
     {
      "name": "Steven Bishop",
-     "sort": "Bishop, Steven",
+     "sort": "Bishop, Steven M.",
      "party": "R",
      "d": "17",
      "town": "Bucksport",
@@ -3392,7 +3392,7 @@
     },
     {
      "name": "Mathew McIntyre",
-     "sort": "McIntyre, Mathew",
+     "sort": "McIntyre, Mathew D.",
      "party": "R",
      "d": "18",
      "town": "Lowell",
@@ -3407,7 +3407,7 @@
     },
     {
      "name": "Richard Campbell",
-     "sort": "Campbell, Richard",
+     "sort": "Campbell, Richard H.",
      "party": "R",
      "d": "19",
      "town": "Orrington",
@@ -3422,7 +3422,7 @@
     },
     {
      "name": "Roger Albert",
-     "sort": "Albert, Roger",
+     "sort": "Albert, Roger C.",
      "party": "R",
      "d": "2",
      "town": "Madawaska",
@@ -3436,7 +3436,7 @@
     },
     {
      "name": "Dani O'Halloran",
-     "sort": "O'Halloran, Dani",
+     "sort": "O'Halloran, Dani L.",
      "party": "D",
      "d": "20",
      "town": "Brewer",
@@ -3464,7 +3464,7 @@
     },
     {
      "name": "Laura Supica",
-     "sort": "Supica, Laura",
+     "sort": "Supica, Laura D.",
      "party": "D",
      "d": "22",
      "town": "Bangor",
@@ -3478,7 +3478,7 @@
     },
     {
      "name": "Victoria Kornfield",
-     "sort": "Kornfield, Victoria",
+     "sort": "Kornfield, Victoria P.",
      "party": "D",
      "d": "23",
      "town": "Bangor",
@@ -3522,7 +3522,7 @@
     },
     {
      "name": "James Dill",
-     "sort": "Dill, James",
+     "sort": "Dill, James F.",
      "party": "D",
      "d": "26",
      "town": "Old Town",
@@ -3552,7 +3552,7 @@
     },
     {
      "name": "Irene Gifford",
-     "sort": "Gifford, Irene",
+     "sort": "Gifford, Irene A.",
      "party": "R",
      "d": "28",
      "town": "Lincoln",
@@ -3567,7 +3567,7 @@
     },
     {
      "name": "Nancy Theriault",
-     "sort": "Theriault, Nancy",
+     "sort": "Theriault, Nancy J.",
      "party": "R",
      "d": "29",
      "town": "Millinocket",
@@ -3595,7 +3595,7 @@
     },
     {
      "name": "James White",
-     "sort": "White, James",
+     "sort": "White, James L.",
      "party": "R",
      "d": "30",
      "town": "Guilford",
@@ -3610,7 +3610,7 @@
     },
     {
      "name": "Andrew Torbett",
-     "sort": "Torbett, Andrew",
+     "sort": "Torbett, Andrew R.",
      "party": "R",
      "d": "31",
      "town": "Atkinson Township",
@@ -3624,7 +3624,7 @@
     },
     {
      "name": "Shawn Lancaster",
-     "sort": "Lancaster, Shawn",
+     "sort": "Lancaster, Shawn L.",
      "party": "R",
      "d": "32",
      "town": "Garland",
@@ -3638,7 +3638,7 @@
     },
     {
      "name": "Kenneth Fredette",
-     "sort": "Fredette, Kenneth",
+     "sort": "Fredette, Kenneth W.",
      "party": "R",
      "d": "33",
      "town": "Newport",
@@ -3652,7 +3652,7 @@
     },
     {
      "name": "Stacey Guerin",
-     "sort": "Guerin, Stacey",
+     "sort": "Guerin, Stacey K.",
      "party": "R",
      "d": "34",
      "town": "Glenburn",
@@ -3666,7 +3666,7 @@
     },
     {
      "name": "James Thorne",
-     "sort": "Thorne, James",
+     "sort": "Thorne, James E.",
      "party": "R",
      "d": "35",
      "town": "Carmel",
@@ -3681,7 +3681,7 @@
     },
     {
      "name": "Kimberly Haggan",
-     "sort": "Haggan, Kimberly",
+     "sort": "Haggan, Kimberly M.",
      "party": "R",
      "d": "36",
      "town": "Hampden",
@@ -3696,7 +3696,7 @@
     },
     {
      "name": "Reagan Paul",
-     "sort": "Paul, Reagan",
+     "sort": "Paul, Reagan L.",
      "party": "R",
      "d": "37",
      "town": "Winterport",
@@ -3710,7 +3710,7 @@
     },
     {
      "name": "Benjamin Hymes",
-     "sort": "Hymes, Benjamin",
+     "sort": "Hymes, Benjamin C.",
      "party": "R",
      "d": "38",
      "town": "Waldo",
@@ -3724,7 +3724,7 @@
     },
     {
      "name": "Madison Cook",
-     "sort": "Cook, Madison",
+     "sort": "Cook, Madison C.",
      "party": "D",
      "d": "39",
      "town": "Belfast",
@@ -3735,11 +3735,11 @@
      ],
      "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3149",
      "left": "",
-     "photo": "https://legislature.maine.gov/house/Repository/MemberProfiles/3b60c6bf-3a08-4266-8cf0-761f6d72ee2c_COOKMAD.jpg"
+     "photo": "https://legislature.maine.gov/house/Repository/MemberProfiles/8aca0fe2-6860-473a-bac5-39bcb2d36ec0_CookMadnew.jpg"
     },
     {
      "name": "Timothy Guerrette",
-     "sort": "Guerrette, Timothy",
+     "sort": "Guerrette, Timothy C.",
      "party": "R",
      "d": "4",
      "town": "Caribou",
@@ -3768,7 +3768,7 @@
     },
     {
      "name": "Joshua Gerritsen",
-     "sort": "Gerritsen, Joshua",
+     "sort": "Gerritsen, Joshua D.",
      "party": "D",
      "d": "41",
      "town": "Rockport",
@@ -3782,7 +3782,7 @@
     },
     {
      "name": "Valli Geiger",
-     "sort": "Geiger, Valli",
+     "sort": "Geiger, Valli D.",
      "party": "D",
      "d": "42",
      "town": "Rockland",
@@ -3797,7 +3797,7 @@
     },
     {
      "name": "Rhiannon Hampson",
-     "sort": "Hampson, Rhiannon",
+     "sort": "Hampson, Rhiannon C.",
      "party": "D",
      "d": "43",
      "town": "Thomaston",
@@ -3826,7 +3826,7 @@
     },
     {
      "name": "Clinton Collamore",
-     "sort": "Collamore, Clinton",
+     "sort": "Collamore, Clinton E. Sr.",
      "party": "I",
      "d": "45",
      "town": "Waldoboro",
@@ -3841,7 +3841,7 @@
     },
     {
      "name": "Jennifer Mayher",
-     "sort": "Mayher, Jennifer",
+     "sort": "Mayher, Jennifer F.",
      "party": "D",
      "d": "46",
      "town": "Newcastle",
@@ -3856,7 +3856,7 @@
     },
     {
      "name": "Wayne Farrin",
-     "sort": "Farrin, Wayne",
+     "sort": "Farrin, Wayne K.",
      "party": "D",
      "d": "47",
      "town": "Jefferson",
@@ -3885,7 +3885,7 @@
     },
     {
      "name": "Trent Vellella",
-     "sort": "Vellella, Trent",
+     "sort": "Vellella, Trent E.",
      "party": "D",
      "d": "49",
      "town": "West Bath",
@@ -3900,7 +3900,7 @@
     },
     {
      "name": "Douglas Carlisle",
-     "sort": "Carlisle, Douglas",
+     "sort": "Carlisle, Douglas C. Jr.",
      "party": "R",
      "d": "5",
      "town": "Presque Isle",
@@ -3914,7 +3914,7 @@
     },
     {
      "name": "David Sinclair",
-     "sort": "Sinclair, David",
+     "sort": "Sinclair, David A.",
      "party": "D",
      "d": "50",
      "town": "Bath",
@@ -3928,7 +3928,7 @@
     },
     {
      "name": "Rafael Macias",
-     "sort": "Macias, Rafael",
+     "sort": "Macias, Rafael L.",
      "party": "D",
      "d": "51",
      "town": "Topsham",
@@ -3942,7 +3942,7 @@
     },
     {
      "name": "Sally Cluchey",
-     "sort": "Cluchey, Sally",
+     "sort": "Cluchey, Sally J.",
      "party": "D",
      "d": "52",
      "town": "Bowdoinham",
@@ -3957,7 +3957,7 @@
     },
     {
      "name": "Michael Lemelin",
-     "sort": "Lemelin, Michael",
+     "sort": "Lemelin, Michael H.",
      "party": "R",
      "d": "53",
      "town": "Chelsea",
@@ -3971,7 +3971,7 @@
     },
     {
      "name": "Karen Montell",
-     "sort": "Montell, Karen",
+     "sort": "Montell, Karen L.",
      "party": "D",
      "d": "54",
      "town": "Gardiner",
@@ -4000,7 +4000,7 @@
     },
     {
      "name": "Randall Greenwood",
-     "sort": "Greenwood, Randall",
+     "sort": "Greenwood, Randall A.",
      "party": "R",
      "d": "56",
      "town": "Wales",
@@ -4016,7 +4016,7 @@
     },
     {
      "name": "Tavis Hasenfus",
-     "sort": "Hasenfus, Tavis",
+     "sort": "Hasenfus, Tavis R.",
      "party": "D",
      "d": "57",
      "town": "Readfield",
@@ -4031,7 +4031,7 @@
     },
     {
      "name": "Sharon Frost",
-     "sort": "Frost, Sharon",
+     "sort": "Frost, Sharon C.",
      "party": "I",
      "d": "58",
      "town": "Belgrade",
@@ -4061,7 +4061,7 @@
     },
     {
      "name": "Donald Ardell",
-     "sort": "Ardell, Donald",
+     "sort": "Ardell, Donald J.",
      "party": "R",
      "d": "6",
      "town": "Monticello",
@@ -4077,7 +4077,7 @@
     },
     {
      "name": "William Bridgeo",
-     "sort": "Bridgeo, William",
+     "sort": "Bridgeo, William R.",
      "party": "D",
      "d": "60",
      "town": "Augusta",
@@ -4109,7 +4109,7 @@
     },
     {
      "name": "Katrina Smith",
-     "sort": "Smith, Katrina",
+     "sort": "Smith, Katrina J.",
      "party": "R",
      "d": "62",
      "town": "Palermo",
@@ -4124,7 +4124,7 @@
     },
     {
      "name": "Paul Flynn",
-     "sort": "Flynn, Paul",
+     "sort": "Flynn, Paul R.",
      "party": "R",
      "d": "63",
      "town": "Albion",
@@ -4139,7 +4139,7 @@
     },
     {
      "name": "Flavia DeBrito",
-     "sort": "DeBrito, Flavia",
+     "sort": "DeBrito, Flavia M.",
      "party": "D",
      "d": "64",
      "town": "Waterville",
@@ -4149,7 +4149,7 @@
      ],
      "url": "https://legislature.maine.gov/house/MemberProfiles/Details/3121",
      "left": "",
-     "photo": "https://legislature.maine.gov/house/Repository/MemberProfiles/f2ad41fc-1f8e-46e8-9213-66196587b924_DeBrito-2024.jpg"
+     "photo": "https://legislature.maine.gov/house/Repository/MemberProfiles/2772e40a-2334-4a1c-b844-a9d552019486_DEBRITO.jpg"
     },
     {
      "name": "Cassie Julia",
@@ -4167,7 +4167,7 @@
     },
     {
      "name": "Michael Perkins",
-     "sort": "Perkins, Michael",
+     "sort": "Perkins, Michael D.",
      "party": "R",
      "d": "66",
      "town": "Oakland",
@@ -4181,7 +4181,7 @@
     },
     {
      "name": "Shawn Dixon",
-     "sort": "Dixon, Shawn",
+     "sort": "Dixon, Shawn M.",
      "party": "R",
      "d": "67",
      "town": "Benton",
@@ -4196,7 +4196,7 @@
     },
     {
      "name": "Amanda Collamore",
-     "sort": "Collamore, Amanda",
+     "sort": "Collamore, Amanda N.",
      "party": "R",
      "d": "68",
      "town": "Pittsfield",
@@ -4210,7 +4210,7 @@
     },
     {
      "name": "Dean Cray",
-     "sort": "Cray, Dean",
+     "sort": "Cray, Dean A.",
      "party": "R",
      "d": "69",
      "town": "Palmyra",
@@ -4225,7 +4225,7 @@
     },
     {
      "name": "Jantzen Craine",
-     "sort": "Craine, Jantzen",
+     "sort": "Craine, Jantzen S.",
      "party": "R",
      "d": "7",
      "town": "Houlton",
@@ -4239,7 +4239,7 @@
     },
     {
      "name": "Jennifer Poirier",
-     "sort": "Poirier, Jennifer",
+     "sort": "Poirier, Jennifer L.",
      "party": "R",
      "d": "70",
      "town": "Skowhegan",
@@ -4267,7 +4267,7 @@
     },
     {
      "name": "Doug Thomas",
-     "sort": "Thomas, Doug",
+     "sort": "Thomas, Doug A.",
      "party": "R",
      "d": "72",
      "town": "Ripley",
@@ -4296,7 +4296,7 @@
     },
     {
      "name": "Russell Black",
-     "sort": "Black, Russell",
+     "sort": "Black, Russell J.",
      "party": "R",
      "d": "74",
      "town": "Wilton",
@@ -4311,7 +4311,7 @@
     },
     {
      "name": "H. Landry",
-     "sort": "Landry, H.",
+     "sort": "Landry, H. S. Jr.",
      "party": "D",
      "d": "75",
      "town": "Farmington",
@@ -4327,7 +4327,7 @@
     },
     {
      "name": "Sheila Lyman",
-     "sort": "Lyman, Sheila",
+     "sort": "Lyman, Sheila A.",
      "party": "R",
      "d": "76",
      "town": "Livermore Falls",
@@ -4341,7 +4341,7 @@
     },
     {
      "name": "Tammy Schmersal-Burgess",
-     "sort": "Schmersal-Burgess, Tammy",
+     "sort": "Schmersal-Burgess, Tammy L.",
      "party": "R",
      "d": "77",
      "town": "Mexico",
@@ -4355,7 +4355,7 @@
     },
     {
      "name": "Rachel Henderson",
-     "sort": "Henderson, Rachel",
+     "sort": "Henderson, Rachel A.",
      "party": "R",
      "d": "78",
      "town": "Rumford",
@@ -4370,7 +4370,7 @@
     },
     {
      "name": "Michael Lance",
-     "sort": "Lance, Michael",
+     "sort": "Lance, Michael J.",
      "party": "R",
      "d": "79",
      "town": "Paris",
@@ -4384,7 +4384,7 @@
     },
     {
      "name": "Tracy Quint",
-     "sort": "Quint, Tracy",
+     "sort": "Quint, Tracy L.",
      "party": "R",
      "d": "8",
      "town": "Hodgdon",
@@ -4399,7 +4399,7 @@
     },
     {
      "name": "Ernest Fitts",
-     "sort": "Fitts, Ernest",
+     "sort": "Fitts, Ernest M. IV",
      "party": "R",
      "d": "80",
      "town": "Oxford",
@@ -4413,7 +4413,7 @@
     },
     {
      "name": "Christopher Easton",
-     "sort": "Easton, Christopher",
+     "sort": "Easton, Christopher A.",
      "party": "D",
      "d": "81",
      "town": "Waterford",
@@ -4428,7 +4428,7 @@
     },
     {
      "name": "Christopher Lewey",
-     "sort": "Lewey, Christopher",
+     "sort": "Lewey, Christopher A.",
      "party": "D",
      "d": "82",
      "town": "Fryeburg",
@@ -4442,7 +4442,7 @@
     },
     {
      "name": "Timothy Becker",
-     "sort": "Becker, Timothy",
+     "sort": "Becker, Timothy J.",
      "party": "D",
      "d": "83",
      "town": "Bridgton",
@@ -4485,7 +4485,7 @@
     },
     {
      "name": "Abigail Geer",
-     "sort": "Geer, Abigail",
+     "sort": "Geer, Abigail N.",
      "party": "D",
      "d": "86",
      "town": "Raymond",
@@ -4499,7 +4499,7 @@
     },
     {
      "name": "David Boyer",
-     "sort": "Boyer, David",
+     "sort": "Boyer, David W. Jr.",
      "party": "R",
      "d": "87",
      "town": "Poland",
@@ -4513,7 +4513,7 @@
     },
     {
      "name": "Dana Staples",
-     "sort": "Staples, Dana",
+     "sort": "Staples, Dana N.",
      "party": "D",
      "d": "88",
      "town": "Auburn",
@@ -4527,7 +4527,7 @@
     },
     {
      "name": "Adam Lee",
-     "sort": "Lee, Adam",
+     "sort": "Lee, Adam R.",
      "party": "D",
      "d": "89",
      "town": "Auburn",
@@ -4543,7 +4543,7 @@
     },
     {
      "name": "Arthur Mingo",
-     "sort": "Mingo, Arthur",
+     "sort": "Mingo, Arthur K.",
      "party": "R",
      "d": "9",
      "town": "Calais",
@@ -4557,7 +4557,7 @@
     },
     {
      "name": "Pamela Hart",
-     "sort": "Hart, Pamela",
+     "sort": "Hart, Pamela B.",
      "party": "D",
      "d": "90",
      "town": "Auburn",
@@ -4571,7 +4571,7 @@
     },
     {
      "name": "Jeffrey Timberlake",
-     "sort": "Timberlake, Jeffrey",
+     "sort": "Timberlake, Jeffrey L.",
      "party": "R",
      "d": "91",
      "town": "Turner",
@@ -4586,7 +4586,7 @@
     },
     {
      "name": "Stephen Wood",
-     "sort": "Wood, Stephen",
+     "sort": "Wood, Stephen J.",
      "party": "R",
      "d": "92",
      "town": "Greene",
@@ -4601,7 +4601,7 @@
     },
     {
      "name": "Julia McCabe",
-     "sort": "McCabe, Julia",
+     "sort": "McCabe, Julia A.G.",
      "party": "D",
      "d": "93",
      "town": "Lewiston",
@@ -4630,7 +4630,7 @@
     },
     {
      "name": "Kiernan Majerus-Collins",
-     "sort": "Majerus-Collins, Kiernan",
+     "sort": "Majerus-Collins, Kiernan I.",
      "party": "D",
      "d": "95",
      "town": "Lewiston",
@@ -4644,7 +4644,7 @@
     },
     {
      "name": "Kerryl Clement",
-     "sort": "Clement, Kerryl",
+     "sort": "Clement, Kerryl L.",
      "party": "R",
      "d": "96",
      "town": "Lewiston",
@@ -4658,7 +4658,7 @@
     },
     {
      "name": "Dale Crafts",
-     "sort": "Crafts, Dale",
+     "sort": "Crafts, Dale J.",
      "party": "R",
      "d": "97",
      "town": "Lisbon",
@@ -4672,7 +4672,7 @@
     },
     {
      "name": "Kilton Webb",
-     "sort": "Webb, Kilton",
+     "sort": "Webb, Kilton M.",
      "party": "D",
      "d": "98",
      "town": "Durham",
@@ -4686,7 +4686,7 @@
     },
     {
      "name": "Cheryl Golek",
-     "sort": "Golek, Cheryl",
+     "sort": "Golek, Cheryl A.",
      "party": "D",
      "d": "99",
      "town": "Harpswell",
@@ -4899,7 +4899,7 @@
     },
     {
      "d": "30",
-     "name": "Sophia B. Warren",
+     "name": "Sophie B. Warren",
      "party": "D",
      "county": "Cumberland",
      "url": "https://legislature.maine.gov/District30"
@@ -5138,7 +5138,7 @@
   }
  },
  "joined": {},
- "posts_checked": "2026-12-16",
+ "posts_checked": "2026-12-23",
  "pdfs132": {
   "1": "https://legislature.maine.gov/house/Repository/Documents/132/RollCalls/002.001.132R1.pdf",
   "2": "https://legislature.maine.gov/house/Repository/Documents/132/RollCalls/004.002.132R1.pdf",
@@ -5976,6 +5976,6 @@
  "pdfs133": {
   "1": "https://legislature.maine.gov/house/Repository/Documents/133/RollCalls/001.001.133R1.pdf"
  },
- "last_checked": "2026-12-22T15:19:09+00:00",
+ "last_checked": "2026-12-23T19:03:59+00:00",
  "problems": []
 }

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22",
+ "checked": "2026-12-23",
  "members": [
   {
    "id": "h-lucien-daigle",
@@ -1859,7 +1859,7 @@
    "town": "Belfast",
    "county": "",
    "email": "madison.cook@legislature.maine.gov",
-   "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/3b60c6bf-3a08-4266-8cf0-761f6d72ee2c_COOKMAD.jpg",
+   "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/8aca0fe2-6860-473a-bac5-39bcb2d36ec0_CookMadnew.jpg",
    "terms": [
     {
      "d": "39",
@@ -1874,7 +1874,7 @@
    "last": "Cook",
    "role": "",
    "phone": "(207) 505-1506",
-   "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/3b60c6bf-3a08-4266-8cf0-761f6d72ee2c_COOKMAD.jpg"
+   "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/8aca0fe2-6860-473a-bac5-39bcb2d36ec0_CookMadnew.jpg"
   },
   {
    "id": "h-michael-ray",
@@ -3106,7 +3106,7 @@
    ],
    "county": "",
    "email": "Flavia.DeBrito@legislature.maine.gov",
-   "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/f2ad41fc-1f8e-46e8-9213-66196587b924_DeBrito-2024.jpg",
+   "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/2772e40a-2334-4a1c-b844-a9d552019486_DEBRITO.jpg",
    "terms": [
     {
      "d": "64",
@@ -3121,7 +3121,7 @@
    "last": "DeBrito",
    "role": "",
    "phone": "(207) 660-7212",
-   "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/f2ad41fc-1f8e-46e8-9213-66196587b924_DeBrito-2024.jpg"
+   "photo_saved": "https://legislature.maine.gov/house/Repository/MemberProfiles/2772e40a-2334-4a1c-b844-a9d552019486_DEBRITO.jpg"
   },
   {
    "id": "h-cassie-julia",
@@ -5270,7 +5270,7 @@
    ],
    "town": "New Gloucester",
    "county": "",
-   "email": "r.winslow@legislature.maine.gov",
+   "email": "melissa.winslow@legislature.maine.gov",
    "photo_src": "https://legislature.maine.gov/house/Repository/MemberProfiles/6a1963da-f11e-406d-b643-5b28932bef1f_Winslow.jpg",
    "terms": [
     {
@@ -9283,7 +9283,7 @@
    "legs": [
     133
    ],
-   "name": "Sophia B. Warren",
+   "name": "Sophie B. Warren",
    "party": "D",
    "url": "https://legislature.maine.gov/District30",
    "committees": [],
