@@ -189,8 +189,6 @@
   "s8": "Senate District 8",
   "s9": "Senate District 9"
  },
- "last_checked": "2026-12-23T19:11:23+00:00",
- "problems": [
-  "the Senate roster could not be read (https://www.wvlegislature.gov/Senate1/roster.cfm failed after 2 tries (TimeoutError)); kept the saved members"
- ]
+ "last_checked": "2026-12-23T22:06:05+00:00",
+ "problems": []
 }

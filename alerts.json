@@ -1,11 +1,11 @@
 {
  "sources": {
-  "West Virginia": {
+  "Georgia": {
    "since": "2026-12-23",
    "days": 1,
    "last": "2026-12-23",
    "problems": [
-    "the Senate roster could not be read (https://www.wvlegislature.gov/Senate1/roster.cfm failed after 2 tries (TimeoutError)); kept the saved members"
+    "the House’s list of members could not be read (FetchError: https://www.legis.ga.gov/api/document/docs/default-source/house-document-library/housemember_publicinfo.xls failed after 2 tries (URLError)); its details were kept as they were"
    ]
   }
  },
