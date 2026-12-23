@@ -468,6 +468,16 @@ def people(run: Run, meta: dict) -> dict:
     return doc.get("people", {})
 
 
+def in_order(name: str) -> str:
+    """'Theriault, Austin L.' -> 'Austin Theriault'; 'Landry, H. S. Jr.' -> 'H. Landry'. Since December 2026 the House's list
+    gives the surname first, with middle initials; the page shows first name and surname, as the list did before."""
+    last, comma, given = (x.strip() for x in name.partition(","))
+    words = SUFFIX.sub("", " " + given).split()
+    if not comma or not words:          # 'Austin Theriault', or only a suffix after the comma: 'Harold Stewart, III'
+        return name
+    return " ".join([words[0]] + [w for w in words[1:] if not re.fullmatch(r"(?:[A-Z]\.)+|[A-Z]", w)] + [last])
+
+
 def house_roster(run: Run, leg: int) -> list[dict]:
     """The House's member list by district for a Legislature (the members serving now, or at the end of a past one)."""
     page = run.get(f"{HOUSE}/MemberProfiles/List?sort=district&Legislature={leg}")
@@ -487,7 +497,7 @@ def house_roster(run: Run, leg: int) -> list[dict]:
         mail = re.search(r'href="mailto:([^"]+)"', cells[5][1])
         badge = re.search(r'<span class="badge[^"]*">\s*([^<]+?)\s*</span>', name_cell[1])     # "Deceased", "Resigned"
         comm = [squeeze(c) for c in re.sub(r"<[^>]+>", "", cells[6][1].replace("<br>", "\n")).split("\n")] if len(cells) > 6 else []
-        out.append({"name": squeeze(re.sub(r"<[^>]+>", "", link.group(2))), "sort": squeeze(sortname.group(1)) if sortname else "",
+        out.append({"name": in_order(squeeze(re.sub(r"<[^>]+>", "", link.group(2)))), "sort": squeeze(sortname.group(1)) if sortname else "",
                     "party": squeeze(re.sub(r"<[^>]+>", " ", cells[2][1])), "d": str(int(d)),
                     "town": squeeze(re.sub(r"<[^>]+>", " ", cells[4][1])),
                     "email": urllib.parse.unquote(mail.group(1)).strip() if mail else "",
@@ -625,8 +635,12 @@ def update_members(run: Run, meta: dict, rcs: dict) -> dict:
     ends: dict[tuple, str] = {}
     by_code = {(m["ch"], m.get("code")): m for m in members.values() if m.get("code")}
 
-    def record(ch: str, name: str, code: str | None) -> dict:
+    def record(ch: str, name: str, code: str | None, url: str = "") -> dict:
         m = by_code.get((ch, code)) if code else None
+        if not m and "/MemberProfiles/Details/" in url:
+            # the same House member page is the same person, however the list writes the name
+            same = [x for x in members.values() if x["ch"] == ch and x.get("url") == url and (not code or not x.get("code"))]
+            m = same[0] if len(same) == 1 else None
         if not m:
             # a name the data service could not be matched to: the one member of the chamber with that name, if there is one
             same = [x for x in members.values() if x["ch"] == ch and words_of(x["name"]) == words_of(name)
@@ -692,7 +706,7 @@ def update_members(run: Run, meta: dict, rcs: dict) -> dict:
                 if not code and seen.get(leg) and any(c2 == ch for c2, _ in seen[leg]) and leg < now:
                     unmatched.append(f"{row['name']} ({CODE[ch]} District {row['d']}, {ordinal(leg)})")
                 row = dict(row, name=fuller(row["name"], ppl.get(code or "", {})))
-                m = record(ch, row["name"], code)
+                m = record(ch, row["name"], code, row.get("url", ""))
                 seats.setdefault((leg, ch, row["d"]), []).append((m, bool(row.get("left"))))
                 m.setdefault("dist", {})[key] = row["d"]
                 m["legs"] = sorted(set(m.get("legs", [])) | {leg})
