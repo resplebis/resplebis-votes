@@ -1996,17 +1996,28 @@
    "PR26-0850|2026-12-15|Final Reading, CC|Voice Vote": 1993,
    "PR26-0853|2026-12-15|Final Reading|Voice Vote": 1994,
    "PR26-0858|2026-12-15|Final Reading|Voice Vote": 1995,
-   "PR26-0868|2026-12-15|Final Reading|Voice Vote": 1996
+   "PR26-0868|2026-12-15|Final Reading|Voice Vote": 1996,
+   "B26-0894|2026-12-15|First Reading|Voice Vote": 1997,
+   "B26-0902|2026-12-15|First Reading|Voice Vote": 1998,
+   "B26-0906|2026-12-15|First Reading|Voice Vote": 1999,
+   "PR26-0851|2026-12-15|Final Reading|Voice Vote": 2000,
+   "PR26-0852|2026-12-15|Final Reading|Voice Vote": 2001,
+   "PR26-0854|2026-12-15|Final Reading|Voice Vote": 2002,
+   "PR26-0855|2026-12-15|Final Reading|Voice Vote": 2003,
+   "PR26-0859|2026-12-15|Final Reading|Voice Vote": 2004,
+   "PR26-0860|2026-12-15|Final Reading|Voice Vote": 2005,
+   "PR26-0861|2026-12-15|Final Reading|Voice Vote": 2006,
+   "PR26-0862|2026-12-15|Postponed Indefinitely|Voice Vote": 2007
   }
  },
  "held": {},
  "sessions": {
   "2025cp26": {
-   "votes": 1699,
-   "checked": "2026-12-22"
+   "votes": 1710,
+   "checked": "2026-12-23"
   }
  },
  "unknown_members": [],
- "last_checked": "2026-12-22T15:10:32+00:00",
+ "last_checked": "2026-12-23T11:00:05+00:00",
  "problems": []
 }

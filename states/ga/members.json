@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22",
+ "checked": "2026-12-23",
  "members": [
   {
    "id": "h-cameron-mike",
@@ -36,7 +36,6 @@
     "Interstate Cooperation",
     "Rural Development"
    ],
-   "role": "",
    "since": "2021-01-11",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/cameron-mike-4986.jpg",
@@ -78,7 +77,6 @@
     "Retirement",
     "Small Business Development"
    ],
-   "role": "",
    "since": "2014-02-11",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/tarvin-steve-849.jpg",
@@ -117,7 +115,6 @@
     "Small Business Development",
     "Transportation"
    ],
-   "role": "",
    "since": "2023-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/horner-mitchell-5018.jpg",
@@ -158,7 +155,6 @@
     "Transportation",
     "Ways and Means"
    ],
-   "role": "",
    "since": "2017-11-20",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/carpenter-kasey-4911.jpg",
@@ -201,7 +197,6 @@
     "Transportation",
     "Ways and Means"
    ],
-   "role": "",
    "since": "2019-02-12",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/barton-matt-4966.jpg",
@@ -243,7 +238,6 @@
     "Regulated Industries",
     "Ways and Means"
    ],
-   "role": "",
    "since": "2017-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/ridley-jason-4883.jpg",
@@ -282,7 +276,6 @@
     "Rural Development",
     "Small Business Development"
    ],
-   "role": "",
    "since": "2023-02-06",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/chastain-johnny-5057.jpg",
@@ -324,7 +317,6 @@
     "Judiciary Non-Civil",
     "Rules"
    ],
-   "role": "",
    "since": "2021-01-11",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/gunter-stan-4987.jpg",
@@ -405,7 +397,6 @@
     "Public Safety and Homeland Security",
     "Special Committee on Resource Management"
    ],
-   "role": "",
    "since": "2021-01-11",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/anderson-victor-4989.jpg",
@@ -447,7 +438,6 @@
     "Regulated Industries",
     "Rules"
    ],
-   "role": "",
    "since": "2010-05-25",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/jasperse-rick-755.jpg",
@@ -488,7 +478,6 @@
     "Public Safety and Homeland Security",
     "Rules"
    ],
-   "role": "",
    "since": "2013-01-14",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/lumsden-eddie-826.jpg",
@@ -530,7 +519,6 @@
     "Special Committee on Healthcare",
     "Transportation"
    ],
-   "role": "",
    "since": "2007-01-08",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/dempsey-katie-92.jpg",
@@ -572,7 +560,6 @@
     "Reapportionment and Redistricting",
     "Transportation"
    ],
-   "role": "",
    "since": "2019-01-14",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/scoggins-mitchell-4964.jpg",
@@ -655,7 +642,6 @@
     "Judiciary",
     "Ways and Means"
    ],
-   "role": "",
    "since": "2013-01-14",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/kelley-trey-825.jpg",
@@ -699,7 +685,6 @@
     "Motor Vehicles",
     "Special Rules"
    ],
-   "role": "",
    "since": "2019-01-14",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/momtahan-martin-4935.jpg",
@@ -739,7 +724,6 @@
     "Judiciary Juvenile",
     "Small Business Development"
    ],
-   "role": "",
    "since": "2020-01-11",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/smith-tyler-paul-4990.jpg",
@@ -780,7 +764,6 @@
     "Judiciary Non-Civil",
     "Technology and Infrastructure Innovation"
    ],
-   "role": "",
    "since": "2019-01-14",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/gullett-joseph-4936.jpg",
@@ -822,7 +805,6 @@
     "State Planning and Community Affairs",
     "Transportation"
    ],
-   "role": "",
    "since": "2021-01-11",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/byrd-charlice-75.jpg",
@@ -865,7 +847,6 @@
     "Technology and Infrastructure Innovation",
     "Transportation"
    ],
-   "role": "",
    "since": "2021-01-11",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/thomas-brad-4991.jpg",
@@ -904,7 +885,6 @@
     "Game, Fish and Parks",
     "Public Safety and Homeland Security"
    ],
-   "role": "",
    "since": "2023-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/ridley-jordan-5019.jpg",
@@ -962,7 +942,6 @@
     "Judiciary Non-Civil",
     "Transportation"
    ],
-   "role": "",
    "since": "2026-01-10",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/fincher-bill-5092.jpg",
@@ -1002,7 +981,6 @@
     "Higher Education",
     "Ways and Means"
    ],
-   "role": "",
    "since": "2023-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/barrett-carter-5020.jpg",
@@ -1044,7 +1022,6 @@
     "Special Committee on Resource Management",
     "Ways and Means"
    ],
-   "role": "",
    "since": "2017-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/jones-todd-4885.jpg",
@@ -1085,7 +1062,6 @@
     "Regulated Industries",
     "Transportation"
    ],
-   "role": "",
    "since": "2021-01-11",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/mcdonald-lauren-4992.jpg",
@@ -1128,7 +1104,6 @@
     "Rules",
     "Special Committee on Healthcare"
    ],
-   "role": "",
    "since": "2013-01-14",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/hawkins-lee-19.jpg",
@@ -1167,7 +1142,6 @@
     "Technology and Infrastructure Innovation",
     "Transportation"
    ],
-   "role": "",
    "since": "2023-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/cox-brent-5021.jpg",
@@ -1208,7 +1182,6 @@
     "Judiciary Juvenile",
     "Regulated Industries"
    ],
-   "role": "",
    "since": "2017-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/dubnik-matt-4886.jpg",
@@ -1248,7 +1221,6 @@
     "Regulated Industries",
     "Transportation"
    ],
-   "role": "",
    "since": "2023-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/mccollum-derrick-5022.jpg",
@@ -1289,7 +1261,6 @@
     "Human Relations and Aging",
     "State Properties"
    ],
-   "role": "",
    "since": "2011-12-14",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/dunahoo-emory-797.jpg",
@@ -1330,7 +1301,6 @@
     "Rules",
     "State Planning and Community Affairs"
    ],
-   "role": "",
    "since": "2019-04-26",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/erwin-chris-4965.jpg",
@@ -1372,7 +1342,6 @@
     "Rules",
     "Transportation"
    ],
-   "role": "",
    "since": "1991-01-14",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/powell-alan-187.jpg",
@@ -1450,7 +1419,6 @@
     "Human Relations and Aging",
     "Interstate Cooperation"
    ],
-   "role": "",
    "since": "2023-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/campbell-lisa-5023.jpg",
@@ -1530,7 +1498,6 @@
     "Natural Resources and Environment",
     "Retirement"
    ],
-   "role": "",
    "since": "2019-01-14",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/williams-mary-frances-4938.jpg",
@@ -1569,7 +1536,6 @@
     "Judiciary Juvenile",
     "Retirement"
    ],
-   "role": "",
    "since": "2011-01-10",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/wilkerson-david-760.jpg",
@@ -1607,7 +1573,6 @@
     "Public Safety and Homeland Security",
     "State Properties"
    ],
-   "role": "",
    "since": "2023-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/cummings-terry-5024.jpg",
@@ -1647,7 +1612,6 @@
     "Natural Resources and Environment",
     "Public Safety and Homeland Security"
    ],
-   "role": "",
    "since": "2023-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/new-kimberly-5030.jpg",
@@ -1687,7 +1651,6 @@
     "State Properties",
     "Transportation"
    ],
-   "role": "",
    "since": "2013-01-14",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/smith-michael-832.jpg",
@@ -1725,7 +1688,6 @@
     "Governmental Affairs",
     "Interstate Cooperation"
    ],
-   "role": "",
    "since": "2025-01-13",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/sanchez-gabriel-5068.jpg",
@@ -1805,7 +1767,6 @@
     "Technology and Infrastructure Innovation",
     "Ways and Means"
    ],
-   "role": "",
    "since": "1995-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/parsons-don-184.jpg",
@@ -1847,7 +1808,6 @@
     "Rules",
     "Special Committee on Healthcare"
    ],
-   "role": "",
    "since": "1997-01-13",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/cooper-sharon-86.jpg",
@@ -1888,7 +1848,6 @@
     "Transportation",
     "Ways and Means"
    ],
-   "role": "",
    "since": "2011-11-01",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/carson-john-795.jpg",
@@ -1972,7 +1931,6 @@
     "State Properties",
     "Ways and Means"
    ],
-   "role": "",
    "since": "2023-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/hilton-scott-4899.jpg",
@@ -2013,7 +1971,6 @@
     "Rules",
     "Ways and Means"
    ],
-   "role": "",
    "since": "2003-01-13",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/martin-chuck-164.jpg",
@@ -2052,7 +2009,6 @@
     "Public and Community Health",
     "Special Rules"
    ],
-   "role": "",
    "since": "2023-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/au-michelle-4983.jpg",
@@ -2090,7 +2046,6 @@
     "Judiciary Non-Civil",
     "State Planning and Community Affairs"
    ],
-   "role": "",
    "since": "2023-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/panitch-esther-5026.jpg",
@@ -2129,7 +2084,6 @@
     "Judiciary Non-Civil",
     "State Planning and Community Affairs"
    ],
-   "role": "",
    "since": "2021-01-11",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/roberts-shea-4994.jpg",
@@ -2170,7 +2124,6 @@
     "Judiciary Non-Civil",
     "Urban Affairs"
    ],
-   "role": "",
    "since": "2023-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/silcox-deborah-4887.jpg",
@@ -2209,7 +2162,6 @@
     "Intragovernmental Coordination",
     "Small Business Development"
    ],
-   "role": "",
    "since": "2019-01-14",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/holland-betsy-4943.jpg",
@@ -2247,7 +2199,6 @@
     "Economic Development and Tourism",
     "Small Business Development"
    ],
-   "role": "",
    "since": "2023-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/willis-inga-5027.jpg",
@@ -2285,7 +2236,6 @@
     "Information and Audits",
     "Small Business Development"
    ],
-   "role": "",
    "since": "2025-01-13",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/berry-bryce-5069.jpg",
@@ -2325,7 +2275,6 @@
     "Rules",
     "Technology and Infrastructure Innovation"
    ],
-   "role": "",
    "since": "2021-01-11",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/evans-stacey-762.jpg",
@@ -2404,7 +2353,6 @@
     "Governmental Affairs",
     "Information and Audits"
    ],
-   "role": "",
    "since": "2023-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/olaleye-phil-5028.jpg",
@@ -2444,7 +2392,6 @@
     "Transportation",
     "Ways and Means"
    ],
-   "role": "",
    "since": "2005-01-10",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/jones-sheila-143.jpg",
@@ -2482,7 +2429,6 @@
     "Creative Arts and Entertainment",
     "Special Rules"
    ],
-   "role": "",
    "since": "2025-01-13",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/mcqueen-mekyah-5070.jpg",
@@ -2561,7 +2507,6 @@
     "Small Business Development",
     "Urban Affairs"
    ],
-   "role": "",
    "since": "2017-12-15",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/schofield-kim-4916.jpg",
@@ -2599,7 +2544,6 @@
     "Defense and Veterans Affairs",
     "Special Rules"
    ],
-   "role": "",
    "since": "2025-01-13",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/wayfer-baker-sylvia-5071.jpg",
@@ -2638,7 +2582,6 @@
     "Information and Audits",
     "Intragovernmental Coordination"
    ],
-   "role": "",
    "since": "2025-01-13",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/dawson-robert-5072.jpg",
@@ -2678,7 +2621,6 @@
     "Motor Vehicles",
     "Reapportionment and Redistricting"
    ],
-   "role": "",
    "since": "2013-01-14",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/alexander-kimberly-806.jpg",
@@ -2716,7 +2658,6 @@
     "Education",
     "Higher Education"
    ],
-   "role": "",
    "since": "2023-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/glaize-lydia-5031.jpg",
@@ -2755,7 +2696,6 @@
     "Regulated Industries",
     "State Planning and Community Affairs"
    ],
-   "role": "",
    "since": "2023-06-29",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/jackson-derrick-4891.jpg",
@@ -2795,7 +2735,6 @@
     "Natural Resources and Environment",
     "Small Business Development"
    ],
-   "role": "",
    "since": "2017-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/bazemore-debra-4890.jpg",
@@ -2837,7 +2776,6 @@
     "Small Business Development",
     "Special Committee on Resource Management"
    ],
-   "role": "",
    "since": "1997-01-13",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/smith-lynn-212.jpg",
@@ -2875,7 +2813,6 @@
     "Interstate Cooperation",
     "Natural Resources and Environment"
    ],
-   "role": "",
    "since": "2025-01-13",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/howard-justin-5073.jpg",
@@ -2915,7 +2852,6 @@
     "Natural Resources and Environment",
     "Special Committee on Resource Management"
    ],
-   "role": "",
    "since": "2023-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/huddleston-david-5033.jpg",
@@ -2956,7 +2892,6 @@
     "Industry and Labor",
     "Interstate Cooperation"
    ],
-   "role": "",
    "since": "2017-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/bonner-josh-4893.jpg",
@@ -2994,7 +2929,6 @@
     "State Planning and Community Affairs",
     "State Properties"
    ],
-   "role": "",
    "since": "2025-01-13",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/flournoy-robert-5074.jpg",
@@ -3032,7 +2966,6 @@
     "Human Relations and Aging",
     "Small Business Development"
    ],
-   "role": "",
    "since": "2023-03-27",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/bell-eric-5061.jpg",
@@ -3072,7 +3005,6 @@
     "Insurance",
     "Reapportionment and Redistricting"
    ],
-   "role": "",
    "since": "2011-01-10",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/scott-sandra-766.jpg",
@@ -3111,7 +3043,6 @@
     "Higher Education",
     "Small Business Development"
    ],
-   "role": "",
    "since": "2017-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/burnough-rhonda-4895.jpg",
@@ -3152,7 +3083,6 @@
     "MARTOC",
     "Motor Vehicles"
    ],
-   "role": "",
    "since": "2013-01-14",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/douglas-demetrius-817.jpg",
@@ -3191,7 +3121,6 @@
     "Public Safety and Homeland Security",
     "Ways and Means"
    ],
-   "role": "",
    "since": "2021-01-11",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/neal-yasmin-765.jpg",
@@ -3229,7 +3158,6 @@
     "Natural Resources and Environment",
     "Technology and Infrastructure Innovation"
    ],
-   "role": "",
    "since": "2023-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/tran-long-5034.jpg",
@@ -3267,7 +3195,6 @@
     "Energy, Utilities and Telecommunications",
     "State Planning and Community Affairs"
    ],
-   "role": "",
    "since": "2025-01-13",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/kahaian-noelle-5075.jpg",
@@ -3309,7 +3236,6 @@
     "Interstate Cooperation",
     "Intragovernmental Coordination"
    ],
-   "role": "",
    "since": "2017-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/mathiak-karen-4894.jpg",
@@ -3347,7 +3273,6 @@
     "Energy, Utilities and Telecommunications",
     "Human Relations and Aging"
    ],
-   "role": "",
    "since": "2023-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/lupton-karen-5035.jpg",
@@ -3388,7 +3313,6 @@
     "Public and Community Health",
     "Technology and Infrastructure Innovation"
    ],
-   "role": "",
    "since": "2003-01-13",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/oliver-mary-margaret-181.jpg",
@@ -3430,7 +3354,6 @@
     "Special Committee on Resource Management",
     "Urban Affairs"
    ],
-   "role": "",
    "since": "2001-01-08",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/drenner-karla-95.jpg",
@@ -3468,7 +3391,6 @@
     "Public and Community Health",
     "Technology and Infrastructure Innovation"
    ],
-   "role": "",
    "since": "2023-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/barnes-imani-5037.jpg",
@@ -3508,7 +3430,6 @@
     "Natural Resources and Environment",
     "Urban Affairs"
    ],
-   "role": "",
    "since": "2019-01-14",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/davis-viola-4947.jpg",
@@ -3548,7 +3469,6 @@
     "Regulated Industries",
     "Urban Affairs"
    ],
-   "role": "",
    "since": "2003-01-13",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/mitchell-billy-172.jpg",
@@ -3586,7 +3506,6 @@
     "Intragovernmental Coordination",
     "Judiciary"
    ],
-   "role": "",
    "since": "2023-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/crawford-omari-5036.jpg",
@@ -3662,7 +3581,6 @@
     "Energy, Utilities and Telecommunications",
     "Higher Education"
    ],
-   "role": "",
    "since": "2021-03-16",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/moore-angela-5008.jpg",
@@ -3701,7 +3619,6 @@
     "Motor Vehicles",
     "Special Rules"
    ],
-   "role": "",
    "since": "2021-01-11",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/taylor-rhonda-4998.jpg",
@@ -3741,7 +3658,6 @@
     "Education",
     "Small Business Development"
    ],
-   "role": "",
    "since": "2015-11-12",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/carter-doreen-3877.jpg",
@@ -3794,8 +3710,6 @@
    "phone": "(404) 656-0126",
    "email": "venola.mason@house.ga.gov",
    "county": "DeKalb and Gwinnett counties",
-   "committees": [],
-   "role": "",
    "since": "2026-04-18",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/mason-venola-5095.jpg",
@@ -3834,7 +3748,6 @@
     "Judiciary Non-Civil",
     "Small Business Development"
    ],
-   "role": "",
    "since": "2011-01-10",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/kendrick-dar-shun-770.jpg",
@@ -3872,7 +3785,6 @@
     "State Properties",
     "Technology and Infrastructure Innovation"
    ],
-   "role": "",
    "since": "2025-01-13",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/beckles-arlene-5076.jpg",
@@ -3910,7 +3822,6 @@
     "Information and Audits",
     "Interstate Cooperation"
    ],
-   "role": "",
    "since": "2023-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/romman-ruwa-5039.jpg",
@@ -3949,7 +3860,6 @@
     "Health",
     "Retirement"
    ],
-   "role": "",
    "since": "2021-01-11",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/lim-marvin-4999.jpg",
@@ -3988,7 +3898,6 @@
     "Judiciary",
     "Reapportionment and Redistricting"
    ],
-   "role": "",
    "since": "2023-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/reeves-matt-5040.jpg",
@@ -4030,7 +3939,6 @@
     "Intragovernmental Coordination",
     "Transportation"
    ],
-   "role": "",
    "since": "2014-01-12",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/clark-david-867.jpg",
@@ -4073,7 +3981,6 @@
     "Technology and Infrastructure Innovation",
     "Ways and Means"
    ],
-   "role": "",
    "since": "2011-01-10",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/holcomb-scott-769.jpg",
@@ -4111,7 +4018,6 @@
     "Human Relations and Aging",
     "Small Business Development"
    ],
-   "role": "",
    "since": "2023-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/okoye-gabe-5041.jpg",
@@ -4230,7 +4136,6 @@
     "Intragovernmental Coordination",
     "Transportation"
    ],
-   "role": "",
    "since": "2025-01-13",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/donatucci-sandy-5077.jpg",
@@ -4268,7 +4173,6 @@
     "Economic Development and Tourism",
     "Urban Affairs"
    ],
-   "role": "",
    "since": "2025-12-18",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/ali-akbar-5089.jpg",
@@ -4370,7 +4274,6 @@
     "Higher Education",
     "Interstate Cooperation"
    ],
-   "role": "",
    "since": "2019-01-14",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/clark-jasmine-4953.jpg",
@@ -4409,7 +4312,6 @@
     "Motor Vehicles",
     "State Planning and Community Affairs"
    ],
-   "role": "",
    "since": "2013-12-05",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/mcclain-dewey-845.jpg",
@@ -4447,7 +4349,6 @@
     "Education",
     "Technology and Infrastructure Innovation"
    ],
-   "role": "",
    "since": "2023-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/adeyina-segun-5044.jpg",
@@ -4486,7 +4387,6 @@
     "Intragovernmental Coordination",
     "Small Business Development"
    ],
-   "role": "",
    "since": "2023-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/martinez-reynaldo--rey--5045.jpg",
@@ -4606,7 +4506,6 @@
     "Higher Education",
     "Information and Audits"
    ],
-   "role": "",
    "since": "2023-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/fleming-tim-5046.jpg",
@@ -4645,7 +4544,6 @@
     "Energy, Utilities and Telecommunications",
     "Interstate Cooperation"
    ],
-   "role": "",
    "since": "2021-01-11",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/lewis-ward-regina-5001.jpg",
@@ -4685,7 +4583,6 @@
     "Small Business Development",
     "Transportation"
    ],
-   "role": "",
    "since": "2019-01-14",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/holly-el-mahdi-4954.jpg",
@@ -4723,7 +4620,6 @@
     "Judiciary Juvenile",
     "State Properties"
    ],
-   "role": "",
    "since": "2025-01-13",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/santos-mary-ann-5078.jpg",
@@ -4764,7 +4660,6 @@
     "Technology and Infrastructure Innovation",
     "Ways and Means"
    ],
-   "role": "",
    "since": "2021-01-11",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/crowe-clint-5002.jpg",
@@ -4803,7 +4698,6 @@
     "Natural Resources and Environment",
     "Transportation"
    ],
-   "role": "",
    "since": "2023-03-06",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/persinger-holt-5060.jpg",
@@ -4846,7 +4740,6 @@
     "Urban Affairs",
     "Ways and Means"
    ],
-   "role": "",
    "since": "2019-01-14",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/gaines-houston-4955.jpg",
@@ -4884,7 +4777,6 @@
     "Health",
     "Intragovernmental Coordination"
    ],
-   "role": "",
    "since": "2026-01-08",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/gisler-eric-5091.jpg",
@@ -5026,7 +4918,6 @@
     "State Planning and Community Affairs",
     "Ways and Means"
    ],
-   "role": "",
    "since": "2015-01-10",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/rhodes-trey-876.jpg",
@@ -5064,7 +4955,6 @@
     "Public Safety and Homeland Security",
     "Transportation"
    ],
-   "role": "",
    "since": "2024-03-20",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/richardson-gary-5063.jpg",
@@ -5102,7 +4992,6 @@
     "Intragovernmental Coordination",
     "Public Safety and Homeland Security"
    ],
-   "role": "",
    "since": "2025-01-13",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/myles-lc-5079.jpg",
@@ -5144,7 +5033,6 @@
     "Urban Affairs",
     "Ways and Means"
    ],
-   "role": "",
    "since": "2017-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/newton-mark-4902.jpg",
@@ -5186,7 +5074,6 @@
     "Rural Development",
     "Transportation"
    ],
-   "role": "",
    "since": "2009-01-12",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/jackson-mack-738.jpg",
@@ -5224,7 +5111,6 @@
     "Interstate Cooperation",
     "Public and Community Health"
    ],
-   "role": "",
    "since": "2023-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/howard-karlton-5056.jpg",
@@ -5275,10 +5161,7 @@
     "Atlanta, GA 30334"
    ],
    "phone": "(404) 656-0126",
-   "email": "",
    "county": "Richmond County",
-   "committees": [],
-   "role": "",
    "since": "2026-04-15",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/nelson-sheila-4903.jpg",
@@ -5317,7 +5200,6 @@
     "Interstate Cooperation",
     "Transportation"
    ],
-   "role": "",
    "since": "2025-01-13",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/clifton-rob-5080.jpg",
@@ -5359,7 +5241,6 @@
     "Technology and Infrastructure Innovation",
     "Ways and Means"
    ],
-   "role": "",
    "since": "2013-12-16",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/prince-brian-847.jpg",
@@ -5401,7 +5282,6 @@
     "Small Business Development",
     "Transportation"
    ],
-   "role": "",
    "since": "2019-01-14",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/mathis-danny-4959.jpg",
@@ -5443,7 +5323,6 @@
     "Special Committee on Resource Management",
     "Ways and Means"
    ],
-   "role": "",
    "since": "2011-02-23",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/dickey-robert-791.jpg",
@@ -5482,7 +5361,6 @@
     "State Planning and Community Affairs",
     "Ways and Means"
    ],
-   "role": "",
    "since": "2021-01-11",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/camp-beth-5004.jpg",
@@ -5524,7 +5402,6 @@
     "Retirement",
     "Transportation"
    ],
-   "role": "",
    "since": "2021-01-11",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/jenkins-david-5005.jpg",
@@ -5565,7 +5442,6 @@
     "State Properties",
     "Ways and Means"
    ],
-   "role": "",
    "since": "2003-01-13",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/buckner-debbie-71.jpg",
@@ -5607,7 +5483,6 @@
     "Transportation",
     "Ways and Means"
    ],
-   "role": "",
    "since": "2019-01-14",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/smith-vance-215.jpg",
@@ -5646,7 +5521,6 @@
     "Special Committee on Resource Management",
     "Transportation"
    ],
-   "role": "",
    "since": "2024-05-15",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/rice-carmen-5064.jpg",
@@ -5685,7 +5559,6 @@
     "Public and Community Health",
     "Special Committee on Resource Management"
    ],
-   "role": "",
    "since": "2023-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/reese-tremaine-teddy-5050.jpg",
@@ -5766,7 +5639,6 @@
     "Energy, Utilities and Telecommunications",
     "Urban Affairs"
    ],
-   "role": "",
    "since": "2017-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/paris-miriam-794.jpg",
@@ -5804,7 +5676,6 @@
     "Interstate Cooperation",
     "State Planning and Community Affairs"
    ],
-   "role": "",
    "since": "2025-01-13",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/jones-anissa-5081.jpg",
@@ -5846,7 +5717,6 @@
     "Regulated Industries",
     "Ways and Means"
    ],
-   "role": "",
    "since": "2019-01-14",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/washburn-dale-4958.jpg",
@@ -5885,7 +5755,6 @@
     "Economic Development and Tourism",
     "Urban Affairs"
    ],
-   "role": "",
    "since": "2025-01-13",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/herring-tangie-5082.jpg",
@@ -5929,7 +5798,6 @@
     "Special Committee on Resource Management",
     "Technology and Infrastructure Innovation"
    ],
-   "role": "",
    "since": "2015-08-20",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/blackmon-shaw-1878.jpg",
@@ -5968,7 +5836,6 @@
     "Education",
     "Special Rules"
    ],
-   "role": "",
    "since": "2023-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/ballard-bethany-5051.jpg",
@@ -6010,7 +5877,6 @@
     "Small Business Development",
     "Ways and Means"
    ],
-   "role": "",
    "since": "2019-01-14",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/williams--jr-noel-4960.jpg",
@@ -6048,7 +5914,6 @@
     "Special Rules",
     "State Planning and Community Affairs"
    ],
-   "role": "",
    "since": "2025-01-13",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/griffin-floyd-5083.jpg",
@@ -6091,7 +5956,6 @@
     "State Planning and Community Affairs",
     "Ways and Means"
    ],
-   "role": "",
    "since": "2013-01-14",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/stinson-patty-marie-811.jpg",
@@ -6132,7 +5996,6 @@
     "Public and Community Health",
     "Special Rules"
    ],
-   "role": "",
    "since": "2019-01-14",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/cheokas-mike-81.jpg",
@@ -6172,7 +6035,6 @@
     "Energy, Utilities and Telecommunications",
     "Small Business Development"
    ],
-   "role": "",
    "since": "2019-12-24",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/yearta-bill-4969.jpg",
@@ -6210,7 +6072,6 @@
     "Human Relations and Aging",
     "Insurance"
    ],
-   "role": "",
    "since": "2023-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/sampson-david-5052.jpg",
@@ -6251,7 +6112,6 @@
     "Rules",
     "Rural Development"
    ],
-   "role": "",
    "since": "1983-01-10",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/greene-gerald-115.jpg",
@@ -6293,7 +6153,6 @@
     "Special Committee on Resource Management",
     "Ways and Means"
    ],
-   "role": "",
    "since": "2011-01-10",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/hatchett-matt-781.jpg",
@@ -6334,7 +6193,6 @@
     "Natural Resources and Environment",
     "Transportation"
    ],
-   "role": "",
    "since": "2021-07-22",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/hagan-leesa-5010.jpg",
@@ -6375,7 +6233,6 @@
     "Special Committee on Resource Management",
     "State Properties"
    ],
-   "role": "",
    "since": "2014-01-12",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/werkheiser-bill-863.jpg",
@@ -6417,7 +6274,6 @@
     "Human Relations and Aging",
     "Public and Community Health"
    ],
-   "role": "",
    "since": "1985-01-14",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/parrish-butch-183.jpg",
@@ -6449,7 +6305,6 @@
    "phone": "(404) 656-5020",
    "email": "jon.burns@house.ga.gov",
    "county": "Bulloch, Effingham and Screven counties",
-   "committees": [],
    "role": "Speaker of the House",
    "since": "2005-01-10",
    "since_exact": true,
@@ -6489,7 +6344,6 @@
     "Interstate Cooperation",
     "Retirement"
    ],
-   "role": "",
    "since": "2023-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/franklin-lehman-5053.jpg",
@@ -6530,7 +6384,6 @@
     "Rules",
     "Transportation"
    ],
-   "role": "",
    "since": "2013-01-14",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/hitchens-bill-823.jpg",
@@ -6571,7 +6424,6 @@
     "Reapportionment and Redistricting",
     "Transportation"
    ],
-   "role": "",
    "since": "2016-05-05",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/gilliard-carl-4881.jpg",
@@ -6609,7 +6461,6 @@
     "Judiciary",
     "State Planning and Community Affairs"
    ],
-   "role": "",
    "since": "2023-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/westbrook-anne-allen-5054.jpg",
@@ -6650,7 +6501,6 @@
     "Urban Affairs",
     "Ways and Means"
    ],
-   "role": "",
    "since": "1997-07-20",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/stephens-ron-219.jpg",
@@ -6690,7 +6540,6 @@
     "Human Relations and Aging",
     "Urban Affairs"
    ],
-   "role": "",
    "since": "2021-11-10",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/jackson-edna-5011.jpg",
@@ -6732,7 +6581,6 @@
     "Public Safety and Homeland Security",
     "Special Committee on Healthcare"
    ],
-   "role": "",
    "since": "2014-01-12",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/petrea-jesse-862.jpg",
@@ -6775,7 +6623,6 @@
     "Regulated Industries",
     "Retirement"
    ],
-   "role": "",
    "since": "2021-01-11",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/deloach-buddy-303.jpg",
@@ -6817,7 +6664,6 @@
     "Rules",
     "Rural Development"
    ],
-   "role": "",
    "since": "2003-01-13",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/williams-al-230.jpg",
@@ -6855,7 +6701,6 @@
     "Public and Community Health",
     "Rural Development"
    ],
-   "role": "",
    "since": "2025-01-13",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/o-steen-angie-5084.jpg",
@@ -6893,7 +6738,6 @@
     "Natural Resources and Environment",
     "Rural Development"
    ],
-   "role": "",
    "since": "2025-01-13",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/ford-jaclyn-5085.jpg",
@@ -6935,7 +6779,6 @@
     "State Planning and Community Affairs",
     "Transportation"
    ],
-   "role": "",
    "since": "2020-02-06",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/campbell-joe-4970.jpg",
@@ -6977,7 +6820,6 @@
     "Special Committee on Resource Management",
     "Ways and Means"
    ],
-   "role": "",
    "since": "2023-02-06",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/cannon-charles--chas--5058.jpg",
@@ -7019,7 +6861,6 @@
     "Special Committee on Healthcare",
     "Transportation"
    ],
-   "role": "",
    "since": "2011-01-10",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/taylor-darlene-786.jpg",
@@ -7060,7 +6901,6 @@
     "Transportation",
     "Ways and Means"
    ],
-   "role": "",
    "since": "2014-01-12",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/corbett-john-859.jpg",
@@ -7101,7 +6941,6 @@
     "Public and Community Health",
     "Technology and Infrastructure Innovation"
    ],
-   "role": "",
    "since": "2018-02-20",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/lahood-john-4923.jpg",
@@ -7177,8 +7016,6 @@
    "phone": "(404) 656-7859",
    "email": "alvin.payton@house.ga.gov",
    "county": "Lowndes County",
-   "committees": [],
-   "role": "",
    "since": "2026-06-16",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/payton-alvin-5096.jpg",
@@ -7239,7 +7076,6 @@
     "Game, Fish and Parks",
     "Small Business Development"
    ],
-   "role": "",
    "since": "2019-01-14",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/meeks-steven-4961.jpg",
@@ -7278,7 +7114,6 @@
     "Judiciary Juvenile",
     "Natural Resources and Environment"
    ],
-   "role": "",
    "since": "2023-01-09",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/townsend-rick-5055.jpg",
@@ -7320,7 +7155,6 @@
     "Public Safety and Homeland Security",
     "State Properties"
    ],
-   "role": "",
    "since": "2019-01-14",
    "since_exact": true,
    "photo_src": "https://www.legis.ga.gov/api/images/default-source/portraits/sainz-steven-4962.jpg",
