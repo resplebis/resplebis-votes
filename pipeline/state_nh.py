@@ -649,6 +649,15 @@ def flip(name: str) -> tuple[str, str]:
     return squeeze(first), squeeze(last)
 
 
+def same_first(a: str, b: str) -> bool:
+    """'Pete' and 'Peter', 'J. Robert' and 'Robert', 'R.' and 'Rick' can be one person; 'Christine' and 'Lucius' cannot."""
+    x, y = (re.findall(r"\w+", fold(n)) for n in (a, b))
+    if not x or not y:
+        return False
+    return any(p.startswith(q) or q.startswith(p) for p in x for q in y if min(len(p), len(q)) > 2) or \
+        (1 in (len(x[0]), len(y[0])) and x[0][0] == y[0][0])
+
+
 def update_members(run: Run, rcs_by_year: dict, meta: dict) -> dict:
     """The members: everyone named on a roll call (their district, party and the dates they were named), and everyone on
     the General Court's current lists (email, phone, committees), including members not on a roll call yet. A member is
@@ -694,7 +703,8 @@ def update_members(run: Run, rcs_by_year: dict, meta: dict) -> dict:
         return mid
 
     rows = member_rows(rcs_by_year)
-    # Each current member's roll call name: the same name, or else the only member of that district with the same last name.
+    # Each current member's roll call name: the same name, or else the only member of that district with the same last name
+    # and a first name that agrees (in December 2026 Christine Parshall followed Lucius Parshall in Cheshire 8).
     by_name = {(k[0], fold(k[1]), k[2]): k for k in rows}
     by_last = {}
     for k in rows:
@@ -703,7 +713,8 @@ def update_members(run: Run, rcs_by_year: dict, meta: dict) -> dict:
     for ck in current:
         k = by_name.get((ck[0], fold(ck[1]), ck[2]))
         if not k:
-            same = [rk for rk in by_last.get((ck[0], ck[2], fold(flip(ck[1])[1])), []) if rk not in on_list]
+            same = [rk for rk in by_last.get((ck[0], ck[2], fold(flip(ck[1])[1])), [])
+                    if rk not in on_list and same_first(flip(rk[1])[0], flip(ck[1])[0])]
             k = same[0] if len(same) == 1 and (ck[0], fold(same[0][1]), ck[2]) not in {(c[0], fold(c[1]), c[2]) for c in current} else None
         if k:
             on_list.add(k)
