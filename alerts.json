@@ -2,11 +2,18 @@
  "sources": {
   "Connecticut": {
    "since": "2026-12-23",
-   "days": 1,
-   "last": "2026-12-23",
+   "days": 2,
+   "last": "2026-12-24",
    "problems": [
-    "the 2026 votes were not checked today: out of time",
-    "the 2025 votes were not checked today: out of time"
+    "the 2026 bill files could not be read (ftp://ftp.cga.ct.gov/pub/data/bill_history.csv failed after 4 tries (URLError)); kept the saved bills"
+   ]
+  },
+  "Congress": {
+   "since": "2026-12-24",
+   "days": 1,
+   "last": "2026-12-24",
+   "problems": [
+    "Senate votes 119-2: HTTP 403 for https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.xml"
    ]
   }
  },
