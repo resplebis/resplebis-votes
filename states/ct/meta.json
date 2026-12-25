@@ -1,13 +1,11 @@
 {
  "data_year": 2026,
  "held": {},
- "last_checked": "2026-12-24T11:29:42+00:00",
- "problems": [
-  "the 2026 bill files could not be read (ftp://ftp.cga.ct.gov/pub/data/bill_history.csv failed after 4 tries (URLError)); kept the saved bills"
- ],
+ "last_checked": "2026-12-25T11:09:39+00:00",
+ "problems": [],
  "bills": {
   "2026": {
-   "checked": "2026-12-23",
+   "checked": "2026-12-25",
    "sessions": {
     "HB05001": "2026rs",
     "HB05002": "2026rs",
@@ -5383,10 +5381,10 @@
   }
  },
  "listed": {
-  "2026-vote-h": "2026-12-24",
-  "2026-vote-s": "2026-12-24",
-  "2026-jnl-h": "2026-12-24",
-  "2026-jnl-s": "2026-12-23",
+  "2026-vote-h": "2026-12-25",
+  "2026-vote-s": "2026-12-25",
+  "2026-jnl-h": "2026-12-25",
+  "2026-jnl-s": "2026-12-25",
   "2025-vote-h": "2026-12-23",
   "2025-vote-s": "2026-12-23",
   "2025-jnl-h": "2026-12-23",
