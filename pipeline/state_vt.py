@@ -507,7 +507,7 @@ def set_terms(members: dict, listed: list, now: int, first_named: dict) -> None:
                 continue          # resigned before taking office (Rep.-elect Brown, Dec. 13, 2024)
             d = m["dist"][str(first)]
             if terms and terms[-1]["d"] == d and terms[-1]["to"] and (dt.date.fromisoformat(terms[-1]["to"]) + dt.timedelta(days=1)).isoformat() == start:
-                terms[-1]["to"] = end
+                terms[-1].update({"to": end, "leg": first})          # re-elected to the same seat: one term, now in this biennium
             else:
                 terms.append({"d": d, "from": start, "to": end, "leg": first})
         m["terms"] = terms
@@ -515,7 +515,7 @@ def set_terms(members: dict, listed: list, now: int, first_named: dict) -> None:
         m["current"] = bool(last and last["to"] is None and last["leg"] == max(listed))
         m["d"] = last["d"] if last else ""
         m["since"] = next((t["from"] for t in reversed(terms) if t["d"] == m["d"]), "") if terms else ""
-        m["since_exact"] = bool(last and change.get((m["pid"], last["leg"]), {}).get("from"))
+        m["since_exact"] = bool(m["since"]) and any(c.get("from") == m["since"] for (pid, _), c in change.items() if pid == m["pid"])
         m["leader"], m["role"] = None, ""
         if m["current"]:
             m.pop("left", None)

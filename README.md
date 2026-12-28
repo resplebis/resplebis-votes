@@ -55,6 +55,7 @@ lookup vintage to `LINES` in `site/assets/app.js`), then commit the map files.
 
 ```
 pipeline/alerts.py          decides when trouble with a source is worth an email (alerts.json on the data branch keeps count)
+pipeline/roster_check.py    compares each page's members with the official list after every update (each reader hands its list to listed())
 pipeline/states_update.py   runs each state's data connection (pipeline/state_md.py, state_va.py;
                             listed in pipeline/state_connectors.py)
                             -> states/<st>/ on the "data" branch

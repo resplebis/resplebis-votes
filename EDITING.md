@@ -746,6 +746,12 @@ Go to https://github.com/resplebis/resplebis-votes/actions/workflows/update.yml,
 - If a message starting with "Georgia" asks you to add, correct or check something in a file in
   states/ga/, please do it (or ask Claude), even if the next run is green: some of these
   messages are sent only once or once a week.
+- After every update, each page's members are compared with the official member list. An email is
+  sent the same day if someone is missing from the page, shown twice or shown in the wrong seat, if
+  a member's record changes to another person's name, or if names look backwards. It names the
+  people; ask Claude to look at it. In a few places the comparison is less frequent: Massachusetts
+  weekly, Georgia's senators weekly (with the Senate's seating chart), and New York and Rhode Island
+  not between the November election and the start of the new term, when their lists already change.
 - If you get one of these emails and it does not say what to correct, ask Claude to look at it.
 
 ## 6. Keep in mind
