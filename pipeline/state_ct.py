@@ -44,6 +44,7 @@ from pathlib import Path
 
 import ct_caucus
 from common import FetchError, fetch, read_json, write_json
+import roster_check
 
 SITE = "https://www.cga.ct.gov"
 FTP = "ftp://ftp.cga.ct.gov"
@@ -391,6 +392,8 @@ def update_members(run: Run) -> dict:
         if len({d for d, _ in got[ch]}) < seats[ch] * 0.9:
             run.problem(f"only {len(got[ch])} {CODE[ch]} members could be read in the Legislator Database; kept the saved members")
             return members
+    for ch in "hs":
+        roster_check.listed(run, ch, [(d, " ".join(r.get(k) or "" for k in ("commonly_used_name", "first_name", "last_name"))) for d, r in got[ch]])
     try:
         place = read_towns(run)
     except FetchError:

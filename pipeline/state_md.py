@@ -26,6 +26,7 @@ import unicodedata
 import urllib.parse
 
 from common import FetchError, fetch, read_json, write_json
+import roster_check
 
 BASE = "https://mgaleg.maryland.gov"
 SBE = "https://elections.maryland.gov/elections/{year}/general_results/gen_results_{year}_{n}.html"
@@ -162,8 +163,9 @@ def parse_index(page: str, ch: str) -> list[dict]:
             continue
         name = htmlmod.unescape(alt).strip()
         last, _, first = name.partition(",")
+        first, _, suffix = first.partition(",")          # 'Conaway, Frank M., Jr.' -> 'Frank M. Conaway Jr.'
         rows.append({"id": mid, "ch": ch, "last": last.strip(), "first": first.strip(),
-                     "name": f"{first.strip()} {last.strip()}".strip(), "d": m.group(1).lstrip("0"),
+                     "name": " ".join(x.strip() for x in (first, last, suffix) if x.strip()), "d": m.group(1).lstrip("0"),
                      "county": m.group(2), "party": PARTY.get(m.group(3), m.group(3)[:1]),
                      "img": urllib.parse.quote(img if img.startswith("http") else BASE + img, safe=":/")})
     return rows
@@ -225,6 +227,8 @@ def update_members(run: Run) -> dict:
             return members
         for r in rows:
             found[r["id"]] = r
+    for ch in "hs":
+        roster_check.listed(run, ch, [(r["d"], r["name"]) for r in found.values() if r["ch"] == ch])
     today = run.today.isoformat()
     term_start = CONFIG["term"]["start"]
     for mid, r in found.items():

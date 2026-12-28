@@ -32,6 +32,7 @@ import ga_journal
 import ga_status
 from common import FetchError, fetch, read_json, write_json
 from states_common import ROOT
+import roster_check
 
 SITE = "https://www.legis.ga.gov"
 DOCS = SITE + "/api/document/docs/default-source/"
@@ -422,13 +423,14 @@ def update_members(run: Run, terms: dict, meta: dict) -> dict:
     weekly = run.today.weekday() == 0 or not old
     now = max((y for y, t in terms.items() if t["begins"] <= today), default=min(terms))
     if sheet:          # someone on the House's list who is not in members.yml: shown, and reported once a week
-        old_term = []
+        old_term, late = [], set()
         for d, x in sheet.items():
             mine = [m for m in terms[now]["h"] if m["d"] == d]
             if any(same_person(m, x) for m in mine):
                 continue
             before = [m for y, t in terms.items() if y < now for m in t["h"] if m["d"] == d and same_person(m, x)]
             if before and (mine or x["sworn"] <= terms[now]["begins"]):          # the list still has last term's member
+                late.add(d)
                 old_term.append(f"District {d} ({x['name']}; {mine[-1]['name'] if mine else 'vacant'} in members.yml)")
                 continue
             start = x["sworn"] if terms[now]["begins"] < x["sworn"] <= today else ""
@@ -439,6 +441,10 @@ def update_members(run: Run, terms: dict, meta: dict) -> dict:
                                     "page": before[-1]["page"] if before else None, "from": start, "to": "", "also": "", "suspended": "", "near": False})
             if weekly and not before:
                 run.problem(f"House District {d}: the House’s list has {x['name']} ({x['party']}), who is not in states/ga/members.yml. The page shows this person; please add a line")
+        # Compared with the page by roster_check. A district where the list still has last term's member, or no one, is
+        # reported here; the senators are compared with the seating chart (check_seating).
+        roster_check.listed(run, "h", [(d, x["name"]) for d, x in sheet.items() if d not in late]
+                            + [(m["d"], m["name"]) for m in serving(terms, "h", today) if m["d"] in late or m["d"] not in sheet])
         for m in serving(terms, "h", today):          # in members.yml, but the list has no one there
             if weekly and m["d"] not in sheet:
                 run.problem(f"House District {m['d']}: {m['name']} is in states/ga/members.yml, but the House’s list shows no one there. If the member has left, add the last day (to:)")

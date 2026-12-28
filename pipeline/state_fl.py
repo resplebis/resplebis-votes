@@ -32,6 +32,7 @@ import time
 import unicodedata
 
 from common import FetchError, fetch, read_json, write_json
+import roster_check
 
 SITE = "https://www.flsenate.gov"
 HOUSE = "https://www.flhouse.gov"
@@ -403,6 +404,8 @@ def update_members(run: Run) -> dict:
             if not shown or len({r["d"] for r in serve}) < seats * 0.85 or any(not r["pid"] for r in rows):
                 run.problem(f"only {len({r['d'] for r in serve})} of {seats} {cname} seats could be read on the official list for {span}; kept the saved list")
                 continue
+            if term == now:
+                roster_check.listed(run, ch, [(r["d"], r["name"]) for r in serve])
             listed = set()
             for r in rows:
                 if r["odd"]:

@@ -31,6 +31,7 @@ import urllib.parse
 import urllib.request
 
 from common import FetchError, fetch, read_json, write_json
+import roster_check
 
 API = "https://legislation.nysenate.gov/api/3"
 ASM = "https://nyassembly.gov"
@@ -483,6 +484,10 @@ def update_members(run: Run, yr: int) -> dict:
         if n < seats * 0.85:
             run.problem(f"only {n} of {seats} current {CONFIG['chambers'][ch]['name']} members in the Senate's member list; kept the saved list")
             return members
+    roster_check.listed(run)
+    if not staying:          # until January 1 the list names the next session's members
+        for ch in "hs":
+            roster_check.listed(run, ch, [(r["d"], r["name"]) for r in found.values() if r["ch"] == ch and r["current"]])
     today = run.today.isoformat()
     for mid, r in found.items():
         m = members.get(mid) or {"id": mid, "first_seen": today}

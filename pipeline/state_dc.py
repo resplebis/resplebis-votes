@@ -27,6 +27,7 @@ import urllib.parse
 import urllib.request
 
 from common import FetchError, fetch, read_json, write_json
+import roster_check
 
 SITE = "https://dccouncil.gov"
 LIMS = "https://lims.dccouncil.gov"
@@ -231,6 +232,7 @@ def update_members(run: Run) -> dict:
         return members
     today = run.today.isoformat()
     found = {r["id"]: r for r in rows}
+    roster_check.listed(run, "c", [(r["d"], r["name"]) for r in rows])
     for mid, r in found.items():
         m = members.get(mid) or {"id": mid, "first_seen": today}
         if m.get("d") and m["d"] != r["d"]:

@@ -37,6 +37,7 @@ import urllib.parse
 from pathlib import Path
 
 from common import FetchError, fetch, read_json, write_json
+import roster_check
 
 SITE = "https://www.legislature.ohio.gov"
 API = "https://search-prod.lis.state.oh.us"
@@ -402,6 +403,10 @@ def update_members(run: Run, ga: int, meta: dict, links: dict) -> dict:
         return saved
     start, end = f"{first_year(ga)}-01-01", f"{first_year(ga) + 1}-12-31"
     past = run.today.isoformat() > end
+    if ga == ga_of(run.today.year):
+        for ch, body in (("h", "House"), ("s", "Senate")):
+            roster_check.listed(run, ch, [(int(r["district"]), r["displayname"]) for r in rows if r.get("active") and r.get("chamber") == body and r.get("displayname")
+                                          and str(r.get("district", "")).isdigit() and not re.match(r"(rep|sen)_district_", r.get("lpid") or "")])
     known = any(t.get("ga") == ga for m in saved.values() for t in m.get("terms", []))
     members = dict(saved)
     # A leadership post is shown only when one member holds it (the data service files assistant whips as whips).

@@ -34,6 +34,7 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import roster_check  # noqa: E402
 import alerts  # noqa: E402
 from common import (BILL_TYPES, CongressAPI, FetchError, bill_key, congress_for, fetch,  # noqa: E402
                     measure_display, now_utc, parse_measure, read_json, session_year, vote_code,
@@ -638,6 +639,8 @@ def main() -> int:
         print("No CONGRESS_GOV_API_KEY set: House votes will come from the House Clerk's XML.", flush=True)
 
     members = update_members(run)
+    for w in roster_check.congress(list(members.values())):
+        run.problem(w)
     sessions = sessions_to_check(run.today, args.congress)
     for c, s in sessions:
         for label, fn in (("House", update_house), ("Senate", update_senate)):

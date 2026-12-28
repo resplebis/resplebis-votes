@@ -29,6 +29,7 @@ import unicodedata
 from urllib.parse import quote
 
 from common import FetchError, fetch, read_json, write_json
+import roster_check
 
 SITE = "https://www.scstatehouse.gov"
 TIGER = "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Legislative/MapServer"
@@ -733,6 +734,7 @@ def update_members(run: Run) -> dict:
             old = {(m["pid"], m["d"]) for m in before if m.get("current")}
             if old and len({(r["pid"], r["d"]) for r in rows} & old) > len(old) * 0.97 and run.today < dt.date(yr, 1, 20):
                 print(f"  the official {cname} list does not show the new members yet; kept the saved list", flush=True)
+                roster_check.listed(run)
                 continue
         empty = sorted({str(d) for d in range(1, seats + 1)} - found, key=int)
         if first and len(empty) > seats * 0.05:
@@ -747,6 +749,7 @@ def update_members(run: Run) -> dict:
             print(f"  {cname} officers could not be read ({e}); kept the saved leader", flush=True)
         leader = leader if leader in {r["pid"] for r in rows} else ""
         listed, by_pid = set(), {r["pid"]: r for r in rows}
+        roster_check.listed(run, ch, [(r["d"], r["name"]) for r in rows])
         for r in rows:
             mid = record_id(r, ch, by_pid, members)
             listed.add(mid)

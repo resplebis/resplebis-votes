@@ -34,6 +34,7 @@ import unicodedata
 import zipfile
 
 from common import FetchError, fetch, read_json, write_json
+import roster_check
 
 SITE = "https://www.njleg.state.nj.us"
 PUB = "https://pub.njleg.state.nj.us"
@@ -246,6 +247,8 @@ def update_members(run: Run, db: dict) -> dict:
         if n < seats * 0.85:
             run.problem(f"only {n} of {seats} {CONFIG['chambers'][ch]['name']} members found in the official roster; kept the saved list")
             return members
+    for ch, code in (("h", "A"), ("s", "S")):
+        roster_check.listed(run, ch, [(int(r["District"]), f"{r['Firstname']} {r['MidName']} {r['LastName']}") for r in roster if r["House"] == code])
     comm = {r["Code"]: r for r in rows_of(db.get("COMMITTEE.TXT", ""))}
     seats_by_name = collections.defaultdict(list)
     for r in rows_of(db.get("COMEMBER.TXT", "")):

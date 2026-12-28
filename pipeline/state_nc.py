@@ -31,6 +31,7 @@ import time
 import unicodedata
 
 from common import FetchError, fetch, read_json, write_json
+import roster_check
 
 SITE = "https://www.ncleg.gov"
 TIGER = "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Legislative/MapServer"
@@ -460,6 +461,7 @@ def update_members(run: Run) -> dict:
         if yr > session_start(run.today.year):
             # Members of the next session take office on Jan. 1 (N.C. Const. art. II, sec. 9).
             print(f"  the official {cname} list already shows the {yr}-{yr + 1} session; kept the members serving now", flush=True)
+            roster_check.listed(run)
             continue
         now = [r for r in rows if (not r["to"] or r["to"] >= today) and (not r["from"] or r["from"] <= today)]
         if not yr or len({r["d"] for r in now}) < seats * 0.85:
@@ -500,6 +502,7 @@ def update_members(run: Run) -> dict:
         if not leader:
             print(f"  {cname}: no leader found on the official page; kept the saved one", flush=True)
 
+        roster_check.listed(run, ch, [(r["d"], r["name"]) for r in now])
         listed, current, by_pid = set(), {id(r) for r in now}, {r["pid"]: r for r in rows}
         for r in rows:
             mid = record_id(r, ch, by_pid, members)

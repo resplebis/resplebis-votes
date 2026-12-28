@@ -24,6 +24,7 @@ import time
 import urllib.parse
 
 from common import FetchError, fetch, read_json, write_json
+import roster_check
 
 LIS = "https://lis.virginia.gov"
 FILES = "https://lis.blob.core.windows.net/lisfiles/{code}/{name}"
@@ -371,6 +372,8 @@ def update_members(run: Run) -> dict:
             return members
         for r in rows:
             found[r["id"]] = r
+    for ch in "hs":
+        roster_check.listed(run, ch, [(r["d"], r["name"]) for r in found.values() if r["ch"] == ch])
     today = run.today.isoformat()
     for mid, r in found.items():
         m = members.get(mid) or {"id": mid, "first_seen": today}

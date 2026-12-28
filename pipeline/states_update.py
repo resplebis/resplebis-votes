@@ -19,6 +19,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import alerts  # noqa: E402
+import roster_check  # noqa: E402
 from common import read_json  # noqa: E402
 from state_connectors import CONNECTORS  # noqa: E402
 from states_common import ROOT, StatesError, load_states  # noqa: E402
@@ -49,12 +50,22 @@ def main() -> int:
     def one(st: str) -> int:
         """Update one state; how many problems it had."""
         name = CONNECTORS[st].CONFIG["name"]
+        saved = Path(args.data) / "states" / st.lower() / "members.json"
+        before = (read_json(saved, {}) or {}).get("members", [])
         try:
             run = CONNECTORS[st].update(Path(args.data), today, args)
         except Exception as e:     # one state's trouble must never stop the Congress update
             print(f"PROBLEM ({st}): the update stopped: {type(e).__name__}: {e}", flush=True)
             found[name] = [f"the update stopped: {type(e).__name__}: {e}"]
             return 1
+        try:          # the members on the page against the official list
+            wrong = roster_check.check(CONNECTORS[st], run, before, (read_json(saved, {}) or {}).get("members", []), today.isoformat())
+        except Exception as e:
+            wrong = [f"the members could not be compared with the official list ({type(e).__name__}: {e})"]
+        for w in wrong:
+            run.problem(w)
+        if getattr(run, "official", None) and not wrong:
+            print(f"{st}: the members match the official list ({', '.join(str(len(r)) for r in run.official.values())})", flush=True)
         found[name] = list(run.problems)
         print(f"{st}: {len(run.changed)} new roll calls, {len(run.problems)} problems", flush=True)
         return len(run.problems)

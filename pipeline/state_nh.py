@@ -34,6 +34,7 @@ import unicodedata
 from pathlib import Path
 
 from common import FetchError, fetch, read_json, write_json
+import roster_check
 
 SITE = "https://gc.nh.gov"
 DUMP = SITE + "/dynamicdatadump"
@@ -688,6 +689,9 @@ def update_members(run: Run, rcs_by_year: dict, meta: dict) -> dict:
             continue
         d = house_key(county, r[7]) if ch == "h" else senate_key(r[7])
         current[(ch, f"{squeeze(r[1])}, {squeeze(r[2])}", d)] = {"party": r[8].strip(), "county": county}
+    for ch in "hs":
+        if any(k[0] == ch for k in current):
+            roster_check.listed(run, ch, [(d, name) for c, name, d in current if c == ch])
     used_ids = set(known.values())
 
     def id_for(key) -> str:

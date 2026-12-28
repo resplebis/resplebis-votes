@@ -34,6 +34,7 @@ import time
 import unicodedata
 
 from common import FetchError, fetch, read_json, write_json
+import roster_check
 
 VOTES = "https://votes.rilegislature.gov"
 SITE = "https://www.rilegislature.gov"
@@ -404,6 +405,13 @@ def update_details(run: Run, members: dict) -> None:
             save_photo(run, m, f"{SITE}/LegislationPictures/{m['photo_file']}")
 
 
+def spelled(name: str) -> str:
+    """A name with the member list's misspellings put right (NAME_FIX)."""
+    for bad, good in NAME_FIX.items():
+        name = re.sub(rf"\b{bad}\b", good, name)
+    return name
+
+
 def update_members(run: Run) -> dict:
     """Today's members from the member list; the members who left, and seat changes, from CHANGES."""
     doc = read_json(run.dir / "members.json", {}) or {}
@@ -435,17 +443,18 @@ def update_members(run: Run) -> dict:
     nxt = term_start(run.today.year + (run.today.year % 2 == 0))
     waiting = nxt > today and today >= CONFIG["term"]["election"][:4] + "-11-01" and today[:4] == CONFIG["term"]["election"][:4]
     fresh = run.today <= dt.date.fromisoformat(start) + dt.timedelta(days=45)
+    roster_check.listed(run)
+    if not waiting:
+        for ch in "hs":
+            roster_check.listed(run, ch, [(d, f"{squeeze(r.get('first_name'))} {spelled(squeeze(r['last_name']))}") for d, r in got[ch]])
     listed = set()
     for ch in "hs":
         for d, r in got[ch]:
-            last = squeeze(r["last_name"])
-            for bad, good in NAME_FIX.items():
-                last = re.sub(rf"\b{bad}\b", good, last)
+            last = spelled(squeeze(r["last_name"]))
             plain = re.sub(r",?\s+(?:Jr|Sr|II|III|IV)\.?$", "", last)
             first = squeeze(r.get("first_name"))
             display = squeeze(r.get("legislator_name")) or f"{first} {last}"
-            for bad, good in NAME_FIX.items():
-                display = re.sub(rf"\b{bad}\b", good, display)
+            display = spelled(display)
             mid = next((m["id"] for m in members.values() if m["ch"] == ch and m.get("d") == d and m.get("current")
                         and surname_key(m["last"]) == surname_key(plain)), None) or member_id(ch, f"{first} {plain}")
             if mid not in members and waiting and doc.get("members"):

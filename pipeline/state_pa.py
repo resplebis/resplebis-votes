@@ -27,6 +27,7 @@ import time
 import unicodedata
 
 from common import FetchError, fetch, read_json, write_json
+import roster_check
 
 SITE = "https://www.palegis.us"
 TIGER = "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Legislative/MapServer"
@@ -372,6 +373,8 @@ def update_members(run: Run) -> dict:
     except FetchError as e:
         run.problem(f"member lists could not be read ({e}); kept the saved list")
         return members
+    for ch in "hs":
+        roster_check.listed(run, ch, [(r["d"], r["name"]) for r in found.values() if r["ch"] == ch])
     today = run.today.isoformat()
     for mid, r in found.items():
         m = members.get(mid) or {"id": mid, "first_seen": today}

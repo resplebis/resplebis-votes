@@ -32,6 +32,7 @@ import time
 import unicodedata
 
 from common import FetchError, fetch, read_json, write_json
+import roster_check
 
 SITE = "https://legislature.vermont.gov"
 TIGER = "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Legislative/MapServer"
@@ -385,6 +386,9 @@ def update_members(run: Run, meta: dict) -> tuple[dict, list]:
             continue
         listed.append(first)
         for ch in "hs":
+            if first == now:
+                roster_check.listed(run, ch, [(district_key(squeeze(r.get("District")), ch), f"{squeeze(r.get('FirstName'))} {squeeze(r.get('LastName'))}")
+                                              for r in rows[ch] if squeeze(r.get("LastName")) and not squeeze(r.get("TerminationReason"))])
             for r in rows[ch]:
                 pid = squeeze(r.get("PersonID"))
                 last, firstname = squeeze(r.get("LastName")), squeeze(r.get("FirstName"))

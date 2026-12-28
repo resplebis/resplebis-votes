@@ -22,6 +22,7 @@ runs and listed on the page.
 from __future__ import annotations
 
 import datetime as dt
+import html as htmllib
 import io
 import logging
 import re
@@ -30,6 +31,7 @@ import unicodedata
 import urllib.parse
 
 from common import FetchError, fetch, read_json, write_json
+import roster_check
 
 SITE = "https://malegislature.gov"
 API = SITE + "/api"
@@ -427,18 +429,25 @@ def check_roster(run: Run, members: dict, meta: dict, now: int) -> None:
     name the same people this page shows as serving: a difference means a seat change is missing from CHANGES. Read once a
     week while they agree, and on every run while they do not."""
     week = (run.today - dt.timedelta(days=7)).isoformat()
+    roster_check.listed(run)          # names and districts are compared on the days these lists are read
     if now != current_court(run.today) or (meta.get("roster_ok") or "") > week:
         return
     try:
-        listed = {}
+        listed, rows = {}, {}
         for ch in "hs":
             page = run.get(f"{SITE}/Legislators/Members/{CODE[ch]}")
             listed[ch] = {urllib.parse.unquote(c) for c in re.findall(r'href="/Legislators/Profile/([^"/?#]+)"', page)}
             if len(listed[ch]) < SEATS[ch] * 0.8:
                 raise ValueError(f"the {CODE[ch]} list names only {len(listed[ch])} members")
+            rows[ch] = [(district_key(squeeze(htmllib.unescape(d))), htmllib.unescape(f"{first} {last}")) for first, last, d in re.findall(
+                r'<td><a href="/Legislators/Profile/[^"]+">([^<]*)</a></td>\s*<td><a href="/Legislators/Profile/[^"]+">([^<]*)</a></td>\s*<td>([^<]*)</td>', page)]
+            if len(rows[ch]) != len(listed[ch]):
+                raise ValueError(f"the {CODE[ch]} list has changed its layout")
     except (FetchError, ValueError) as e:
         print(f"  the Legislature's lists of members serving now could not be read ({e}); checked on the next run", flush=True)
         return
+    for ch in "hs":
+        roster_check.listed(run, ch, rows[ch])
     bad = []
     for ch in "hs":
         ours = {m["code"]: m for m in members.values() if m["ch"] == ch and m["current"]}

@@ -34,6 +34,7 @@ import unicodedata
 import urllib.parse
 
 from common import FetchError, fetch, read_json, write_json
+import roster_check
 
 SITE = "https://www.wvlegislature.gov"
 VOTES_INDEX = SITE + "/Bill_Status/votes.cfm?year={y}&sessiontype={t}&btype=bill"
@@ -729,6 +730,7 @@ def update_members(run: Run, meta: dict) -> dict:
         if len(rows) < SEATS[ch] * 0.8:
             rosters_ok = False
             continue
+        roster_check.listed(run, ch, [(r["d"], r["name"]) for r in rows])
         for r in rows:
             last, initial = key_last(r["key"])
             prev = next((m for m in saved.values() if m["ch"] == ch and m.get("roster_key") == r["key"] and m["d"] == r["d"]

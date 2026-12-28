@@ -37,6 +37,7 @@ import unicodedata
 import urllib.parse
 
 from common import FetchError, fetch, read_json, write_json
+import roster_check
 
 SITE = "https://legislature.maine.gov"
 DATA = SITE + "/backendLM/breeze/data"
@@ -732,6 +733,8 @@ def update_members(run: Run, meta: dict, rcs: dict) -> dict:
                               "town": p.get("town", "") if ch == "h" else row.get("town", "")})
         if leg == now:
             have_now = True
+            for ch in "hs":
+                roster_check.listed(run, ch, [(row["d"], row["name"]) for row in r[ch] if not row.get("left")])
             got = roster_seen.setdefault(key, {})
             first_look = not got
             for mid in sorted(listed_now["h"] | listed_now["s"]):
