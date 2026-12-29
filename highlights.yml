@@ -33,6 +33,14 @@
   track: [H.R. 11244, H.R. 8800, S. 4784]
   congress: 119
   votes: ["House 2026 #351", "House 2026 #359"]   # the two House rules for debating H.R. 11244
+  summary: >-
+    The National Defense Authorization Act sets defense policy and authorizes military
+    programs each year. None of the three versions for fiscal year 2027 has passed both
+    chambers. The House passed its version, H.R. 8800, 216-212 on July 22. The Senate
+    twice fell short of the 60 votes needed to begin debate on its own, S. 4784, most
+    recently 56-42 on Dec. 20. A new version by Rep. Mike Rogers (R-Ala.), H.R. 11244,
+    failed in the House 205-216 on Dec. 16 under a procedure that requires a two-thirds
+    majority, after members twice voted down the rules for debating it.
   added: 2026-12-29
 
 - headline: House resolutions to remove U.S. forces from hostilities with Iran
@@ -40,6 +48,14 @@
   topic: war
   track: [H.Con.Res. 126, H.Con.Res. 93, H.Con.Res. 89, H.Con.Res. 86, H.Con.Res. 75, H.Con.Res. 40, H.Con.Res. 38]
   congress: 119
+  summary: >-
+    Since March, the House has voted seven times on resolutions directing the president
+    to remove U.S. forces from hostilities with Iran. The first three failed, one of
+    them on a 212-212 tie. The last four passed, most recently 213-208 on Dec. 10, with
+    209 Democrats and four Republicans voting yes. The Senate agreed to one of them,
+    H.Con.Res. 86, 50-48 on June 23, and rejected two others. Concurrent resolutions
+    like these are not sent to the president to sign. The Senate's votes on its own Iran
+    resolutions are listed under All votes.
   added: 2026-12-29
 
 - headline: Government funding through March 19, 2027
@@ -48,6 +64,14 @@
   track: [H.R. 1520]
   congress: 119
   votes: ["House 2026 #343"]   # H.Res. 1689, how the House agreed to its version of H.R. 1520
+  summary: >-
+    The law funds military construction, the Department of Veterans Affairs and the
+    legislative branch through Sept. 30, 2027, and keeps other federal agencies running
+    through March 19, 2027, mostly at 2026 levels. The House agreed to it 344-74 on Dec.
+    9. The Senate followed 82-14 on Dec. 11, the day the previous stopgap was due to
+    expire, and the president signed it on Dec. 12. Congress added the funding to H.R.
+    1520, a bill that bars organ transplant providers from denying transplants because
+    of a disability, and that measure is part of the law too.
   added: 2026-12-29
 
 - headline: Unaccompanied Children Protection and Accountability Act
@@ -55,6 +79,15 @@
   topic: ice
   track: [H.R. 11158]
   congress: 119
+  summary: >-
+    The bill by Rep. Clay Higgins (R-La.) failed in the House 204-213 on Dec. 16 under a
+    procedure that requires a two-thirds majority. Republicans voted 203-8 for it, and
+    all 205 Democrats who voted opposed it. It would have extended the deadline for
+    transferring certain unaccompanied migrant children to the Department of Health and
+    Human Services from 72 hours to 30 days, and applied the faster return process now
+    used for children from Canada and Mexico to children from other countries. For
+    children who arrive with adults, it would have set aside the limits on detention in
+    the 1997 Flores settlement.
   added: 2026-12-29
 
 - headline: "Farm bill: the Farm, Food, and National Security Act of 2026"
@@ -62,12 +95,28 @@
   topic: food
   track: [H.R. 11270]
   congress: 119
+  summary: >-
+    The president signed the farm bill on Dec. 23, after the House passed it 376-43 on
+    Dec. 11 and the Senate 88-9 on Dec. 18. It renews Agriculture Department programs
+    through fiscal year 2031, including crop insurance, farm credit, conservation, rural
+    development and nutrition assistance. It also delays for two years a requirement
+    that states pay part of the cost of SNAP benefits based on their payment error
+    rates, allows year-round sales of E15 gasoline and restores country-of-origin labels
+    on certain beef.
   added: 2026-12-29
 
 - headline: Major Richard Star Take Care of America's Veterans Act
   short: Veterans bill
   track: [H.R. 9237]
   congress: 119
+  summary: >-
+    The president signed the bill on Dec. 28. The House passed it by voice vote on Nov.
+    11, the Senate passed an amended version by voice vote on Dec. 11, and the House
+    agreed to the changes 372-51 on Dec. 16. The law lets certain retirees with
+    combat-related disabilities receive military retired pay and disability compensation
+    at the same time, increases payments to survivors, expands support for family
+    caregivers and writes the eligibility standards for the VA's community care program
+    into law.
   added: 2026-12-29
 
 - headline: Constitutional amendment on citizen-only voting in federal elections
@@ -75,6 +124,14 @@
   topic: voting
   track: [H.J.Res. 152]
   congress: 119
+  summary: >-
+    The amendment, proposed by Rep. Laurel Lee (R-Fla.), would specify that only U.S.
+    citizens may vote in elections for president, vice president and Congress, including
+    primaries. It failed in the House 250-173 on Dec. 16. A constitutional amendment
+    needs two-thirds of those voting in each chamber, then ratification by three-fourths
+    of the states. All 215 Republicans who voted and 34 Democrats voted yes; 173
+    Democrats voted no. A 1996 federal law already bars noncitizens from voting in
+    federal elections (18 U.S.C. 611).
   added: 2026-12-29
 
 - headline: Protect College Sports Act of 2026
@@ -82,6 +139,14 @@
   track: [S. 4668]
   congress: 119
   votes: ["House 2026 #349", "House 2026 #361"]   # the two House rules for debating S. 4668
+  summary: >-
+    The bill bars schools, conferences and the NCAA from restricting athletes' name,
+    image and likeness deals, with some limits. It gives athletes five years of
+    eligibility and one penalty-free transfer, and gives schools and conferences a
+    limited antitrust exemption to pool and sell media rights. The Senate first passed
+    it 77-22 on Sept. 28. The House voted down the rule for debating it on Dec. 10, then
+    passed an amended version 218-205 on Dec. 15. The Senate agreed to the House's
+    changes 71-27 on Dec. 20, completing action in Congress.
   added: 2026-12-29
 
 - headline: Ukraine Support Act
@@ -89,6 +154,14 @@
   track: [H.R. 2913]
   congress: 119
   votes: ["House 2026 #200", "House 2026 #206"]   # the discharge petition and rule (H.Res. 518) that brought it up
+  summary: >-
+    The bill by Rep. Gregory Meeks (D-N.Y.) would provide security and rebuilding aid to
+    Ukraine, and require sanctions and tariffs on Russia if the president finds it is
+    waging a war of aggression or refusing to negotiate peace. The House voted 218-204
+    to bring it out of committee and passed it 226-195 on June 4, with 207 Democrats, 18
+    Republicans and one independent in favor. On Dec. 9 the Senate fell short of the 60
+    votes needed to begin debate, 45-50: 45 Republicans voted yes, and 42 Democrats,
+    both independents and six Republicans voted no.
   added: 2026-12-29
 
 - headline: Stock trading ban for Congress, the president and the Supreme Court
@@ -104,7 +177,7 @@
     have to give public notice before selling. Republicans voted 212-1 for it and
     Democrats split 83-125. Earlier that day, the House rejected Rep. Anna Paulina Luna's
     (R-Fla.) broader ban, which also covered Cabinet secretaries and other top officials,
-    242-177. Steil's bill now goes to the Senate, where its path is unclear.
+    242-177. The Senate has not voted on Steil's bill.
   added: 2026-12-12
 
 - headline: U.S.-Saudi Arabia nuclear cooperation agreement
@@ -132,10 +205,10 @@
     as the Responsible Legislating Act, with this bill. Official records list the
     vote under H.R. 185.
   summary: >-
-    The House passed the bill 419-4 on Dec. 1 under a procedure that requires a
-    two-thirds majority. The Senate passed it without changes on Dec. 2 by unanimous
-    consent, so there is no Senate roll call, and it was sent to the president on
-    Dec. 4. It amends the Epstein Files Transparency Act, the 2025 law
+    The House passed the bill 419-4 on Dec. 1, and the Senate passed it without changes
+    on Dec. 2 by unanimous consent. The president vetoed it on Dec. 16. The next day both
+    chambers voted to override the veto, 415-5 in the House and 98-1 in the Senate, and it
+    became law (Public Law 119-164). It amends the Epstein Files Transparency Act, the 2025 law
     that requires the Justice Department to publish its unclassified records on
     Jeffrey Epstein. The bill bars the department from withholding or redacting files
     based on legal privileges such as attorney-client privilege, requires a written
