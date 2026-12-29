@@ -13,6 +13,19 @@ vote on it, in both chambers. When a later vote happens on the same bill (for ex
 House finally voting on a Senate-passed bill), it appears in the highlight automatically
 the next morning.
 
+**The top set changes by itself every Monday morning.** Four highlights are shown at the
+top; the others sit under **More highlights**, just below. Each week's four are chosen in
+this order:
+1. Any highlight you have pinned (see the tips below).
+2. Highlights added that week, or with a new vote that week. The newest leads. If several
+   were added on the same day, the one highest in the file goes first.
+3. Highlights that have not been at the top yet, then the ones that have waited longest.
+
+So adding a highlight puts it at the top right away, and every highlight gets its turn. A
+highlight with nothing new for 90 days sits out once there are at least twelve newer ones.
+The rotation reuses the list, so keep adding new votes to it: a list nobody adds to will
+repeat every few weeks.
+
 There are three ways to add one:
 
 **A. Tick a box in the morning email.** On mornings when new votes match your watched
@@ -50,6 +63,13 @@ Tips:
 - **summary** is optional and appears on the site labeled "Res Plebis summary". The vote
   records themselves always show the official wording.
 - To take a highlight down without deleting it, add a line `  hide: true` to it.
+- To keep a highlight at the top every week, add a line `  pin: true`. Delete the line to
+  let it take turns again.
+- When a highlight has more than twelve roll calls, its amendment votes are counted on the
+  card ("Plus 19 House votes on amendments") instead of listed. They stay in All votes.
+- After a Congress ends (Jan. 3 of odd years), its bills are dead. A highlight still
+  waiting on a chamber then says that the Congress ended without a vote. Bill numbers start
+  again, so for older bills keep the line `congress: 119` in the highlight.
 - Indentation matters: each field starts with two spaces, and each highlight starts with
   `- `. If something is off, the update stops with a message explaining which line to
   fix, and the site keeps showing the previous version.

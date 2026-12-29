@@ -26,6 +26,10 @@ RECENT_COUNT = 200        # votes in the first list the page loads
 WATCH_DAYS = 45           # how long a watchlist card stays up after its latest vote
 WATCH_MAX = 6             # watchlist cards shown at most
 HISTORY = 60              # recent votes per member in the state files
+TOP_SET = 4               # editor's highlights shown at the top of the page; the rest go under "More highlights"
+ROTATE_DAYS = 7           # a new set every Monday (14 = every other Monday)
+REST_DAYS = 90            # a highlight with nothing new for this long sits out, once three sets' worth of newer ones exist
+LONG_CARD = 12            # a card with more roll calls than this counts its amendment votes instead of listing them
 PROCEDURAL = re.compile(
     r"previous question|to table|journal|adjourn|quorum|recommit|postpone|reconsider|"
     r"motion to instruct|point of order|appeal the ruling", re.I)
@@ -144,8 +148,48 @@ def load_highlights(path: Path, topic_ids: list[str], today: dt.date) -> list[di
         slugs.add(slug)
         out.append({"id": slug, "headline": headline, "short": str(h.get("short") or "").strip(),
                     "topic": topic, "keys": keys, "votes": votes, "added": added_d.isoformat(),
+                    "congress": congress, "pin": h.get("pin") is True,
                     "summary": str(h.get("summary") or "").strip(), "note": str(h.get("note") or "").strip()})
     return out
+
+
+FIRST_MONDAY = dt.date(2026, 11, 23)
+
+
+def rotate(cards: list[dict], today: dt.date) -> list[dict]:
+    """This week's top set first, then the other highlights, newest first.
+
+    Worked out from the dates alone, by replaying every week since the first highlight, so there is
+    nothing to store and any run on the same day gives the same page. Each week's set is filled with:
+      1. highlights with  pin: true
+      2. highlights added that week or with a new vote that week, newest first
+      3. highlights that have never been in the top set, then those that have waited longest
+    Ties follow the order of highlights.yml. Each card needs "added", "votes_on" (dates) and "pin".
+    """
+    week = lambda d: (d - FIRST_MONDAY).days // ROTATE_DAYS
+    # A vote is on the page the morning after it happens, so that is the day it counts as news.
+    news = [sorted({min(c["added"], today)} | {min(d + dt.timedelta(days=1), today) for d in c["votes_on"] if d > c["added"]})
+            for c in cards]
+    last_shown: dict[int, int] = {}
+    top: list[int] = []
+    for w in range(min((week(n[0]) for n in news), default=0), week(today) + 1):
+        start = FIRST_MONDAY + dt.timedelta(days=w * ROTATE_DAYS)
+        pool = {i: [d for d in n if week(d) <= w][-1] for i, n in enumerate(news) if week(n[0]) <= w}  # card -> latest news
+        old = {i for i, latest in pool.items() if (start - latest).days > REST_DAYS}
+        resting = old if len(pool) - len(old) >= 3 * TOP_SET else set()   # with fewer, the same few would never leave the top
+
+        def turn(i: int) -> tuple:
+            latest = pool[i]
+            if cards[i]["pin"]:
+                return (0, 0, 0, i)
+            if week(latest) == w:
+                return (1, 0, -latest.toordinal(), i)
+            return (3 if i in resting else 2, last_shown.get(i, -10**6), -latest.toordinal(), i)
+        top = sorted(pool, key=turn)[:TOP_SET]
+        last_shown.update({i: w for i in top})
+    newest = lambda i: max([cards[i]["added"], *cards[i]["votes_on"]])
+    rest = sorted((i for i in range(len(cards)) if i not in top), key=lambda i: (-newest(i).toordinal(), i))
+    return [cards[i] for i in top + rest]
 
 
 # ---------------------------------------------------------------- votes
@@ -282,7 +326,7 @@ def main() -> int:
     for v in votes:
         if v.get("bill"):
             by_bill.setdefault(v["bill"]["key"], []).append(v["id"])
-    editor_cards, in_editor = [], set()
+    editor_cards, in_editor, turns = [], set(), []
     for h in highlights:
         ids = {vid for k in h["keys"] for vid in by_bill.get(k, [])} | {vid for vid in h["votes"] if vid in index}
         steps = sorted(ids, key=lambda i: (index[i]["date"], index[i]["roll"]))
@@ -312,13 +356,25 @@ def main() -> int:
                 quiet.append({"ch": ch, "date": a["date"], "how": how_passed(a["text"])})
         if any(q["ch"] == waiting for q in quiet):
             waiting = None
+        # Bills die when a Congress ends (Jan. 3 at noon), so from the next day the card stops saying a vote may still come.
+        end = dt.date(1789 + 2 * h["congress"], 1, 3)
+        ended = {"ch": waiting, "congress": h["congress"], "date": end.isoformat()} if waiting and today > end else None
+        if ended:
+            waiting = None
+        # A bill with dozens of amendment votes would bury its main votes: count those instead.
+        # They stay in the vote list, marked with this highlight.
+        amdts_on = [i for i in steps if index[i]["amdt"]] if len(steps) > LONG_CARD else []
+        votes_on = [dt.date.fromisoformat(index[i]["date"]) for i in steps]
+        steps = [i for i in steps if i not in amdts_on]
         editor_cards.append({"kind": "editor", "id": h["id"], "headline": h["headline"], "short": h["short"],
                              "topic": h["topic"], "summary": h["summary"], "note": h["note"],
-                             "law": ", ".join(law) if law else "", "waiting": waiting, "quiet": quiet, "steps": steps,
+                             "law": ", ".join(law) if law else "", "waiting": waiting, "ended": ended, "quiet": quiet,
+                             "steps": steps, "amdts": {ch: n for ch in "hs" if (n := sum(index[i]["ch"] == ch for i in amdts_on))},
                              "added": h["added"]})
+        turns.append({"card": editor_cards[-1], "added": dt.date.fromisoformat(h["added"]), "votes_on": votes_on, "pin": h["pin"]})
         if not steps:
             print(f"Note: no roll call votes found yet for highlight \"{h['headline']}\" ({', '.join(h['keys'] + h['votes'])}).")
-    editor_cards.sort(key=lambda c: max([index[i]["date"] for i in c["steps"]] + [c["added"]]), reverse=True)
+    editor_cards = [t["card"] for t in rotate(turns, today)]
 
     # --- watchlist cards: bills with recent significant votes on a tracked topic
     window = (today - dt.timedelta(days=WATCH_DAYS)).isoformat()
@@ -366,7 +422,7 @@ def main() -> int:
         pub_members.append(pm)
     write_json(d / "members.json", pub_members)
     write_json(d / "topics.json", [{"id": t["id"], "name": t["name"]} for t in topics])
-    write_json(d / "highlights.json", {"editor": editor_cards, "watch": watch_cards})
+    write_json(d / "highlights.json", {"editor": editor_cards, "top": TOP_SET, "watch": watch_cards})
 
     card_ids = {i for c in editor_cards + watch_cards for i in c["steps"]}
     all_index = list(index.values())
@@ -434,6 +490,7 @@ def main() -> int:
         matches.sort(key=lambda m: (m["date"], m["roll"]))
         write_json(Path(args.watch_out), {"date": today.isoformat(), "matches": matches}, pretty=True)
 
+    print("Top highlights this week: " + "; ".join(c["short"] or c["headline"] for c in editor_cards[:TOP_SET]))
     print(f"Built {out}: {len(editor_cards)} editor highlights, {len(watch_cards)} watchlist cards, "
           f"{len(recent)} recent votes listed")
     return 0

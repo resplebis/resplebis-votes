@@ -65,13 +65,14 @@
   // ---------------------------------------------------------------- vote labels
   function shortResult(m) { const r = (m.result || '').match(/(Agreed to|Passed|Rejected|Confirmed|Failed|Not Agreed to|Sustained|Not Sustained|Guilty|Not Guilty)$/i); return r ? r[1] : m.result; }
   function stepLabel(m) {
+    if (/overriding the veto|objections of the president/i.test(m.q || '')) return 'Vote to override the president’s veto';
     if (m.ch === 's' && m.vt) {
       const head = (m.amdt ? m.vt.replace(/\.$/, '') : m.vt.split(';')[0]).trim();
-      if (head !== m.legis && !/, as amended$/i.test(head)) return head;
+      if (!bareMeasure(m) && !/, as amended$/i.test(head)) return head;
     }
     if (m.ch === 'h' && m.amdt) return 'Amendment (' + m.amdt + ')' + (m.amdtText ? ': ' + m.amdtText : '');
     const q = (m.q || '').replace(/^On (the )?/i, '');
-    const s = q.charAt(0).toUpperCase() + q.slice(1).toLowerCase();
+    const s = q.charAt(0).toUpperCase() + q.slice(1).toLowerCase().replace(/\b(senate|house)\b/g, w => w.charAt(0).toUpperCase() + w.slice(1));
     return {'Passage of the bill': 'Passage', 'Concurrent resolution': 'Adoption of the resolution', 'Joint resolution': 'Passage of the joint resolution'}[s] || s;
   }
   // True when the Senate's short vote title is just the bill number ("H. Con. Res. 89", "H.R. 2347, as Amended")
@@ -99,8 +100,15 @@
   }
 
   // ---------------------------------------------------------------- highlights
+  // A vote's name on a card. When the card follows more than one measure, the name says which one it was on.
+  function cardStepLabel(m, several) {
+    const rule = m.ch === 'h' && /^providing for (the )?consideration/i.test(m.title || '') && /agreeing to the resolution/i.test(m.q || '');
+    const text = rule ? 'Rule for debate' : stepLabel(m), squash = s => s.replace(/[\s.]/g, '').toLowerCase();
+    return text + (several && m.legis && !squash(text).includes(squash(m.legis)) ? ' (' + m.legis + ')' : '');
+  }
   function stepsHtml(card) {
     const steps = card.steps.filter(id => BYID[id]);
+    const several = new Set(steps.map(id => BYID[id].legis)).size > 1;
     const quiet = card.quiet || [];   // chambers that passed the measure without a roll call vote
     const first = ch => firstDate(steps, ch) || (quiet.find(q => q.ch === ch) || {}).date || '';
     const chambers = ['h', 's'].filter(ch => steps.some(id => BYID[id].ch === ch) || quiet.some(q => q.ch === ch))
@@ -113,9 +121,11 @@
       if (list.length) h += '<ol class="steps' + (long ? ' long' : '') + '">' + list.map(id => {
         const m = BYID[id];
         return '<li class="' + (id === S.vote ? 'on' : '') + '"><span class="d">' + apDate(m.date, false) + '</span>' +
-          '<button type="button" class="step" data-vote="' + id + '" title="Show on the map">' + esc(stepLabel(m)) + '</button>' +
+          '<button type="button" class="step" data-vote="' + id + '" title="Show on the map">' + esc(cardStepLabel(m, several)) + '</button>' +
           '<span class="res"><b>' + esc(shortResult(m)) + '</b> ' + m.tot[0] + '–' + m.tot[1] + '</span></li>';
       }).join('') + '</ol>' + (long ? '<button type="button" class="linkish more-steps" data-more>Show all ' + list.length + ' ' + CHN[ch] + ' votes</button>' : '');
+      const am = (card.amdts || {})[ch];   // a long card counts its amendment votes instead of listing them
+      if (am) h += '<p class="hl-amdts">Plus ' + am + ' ' + CHN[ch] + (am === 1 ? ' vote' : ' votes') + ' on amendments, listed under All votes.</p>';
       const q = quiet.find(x => x.ch === ch);
       if (q) h += '<p class="pending">Passed ' + apDate(q.date, false) + (q.how ? ' ' + esc(q.how) : '') + ', with no roll call vote, so there is no record of how each ' +
         (ch === 's' ? 'senator' : 'representative') + ' voted.</p>';
@@ -123,6 +133,10 @@
     if (card.waiting) {
       h += '<div class="ch-label">' + CHN[card.waiting] + '</div><p class="pending">No vote yet. ' + CHN[card.waiting] +
         ' votes on this measure will appear here automatically the morning after they happen.</p>';
+    }
+    if (card.ended) {
+      h += '<div class="ch-label">' + CHN[card.ended.ch] + '</div><p class="pending">No vote. The ' + ordinal(card.ended.congress) + ' Congress ended on ' + apDate(card.ended.date, true) +
+        ', without a ' + CHN[card.ended.ch] + ' vote on this measure.</p>';
     }
     return h;
   }
@@ -141,7 +155,9 @@
         (last ? '<div class="btn-row"><button type="button" class="btn btn-ghost btn-sm" data-vote="' + last.id + '">Show the latest vote on the map</button></div>' : '') +
         '</article>';
     }).join('');
-    $('#highlights').innerHTML = HL.editor.map((c, i) => {
+    // This week's top set leads the page; the other highlights sit under "More highlights".
+    const top = HL.top || HL.editor.length;
+    const cards = HL.editor.map((c, i) => {
       const steps = c.steps.filter(id => BYID[id]);
       const last = steps.length ? BYID[newestId(steps)] : null;
       const topic = c.topic && TOPIC_NAME[c.topic] ? ' · ' + esc(TOPIC_NAME[c.topic]) : '';
@@ -155,7 +171,11 @@
           '<a class="btn btn-ghost" href="' + esc(safeUrl(last.src)) + '" target="_blank" rel="noopener">Official record ↗</a></div>'
           : '<p class="pending">No roll call votes on this measure yet. They will appear here automatically.</p>') +
         '</div><div>' + stepsHtml(c) + '</div></article>';
-    }).join('');
+    });
+    $('#highlights').innerHTML = cards.slice(0, top).join('');
+    $('#hl-more').hidden = cards.length <= top;
+    $('#hl-more-n').textContent = '(' + (cards.length - top) + ')';
+    $('#highlights-more').innerHTML = cards.slice(top).join('');
   }
 
   // ---------------------------------------------------------------- map

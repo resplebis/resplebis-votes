@@ -1,8 +1,10 @@
 # EDITOR'S HIGHLIGHTS
 #
-# These lead the page, newest first. Each highlight follows a measure through every
-# roll call vote on it, in both chambers. When a new vote happens on a tracked bill,
-# it is added automatically the next morning.
+# These lead the page. Four are shown at the top and the set changes every Monday; the
+# rest sit under "More highlights". New highlights and measures with a new vote move to
+# the top first (the one highest in this file leads), then the others take turns.
+# Each highlight follows a measure through every roll call vote on it, in both chambers.
+# When a new vote happens on a tracked bill, it is added automatically the next morning.
 #
 # How to edit on GitHub.com: open this file, click the pencil icon, make the change,
 # then click "Commit changes". The site updates within a few minutes.
@@ -22,7 +24,72 @@
 #   summary    (optional) your plain-English summary. Shown as "Res Plebis summary".
 #   note       (optional) a short factual note shown under the summary
 #   added      (required) the date you added it, YYYY-MM-DD
+#   pin        (optional) set to true to keep a highlight in the top set every week
 #   hide       (optional) set to true to take a highlight off the page without deleting it
+
+- headline: Annual defense bill (NDAA) for fiscal year 2027
+  short: Defense bill
+  topic: war
+  track: [H.R. 11244, H.R. 8800, S. 4784]
+  congress: 119
+  votes: ["House 2026 #351", "House 2026 #359"]   # the two House rules for debating H.R. 11244
+  added: 2026-12-29
+
+- headline: House resolutions to remove U.S. forces from hostilities with Iran
+  short: Iran war powers
+  topic: war
+  track: [H.Con.Res. 126, H.Con.Res. 93, H.Con.Res. 89, H.Con.Res. 86, H.Con.Res. 75, H.Con.Res. 40, H.Con.Res. 38]
+  congress: 119
+  added: 2026-12-29
+
+- headline: Government funding through March 19, 2027
+  short: Government funding
+  topic: spending
+  track: [H.R. 1520]
+  congress: 119
+  votes: ["House 2026 #343"]   # H.Res. 1689, how the House agreed to its version of H.R. 1520
+  added: 2026-12-29
+
+- headline: Unaccompanied Children Protection and Accountability Act
+  short: Unaccompanied children bill
+  topic: ice
+  track: [H.R. 11158]
+  congress: 119
+  added: 2026-12-29
+
+- headline: "Farm bill: the Farm, Food, and National Security Act of 2026"
+  short: Farm bill
+  topic: food
+  track: [H.R. 11270]
+  congress: 119
+  added: 2026-12-29
+
+- headline: Major Richard Star Take Care of America's Veterans Act
+  short: Veterans bill
+  track: [H.R. 9237]
+  congress: 119
+  added: 2026-12-29
+
+- headline: Constitutional amendment on citizen-only voting in federal elections
+  short: Citizen-only voting amendment
+  topic: voting
+  track: [H.J.Res. 152]
+  congress: 119
+  added: 2026-12-29
+
+- headline: Protect College Sports Act of 2026
+  short: College sports bill
+  track: [S. 4668]
+  congress: 119
+  votes: ["House 2026 #349", "House 2026 #361"]   # the two House rules for debating S. 4668
+  added: 2026-12-29
+
+- headline: Ukraine Support Act
+  topic: war
+  track: [H.R. 2913]
+  congress: 119
+  votes: ["House 2026 #200", "House 2026 #206"]   # the discharge petition and rule (H.Res. 518) that brought it up
+  added: 2026-12-29
 
 - headline: Stock trading ban for Congress, the president and the Supreme Court
   short: Stock trading ban
