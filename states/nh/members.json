@@ -52,7 +52,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Adam.Haverstock@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Executive Departments and Administration"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -77,8 +79,10 @@
    "since_exact": false,
    "url": "https://gc.nh.gov/house/members/",
    "email": "Adam.Heard@gc.nh.gov",
-   "phone": "",
-   "committees": [],
+   "phone": "(603) 568-5390",
+   "committees": [
+    "Ways and Means"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -130,7 +134,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Adam.Thompson@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "State-Federal Relations and Veterans Affairs"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -182,7 +188,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Alan.Gross@gc.nh.gov",
    "phone": "(603) 209-7506",
-   "committees": [],
+   "committees": [
+    "Resources, Recreation and Development"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -264,7 +272,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Alice.Wade@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Labor, Industrial and Rehabilitative Services"
+   ],
    "first_seen": "2026-12-15"
   },
   {
@@ -316,7 +326,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Alison.Murphy@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Legislative Administration"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -344,7 +356,9 @@
    "photo_missing": "2026-12-10",
    "email": "Alissandra.Murray@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Criminal Justice and Public Safety"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -368,9 +382,11 @@
    "since": "2026-12-15",
    "since_exact": false,
    "url": "https://gc.nh.gov/house/members/",
-   "email": "Al.Turcotte@gc.nh.gov",
+   "email": "alisson.turcotte@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Legislative Administration"
+   ],
    "first_seen": "2026-12-15"
   },
   {
@@ -426,7 +442,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Allen.Davis@gc.nh.gov",
    "phone": "(603) 563-8428",
-   "committees": [],
+   "committees": [
+    "Judiciary"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -508,7 +526,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Amber.Schaefer@gc.nh.gov",
    "phone": "(603) 800-9298",
-   "committees": [],
+   "committees": [
+    "Executive Departments and Administration"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -560,7 +580,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Amy.Norris@gc.nh.gov",
    "phone": "(603) 991-9912",
-   "committees": [],
+   "committees": [
+    "Legislative Administration"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -638,7 +660,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Andy.Dow@gc.nh.gov",
    "phone": "(603) 970-1488",
-   "committees": [],
+   "committees": [
+    "Labor, Industrial and Rehabilitative Services"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -666,7 +690,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/408822.jpg",
    "email": "Anita.Burroughs@gc.nh.gov",
    "phone": "(603) 986-6216",
-   "committees": [],
+   "committees": [
+    "Resources, Recreation and Development"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -692,7 +718,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Anna.Howard@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Executive Departments and Administration"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -720,7 +748,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/408983.jpg",
    "email": "Arnold.Davis@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Resources, Recreation and Development"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -746,7 +776,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Arya.Shams@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Criminal Justice and Public Safety"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -774,7 +806,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/408274.jpg",
    "email": "Barbara.Comtois@gc.nh.gov",
    "phone": "(603) 776-8989",
-   "committees": [],
+   "committees": [
+    "Environment and Agriculture"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -800,7 +834,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Barbara.Ward@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Election Law"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -852,7 +888,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Becky.Berk@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Education Funding"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -878,7 +916,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Ben.Ming@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "State-Federal Relations and Veterans Affairs"
+   ],
    "first_seen": "2026-12-15"
   },
   {
@@ -904,7 +944,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Ben.Baroody@gc.nh.gov",
    "phone": "(603) 627-1122",
-   "committees": [],
+   "committees": [
+    "Labor, Industrial and Rehabilitative Services"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -930,7 +972,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Benjamin.Colbath@gc.nh.gov",
    "phone": "(603) 986-7062",
-   "committees": [],
+   "committees": [
+    "Fish and Game and Marine Resources"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -956,9 +1000,11 @@
    "url": "https://gc.nh.gov/house/members/member.aspx?member=408564",
    "photo_src": "https://gc.nh.gov/house/images/memberpics/408564.jpg",
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/408564.jpg",
-   "email": "",
+   "email": "Beth.Richards@gc.nh.gov",
    "phone": "(603) 219-0038",
-   "committees": [],
+   "committees": [
+    "Legislative Administration"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -986,7 +1032,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/409070.jpg",
    "email": "Bill.Bolton@gc.nh.gov",
    "phone": "(603) 236-1812",
-   "committees": [],
+   "committees": [
+    "Ways and Means"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -1066,7 +1114,9 @@
    "photo_missing": "2026-12-10",
    "email": "",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Judiciary"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -1092,7 +1142,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Bishwa.Shah@gc.nh.gov",
    "phone": "(917) 774-7198",
-   "committees": [],
+   "committees": [
+    "Transportation"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -1118,7 +1170,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Bob.Cote@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Environment and Agriculture"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -1172,7 +1226,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Bob.McLean@gc.nh.gov",
    "phone": "(603) 393-5116",
-   "committees": [],
+   "committees": [
+    "Education Policy and Administration"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -1224,7 +1280,10 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Brian.Chirichiello@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Municipal and County Government",
+    "Housing"
+   ],
    "first_seen": "2026-12-15"
   },
   {
@@ -1304,7 +1363,9 @@
    "photo_missing": "2026-12-10",
    "email": "Brian.Nadeau@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Education Policy and Administration"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -1519,7 +1580,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Cameron.Thompson@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Judiciary"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -1545,7 +1608,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Camille.Pattison@gc.nh.gov",
    "phone": "(603) 916-8888",
-   "committees": [],
+   "committees": [
+    "Public Works and Highways"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -1599,7 +1664,9 @@
    "photo_missing": "2026-12-10",
    "email": "Carrie.Sorensen@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Legislative Administration"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -1679,7 +1746,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/409116.jpg",
    "email": "Cathy.Kenny@gc.nh.gov",
    "phone": "(603) 883-7535",
-   "committees": [],
+   "committees": [
+    "Environment and Agriculture"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -1791,7 +1860,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Charlene.Pedersen@gc.nh.gov",
    "phone": "(818) 326-5878",
-   "committees": [],
+   "committees": [
+    "Health, Human Services and Elderly Affairs"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -1819,7 +1890,10 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/409096.jpg",
    "email": "Charles.Foote@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Public Works and Highways",
+    "Transportation"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -1847,7 +1921,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/376498.jpg",
    "email": "",
    "phone": "(603) 432-8877",
-   "committees": [],
+   "committees": [
+    "Children and Family Law"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -1922,8 +1998,10 @@
    "since_exact": false,
    "url": "https://gc.nh.gov/house/members/",
    "email": "Charlotte.DiLorenzo@gc.nh.gov",
-   "phone": "(603) 659-2140",
-   "committees": [],
+   "phone": "(603) 988-4405",
+   "committees": [
+    "Housing"
+   ],
    "first_seen": "2026-12-15"
   },
   {
@@ -1949,7 +2027,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Chris.Cogswell@gc.nh.gov",
    "phone": "(603) 558-5534",
-   "committees": [],
+   "committees": [
+    "Commerce and Consumer Affairs"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -1975,7 +2055,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Chris.Conroy@gc.nh.gov",
    "phone": "(603) 351-1572",
-   "committees": [],
+   "committees": [
+    "Science, Technology and Energy"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -2053,7 +2135,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Chrissy.Simonds@gc.nh.gov",
    "phone": "(603) 864-0187",
-   "committees": [],
+   "committees": [
+    "Children and Family Law"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -2109,7 +2193,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Christine.Parshall@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Children and Family Law"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -2165,7 +2251,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Christopher.Calhoun@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Health, Human Services and Elderly Affairs"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -2219,7 +2307,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/409208.jpg",
    "email": "Cindy.Bennett@gc.nh.gov",
    "phone": "(603) 493-8265",
-   "committees": [],
+   "committees": [
+    "Labor, Industrial and Rehabilitative Services"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -2245,7 +2335,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Claire.Holston@gc.nh.gov",
    "phone": "(603) 321-5701",
-   "committees": [],
+   "committees": [
+    "Judiciary"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -2299,7 +2391,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/409188.jpg",
    "email": "Clayton.Wood@gc.nh.gov",
    "phone": "(603) 396-6663",
-   "committees": [],
+   "committees": [
+    "Election Law"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -2351,7 +2445,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Colin.Mitchell@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Children and Family Law"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -2407,7 +2503,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Corinne.Cascadden@gc.nh.gov",
    "phone": "(603) 723-0860",
-   "committees": [],
+   "committees": [
+    "Education Policy and Administration"
+   ],
    "first_seen": "2026-12-15"
   },
   {
@@ -2459,7 +2557,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Dale.Fincher@gc.nh.gov",
    "phone": "(603) 261-2121",
-   "committees": [],
+   "committees": [
+    "Election Law"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -2513,7 +2613,10 @@
    "photo_missing": "2026-12-10",
    "email": "Dale.Swanson@gc.nh.gov",
    "phone": "(603) 759-4241",
-   "committees": [],
+   "committees": [
+    "Finance",
+    "Finance - Division III"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -2591,7 +2694,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Daniel.Fitzpatrick@gc.nh.gov",
    "phone": "(603) 312-9941",
-   "committees": [],
+   "committees": [
+    "Executive Departments and Administration"
+   ],
    "first_seen": "2026-12-15"
   },
   {
@@ -2619,7 +2724,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/409123.jpg",
    "email": "Daniel.LeClerc@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Labor, Industrial and Rehabilitative Services"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -2647,7 +2754,11 @@
    "photo_missing": "2026-12-10",
    "email": "Daniel.PopoviciMuller@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Finance",
+    "Finance - Division II",
+    "Education Funding"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -2675,7 +2786,10 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/409005.jpg",
    "email": "Daniel.Veilleux@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Finance",
+    "Finance - Division I"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -2729,7 +2843,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/409196.jpg",
    "email": "David.fracht@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Municipal and County Government"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -2783,7 +2899,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/376972.jpg",
    "email": "",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "State-Federal Relations and Veterans Affairs"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -2893,7 +3011,9 @@
    "photo_missing": "2026-12-10",
    "email": "",
    "phone": "(603) 491-5708",
-   "committees": [],
+   "committees": [
+    "Health, Human Services and Elderly Affairs"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -2975,7 +3095,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "David.Provencher@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Transportation"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -3053,7 +3175,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Deborah.Kruzel@gc.nh.gov",
    "phone": "(603) 318-6953",
-   "committees": [],
+   "committees": [
+    "Education Funding"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -3081,7 +3205,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/376807.jpg",
    "email": "debra.desimone@gc.nh.gov",
    "phone": "(603) 362-4314",
-   "committees": [],
+   "committees": [
+    "Children and Family Law"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -3107,7 +3233,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Deirdre.McEachern@gc.nh.gov",
    "phone": "(603) 515-5373",
-   "committees": [],
+   "committees": [
+    "Science, Technology and Energy"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -3243,7 +3371,9 @@
    "photo_missing": "2026-12-10",
    "email": "Dennis.Mannion@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Criminal Justice and Public Safety"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -3271,7 +3401,9 @@
    "photo_missing": "2026-12-10",
    "email": "Diane.Kelley@gc.nh.gov",
    "phone": "(603) 484-1377",
-   "committees": [],
+   "committees": [
+    "Judiciary"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -3403,7 +3535,9 @@
    "photo_missing": "2026-12-10",
    "email": "Dillon.Dumont@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Housing"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -3505,7 +3639,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Donna.Danis@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Municipal and County Government"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -3531,7 +3667,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Donna.Loranger@gc.nh.gov",
    "phone": "(603) 560-6405",
-   "committees": [],
+   "committees": [
+    "Executive Departments and Administration"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -3611,7 +3749,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/408975.jpg",
    "email": "Dru.Fox@gc.nh.gov",
    "phone": "(603) 352-2332",
-   "committees": [],
+   "committees": [
+    "Transportation"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -3665,7 +3805,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/377071.jpg",
    "email": "Efstathia.Booras@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "State-Federal Relations and Veterans Affairs"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -3694,6 +3836,7 @@
    "email": "Eileen.Kelly@gc.nh.gov",
    "phone": "(603) 848-2870",
    "committees": [
+    "Finance",
     "Finance - Division II"
    ],
    "first_seen": "2026-12-10"
@@ -3723,7 +3866,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/409218.jpg",
    "email": "Eleana.Colby@gc.nh.gov",
    "phone": "(603) 545-1484",
-   "committees": [],
+   "committees": [
+    "Municipal and County Government"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -3749,7 +3894,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Ella.Barrett@gc.nh.gov",
    "phone": "(603) 660-2949",
-   "committees": [],
+   "committees": [
+    "Municipal and County Government"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -3775,7 +3922,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Ellen.Boudreau@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Public Works and Highways"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -3831,7 +3980,9 @@
    "photo_missing": "2026-12-10",
    "email": "Ellen.Rockmore@gc.nh.gov",
    "phone": "(603) 643-0169",
-   "committees": [],
+   "committees": [
+    "Public Works and Highways"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -3857,7 +4008,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Ellin.Leonard@gc.nh.gov",
    "phone": "(603) 770-5880",
-   "committees": [],
+   "committees": [
+    "Environment and Agriculture"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -3883,7 +4036,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Enna.Grazier@gc.nh.gov",
    "phone": "(617) 817-0698",
-   "committees": [],
+   "committees": [
+    "Transportation"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -3963,7 +4118,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/409182.jpg",
    "email": "Eric.Turer@gc.nh.gov",
    "phone": "(603) 770-4068",
-   "committees": [],
+   "committees": [
+    "Health, Human Services and Elderly Affairs"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -4127,7 +4284,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Ethan.Aho@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Fish and Game and Marine Resources"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -4153,7 +4312,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Frances.NutterUpham@gc.nh.gov",
    "phone": "(603) 889-8806",
-   "committees": [],
+   "committees": [
+    "Health, Human Services and Elderly Affairs"
+   ],
    "first_seen": "2026-12-15"
   },
   {
@@ -4179,7 +4340,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Frank.Anthony@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Municipal and County Government"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -4207,7 +4370,9 @@
    "photo_missing": "2026-12-10",
    "email": "Fred.Davis@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Executive Departments and Administration"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -4311,7 +4476,9 @@
    "photo_missing": "2026-12-10",
    "email": "Gary.Gilmore@gc.nh.gov",
    "phone": "(603) 534-6800",
-   "committees": [],
+   "committees": [
+    "Election Law"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -4337,7 +4504,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Gary.Matteson@gc.nh.gov",
    "phone": "(603) 896-2074",
-   "committees": [],
+   "committees": [
+    "Environment and Agriculture"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -4391,7 +4560,9 @@
    "photo_missing": "2026-12-10",
    "email": "Geoff.Smith@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Ways and Means"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -4417,7 +4588,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Geoffrey.Wellington@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Election Law"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -4469,7 +4642,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "George.Kassas@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Science, Technology and Energy"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -4495,7 +4670,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "George.Randell@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Environment and Agriculture"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -4575,7 +4752,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/377188.jpg",
    "email": "",
    "phone": "(603) 436-6142",
-   "committees": [],
+   "committees": [
+    "Election Law"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -4601,7 +4780,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Germano.Martins@gc.nh.gov",
    "phone": "(603) 858-3589",
-   "committees": [],
+   "committees": [
+    "Executive Departments and Administration"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -4627,7 +4808,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Ginna.Schonwald@gc.nh.gov",
    "phone": "(603) 923-9135",
-   "committees": [],
+   "committees": [
+    "Housing"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -4681,7 +4864,9 @@
    "photo_missing": "2026-12-10",
    "email": "",
    "phone": "(603) 755-2756",
-   "committees": [],
+   "committees": [
+    "Executive Departments and Administration"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -4731,7 +4916,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Greg.Erskine@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Commerce and Consumer Affairs"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -4785,7 +4972,10 @@
    "photo_missing": "2026-12-10",
    "email": "",
    "phone": "(617) 590-4027",
-   "committees": [],
+   "committees": [
+    "Legislative Administration",
+    "Election Law"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -4813,7 +5003,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/409291.jpg",
    "email": "Gregory.Sargent@gc.nh.gov",
    "phone": "(603) 674-5253",
-   "committees": [],
+   "committees": [
+    "Resources, Recreation and Development"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -4839,7 +5031,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Hal.Rafter@gc.nh.gov",
    "phone": "(603) 498-0144",
-   "committees": [],
+   "committees": [
+    "Election Law"
+   ],
    "first_seen": "2026-12-15"
   },
   {
@@ -4891,7 +5085,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Harold.Tuttle@gc.nh.gov",
    "phone": "(603) 568-7003",
-   "committees": [],
+   "committees": [
+    "Education Policy and Administration"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -4969,7 +5165,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/409064.jpg",
    "email": "Heather.Baldwin@gc.nh.gov",
    "phone": "(603) 996-1037",
-   "committees": [],
+   "committees": [
+    "Education Policy and Administration"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -4995,7 +5193,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Heather.Deiner@gc.nh.gov",
    "phone": "(425) 327-1005",
-   "committees": [],
+   "committees": [
+    "Commerce and Consumer Affairs"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -5051,7 +5251,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Heather.Robitaille@gc.nh.gov",
    "phone": "(603) 897-5707",
-   "committees": [],
+   "committees": [
+    "Education Funding"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -5077,7 +5279,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Heidi.Jakoby@gc.nh.gov",
    "phone": "(603) 595-2069",
-   "committees": [],
+   "committees": [
+    "Judiciary"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -5129,7 +5333,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Hollie.Hesse@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Judiciary"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -5185,7 +5391,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Isaac.Fernandez@gc.nh.gov",
    "phone": "(603) 296-8800",
-   "committees": [],
+   "committees": [
+    "Commerce and Consumer Affairs"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -5261,7 +5469,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Jade.Wood@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Resources, Recreation and Development"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -5287,7 +5497,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Jake.Abuhav@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Municipal and County Government"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -5313,7 +5525,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "James.Caron@gc.nh.gov",
    "phone": "(603) 930-1985",
-   "committees": [],
+   "committees": [
+    "Commerce and Consumer Affairs"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -5391,7 +5605,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "James.Gruber@gc.nh.gov",
    "phone": "(603) 313-1277",
-   "committees": [],
+   "committees": [
+    "Science, Technology and Energy"
+   ],
    "first_seen": "2026-12-15"
   },
   {
@@ -5471,7 +5687,9 @@
    "photo_missing": "2026-12-10",
    "email": "James.Newsom@gc.nh.gov",
    "phone": "(603) 731-1108",
-   "committees": [],
+   "committees": [
+    "Election Law"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -5497,7 +5715,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "James.Normand@gc.nh.gov",
    "phone": "(603) 494-2355",
-   "committees": [],
+   "committees": [
+    "Transportation"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -5605,7 +5825,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/409179.jpg",
    "email": "James.Summers@gc.nh.gov",
    "phone": "(603) 320-1572",
-   "committees": [],
+   "committees": [
+    "Science, Technology and Energy"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -5633,7 +5855,9 @@
    "photo_missing": "2026-12-10",
    "email": "James.Thibault@gc.nh.gov",
    "phone": "(603) 800-6180",
-   "committees": [],
+   "committees": [
+    "Election Law"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -5685,7 +5909,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Jamie.Carreau@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Children and Family Law"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -5711,7 +5937,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Jane.Beaulieu@gc.nh.gov",
    "phone": "(603) 203-8440",
-   "committees": [],
+   "committees": [
+    "Environment and Agriculture"
+   ],
    "first_seen": "2026-12-15"
   },
   {
@@ -5766,6 +5994,7 @@
    "email": "Janet.Lucas@gc.nh.gov",
    "phone": "",
    "committees": [
+    "Finance",
     "Finance - Division III"
    ],
    "first_seen": "2026-12-10"
@@ -5793,7 +6022,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Janet.McEwen@gc.nh.gov",
    "phone": "(603) 582-6152",
-   "committees": [],
+   "committees": [
+    "Criminal Justice and Public Safety"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -5879,7 +6110,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Jason.Janvrin@gc.nh.gov",
    "phone": "(603) 944-7449",
-   "committees": [],
+   "committees": [
+    "Criminal Justice and Public Safety"
+   ],
    "first_seen": "2026-12-15"
   },
   {
@@ -5963,7 +6196,10 @@
    "photo_missing": "2026-12-10",
    "email": "Jay.Markell@gc.nh.gov",
    "phone": "(603) 401-0499",
-   "committees": [],
+   "committees": [
+    "Health, Human Services and Elderly Affairs",
+    "Children and Family Law"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -5991,7 +6227,9 @@
    "photo_missing": "2026-12-10",
    "email": "",
    "phone": "(603) 969-5796",
-   "committees": [],
+   "committees": [
+    "Science, Technology and Energy"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -6019,7 +6257,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/376657.jpg",
    "email": "jean.jeudy@gc.nh.gov",
    "phone": "(603) 645-5290",
-   "committees": [],
+   "committees": [
+    "State-Federal Relations and Veterans Affairs"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -6071,7 +6311,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Jeff.Kerr@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Transportation"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -6127,7 +6369,9 @@
    "photo_missing": "2026-12-10",
    "email": "Jeffrey.Tenczar@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Criminal Justice and Public Safety"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -6153,7 +6397,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Jennie.Gomarlo@gc.nh.gov",
    "phone": "(603) 313-3083",
-   "committees": [],
+   "committees": [
+    "Ways and Means"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -6231,7 +6477,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Jenny.Ramsey@gc.nh.gov",
    "phone": "(603) 469-3088",
-   "committees": [],
+   "committees": [
+    "Education Policy and Administration"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -6283,7 +6531,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Jerry.Roche@gc.nh.gov",
    "phone": "(603) 769-5333",
-   "committees": [],
+   "committees": [
+    "Criminal Justice and Public Safety"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -6312,6 +6562,7 @@
    "email": "Jerry.Stringham@gc.nh.gov",
    "phone": "(603) 239-2310",
    "committees": [
+    "Finance",
     "Finance - Division III"
    ],
    "first_seen": "2026-12-10"
@@ -6341,7 +6592,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/408392.jpg",
    "email": "jess.edwards@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Health, Human Services and Elderly Affairs"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -6369,7 +6622,9 @@
    "photo_missing": "2026-12-10",
    "email": "Jessica.Grill@gc.nh.gov",
    "phone": "(603) 566-6132",
-   "committees": [],
+   "committees": [
+    "Election Law"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -6425,7 +6680,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Jessica.Margeson@gc.nh.gov",
    "phone": "(603) 333-7922",
-   "committees": [],
+   "committees": [
+    "Housing"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -6479,7 +6736,11 @@
    "photo_missing": "2026-12-10",
    "email": "Jim.Kofalt@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Health, Human Services and Elderly Affairs",
+    "Finance",
+    "Finance - Division III"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -6535,7 +6796,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Jim.Mahoney@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Housing"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -6561,7 +6824,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Jim.Marshall@gc.nh.gov",
    "phone": "(978) 566-1464",
-   "committees": [],
+   "committees": [
+    "Criminal Justice and Public Safety"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -6642,6 +6907,7 @@
    "email": "Jodi.Newell@gc.nh.gov",
    "phone": "",
    "committees": [
+    "Criminal Justice and Public Safety",
     "Housing"
    ],
    "first_seen": "2026-12-10"
@@ -6698,7 +6964,9 @@
    "email": "Joe.Sweeney@gc.nh.gov",
    "phone": "(603) 327-7184",
    "committees": [
-    "Rules"
+    "Rules",
+    "Finance",
+    "Finance - Division I"
    ],
    "first_seen": "2026-12-10"
   },
@@ -6755,7 +7023,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "John.Fitzgerald@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Labor, Industrial and Rehabilitative Services"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -6783,7 +7053,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/372375.jpg",
    "email": "",
    "phone": "(603) 345-1129",
-   "committees": [],
+   "committees": [
+    "Commerce and Consumer Affairs"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -6811,7 +7083,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/408412.jpg",
    "email": "John.Janigian@gc.nh.gov",
    "phone": "(603) 770-8230",
-   "committees": [],
+   "committees": [
+    "Ways and Means"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -6863,7 +7137,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "John.Larochelle@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Environment and Agriculture"
+   ],
    "first_seen": "2026-12-15"
   },
   {
@@ -6917,7 +7193,9 @@
    "photo_missing": "2026-12-10",
    "email": "John.MacDonald@gc.nh.gov",
    "phone": "(603) 387-5255",
-   "committees": [],
+   "committees": [
+    "Municipal and County Government"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -6995,7 +7273,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "John.Scully@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Fish and Game and Marine Resources"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -7101,7 +7381,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/375692.jpg",
    "email": "john.sytek@gc.nh.gov",
    "phone": "(603) 893-8889",
-   "committees": [],
+   "committees": [
+    "Executive Departments and Administration"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -7129,7 +7411,9 @@
    "photo_missing": "2026-12-10",
    "email": "Jonah.Wheeler@gc.nh.gov",
    "phone": "(603) 831-9916",
-   "committees": [],
+   "committees": [
+    "Environment and Agriculture"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -7155,7 +7439,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Jonathan.King@gc.nh.gov",
    "phone": "(603) 986-0251",
-   "committees": [],
+   "committees": [
+    "Fish and Game and Marine Resources"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -7233,7 +7519,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/376635.jpg",
    "email": "",
    "phone": "(603) 882-8979",
-   "committees": [],
+   "committees": [
+    "Ways and Means"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -7313,7 +7601,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/376127.jpg",
    "email": "",
    "phone": "(603) 489-1228",
-   "committees": [],
+   "committees": [
+    "Municipal and County Government"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -7365,7 +7655,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Judi.Lanza@gc.nh.gov",
    "phone": "(603) 361-2657",
-   "committees": [],
+   "committees": [
+    "Health, Human Services and Elderly Affairs"
+   ],
    "first_seen": "2026-12-15"
   },
   {
@@ -7391,7 +7683,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Judith.Thackaberry@gc.nh.gov",
    "phone": "(603) 763-4504",
-   "committees": [],
+   "committees": [
+    "Executive Departments and Administration"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -7445,7 +7739,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/408615.jpg",
    "email": "Julie.Gilman@gc.nh.gov",
    "phone": "(603) 580-1393",
-   "committees": [],
+   "committees": [
+    "Municipal and County Government"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -7549,7 +7845,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Justin.McIsaac@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Children and Family Law"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -7575,7 +7873,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Justin.Packard@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Public Works and Highways"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -7603,7 +7903,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/377087.jpg",
    "email": "karel.crawford@gc.nh.gov",
    "phone": "(603) 253-7857",
-   "committees": [],
+   "committees": [
+    "Transportation"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -7687,7 +7989,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Karyn.Battey@gc.nh.gov",
    "phone": "(603) 660-1079",
-   "committees": [],
+   "committees": [
+    "Resources, Recreation and Development"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -7743,7 +8047,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Kate.Cook@gc.nh.gov",
    "phone": "(603) 205-1679",
-   "committees": [],
+   "committees": [
+    "Housing"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -7769,7 +8075,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Kate.Messner@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Environment and Agriculture"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -7821,7 +8129,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/409119.jpg",
    "email": "Katelyn.Kuttab@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Judiciary"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -7899,7 +8209,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Kathryn.Brennan@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Environment and Agriculture"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -7927,7 +8239,9 @@
    "photo_missing": "2026-12-10",
    "email": "Kathy.Staub@gc.nh.gov",
    "phone": "(603) 624-0249",
-   "committees": [],
+   "committees": [
+    "Labor, Industrial and Rehabilitative Services"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -8007,7 +8321,10 @@
    "photo_missing": "2026-12-10",
    "email": "Keith.Erf@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Finance",
+    "Finance - Division III"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -8059,7 +8376,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Kenneth.Nivison@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Education Funding"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -8087,7 +8406,10 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/374470.jpg",
    "email": "",
    "phone": "(603) 642-3518",
-   "committees": [],
+   "committees": [
+    "Finance",
+    "Finance - Division I"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -8113,7 +8435,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Kevin.Major@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Science, Technology and Energy"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -8139,7 +8463,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Kevin.Nugent@gc.nh.gov",
    "phone": "(603) 455-1472",
-   "committees": [],
+   "committees": [
+    "Criminal Justice and Public Safety"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -8217,7 +8543,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Kimberly.McGlinchey@gc.nh.gov",
    "phone": "(603) 767-7365",
-   "committees": [],
+   "committees": [
+    "Education Policy and Administration"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -8271,7 +8599,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/408808.jpg",
    "email": "Kris.Schultz@gc.nh.gov",
    "phone": "(603) 275-2227",
-   "committees": [],
+   "committees": [
+    "Labor, Industrial and Rehabilitative Services"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -8375,7 +8705,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Kristine.Trow@gc.nh.gov",
    "phone": "(603) 247-6316",
-   "committees": [],
+   "committees": [
+    "State-Federal Relations and Veterans Affairs"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -8401,7 +8733,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Kristopher.Levesque@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Municipal and County Government"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -8427,7 +8761,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Larry.Brown@gc.nh.gov",
    "phone": "(603) 652-4306",
-   "committees": [],
+   "committees": [
+    "Labor, Industrial and Rehabilitative Services"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -8537,7 +8873,9 @@
    "photo_missing": "2026-12-10",
    "email": "Laurence.Miner@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Environment and Agriculture"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -8563,7 +8901,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Lawrence.Schissel@gc.nh.gov",
    "phone": "(603) 863-7323",
-   "committees": [],
+   "committees": [
+    "Environment and Agriculture"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -8591,7 +8931,9 @@
    "photo_missing": "2026-12-10",
    "email": "LeeAnn.Kluger@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Education Policy and Administration"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -8617,7 +8959,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Lee.Nyquist@gc.nh.gov",
    "phone": "(603) 759-0129",
-   "committees": [],
+   "committees": [
+    "Judiciary"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -8697,7 +9041,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/409185.jpg",
    "email": "Lilli.Walsh@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Commerce and Consumer Affairs"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -8725,7 +9071,9 @@
    "photo_missing": "2026-12-10",
    "email": "Lily.Foss@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Housing"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -8883,7 +9231,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Linda.Massimilla@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "State-Federal Relations and Veterans Affairs"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -8937,7 +9287,9 @@
    "photo_missing": "2026-12-10",
    "email": "Linda.Ryan@gc.nh.gov",
    "phone": "(603) 320-2463",
-   "committees": [],
+   "committees": [
+    "Resources, Recreation and Development"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -8963,7 +9315,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Lindseigh.Picard@gc.nh.gov",
    "phone": "(603) 660-0646",
-   "committees": [],
+   "committees": [
+    "Municipal and County Government"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -8991,7 +9345,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/377205.jpg",
    "email": "lino.avellani@gc.nh.gov",
    "phone": "(603) 858-5196",
-   "committees": [],
+   "committees": [
+    "Labor, Industrial and Rehabilitative Services"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -9017,7 +9373,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Lisa.Beaudoin@gc.nh.gov",
    "phone": "(603) 878-0459",
-   "committees": [],
+   "committees": [
+    "Health, Human Services and Elderly Affairs"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -9043,7 +9401,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Lisa.Brown@gc.nh.gov",
    "phone": "(603) 496-2446",
-   "committees": [],
+   "committees": [
+    "Commerce and Consumer Affairs"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -9071,7 +9431,10 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/408324.jpg",
    "email": "Lisa.Freeman@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Legislative Administration",
+    "Education Policy and Administration"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -9097,7 +9460,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Lisa.Gosselin@gc.nh.gov",
    "phone": "(603) 748-0822",
-   "committees": [],
+   "committees": [
+    "Education Funding"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -9177,7 +9542,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Lisa.Rivard@gc.nh.gov",
    "phone": "(603) 393-6920",
-   "committees": [],
+   "committees": [
+    "Criminal Justice and Public Safety"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -9257,7 +9624,9 @@
    "photo_missing": "2026-12-10",
    "email": "Loren.Selig@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Children and Family Law"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -9311,7 +9680,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/409065.jpg",
    "email": "Lorie.Ball@gc.nh.gov",
    "phone": "(603) 770-7319",
-   "committees": [],
+   "committees": [
+    "Resources, Recreation and Development"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -9337,7 +9708,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Lorna.Carlisle@gc.nh.gov",
    "phone": "(603) 731-9579",
-   "committees": [],
+   "committees": [
+    "Environment and Agriculture"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -9363,7 +9736,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Lorrie.Carey@gc.nh.gov",
    "phone": "(603) 796-2272",
-   "committees": [],
+   "committees": [
+    "Commerce and Consumer Affairs"
+   ],
    "first_seen": "2026-12-15"
   },
   {
@@ -9391,7 +9766,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/409114.jpg",
    "email": "Louis.Juris@gc.nh.gov",
    "phone": "(617) 293-2083",
-   "committees": [],
+   "committees": [
+    "Public Works and Highways"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -9443,7 +9820,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Lucas.Coriaty@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Election Law"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -9495,7 +9874,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Lucius.Parshall@gc.nh.gov",
    "phone": "(603) 400-0342",
-   "committees": [],
+   "committees": [
+    "Science, Technology and Energy"
+   ],
    "first_seen": "2026-12-15"
   },
   {
@@ -9580,7 +9961,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/409216.jpg",
    "email": "Manoj.Chourasia@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Commerce and Consumer Affairs"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -9606,7 +9989,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Marc.Bourassa@gc.nh.gov",
    "phone": "(978) 968-0742",
-   "committees": [],
+   "committees": [
+    "Ways and Means"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -9710,7 +10095,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Marcia.Hayward@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Municipal and County Government"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -9762,7 +10149,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Maria.Perez@gc.nh.gov",
    "phone": "(603) 801-7867",
-   "committees": [],
+   "committees": [
+    "Transportation"
+   ],
    "first_seen": "2026-12-15"
   },
   {
@@ -9788,7 +10177,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Mariana.Beer@gc.nh.gov",
    "phone": "(603) 858-9494",
-   "committees": [],
+   "committees": [
+    "Transportation"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -9816,7 +10207,9 @@
    "photo_missing": "2026-12-10",
    "email": "Marie.Bjelobrk@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Municipal and County Government"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -9842,7 +10235,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Marie.Morgan@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Executive Departments and Administration"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -9894,7 +10289,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Mark.Evans@gc.nh.gov",
    "phone": "(603) 752-3800",
-   "committees": [],
+   "committees": [
+    "Health, Human Services and Elderly Affairs"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -9922,7 +10319,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/408516.jpg",
    "email": "Mark.MacKenzie@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Labor, Industrial and Rehabilitative Services"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -9976,7 +10375,9 @@
    "photo_missing": "2026-12-10",
    "email": "mark.paige@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Judiciary"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -10004,7 +10405,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/408749.jpg",
    "email": "Mark.Pearson@gc.nh.gov",
    "phone": "(603) 571-0205",
-   "committees": [],
+   "committees": [
+    "Children and Family Law"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -10058,7 +10461,9 @@
    "photo_missing": "2026-12-10",
    "email": "Mark.Vallone@gc.nh.gov",
    "phone": "(603) 770-4088",
-   "committees": [],
+   "committees": [
+    "Public Works and Highways"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -10110,7 +10515,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Marko.Kloos@gc.nh.gov",
    "phone": "(603) 632-7021",
-   "committees": [],
+   "committees": [
+    "Science, Technology and Energy"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -10168,7 +10575,9 @@
    "photo_missing": "2026-12-10",
    "email": "Mary.Ford@gc.nh.gov",
    "phone": "(603) 722-5775",
-   "committees": [],
+   "committees": [
+    "Ways and Means"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -10194,7 +10603,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Mary.Freitas@gc.nh.gov",
    "phone": "(603) 622-9056",
-   "committees": [],
+   "committees": [
+    "Health, Human Services and Elderly Affairs"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -10222,7 +10633,9 @@
    "photo_missing": "2026-12-10",
    "email": "Mary.Georges@gc.nh.gov",
    "phone": "(603) 264-7083",
-   "committees": [],
+   "committees": [
+    "Children and Family Law"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -10251,6 +10664,7 @@
    "email": "Mary.HakkenPhillips@gc.nh.gov",
    "phone": "(603) 277-9958",
    "committees": [
+    "Finance",
     "Finance - Division II"
    ],
    "first_seen": "2026-12-10"
@@ -10310,7 +10724,9 @@
    "photo_missing": "2026-12-10",
    "email": "Mary.Murphy@gc.nh.gov",
    "phone": "(603) 265-1978",
-   "committees": [],
+   "committees": [
+    "Ways and Means"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -10336,7 +10752,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "MaryBeth.Raven@gc.nh.gov",
    "phone": "(603) 429-0619",
-   "committees": [],
+   "committees": [
+    "Science, Technology and Energy"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -10440,7 +10858,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Matthew.Brown@gc.nh.gov",
    "phone": "(603) 402-8850",
-   "committees": [],
+   "committees": [
+    "Public Works and Highways"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -10468,7 +10888,10 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/409079.jpg",
    "email": "Matthew.Coker@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Health, Human Services and Elderly Affairs",
+    "Transportation"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -10494,7 +10917,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Matthew.Glavin@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Labor, Industrial and Rehabilitative Services"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -10522,7 +10947,9 @@
    "photo_missing": "2026-12-10",
    "email": "Matthew.Hicks@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Housing"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -10650,7 +11077,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Maxine.Mosley@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Children and Family Law"
+   ],
    "first_seen": "2026-12-15"
   },
   {
@@ -10678,7 +11107,10 @@
    "photo_missing": "2026-12-10",
    "email": "Megan.Murray@gc.nh.gov",
    "phone": "(603) 494-4634",
-   "committees": [],
+   "committees": [
+    "Finance",
+    "Finance - Division III"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -10706,7 +11138,9 @@
    "photo_missing": "2026-12-10",
    "email": "Melissa.Litchfield@gc.nh.gov",
    "phone": "(603) 731-1047",
-   "committees": [],
+   "committees": [
+    "Education Policy and Administration"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -10786,7 +11220,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/377079.jpg",
    "email": "Michael.Cahill@gc.nh.gov",
    "phone": "(603) 380-1736",
-   "committees": [],
+   "committees": [
+    "Education Funding"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -10838,7 +11274,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Michael.Farley@gc.nh.gov",
    "phone": "(603) 396-6622",
-   "committees": [],
+   "committees": [
+    "Commerce and Consumer Affairs"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -10864,7 +11302,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Michael.Fitzell@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Children and Family Law"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -10892,7 +11332,9 @@
    "photo_missing": "2026-12-10",
    "email": "Michael.Granger@gc.nh.gov",
    "phone": "(603) 815-1143",
-   "committees": [],
+   "committees": [
+    "Labor, Industrial and Rehabilitative Services"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -10920,7 +11362,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/376347.jpg",
    "email": "",
    "phone": "(603) 942-8691",
-   "committees": [],
+   "committees": [
+    "Science, Technology and Energy"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -10946,7 +11390,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Michael.Joseph@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "State-Federal Relations and Veterans Affairs"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -10974,7 +11420,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/407144.jpg",
    "email": "michael.moffett@gc.nh.gov",
    "phone": "(603) 491-0553",
-   "committees": [],
+   "committees": [
+    "State-Federal Relations and Veterans Affairs"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -11000,7 +11448,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Michael.Moody@gc.nh.gov",
    "phone": "(603) 231-8559",
-   "committees": [],
+   "committees": [
+    "Labor, Industrial and Rehabilitative Services"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -11050,7 +11500,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Michael.Pellerito@gc.nh.gov",
    "phone": "(603) 933-4072",
-   "committees": [],
+   "committees": [
+    "Fish and Game and Marine Resources"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -11100,7 +11552,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Michela.Hites@gc.nh.gov",
    "phone": "(603) 548-1993",
-   "committees": [],
+   "committees": [
+    "State-Federal Relations and Veterans Affairs"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -11126,7 +11580,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Michele.Buckley@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Legislative Administration"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -11152,7 +11608,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Michelle.Stith@gc.nh.gov",
    "phone": "(603) 244-8443",
-   "committees": [],
+   "committees": [
+    "Education Funding"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -11180,7 +11638,9 @@
    "photo_missing": "2026-12-10",
    "email": "Mike.Belcher@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Education Policy and Administration"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -11236,7 +11696,9 @@
    "photo_missing": "2026-12-10",
    "email": "Mike.Drago@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Labor, Industrial and Rehabilitative Services"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -11264,7 +11726,9 @@
    "photo_missing": "2026-12-10",
    "email": "Mike.Ouellet@gc.nh.gov",
    "phone": "(603) 331-2159",
-   "committees": [],
+   "committees": [
+    "Public Works and Highways"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -11292,7 +11756,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/409109.jpg",
    "email": "Molly.Howard@gc.nh.gov",
    "phone": "(617) 947-1653",
-   "committees": [],
+   "committees": [
+    "Housing"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -11318,7 +11784,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Molly.McCoy@gc.nh.gov",
    "phone": "(603) 531-1604",
-   "committees": [],
+   "committees": [
+    "Commerce and Consumer Affairs"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -11376,7 +11844,9 @@
    "photo_missing": "2026-12-10",
    "email": "Myles.England@gc.nh.gov",
    "phone": "(603) 781-2482",
-   "committees": [],
+   "committees": [
+    "Municipal and County Government"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -11404,7 +11874,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/408861.jpg",
    "email": "Nancy.Murphy@gc.nh.gov",
    "phone": "(603) 424-0254",
-   "committees": [],
+   "committees": [
+    "Criminal Justice and Public Safety"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -11430,7 +11902,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Nathan.Giffard@gc.nh.gov",
    "phone": "(802) 444-1427",
-   "committees": [],
+   "committees": [
+    "Election Law"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -11456,7 +11930,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Nathan.Riggs@gc.nh.gov",
    "phone": "(603) 770-6814",
-   "committees": [],
+   "committees": [
+    "State-Federal Relations and Veterans Affairs"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -11508,7 +11984,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Nevin.Dexter@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Public Works and Highways"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -11591,7 +12069,10 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Nick.Paul@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Science, Technology and Energy",
+    "Children and Family Law"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -11619,7 +12100,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/409122.jpg",
    "email": "Nicole.Leapley@gc.nh.gov",
    "phone": "(603) 206-5667",
-   "committees": [],
+   "committees": [
+    "Ways and Means"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -11697,7 +12180,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Pamela.Sanderson@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Education Policy and Administration"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -11811,7 +12296,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/408957.jpg",
    "email": "Paul.Dargie@gc.nh.gov",
    "phone": "(603) 233-5888",
-   "committees": [],
+   "committees": [
+    "Executive Departments and Administration"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -11837,7 +12324,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Paul.Goundrey@gc.nh.gov",
    "phone": "(603) 667-1551",
-   "committees": [],
+   "committees": [
+    "Resources, Recreation and Development"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -11889,7 +12378,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Paul.Skudlarek@gc.nh.gov",
    "phone": "(603) 437-9545",
-   "committees": [],
+   "committees": [
+    "Legislative Administration"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -11969,7 +12460,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Paula.MahondEntremont@gc.nh.gov",
    "phone": "(603) 437-0024",
-   "committees": [],
+   "committees": [
+    "Criminal Justice and Public Safety"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -11995,7 +12488,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Pauline.Martineau@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Criminal Justice and Public Safety"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -12114,6 +12609,7 @@
    "email": "",
    "phone": "(603) 924-0004",
    "committees": [
+    "Finance",
     "Finance - Division I"
    ],
    "first_seen": "2026-12-10"
@@ -12143,7 +12639,9 @@
    "photo_missing": "2026-12-10",
    "email": "Peter.Lovett@gc.nh.gov",
    "phone": "(603) 759-5454",
-   "committees": [],
+   "committees": [
+    "Resources, Recreation and Development"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -12221,7 +12719,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Peter.Ryder@gc.nh.gov",
    "phone": "(603) 854-0747",
-   "committees": [],
+   "committees": [
+    "Commerce and Consumer Affairs"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -12249,7 +12749,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/376521.jpg",
    "email": "Peter.Schmidt@gc.nh.gov",
    "phone": "(603) 969-1043",
-   "committees": [],
+   "committees": [
+    "Executive Departments and Administration"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -12305,7 +12807,9 @@
    "photo_missing": "2026-12-10",
    "email": "Philip.Jones@gc.nh.gov",
    "phone": "(603) 499-8648",
-   "committees": [],
+   "committees": [
+    "State-Federal Relations and Veterans Affairs"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -12331,7 +12835,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Phillip.Walker@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Ways and Means"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -12463,7 +12969,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/409284.jpg",
    "email": "Raymond.Peeples@gc.nh.gov",
    "phone": "(603) 424-1557",
-   "committees": [],
+   "committees": [
+    "Education Funding"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -12515,7 +13023,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Rebecca.Audet@gc.nh.gov",
    "phone": "(603) 770-6633",
-   "committees": [],
+   "committees": [
+    "Education Policy and Administration"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -12567,7 +13077,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Rebecca.LaPierre@gc.nh.gov",
    "phone": "(978) 378-0441",
-   "committees": [],
+   "committees": [
+    "Judiciary"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -12593,7 +13105,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Renae.Lias@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "State-Federal Relations and Veterans Affairs"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -12619,7 +13133,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Rich.Green@gc.nh.gov",
    "phone": "(603) 809-7315",
-   "committees": [],
+   "committees": [
+    "Election Law"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -12699,7 +13215,10 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/408331.jpg",
    "email": "richard.lascelles@gc.nh.gov",
    "phone": "(603) 325-5523",
-   "committees": [],
+   "committees": [
+    "Public Works and Highways",
+    "Commerce and Consumer Affairs"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -12751,7 +13270,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Richard.Umiker@gc.nh.gov",
    "phone": "(508) 215-7798",
-   "committees": [],
+   "committees": [
+    "Education Funding"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -12803,7 +13324,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Rick.Faulconer@gc.nh.gov",
    "phone": "(617) 595-6140",
-   "committees": [],
+   "committees": [
+    "Judiciary"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -12907,7 +13430,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Rob.Fox@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Housing"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -12935,7 +13460,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/408914.jpg",
    "email": "Robert.Harb@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Resources, Recreation and Development"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -12961,7 +13488,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Robert.RichardSnipes@gc.nh.gov",
    "phone": "(603) 857-2566",
-   "committees": [],
+   "committees": [
+    "Criminal Justice and Public Safety"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -13089,6 +13618,11 @@
    "since": "2026-12-23",
    "since_exact": false,
    "url": "https://gc.nh.gov/house/members/",
+   "email": "Rory.Sherman@gc.nh.gov",
+   "phone": "(603) 229-9281",
+   "committees": [
+    "Labor, Industrial and Rehabilitative Services"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -13116,7 +13650,10 @@
    "photo_missing": "2026-12-10",
    "email": "Rosemarie.Rung@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Finance",
+    "Finance - Division I"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -13224,7 +13761,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Ryan.Nugent@gc.nh.gov",
    "phone": "(603) 860-6894",
-   "committees": [],
+   "committees": [
+    "Transportation"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -13252,7 +13791,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/408836.jpg",
    "email": "Sallie.Fellows@gc.nh.gov",
    "phone": "(603) 536-3123",
-   "committees": [],
+   "committees": [
+    "Ways and Means"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -13280,7 +13821,9 @@
    "photo_missing": "2026-12-10",
    "email": "Samantha.Jacobs@gc.nh.gov",
    "phone": "(603) 721-1067",
-   "committees": [],
+   "committees": [
+    "Legislative Administration"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -13306,7 +13849,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Samantha.OLoughlin@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Fish and Game and Marine Resources"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -13332,7 +13877,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Samuel.Chouinard@gc.nh.gov",
    "phone": "(603) 988-8389",
-   "committees": [],
+   "committees": [
+    "Housing"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -13358,7 +13905,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Samuel.Deering@gc.nh.gov",
    "phone": "(859) 760-3151",
-   "committees": [],
+   "committees": [
+    "Environment and Agriculture"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -13410,7 +13959,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Sam.Hoehn@gc.nh.gov",
    "phone": "(603) 307-8878",
-   "committees": [],
+   "committees": [
+    "Public Works and Highways"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -13462,7 +14013,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/409262.jpg",
    "email": "Sanjeev.Manohar@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "State-Federal Relations and Veterans Affairs"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -13520,7 +14073,9 @@
    "photo_missing": "2026-12-10",
    "email": "Sayra.DeVito@gc.nh.gov",
    "phone": "(405) 590-0911",
-   "committees": [],
+   "committees": [
+    "Fish and Game and Marine Resources"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -13572,7 +14127,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Scott.Burns@gc.nh.gov",
    "phone": "(603) 203-7727",
-   "committees": [],
+   "committees": [
+    "Resources, Recreation and Development"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -13598,7 +14155,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Scott.Shepard@gc.nh.gov",
    "phone": "(617) 610-7331",
-   "committees": [],
+   "committees": [
+    "Resources, Recreation and Development"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -13650,7 +14209,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Sean.Parr@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Education Funding"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -13678,7 +14239,9 @@
    "photo_missing": "2026-12-10",
    "email": "Seth.King@gc.nh.gov",
    "phone": "(603) 837-2729",
-   "committees": [],
+   "committees": [
+    "Executive Departments and Administration"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -13734,7 +14297,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Seth.Wheeler@gc.nh.gov",
    "phone": "(603) 254-9067",
-   "committees": [],
+   "committees": [
+    "Science, Technology and Energy"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -13916,7 +14481,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Siena.Schaier@gc.nh.gov",
    "phone": "(603) 804-0500",
-   "committees": [],
+   "committees": [
+    "Executive Departments and Administration"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -13944,7 +14511,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/377163.jpg",
    "email": "skip.rollins@gc.nh.gov",
    "phone": "(603) 504-8501",
-   "committees": [],
+   "committees": [
+    "State-Federal Relations and Veterans Affairs"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -13998,7 +14567,10 @@
    "photo_missing": "2026-12-10",
    "email": "Stephanie.Grund@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Finance",
+    "Finance - Division II"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -14106,7 +14678,10 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Stephen.Spratt@gc.nh.gov",
    "phone": "(603) 325-3340",
-   "committees": [],
+   "committees": [
+    "Finance",
+    "Finance - Division I"
+   ],
    "first_seen": "2026-12-15"
   },
   {
@@ -14184,7 +14759,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Steven.Brown@gc.nh.gov",
    "phone": "(603) 387-3517",
-   "committees": [],
+   "committees": [
+    "Judiciary"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -14210,7 +14787,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Steven.Jones@gc.nh.gov",
    "phone": "(603) 418-8660",
-   "committees": [],
+   "committees": [
+    "Health, Human Services and Elderly Affairs"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -14262,7 +14841,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Steve.Russell@gc.nh.gov",
    "phone": "(603) 540-5018",
-   "committees": [],
+   "committees": [
+    "Transportation"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -14291,7 +14872,9 @@
    "email": "Steven.Smith@gc.nh.gov",
    "phone": "(603) 826-5940",
    "committees": [
-    "Rules"
+    "Rules",
+    "Transportation",
+    "Election Law"
    ],
    "first_seen": "2026-12-10"
   },
@@ -14450,7 +15033,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/409093.jpg",
    "email": "Susan.Elberger@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Ways and Means"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -14478,7 +15063,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/409155.jpg",
    "email": "Susan.Porcelli@gc.nh.gov",
    "phone": "(617) 594-0209",
-   "committees": [],
+   "committees": [
+    "Commerce and Consumer Affairs"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -14506,7 +15093,9 @@
    "photo_missing": "2026-12-10",
    "email": "",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Housing"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -14532,7 +15121,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Suzanne.Beaulieu@gc.nh.gov",
    "phone": "(603) 493-8656",
-   "committees": [],
+   "committees": [
+    "Children and Family Law"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -14634,7 +15225,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Ted.Combes@gc.nh.gov",
    "phone": "(603) 867-2017",
-   "committees": [],
+   "committees": [
+    "Public Works and Highways"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -14686,7 +15279,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Teri.Harkins@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Election Law"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -14714,7 +15309,9 @@
    "photo_missing": "2026-12-10",
    "email": "terri.ororke@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Fish and Game and Marine Resources"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -14928,7 +15525,9 @@
    "photo_missing": "2026-12-10",
    "email": "Tom.Schamberg@gc.nh.gov",
    "phone": "(603) 715-6778",
-   "committees": [],
+   "committees": [
+    "Ways and Means"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -14956,7 +15555,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/377316.jpg",
    "email": "Thomas.Southworth@gc.nh.gov",
    "phone": "(603) 742-0556",
-   "committees": [],
+   "committees": [
+    "Ways and Means"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -14984,7 +15585,10 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/377187.jpg",
    "email": "Thomas.Walsh@gc.nh.gov",
    "phone": "(603) 315-2942",
-   "committees": [],
+   "committees": [
+    "Public Works and Highways",
+    "Transportation"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -15010,7 +15614,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Thomas.Ware@gc.nh.gov",
    "phone": "(603) 977-0125",
-   "committees": [],
+   "committees": [
+    "Health, Human Services and Elderly Affairs"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -15086,7 +15692,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Tim.Morehouse@gc.nh.gov",
    "phone": "(603) 557-1141",
-   "committees": [],
+   "committees": [
+    "Commerce and Consumer Affairs"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -15142,7 +15750,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/376826.jpg",
    "email": "Timothy.Horrigan@gc.nh.gov",
    "phone": "(603) 969-3823",
-   "committees": [],
+   "committees": [
+    "Judiciary"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -15198,7 +15808,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Todd.Fahey@gc.nh.gov",
    "phone": "(603) 738-0346",
-   "committees": [],
+   "committees": [
+    "Transportation"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -15224,7 +15836,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Todd.Milliken@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Public Works and Highways"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -15250,7 +15864,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Tom.AhlbornHsu@gc.nh.gov",
    "phone": "(603) 933-8343",
-   "committees": [],
+   "committees": [
+    "Education Funding"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -15304,7 +15920,9 @@
    "photo_missing": "2026-12-10",
    "email": "Tom.Mannion@gc.nh.gov",
    "phone": "(413) 231-7026",
-   "committees": [],
+   "committees": [
+    "State-Federal Relations and Veterans Affairs"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -15356,7 +15974,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Tom.Stewart@gc.nh.gov",
    "phone": "(603) 313-8302",
-   "committees": [],
+   "committees": [
+    "Education Policy and Administration"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -15382,7 +16002,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Tom.Trost@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Housing"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -15408,7 +16030,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Tommy.Katsiantonis@gc.nh.gov",
    "phone": "(603) 627-9652",
-   "committees": [],
+   "committees": [
+    "Transportation"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -15462,7 +16086,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/409023.jpg",
    "email": "Tony.Caplan@gc.nh.gov",
    "phone": "(603) 428-7042",
-   "committees": [],
+   "committees": [
+    "Science, Technology and Energy"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -15490,7 +16116,11 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/409211.jpg",
    "email": "Tracy.Bricchi@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Finance",
+    "Finance - Division II",
+    "Education Funding"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -15572,7 +16202,9 @@
    "photo_missing": "2026-12-10",
    "email": "Trinidad.Tellez@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Health, Human Services and Elderly Affairs"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -15598,7 +16230,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Ty.Wyman@gc.nh.gov",
    "phone": "(603) 919-7585",
-   "committees": [],
+   "committees": [
+    "Education Funding"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -15626,7 +16260,9 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/409131.jpg",
    "email": "Valerie.McDonnell@gc.nh.gov",
    "phone": "(603) 327-6718",
-   "committees": [],
+   "committees": [
+    "Education Policy and Administration"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -15756,7 +16392,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Packy.Campbell@gc.nh.gov",
    "phone": "(603) 765-9101",
-   "committees": [],
+   "committees": [
+    "Education Funding"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -15784,7 +16422,11 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/409050.jpg",
    "email": "Walter.Spilsbury@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Finance",
+    "Finance - Division II",
+    "Education Funding"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -15810,7 +16452,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Ward.Galanis@gc.nh.gov",
    "phone": "(603) 892-1169",
-   "committees": [],
+   "committees": [
+    "Public Works and Highways"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -15838,7 +16482,10 @@
    "photo_saved": "https://gc.nh.gov/house/images/memberpics/373142.jpg",
    "email": "Wayne.Burton@gc.nh.gov",
    "phone": "(603) 868-5037",
-   "committees": [],
+   "committees": [
+    "Finance",
+    "Finance - Division II"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -15918,7 +16565,9 @@
    "photo_missing": "2026-12-10",
    "email": "Wayne.Pearson@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Resources, Recreation and Development"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -15946,7 +16595,9 @@
    "photo_missing": "2026-12-10",
    "email": "Wendy.Thomas@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Science, Technology and Energy"
+   ],
    "first_seen": "2026-12-10"
   },
   {
@@ -16002,7 +16653,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Will.Huebner@gc.nh.gov",
    "phone": "(443) 350-1141",
-   "committees": [],
+   "committees": [
+    "Ways and Means"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -16028,7 +16681,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Will.Hurley@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Science, Technology and Energy"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -16052,6 +16707,12 @@
    "since": "2026-12-29",
    "since_exact": false,
    "url": "https://gc.nh.gov/house/members/",
+   "email": "Gordon.Allen@gc.nh.gov",
+   "phone": "(603) 588-2742",
+   "committees": [
+    "Finance",
+    "Finance - Division III"
+   ],
    "first_seen": "2026-12-29"
   },
   {
@@ -16103,7 +16764,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "William.Fessenden@gc.nh.gov",
    "phone": "(603) 682-1123",
-   "committees": [],
+   "committees": [
+    "Fish and Game and Marine Resources"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -16129,7 +16792,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "William.Lawrence@gc.nh.gov",
    "phone": "(603) 568-1050",
-   "committees": [],
+   "committees": [
+    "Resources, Recreation and Development"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -16155,7 +16820,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "William.Lynch@gc.nh.gov",
    "phone": "(925) 330-1622",
-   "committees": [],
+   "committees": [
+    "Education Policy and Administration"
+   ],
    "first_seen": "2026-12-23"
   },
   {
@@ -16233,7 +16900,9 @@
    "url": "https://gc.nh.gov/house/members/",
    "email": "Zoe.Hill@gc.nh.gov",
    "phone": "(603) 276-0335",
-   "committees": [],
+   "committees": [
+    "Children and Family Law"
+   ],
    "first_seen": "2026-12-22"
   },
   {
@@ -16261,7 +16930,9 @@
    "photo_missing": "2026-12-10",
    "email": "zoe.manos@gc.nh.gov",
    "phone": "",
-   "committees": [],
+   "committees": [
+    "Judiciary"
+   ],
    "first_seen": "2026-12-10"
   },
   {
