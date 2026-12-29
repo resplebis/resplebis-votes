@@ -6,6 +6,7 @@
   "h|Aldrich, Glen|Belknap 06": "h-glen-aldrich",
   "h|Alexander, Joe|Hillsborough 29": "h-joe-alexander",
   "h|Allen, W. Gordon|Hillsborough 30": "h-w-gordon-allen",
+  "h|Allen, William|Hillsborough 30": "h-william-allen",
   "h|Almy, Susan|Grafton 17": "h-susan-almy",
   "h|Ames, Dick|Cheshire 13": "h-dick-ames",
   "h|Ammon, Keith|Hillsborough 42": "h-keith-ammon",
@@ -649,6 +650,7 @@
   "h|Aldrich, Glen|Belknap 06": "h-glen-aldrich",
   "h|Alexander, Joe|Hillsborough 29": "h-joe-alexander",
   "h|Allen, W. Gordon|Hillsborough 30": "h-w-gordon-allen",
+  "h|Allen, William|Hillsborough 30": "h-william-allen",
   "h|Almy, Susan|Grafton 17": "h-susan-almy",
   "h|Ames, Dick|Cheshire 13": "h-dick-ames",
   "h|Ammon, Keith|Hillsborough 42": "h-keith-ammon",
@@ -3153,8 +3155,8 @@
  },
  "districts_read": "2026-12-10",
  "bills_read": {
-  "2025": "2026-12-28",
-  "2026": "2026-12-28"
+  "2025": "2026-12-29",
+  "2026": "2026-12-29"
  },
  "bill_rcs": {
   "2025:HB1": [
@@ -3656,7 +3658,7 @@
   "s8": "Senate District 8",
   "s9": "Senate District 9"
  },
- "last_checked": "2026-12-28T18:57:58+00:00",
+ "last_checked": "2026-12-29T18:28:26+00:00",
  "problems": [],
  "lists_failed": "2026-12-10"
 }

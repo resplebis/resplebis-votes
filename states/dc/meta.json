@@ -2007,17 +2007,19 @@
    "PR26-0859|2026-12-15|Final Reading|Voice Vote": 2004,
    "PR26-0860|2026-12-15|Final Reading|Voice Vote": 2005,
    "PR26-0861|2026-12-15|Final Reading|Voice Vote": 2006,
-   "PR26-0862|2026-12-15|Postponed Indefinitely|Voice Vote": 2007
+   "PR26-0862|2026-12-15|Postponed Indefinitely|Voice Vote": 2007,
+   "B26-0670|2026-12-16|Final Reading|Voice Vote": 2008,
+   "B26-0835|2026-12-16|Final Reading|Voice Vote": 2009
   }
  },
  "held": {},
  "sessions": {
   "2025cp26": {
-   "votes": 1710,
-   "checked": "2026-12-28"
+   "votes": 1712,
+   "checked": "2026-12-29"
   }
  },
  "unknown_members": [],
- "last_checked": "2026-12-28T18:44:29+00:00",
+ "last_checked": "2026-12-29T18:07:29+00:00",
  "problems": []
 }

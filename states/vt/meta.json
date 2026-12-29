@@ -737,7 +737,7 @@
   ]
  },
  "acts_read": {
-  "2025rs": "2026-12-28"
+  "2025rs": "2026-12-29"
  },
  "held": {
   "2025rs-h-20260313-1": {
@@ -876,6 +876,6 @@
   "sWindham": "Windham District",
   "sWindsor": "Windsor District"
  },
- "last_checked": "2026-12-28T18:44:59+00:00",
+ "last_checked": "2026-12-29T18:09:30+00:00",
  "problems": []
 }

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28",
+ "checked": "2026-12-29",
  "members": [
   {
    "id": "h4763",
@@ -37,11 +37,12 @@
     "Health & Human Services Committee"
    ],
    "office": [
+    "222 The Capitol",
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
    ],
    "phone": "(850) 717-5001",
-   "details_checked": "2026-12-22",
+   "details_checked": "2026-12-29",
    "photo_for": "2026"
   },
   {
@@ -102,8 +103,14 @@
     "Judiciary Committee",
     "Civil Justice & Claims Subcommittee"
    ],
-   "details_checked": "2026-12-22",
-   "photo_for": "2026"
+   "details_checked": "2026-12-29",
+   "photo_for": "2026",
+   "office": [
+    "1102 The Capitol",
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5002"
   },
   {
    "id": "h5063",
@@ -144,11 +151,12 @@
     "Government Operations Subcommittee"
    ],
    "office": [
+    "1302 The Capitol",
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
    ],
    "phone": "(850) 717-5003",
-   "details_checked": "2026-12-22",
+   "details_checked": "2026-12-29",
    "photo_for": "2026"
   },
   {
@@ -213,11 +221,12 @@
     "Rules & Calendar Committee"
    ],
    "office": [
+    "222 The Capitol",
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
    ],
    "phone": "(850) 717-5004",
-   "details_checked": "2026-12-22",
+   "details_checked": "2026-12-29",
    "photo_for": "2026"
   },
   {
@@ -258,11 +267,12 @@
     "Criminal Justice Subcommittee (Chair)"
    ],
    "office": [
+    "412 House Office Building",
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
    ],
    "phone": "(850) 717-5005",
-   "details_checked": "2026-12-22",
+   "details_checked": "2026-12-29",
    "photo_for": "2026"
   },
   {
@@ -298,8 +308,14 @@
     "Criminal Justice Subcommittee",
     "Municipal, County & Federal Administration Subcommittee"
    ],
-   "details_checked": "2026-12-22",
-   "photo_for": "2026"
+   "details_checked": "2026-12-29",
+   "photo_for": "2026",
+   "office": [
+    "1302 The Capitol",
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5006"
   },
   {
    "id": "h4862",
@@ -361,11 +377,12 @@
     "Policy & Strategy Committee"
    ],
    "office": [
+    "214 House Office Building",
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
    ],
    "phone": "(850) 717-5007",
-   "details_checked": "2026-12-22",
+   "details_checked": "2026-12-29",
    "photo_for": "2026"
   },
   {
@@ -403,11 +420,12 @@
     "Rules & Calendar Committee"
    ],
    "office": [
+    "403 House Office Building",
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
    ],
    "phone": "(850) 717-5008",
-   "details_checked": "2026-12-22",
+   "details_checked": "2026-12-29",
    "photo_for": "2026"
   },
   {
@@ -446,11 +464,12 @@
     "Rules & Calendar Committee"
    ],
    "office": [
+    "329 The Capitol",
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
    ],
    "phone": "(850) 717-5009",
-   "details_checked": "2026-12-22",
+   "details_checked": "2026-12-29",
    "photo_for": "2026"
   },
   {
@@ -511,8 +530,14 @@
     "Children, Families & Seniors Subcommittee",
     "Government Operations Subcommittee"
    ],
-   "details_checked": "2026-12-22",
-   "photo_for": "2026"
+   "details_checked": "2026-12-29",
+   "photo_for": "2026",
+   "office": [
+    "1003 The Capitol",
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5010"
   },
   {
    "id": "h4767",
@@ -545,11 +570,12 @@
    "role": "Speaker of the House",
    "committees": [],
    "office": [
+    "420 The Capitol",
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
    ],
    "phone": "(850) 717-5011",
-   "details_checked": "2026-12-22",
+   "details_checked": "2026-12-29",
    "photo_for": "2026"
   },
   {
@@ -610,8 +636,14 @@
     "State Affairs Committee",
     "Municipal, County & Federal Administration Subcommittee"
    ],
-   "details_checked": "2026-12-22",
-   "photo_for": "2026"
+   "details_checked": "2026-12-29",
+   "photo_for": "2026",
+   "office": [
+    "1302 The Capitol",
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5012"
   },
   {
    "id": "h4263",
@@ -644,8 +676,14 @@
     "Children, Families & Seniors Subcommittee",
     "Policy & Strategy Committee"
    ],
-   "details_checked": "2026-12-22",
-   "photo_for": "2026"
+   "details_checked": "2026-12-29",
+   "photo_for": "2026",
+   "office": [
+    "300 House Office Building",
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5013"
   },
   {
    "id": "h4766",
@@ -710,11 +748,12 @@
     "Civil Justice & Claims Subcommittee"
    ],
    "office": [
+    "400 House Office Building",
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
    ],
    "phone": "(850) 717-5014",
-   "details_checked": "2026-12-22",
+   "details_checked": "2026-12-29",
    "photo_for": "2026"
   },
   {
@@ -756,11 +795,12 @@
     "Government Operations Subcommittee (Chair)"
    ],
    "office": [
+    "303 House Office Building",
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
    ],
    "phone": "(850) 717-5015",
-   "details_checked": "2026-12-22",
+   "details_checked": "2026-12-29",
    "photo_for": "2026"
   },
   {
@@ -800,11 +840,12 @@
     "Government Operations Subcommittee"
    ],
    "office": [
+    "402 House Office Building",
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
    ],
    "phone": "(850) 717-5016",
-   "details_checked": "2026-12-22",
+   "details_checked": "2026-12-29",
    "photo_for": "2026"
   },
   {
@@ -845,11 +886,12 @@
     "Rules & Calendar Committee"
    ],
    "office": [
+    "412 House Office Building",
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
    ],
    "phone": "(850) 717-5017",
-   "details_checked": "2026-12-22",
+   "details_checked": "2026-12-29",
    "photo_for": "2026"
   },
   {
@@ -890,11 +932,12 @@
     "Water Management & Environment Subcommittee"
    ],
    "office": [
+    "212 The Capitol",
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
    ],
    "phone": "(850) 717-5018",
-   "details_checked": "2026-12-22",
+   "details_checked": "2026-12-29",
    "photo_for": "2026"
   },
   {
@@ -935,11 +978,12 @@
     "Public Integrity Committee"
    ],
    "office": [
+    "214 House Office Building",
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
    ],
    "phone": "(850) 717-5019",
-   "details_checked": "2026-12-22",
+   "details_checked": "2026-12-29",
    "photo_for": "2026"
   },
   {
@@ -980,11 +1024,12 @@
     "Judiciary Committee"
    ],
    "office": [
+    "402 House Office Building",
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
    ],
    "phone": "(850) 717-5020",
-   "details_checked": "2026-12-22",
+   "details_checked": "2026-12-29",
    "photo_for": "2026"
   },
   {
@@ -1044,8 +1089,14 @@
     "State Affairs Committee",
     "Municipal, County & Federal Administration Subcommittee"
    ],
-   "details_checked": "2026-12-22",
-   "photo_for": "2026"
+   "details_checked": "2026-12-29",
+   "photo_for": "2026",
+   "office": [
+    "1301 The Capitol",
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5021"
   },
   {
    "id": "h4908",
@@ -1104,8 +1155,14 @@
     "Judiciary Committee",
     "Criminal Justice Subcommittee"
    ],
-   "details_checked": "2026-12-22",
-   "photo_for": "2026"
+   "details_checked": "2026-12-29",
+   "photo_for": "2026",
+   "office": [
+    "1301 The Capitol",
+    "402 South Monroe Street",
+    "Tallahassee, FL 32399-1300"
+   ],
+   "phone": "(850) 717-5022"
   },
   {
    "id": "h4909",
@@ -1145,11 +1202,12 @@
     "Criminal Justice Subcommittee"
    ],
    "office": [
+    "200 House Office Building",
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
    ],
    "phone": "(850) 717-5023",
-   "details_checked": "2026-12-22",
+   "details_checked": "2026-12-29",
    "photo_for": "2026"
   },
   {
@@ -1191,11 +1249,12 @@
     "Government Operations Subcommittee"
    ],
    "office": [
+    "334 The Capitol",
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
    ],
    "phone": "(850) 717-5024",
-   "details_checked": "2026-12-22",
+   "details_checked": "2026-12-29",
    "photo_for": "2026"
   },
   {
@@ -1236,11 +1295,12 @@
     "Civil Justice & Claims Subcommittee"
    ],
    "office": [
+    "334 The Capitol",
     "402 South Monroe Street",
     "Tallahassee, FL 32399-1300"
    ],
    "phone": "(850) 717-5025",
-   "details_checked": "2026-12-22",
+   "details_checked": "2026-12-29",
    "photo_for": "2026"
   },
   {
@@ -5532,7 +5592,7 @@
    "names": [
     "Campbell"
    ],
-   "name": "RN Daphne D. Campbell",
+   "name": "Daphne D. Campbell",
    "last": "Campbell",
    "d": "108",
    "party": "D",
@@ -6195,7 +6255,7 @@
     "Fiscal Policy",
     "Rules"
    ],
-   "details_checked": "2026-12-22",
+   "details_checked": "2026-12-29",
    "photo_for": "2026"
   },
   {
@@ -6243,7 +6303,7 @@
     "Joint Select Committee on Security & Threat Assessment",
     "Joint Legislative Budget Commission (Alternating Chair)"
    ],
-   "details_checked": "2026-12-22",
+   "details_checked": "2026-12-29",
    "photo_for": "2026"
   },
   {
@@ -6294,7 +6354,7 @@
     "Rules",
     "Joint Committee on Public Counsel Oversight"
    ],
-   "details_checked": "2026-12-22",
+   "details_checked": "2026-12-29",
    "photo_for": "2026"
   },
   {
@@ -6345,7 +6405,7 @@
     "Rules",
     "Joint Legislative Auditing Committee (Alternating Chair)"
    ],
-   "details_checked": "2026-12-22",
+   "details_checked": "2026-12-29",
    "photo_for": "2026"
   },
   {
@@ -6395,7 +6455,7 @@
     "Joint Select Committee on Security & Threat Assessment",
     "Joint Legislative Budget Commission"
    ],
-   "details_checked": "2026-12-22",
+   "details_checked": "2026-12-29",
    "photo_for": "2026"
   },
   {
@@ -6444,7 +6504,7 @@
     "Criminal Justice",
     "Rules"
    ],
-   "details_checked": "2026-12-22",
+   "details_checked": "2026-12-29",
    "photo_for": "2026"
   },
   {
@@ -6495,7 +6555,7 @@
     "Joint Committee on Public Counsel Oversight (Alternating Chair)",
     "Joint Select Committee on Collective Bargaining"
    ],
-   "details_checked": "2026-12-22",
+   "details_checked": "2026-12-29",
    "photo_for": "2026"
   },
   {
@@ -6539,7 +6599,7 @@
     "Transportation",
     "Joint Legislative Auditing Committee"
    ],
-   "details_checked": "2026-12-22",
+   "details_checked": "2026-12-29",
    "photo_for": "2026"
   },
   {

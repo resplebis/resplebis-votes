@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-28",
+ "checked": "2026-12-29",
  "members": [
   {
    "id": "h-aboul-khan",
@@ -15734,32 +15734,6 @@
    "first_seen": "2026-12-22"
   },
   {
-   "id": "h-w-gordon-allen",
-   "ch": "h",
-   "name": "W. Gordon Allen",
-   "last": "Allen",
-   "first": "W. Gordon",
-   "party": "D",
-   "county": "Hillsborough",
-   "d": "Hillsborough 30",
-   "link": "",
-   "current": true,
-   "terms": [
-    {
-     "d": "Hillsborough 30",
-     "from": "2026-12-22",
-     "to": null
-    }
-   ],
-   "since": "2026-12-22",
-   "since_exact": false,
-   "url": "https://gc.nh.gov/house/members/",
-   "email": "Gordon.Allen@gc.nh.gov",
-   "phone": "(603) 588-2742",
-   "committees": [],
-   "first_seen": "2026-12-22"
-  },
-  {
    "id": "h-w-packy-campbell",
    "ch": "h",
    "name": "W Packy Campbell",
@@ -16056,6 +16030,29 @@
    "phone": "",
    "committees": [],
    "first_seen": "2026-12-22"
+  },
+  {
+   "id": "h-william-allen",
+   "ch": "h",
+   "name": "William Allen",
+   "last": "Allen",
+   "first": "William",
+   "party": "D",
+   "county": "Hillsborough",
+   "d": "Hillsborough 30",
+   "link": "",
+   "current": true,
+   "terms": [
+    {
+     "d": "Hillsborough 30",
+     "from": "2026-12-29",
+     "to": null
+    }
+   ],
+   "since": "2026-12-29",
+   "since_exact": false,
+   "url": "https://gc.nh.gov/house/members/",
+   "first_seen": "2026-12-29"
   },
   {
    "id": "h-william-dolan",
