@@ -140,6 +140,18 @@
     "label": "Senate vote on HB 519, Sept. 30, 2026",
     "told": true
    }
+  },
+  "Kentucky": {
+   "2025rs-SB1-s-2025-03-14": {
+    "since": "2026-12-30",
+    "label": "SB 1, Senate vote of March 14, 2025, 37 to 0",
+    "told": true
+   },
+   "2025rs-SB4-s-2025-03-13": {
+    "since": "2026-12-30",
+    "label": "SB 4, Senate vote of March 13, 2025, 33 to 4",
+    "told": true
+   }
   }
  },
  "told": {}
