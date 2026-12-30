@@ -2509,7 +2509,7 @@
    ]
   },
   "133": {
-   "checked": "2026-12-23",
+   "checked": "2026-12-30",
    "h": [
     {
      "name": "Austin Theriault",
@@ -4267,7 +4267,7 @@
     },
     {
      "name": "Doug Thomas",
-     "sort": "Thomas, Doug A.",
+     "sort": "Thomas, Doug",
      "party": "R",
      "d": "72",
      "town": "Ripley",
@@ -5138,7 +5138,7 @@
   }
  },
  "joined": {},
- "posts_checked": "2026-12-23",
+ "posts_checked": "2026-12-30",
  "pdfs132": {
   "1": "https://legislature.maine.gov/house/Repository/Documents/132/RollCalls/002.001.132R1.pdf",
   "2": "https://legislature.maine.gov/house/Repository/Documents/132/RollCalls/004.002.132R1.pdf",
@@ -5976,6 +5976,6 @@
  "pdfs133": {
   "1": "https://legislature.maine.gov/house/Repository/Documents/133/RollCalls/001.001.133R1.pdf"
  },
- "last_checked": "2026-12-29T21:19:04+00:00",
+ "last_checked": "2026-12-30T17:59:43+00:00",
  "problems": []
 }
