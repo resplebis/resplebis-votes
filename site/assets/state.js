@@ -48,7 +48,11 @@
   // The word for each chamber's map ('House', or New York's 'Assembly').
   const chWord = ch => ch !== 'h' ? 'Senate' : /^House/.test(CFG.chambers.h.name) ? 'House' : CFG.chambers.h.name;
   // The district shapes on the map now, and the file each member's recent votes are filed under.
-  const LD = () => SEP ? GEO.layers[S.layer] : GEO.d;
+  const LD = () => SEP ? GEO.layers[layerKey()] : GEO.d;
+  // Michigan: Senate votes before 2027 are drawn on the Senate districts used then (CFG.oldLines), all else on today's.
+  const oldLines = v => (v && CFG.oldLines && CFG.oldLines[v.ch] && v.date < CFG.oldLines[v.ch].before) ? CFG.oldLines[v.ch] : null;
+  const oldMap = () => { const v = BYID[S.vote]; return SEP && v && v.ch === S.layer ? oldLines(v) : null; };
+  const layerKey = () => { const o = oldMap(); return o ? o.layer : S.layer; };
   const UNITS = () => Object.keys(LD());
   const areaOf = m => SEP ? m.ch + m.d : WARDS ? m.d : num(m.d);
   // A member's title inside a sentence: 'delegate', 'representative', but New York's 'Assembly member' keeps its capital.
@@ -177,21 +181,35 @@
     return ['ya','ym','sp','nm','na'].filter(k => can.has(k)).concat('none').map(k => '<span><span class="sw" style="background:' +
       (k === 'none' ? 'repeating-linear-gradient(45deg,#F1EDE5 0 3px,#CFC8BC 3px 5px)' : BIN[k].fill) + '"></span>' + (word[k] || BIN[k].label) + '</span>').join('');
   }
+  let drawn = '';          // the layer on the page now
   function drawMap() {
-    const svg = $('#map'), P = LD(), units = UNITS();
+    const svg = $('#map'), P = LD(), units = UNITS(), o = oldMap(), was = o ? ' (' + o.label + ')' : '';
+    drawn = SEP ? layerKey() : '';
     svg.setAttribute('viewBox', '0 0 ' + GEO.w + ' ' + GEO.h);
     svg.classList.toggle('tall', GEO.h > GEO.w * 1.1);          // a tall state (Delaware): the map's height is capped
     let h = '<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#F1EDE5"/><line x1="0" y1="0" x2="0" y2="6" stroke="#CFC8BC" stroke-width="2"/></pattern></defs>';
     // Thick white lines underneath, fills on top, then thin lines: district borders read heavier than subdistrict borders.
     h += '<g>' + units.map(sd => '<path class="under" data-sd="' + sd + '" d="' + P[sd] + '" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/>').join('') + '</g>';
-    h += '<g>' + units.map(sd => '<path class="ld" data-sd="' + sd + '" d="' + P[sd] + '"><title>' + (SEP ? distName(S.layer + sd) : WARDS ? seatName(sd) : 'District ' + sd) + '</title></path>').join('') + '</g>';
+    h += '<g>' + units.map(sd => '<path class="ld" data-sd="' + sd + '" d="' + P[sd] + '"><title>' + (SEP ? distName(S.layer + sd) + was : WARDS ? seatName(sd) : 'District ' + sd) + '</title></path>').join('') + '</g>';
     h += '<g pointer-events="none">' + units.map(sd => '<path d="' + P[sd] + '" fill="none" stroke="rgba(255,255,255,.85)" stroke-width=".6"/>').join('') + '</g>';
     h += '<g id="g-sel"></g><g id="g-lbl"></g>';
     svg.innerHTML = h;
     const lbl = [];
-    if (!CFG.dnames) svg.querySelectorAll('path.ld').forEach(p => { const b = p.getBBox(); lbl.push('<text class="lbl" data-sd="' + p.dataset.sd + '" data-a="' + (b.width * b.height).toFixed(0) + '" x="' + (b.x + b.width / 2).toFixed(1) + '" y="' + (b.y + b.height / 2).toFixed(1) + '">' + p.dataset.sd + '</text>'); });
+    if (!CFG.dnames) svg.querySelectorAll('path.ld').forEach(p => { const b = p.getBBox(), at = labelAt(p, b); lbl.push('<text class="lbl" data-sd="' + p.dataset.sd + '" data-a="' + (b.width * b.height).toFixed(0) + '" x="' + at.x.toFixed(1) + '" y="' + at.y.toFixed(1) + '">' + p.dataset.sd + '</text>'); });
     $('#g-lbl').innerHTML = lbl.join('');
     svg.classList.remove('loading');
+  }
+  // Where a district's number goes: the middle of its box, or, when that is outside the district or near its edge (an L shape, a ring),
+  // the point inside it farthest from its edges, looked for on a grid.
+  function labelAt(p, b) {
+    const mid = new DOMPoint(b.x + b.width / 2, b.y + b.height / 2), N = 24;
+    const m = Math.min(b.width, b.height) * 0.18, k = m * 0.7;
+    if (!p.isPointInFill || [[0, 0], [m, 0], [-m, 0], [0, m], [0, -m], [k, k], [k, -k], [-k, k], [-k, -k]].every(o => p.isPointInFill(new DOMPoint(mid.x + o[0], mid.y + o[1])))) return mid;
+    const at = (i, j) => new DOMPoint(b.x + b.width * i / N, b.y + b.height * j / N), out = [], ins = [];
+    for (let i = 0; i <= N; i++) for (let j = 0; j <= N; j++) { const q = at(i, j); (i % N && j % N && p.isPointInFill(q) ? ins : out).push(q); }
+    let best = mid, far = -1;
+    for (const q of ins) { const d = Math.min(...out.map(o => Math.hypot(o.x - q.x, o.y - q.y))); if (d > far) { far = d; best = q; } }
+    return best;
   }
   function bindMap() {
     const svg = $('#map'), tip = $('#tip'), box = $('#map-box');
@@ -203,10 +221,19 @@
       tip.style.left = x + 'px'; tip.style.top = (e.clientY - r.top + 14) + 'px'; tip.classList.add('on');
     });
     svg.addEventListener('pointerleave', () => tip.classList.remove('on'));
-    svg.addEventListener('click', e => { const p = e.target.closest('path.ld'); if (p) selectDistrict(SEP ? S.layer + p.dataset.sd : num(p.dataset.sd), null, true); });
+    svg.addEventListener('click', e => {
+      const p = e.target.closest('path.ld'), sd = p && (oldMap() ? todayAt(e) : p.dataset.sd);
+      if (sd) selectDistrict(SEP ? S.layer + sd : num(sd), null, true);
+    });
+  }
+  // On a map of earlier districts: today's district at the place clicked.
+  function todayAt(e) {
+    const svg = $('#map'), pt = new DOMPoint(e.clientX, e.clientY).matrixTransform(svg.getScreenCTM().inverse());
+    const ctx = document.createElement('canvas').getContext('2d'), P = GEO.layers[S.layer];
+    return Object.keys(P).find(sd => ctx.isPointInPath(new Path2D(P[sd]), pt.x, pt.y, 'evenodd')) || null;
   }
   function tipHtml(sd) {
-    const label = '<b>' + (SEP ? esc(distName(S.layer + sd)) : WARDS ? esc(seatName(sd)) : 'District ' + esc(CUR && CUR.ch === 's' ? num(sd) : sd)) + '</b>';
+    const o = oldMap(), label = '<b>' + (SEP ? esc(distName(S.layer + sd)) : WARDS ? esc(seatName(sd)) : 'District ' + esc(CUR && CUR.ch === 's' ? num(sd) : sd)) + '</b>' + (o ? '<span class="muted">' + esc(o.label.charAt(0).toUpperCase() + o.label.slice(1)) + '</span><br>' : '');
     if (!shading()) {
       const ms = CUR_MEM.filter(m => SEP ? m.ch === S.layer && inArea(m.d, sd) : WARDS ? m.d === sd : m.ch === 'h' ? m.d === sd : num(m.d) === num(sd));
       return label + ms.map(m => esc(m.name) + (m.party ? ' (' + esc(m.party) + ')' : '')).join('<br>');
@@ -221,7 +248,7 @@
     const vb = svg.viewBox.baseVal, r = svg.getBoundingClientRect(), upp = Math.max(vb.width / (r.width || 600), r.height ? vb.height / r.height : 0);
     svg.style.setProperty('--lf', (10 * upp).toFixed(2) + 'px');
     svg.querySelectorAll('.lbl').forEach(t => { t.setAttribute('fill', bins[t.dataset.sd].ink); t.style.display = (+t.dataset.a / (upp * upp) > 700) ? '' : 'none'; });
-    const P = LD(), sw = w => ' stroke-width="' + (w * upp).toFixed(2) + '"';
+    const P = SEP ? GEO.layers[S.layer] : LD(), sw = w => ' stroke-width="' + (w * upp).toFixed(2) + '"';
     let sel = '';
     if (SEP) {
       if (S.dist && S.dist[0] === S.layer) (P[S.dist.slice(1)] ? [S.dist.slice(1)] : over()[S.dist.slice(1)] || []).forEach(sd => { if (P[sd]) sel += '<path class="sel"' + sw(2.6) + ' d="' + P[sd] + '"/>'; });
@@ -233,7 +260,7 @@
     $('#g-sel').innerHTML = sel;
     $('#legend').innerHTML = shading() ? legendHtml() : '';
     $('#legend-note').textContent = !shading() ? (SEP && CUR ? 'This map shows ' + chWord(S.layer) + ' districts; the vote above was in the ' + chName(CUR.ch) + '. Switch to the ' + chWord(CUR.ch) + ' map to see it.' : '') :
-      (SEP ? (CUR.ch === 'h' && Object.keys(over()).length ? 'Each district is shaded by how its ' + memberWord('h') + 's voted, counting the ' + memberWord('h') + 's of any floterial district laid over it.' : 'Each district is shaded by its ' + memberWord(CUR.ch) + '’s vote.') : WARDS ? 'Each ward is shaded by its ward Councilmember’s vote.' : CUR.ch === 'h' ? 'Each district' + (SUBS.length > CFG.districts ? ' or subdistrict' : '') + ' is shaded by how its ' + memberWord('h') + 's voted.' : 'Each district is shaded by its senator’s vote.') + ' Only Yea and Nay votes count toward the shading.';
+      (SEP ? (CUR.ch === 'h' && Object.keys(over()).length ? 'Each district is shaded by how its ' + memberWord('h') + 's voted, counting the ' + memberWord('h') + 's of any floterial district laid over it.' : 'Each district is shaded by its ' + memberWord(CUR.ch) + '’s vote.' + (oldMap() ? ' ' + oldMap().note + (S.dist && S.dist[0] === S.layer || S.you ? ' The outline is today’s district.' : '') : '')) : WARDS ? 'Each ward is shaded by its ward Councilmember’s vote.' : CUR.ch === 'h' ? 'Each district' + (SUBS.length > CFG.districts ? ' or subdistrict' : '') + ' is shaded by how its ' + memberWord('h') + 's voted.' : 'Each district is shaded by its senator’s vote.') + ' Only Yea and Nay votes count toward the shading.';
     if (WARDS) renderCitywide();
     renderMapTable();
   }
@@ -281,10 +308,15 @@
       if (!j) return false;
       if (typeof z[1][0] !== 'number') return z[1].includes(sd);
       const p = document.querySelector('#map path.ld[data-sd="' + sd + '"]'); if (!p) return false;
-      const b = p.getBBox(), [x0, y0, x1, y1] = viewBoxOf(z[1]), cx = b.x + b.width / 2, cy = b.y + b.height / 2;
+      const b = oldMap() ? boxOf(GEO.layers[S.layer][sd]) : p.getBBox(), [x0, y0, x1, y1] = viewBoxOf(z[1]), cx = b.x + b.width / 2, cy = b.y + b.height / 2;
       return cx >= x0 && cx <= x1 && cy >= y0 && cy <= y1 && b.width < (x1 - x0) * 0.9;
     });
     return k > 0 ? k : 0;
+  }
+  function boxOf(path) {
+    const n = (path || '').match(/-?\d+(?:\.\d+)?/g) || ['0', '0'], xs = n.filter((_, i) => !(i % 2)).map(Number), ys = n.filter((_, i) => i % 2).map(Number);
+    const x = Math.min(...xs), y = Math.min(...ys);
+    return {x, y, width: Math.max(...xs) - x, height: Math.max(...ys) - y};
   }
   // Switch between the House and Senate maps (separate layout). A vote from the other chamber stays
   // selected; the map then says it shows the other chamber's districts.
@@ -333,6 +365,7 @@
     // A member not yet in office for this vote: show who voted for this seat's district then, but not
     // anyone still holding a seat there today (they appear on their own card).
     if (!CUR || CUR.ch !== m.ch || CUR.pos[m.id] || (WARDS && m.d === 'AL')) return '';
+    if (oldLines(CUR)) return '';          // the same number was a different area then
     const here = new Set(CUR_MEM.filter(x => x.ch === m.ch && x.d === m.d).map(x => x.id));
     const prev = Object.keys(CUR.pos).filter(id => dOf(id) === m.d && !here.has(id));
     if (!prev.length) return '';
@@ -388,6 +421,8 @@
   }
   function districtSummary(ch, d) {
     if (!CUR || CUR.ch !== ch) return '';
+    if (oldLines(CUR)) return '<p class="del-summary">The vote on the map (' + esc(chName(CUR.ch)) + ', ' + apDate(CUR.date) + ') was taken before ' + esc(chWord(ch)) +
+      ' districts changed. The map shows the districts used then; the outline is today’s ' + esc(distName(ch + d)) + '. Point at the map to see who voted for that area.</p>';
     const ids = Object.keys(CUR.pos).filter(id => ch === 'h' ? inArea(dOf(id), d) : dOf(id) === d);
     // A district with more than one member (Vermont): each vote with the member's name.
     const many = ids.length > 1, who = id => many ? esc(nameOf(id)) + ' ' : '';
@@ -522,6 +557,7 @@
     if (!BYID[id]) return;
     S.vote = id;
     if (SEP && BYID[id].ch !== S.layer) { CUR = null; setLayer(BYID[id].ch); }   // show the vote's chamber's districts
+    else if (SEP && layerKey() !== drawn) { CUR = null; drawMap(); setZoom(S.zoom); }          // from today's districts to an earlier vote's, or back
     renderMapShows(); renderVotes(); renderHighlights(); syncHash();
     try { const v = await once(voteCache, id, 'data/votes/' + id + '.json'); if (S.vote !== id) return; CUR = v; }
     catch (e) { if (S.vote === id) $('#map-shows').insertAdjacentHTML('beforeend', '<p class="notice">This vote’s details could not be loaded. Please try again.</p>'); return; }

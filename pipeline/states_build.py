@@ -358,16 +358,19 @@ def build_state(st: str, mod, data: Path, out: Path, site: Path, today: dt.date,
         write_json(d / "votes" / f"{v['id']}.json", public(v) | {"pos": v["_pos"], "d": v["_d"]} | ({"sum": v["_sum"]} if v["_sum"] else {}) | ({"sumNote": v["_sumnote"]} if v["_sum"] and v["_sumnote"] else {}))
     by_ch = {c: [v["id"] for v in votes if v["ch"] == c] for c in cfg["chambers"]}
     card_ids = {i for c in editor + watch_cards for i in c["steps"]}
-    # Each member's recent votes, filed under the district they represented on the day of each vote.
+    # Each member's recent votes, filed under the district they represented on the day of each vote, and under the one
+    # they represent now if that is another (Michigan's senators, whose districts were redrawn).
+    here = {m["id"]: area(m["ch"], m["d"]) for m in current if m.get("d")}
     per: dict[str, dict] = {}
     for c in cfg["chambers"]:
         for vid in by_ch[c]:                  # newest first
             v = index[vid]
             for mid, code in v["_pos"].items():
                 n = area(c, v["_d"].get(mid)) if v["_d"].get(mid) else ""
-                rows = per.setdefault(n, {}).setdefault(mid, [])
-                if len(rows) < HISTORY or vid in card_ids:
-                    rows.append([vid, code])
+                for at in dict.fromkeys((n, here.get(mid, n))):
+                    rows = per.setdefault(at, {}).setdefault(mid, [])
+                    if len(rows) < HISTORY or vid in card_ids:
+                        rows.append([vid, code])
     districts = {area(m["ch"], m["d"]) for m in members.values() if m.get("d")} | set(per)
     for n in sorted(x for x in districts if x):
         hist = per.get(n, {})
