@@ -1,0 +1,30 @@
+{
+ "sessions": {
+  "2025": {
+   "asked": "2026-12-30"
+  },
+  "2026": {
+   "asked": "2026-12-30"
+  }
+ },
+ "held": {
+  "2025rs-SB1-s-2025-03-14": {
+   "session": "2025rs",
+   "ch": "s",
+   "seq": 0,
+   "url": "https://apps.legislature.ky.gov/record/25rs/sb1.html",
+   "label": "SB 1, Senate vote of March 14, 2025, 37 to 0",
+   "why": "the General Assembly’s vote history does not include this roll call, so how each member voted is not known"
+  },
+  "2025rs-SB4-s-2025-03-13": {
+   "session": "2025rs",
+   "ch": "s",
+   "seq": 0,
+   "url": "https://apps.legislature.ky.gov/record/25rs/sb4.html",
+   "label": "SB 4, Senate vote of March 13, 2025, 33 to 4",
+   "why": "the General Assembly’s vote history does not include this roll call, so how each member voted is not known"
+  }
+ },
+ "last_checked": "2026-12-30T22:13:01+00:00",
+ "problems": []
+}

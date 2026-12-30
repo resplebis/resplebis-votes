@@ -1,0 +1,4316 @@
+{
+ "checked": "2026-12-30",
+ "members": [
+  {
+   "id": "h-aull-chad",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "79",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Chad Aull",
+   "last": "Aull",
+   "d": "79",
+   "party": "D",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=79",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house79.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 457E",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "chad.aull@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2023 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-baker-shane",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "85",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Shane Baker",
+   "last": "Baker",
+   "d": "85",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=85",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house85.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 357E",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Shane.Baker@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2021 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-banta-kim",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "63",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Kim Banta",
+   "last": "Banta",
+   "d": "63",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=63",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house63.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 329F",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "kim.banta@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2019 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-bauman-jared",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "28",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Jared Bauman",
+   "last": "Bauman",
+   "d": "28",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=28",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house28.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 316D",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "jared.bauman@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2023 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-bivens-ryan",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "24",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Ryan Bivens",
+   "last": "Bivens",
+   "d": "24",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=24",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house24.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 424",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "ryan.bivens@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2025 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-blanton-john",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "92",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "John Blanton",
+   "last": "Blanton",
+   "d": "92",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=92",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house92.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 307A",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "John.Blanton@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2017 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-bojanowski-tina",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "32",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Tina Bojanowski",
+   "last": "Bojanowski",
+   "d": "32",
+   "party": "D",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=32",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house32.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 451",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Tina.Bojanowski@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2019 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-bowling-adam",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "87",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Adam Bowling",
+   "last": "Bowling",
+   "d": "87",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=87",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house87.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 392",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Adam.Bowling@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2019 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-branscum-josh",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "83",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Josh Branscum",
+   "last": "Branscum",
+   "d": "83",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=83",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house83.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 357B",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Josh.Branscum@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2021 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-bratcher-steve",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "25",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Steve Bratcher",
+   "last": "Bratcher",
+   "d": "25",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=25",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house25.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 424G",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "steve.bratcher@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2023 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-bray-josh",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "71",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Josh Bray",
+   "last": "Bray",
+   "d": "71",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=71",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house71.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 392",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Josh.Bray@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2021 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-bridges-randy",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "3",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Randy Bridges",
+   "last": "Bridges",
+   "d": "3",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=3",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house3.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 395",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Randy.Bridges@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2019 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-brown-george",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "77",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "George Brown Jr.",
+   "last": "Brown",
+   "d": "77",
+   "party": "D",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=77",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house77.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 429D",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "George.Brown@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2015 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-burke-lindsey",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "75",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Lindsey Burke",
+   "last": "Burke",
+   "d": "75",
+   "party": "D",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=75",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house75.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 472",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "lindsey.burke@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2023 - Present",
+   "role": "Minority Caucus Chair",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-callaway-emily",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "37",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Emily Callaway",
+   "last": "Callaway",
+   "d": "37",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=37",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house37.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 316C",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "emily.callaway@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2023 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-calloway-josh",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "10",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Josh Calloway",
+   "last": "Calloway",
+   "d": "10",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=10",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house10.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 413",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Josh.Calloway@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2021 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-camuel-adrielle",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "93",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Adrielle Camuel",
+   "last": "Camuel",
+   "d": "93",
+   "party": "D",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=93",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house93.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 429F",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Adrielle.Camuel@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2023 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-chester-burton-beverly",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "44",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Beverly Chester-Burton",
+   "last": "Chester-Burton",
+   "d": "44",
+   "party": "D",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=44",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house44.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 467",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "beverly.chesterburton@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2023 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-clines-mike",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "68",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Mike Clines",
+   "last": "Clines",
+   "d": "68",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=68",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house68.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 357C",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "mike.clines@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2023 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-decker-jennifer",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "58",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Jennifer Decker",
+   "last": "Decker",
+   "d": "58",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=58",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house58.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 357D",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Jennifer.Decker@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2021 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-dietz-stephanie",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "65",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Stephanie Dietz",
+   "last": "Dietz",
+   "d": "65",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=65",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house65.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 383",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "stephanie.dietz@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2023 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-doan-steven",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "69",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Steven Doan",
+   "last": "Doan",
+   "d": "69",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=69",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house69.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 432A",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "steven.doan@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2023 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-donworth-anne",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "76",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Anne Gay Donworth",
+   "last": "Donworth",
+   "d": "76",
+   "party": "D",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=76",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house76.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 457C",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "anne.donworth@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2025 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-dossett-myron",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "9",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Myron Dossett",
+   "last": "Dossett",
+   "d": "9",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=9",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house9.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 401",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Myron.Dossett@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2007 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-dotson-ryan",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "73",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Ryan Dotson",
+   "last": "Dotson",
+   "d": "73",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=73",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house73.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 316",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Ryan.Dotson@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2021 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-duvall-robert",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "17",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Robert Duvall",
+   "last": "Duvall",
+   "d": "17",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=17",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house17.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 405B",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "robert.duvall@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2023 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-elliott-daniel",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "54",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Daniel Elliott",
+   "last": "Elliott",
+   "d": "54",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=54",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house54.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 313",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Daniel.Elliott@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2016 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-fister-daniel",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "56",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Daniel Fister",
+   "last": "Fister",
+   "d": "56",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=56",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house56.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 432C",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Daniel.Fister@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2021 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-flannery-patrick",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "96",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Patrick Flannery",
+   "last": "Flannery",
+   "d": "96",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=96",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house96.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 373B",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Patrick.Flannery@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2021 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-fleming-ken",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "48",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Ken Fleming",
+   "last": "Fleming",
+   "d": "48",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=48",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house48.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 358B",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Ken.Fleming@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2017 - 18, House 2021 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-freeland-chris",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "6",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Chris Freeland",
+   "last": "Freeland",
+   "d": "6",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=6",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house6.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 373C",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Chris.Freeland@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2019 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-fugate-chris",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "84",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Chris Fugate",
+   "last": "Fugate",
+   "d": "84",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=84",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house84.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 376",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Chris.Fugate@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2017 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-gentry-al",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "46",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Al Gentry",
+   "last": "Gentry",
+   "d": "46",
+   "party": "D",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=46",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house46.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 429",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Al.Gentry@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2017 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-gooch-jim",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "12",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Jim Gooch Jr.",
+   "last": "Gooch",
+   "d": "12",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=12",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house12.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 382",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Jim.Gooch@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 1995 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-gordon-deanna",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "81",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Deanna Gordon",
+   "last": "Gordon",
+   "d": "81",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=81",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house81.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 367",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Deanna.Gordon@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2019 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-griffee-peyton",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "26",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Peyton Griffee",
+   "last": "Griffee",
+   "d": "26",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=26",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house26.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 424G",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "peyton.griffee@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2024 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-grossberg-daniel",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "30",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Daniel Grossberg",
+   "last": "Grossberg",
+   "d": "30",
+   "party": "D",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=30",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house30.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 413C",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "daniel.grossberg@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2023 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-grossl-vanessa",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "88",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Vanessa Grossl",
+   "last": "Grossl",
+   "d": "88",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=88",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house88.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 413",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "vanessa.grossl@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2025 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-hale-david",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "74",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "David Hale",
+   "last": "Hale",
+   "d": "74",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=74",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house74.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 405E",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "David.Hale@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2015 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-hampton-tony",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "62",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Tony Hampton",
+   "last": "Hampton",
+   "d": "62",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=62",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house62.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 424",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "tony.hampton@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2025 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-hancock-erika",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "57",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Erika Hancock",
+   "last": "Hancock",
+   "d": "57",
+   "party": "D",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=57",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house57.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 467",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "erika.hancock@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2025 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-hart-mark",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "78",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Mark Hart",
+   "last": "Hart",
+   "d": "78",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=78",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house78.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 373",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Mark.Hart@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2017 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-heavrin-samara",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "18",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Samara Heavrin",
+   "last": "Heavrin",
+   "d": "18",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=18",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house18.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 381",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Samara.Heavrin@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2019 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-hodgson-john",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "36",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "John Hodgson",
+   "last": "Hodgson",
+   "d": "36",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=36",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house36.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 351D",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "john.hodgson@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2023 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-holloway-kim",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "2",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Kim Holloway",
+   "last": "Holloway",
+   "d": "2",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=2",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house2.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 424",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "kim.holloway@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2025 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-huff-thomas",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "49",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Thomas Huff",
+   "last": "Huff",
+   "d": "49",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=49",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house49.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 358A",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Thomas.Huff@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2019 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-imes-mary",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "5",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Mary Beth Imes",
+   "last": "Imes",
+   "d": "5",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=5",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house5.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 376",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "MaryBeth.Imes@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2021 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-jackson-kevin",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "20",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Kevin Jackson",
+   "last": "Jackson",
+   "d": "20",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=20",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house20.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 351B",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "kevin.jackson@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2023 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-johnson-dj",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "13",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "DJ Johnson",
+   "last": "Johnson",
+   "d": "13",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=13",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house13.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 351C",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "DJ.Johnson@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2017 - 18, House 2021 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-king-kim",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "55",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Kim King",
+   "last": "King",
+   "d": "55",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=55",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house55.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 358C",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Kim.King@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2011 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-koch-matthew",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "72",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Matthew Koch",
+   "last": "Koch",
+   "d": "72",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=72",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house72.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 384",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Matthew.Koch@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2019 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-kulkarni-nima",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "40",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Nima Kulkarni",
+   "last": "Kulkarni",
+   "d": "40",
+   "party": "D",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=40",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house40.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 429E",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Nima.Kulkarni@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2019 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-lawrence-william",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "70",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "William Lawrence",
+   "last": "Lawrence",
+   "d": "70",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=70",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house70.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 424E",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "William.Lawrence@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2021 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-lehman-matthew",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "67",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Matthew Lehman",
+   "last": "Lehman",
+   "d": "67",
+   "party": "D",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=67",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house67.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 429H",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "matt.lehman@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2025 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-lewis-chris",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "29",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Chris Lewis",
+   "last": "Lewis",
+   "d": "29",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=29",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house29.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 329",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "chris.lewis@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2025 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-lewis-derek",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "90",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Derek Lewis",
+   "last": "Lewis",
+   "d": "90",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=90",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house90.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 416",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Derek.Lewis@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2019 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-lewis-scott",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "14",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Scott Lewis",
+   "last": "Lewis",
+   "d": "14",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=14",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house14.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 367B",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Scott.Lewis@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2019 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-lockett-matt",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "39",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Matt Lockett",
+   "last": "Lockett",
+   "d": "39",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=39",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house39.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 329D",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Matt.Lockett@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2021 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-maddox-savannah",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "61",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Savannah Maddox",
+   "last": "Maddox",
+   "d": "61",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=61",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house61.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 316E",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Savannah.Maddox@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2019 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-marzian-mary",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "41",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Mary Lou Marzian",
+   "last": "Marzian",
+   "d": "41",
+   "party": "D",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=41",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house41.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 457B",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "marylou.marzian@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 1994 - 22, House 2025 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-massaroni-candy",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "50",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Candy Massaroni",
+   "last": "Massaroni",
+   "d": "50",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=50",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house50.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 413H",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "candy.massaroni@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2023 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-mccool-bobby",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "97",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Bobby McCool",
+   "last": "McCool",
+   "d": "97",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=97",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house97.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 367C",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Bobby.McCool@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2019 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-mcpherson-shawn",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "22",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Shawn McPherson",
+   "last": "McPherson",
+   "d": "22",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=22",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house22.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 405D",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Shawn.McPherson@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2021 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-meade-david",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "80",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "David Meade",
+   "last": "Meade",
+   "d": "80",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=80",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house80.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 332C",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-4334",
+   "email": "David.Meade@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2013 - Present",
+   "role": "Speaker Pro Tempore",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-meredith-michael",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "19",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Michael Meredith",
+   "last": "Meredith",
+   "d": "19",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=19",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house19.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 416A",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Michael.Meredith@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2011 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-miles-suzanne",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "7",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Suzanne Miles",
+   "last": "Miles",
+   "d": "7",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=7",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house7.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 370D",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-2217",
+   "email": "Suzanne.Miles@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2014 - Present",
+   "role": "Majority Caucus Chair",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-moore-adam",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "45",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Adam Moore",
+   "last": "Moore",
+   "d": "45",
+   "party": "D",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=45",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house45.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 429C",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "adam.moore@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2025 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-moser-kimberly",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "64",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Kimberly Poore Moser",
+   "last": "Moser",
+   "d": "64",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=64",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house64.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 315",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Kimberly.Moser@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2017 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-neighbors-amy",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "21",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Amy Neighbors",
+   "last": "Neighbors",
+   "d": "21",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=21",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house21.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 395",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "amy.neighbors@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2023 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-nemes-jason",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "33",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Jason Nemes",
+   "last": "Nemes",
+   "d": "33",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=33",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house33.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 372",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Jason.Nemes@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2017 - Present",
+   "role": "Majority Whip",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-osborne-david",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "59",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "David W. Osborne",
+   "last": "Osborne",
+   "d": "59",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=59",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house59.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 332",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-4334",
+   "email": "David.Osborne@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2005 - Present",
+   "role": "Speaker of the House",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-payne-j-t",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "11",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "J.T. Payne",
+   "last": "Payne",
+   "d": "11",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=11",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house11.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 424",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "jt.payne@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2025 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-petrie-jason",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "16",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Jason Petrie",
+   "last": "Petrie",
+   "d": "16",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=16",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house16.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [],
+   "phone": "",
+   "email": "",
+   "read": "2026-12-30",
+   "service": "",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-pollock-michael",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "51",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Michael Sarge Pollock",
+   "last": "Pollock",
+   "d": "51",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=51",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house51.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 416",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Sarge.Pollock@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2021 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-proctor-marianne",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "60",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Marianne Proctor",
+   "last": "Proctor",
+   "d": "60",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=60",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house60.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 329",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "marianne.proctor@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2023 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-rabourn-felicia",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "47",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Felicia Rabourn",
+   "last": "Rabourn",
+   "d": "47",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=47",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house47.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 405C",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Felicia.Rabourn@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2021 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-raymer-rebecca",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "15",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Rebecca Raymer",
+   "last": "Raymer",
+   "d": "15",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=15",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house15.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 329H",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "rebecca.raymer@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2023 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-riley-steve",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "23",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Steve Riley",
+   "last": "Riley",
+   "d": "23",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=23",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house23.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 358",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Steve.Riley@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2017 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-roarx-rachel",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "38",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Rachel Roarx",
+   "last": "Roarx",
+   "d": "38",
+   "party": "D",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=38",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house38.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 451A",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "rachel.roarx@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2023 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-roberts-t-j",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "66",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "T.J. Roberts",
+   "last": "Roberts",
+   "d": "66",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=66",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house66.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 424",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "tj.roberts@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2025 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-rudy-steven",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "1",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Steven Rudy",
+   "last": "Rudy",
+   "d": "1",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=1",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house1.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 302",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Steven.Rudy@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2005 - Present",
+   "role": "Majority Floor Leader",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-sharp-scott",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "100",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Scott Sharp",
+   "last": "Sharp",
+   "d": "100",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=100",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house100.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 432B",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Scott.Sharp@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2021 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-smith-tom",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "86",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Tom Smith",
+   "last": "Smith",
+   "d": "86",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=86",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house86.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 413G",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Tom.Smith@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2021 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-stalker-sarah",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "34",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Sarah Stalker",
+   "last": "Stalker",
+   "d": "34",
+   "party": "D",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=34",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house34.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 451C",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "sarah.stalker@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2023 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-stevenson-pamela",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "43",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Pamela Stevenson",
+   "last": "Stevenson",
+   "d": "43",
+   "party": "D",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=43",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house43.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 472",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Pamela.Stevenson@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2021 - Present",
+   "role": "Minority Floor Leader",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-tackett-laferty-ashley",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "95",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Ashley Tackett Laferty",
+   "last": "Tackett Laferty",
+   "d": "95",
+   "party": "D",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=95",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house95.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 460",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Ashley.TackettLaferty@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2019 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-tate-nancy",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "27",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Nancy Tate",
+   "last": "Tate",
+   "d": "27",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=27",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house27.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 351A",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Nancy.Tate@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2019 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-thomas-walker",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "8",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Walker Thomas",
+   "last": "Thomas",
+   "d": "8",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=8",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house8.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 329C",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Walker.Thomas@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2017 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-thompson-aaron",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "98",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Aaron Thompson",
+   "last": "Thompson",
+   "d": "98",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=98",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house98.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 413",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "aaron.thompson@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2025 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-tipton-james",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "53",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "James Tipton",
+   "last": "Tipton",
+   "d": "53",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=53",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house53.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 313",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "James.Tipton@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2015 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-truett-timmy",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "89",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Timmy Truett",
+   "last": "Truett",
+   "d": "89",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=89",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house89.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 424",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Timmy.truett@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2021 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-upchurch-ken",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "52",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Ken Upchurch",
+   "last": "Upchurch",
+   "d": "52",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=52",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house52.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 303",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Ken.Upchurch@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 1999 - 10, House 2013 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-watkins-joshua",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "42",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Joshua Watkins",
+   "last": "Watkins",
+   "d": "42",
+   "party": "D",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=42",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house42.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 472",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "joshua.watkins@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2025 - Present",
+   "role": "Minority Whip",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-wesley-bill",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "91",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Bill Wesley",
+   "last": "Wesley",
+   "d": "91",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=91",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house91.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 402",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Bill.Wesley@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2021 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-whitaker-mitch",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "94",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Mitch Whitaker",
+   "last": "Whitaker",
+   "d": "94",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=94",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house94.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 329",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "mitchum.whitaker@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2025 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-white-richard",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "99",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Richard White",
+   "last": "White",
+   "d": "99",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=99",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house99.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 329",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Richard.White@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2020 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-williams-wade",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "4",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Wade Williams",
+   "last": "Williams",
+   "d": "4",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=4",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house4.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 416",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "wade.williams@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2023 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-willner-lisa",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "35",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Lisa Willner",
+   "last": "Willner",
+   "d": "35",
+   "party": "D",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=35",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house35.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 457",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Lisa.Willner@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2019 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-wilson-nick",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "82",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Nick Wilson",
+   "last": "Wilson",
+   "d": "82",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=82",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house82.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 316",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "nick.wilson@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2023 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "h-witten-susan",
+   "ch": "h",
+   "terms": [
+    {
+     "d": "31",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Susan Witten",
+   "last": "Witten",
+   "d": "31",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=31",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/house31.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 395",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "susan.witten@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2023 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-berg-karen",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "26",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Karen Berg",
+   "last": "Berg",
+   "d": "26",
+   "party": "D",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=126",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate126.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 255",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Karen.Berg@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "Senate 2020 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-boswell-gary",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "8",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Gary Boswell",
+   "last": "Boswell",
+   "d": "8",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=108",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate108.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 209",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "gary.boswell@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "Senate 2023 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-carpenter-jared",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "34",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Jared Carpenter",
+   "last": "Carpenter",
+   "d": "34",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=134",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate134.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 283",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Jared.Carpenter@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "Senate 2011 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-carroll-danny",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "2",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Danny Carroll",
+   "last": "Carroll",
+   "d": "2",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=102",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate102.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 228",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Danny.Carroll@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "Senate 2015 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-chambers-armstrong-cassie",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "19",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Cassie Chambers Armstrong",
+   "last": "Chambers Armstrong",
+   "d": "19",
+   "party": "D",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=119",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate119.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 255",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Cassie.Armstrong@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "Senate 2023 - Present",
+   "role": "Minority Whip",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-clemons-gary",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "37",
+     "from": "2026-01-06",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Gary Clemons",
+   "last": "Clemons",
+   "d": "37",
+   "party": "D",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=137",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate137.jpg",
+   "current": true,
+   "since": "2026-01-06",
+   "since_exact": true,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 255",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "gary.clemons@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "Senate 2026 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-deneen-matthew",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "10",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Matthew Deneen",
+   "last": "Deneen",
+   "d": "10",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=110",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate110.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 209A",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "matthew.deneen@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "Senate 2023 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-douglas-donald",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "22",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Donald Douglas",
+   "last": "Douglas",
+   "d": "22",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=122",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate122.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 204",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Donald.Douglas@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "Senate 2021 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-elkins-greg",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "28",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Greg Elkins",
+   "last": "Elkins",
+   "d": "28",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=128",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate128.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 290",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "greg.elkins@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "Senate 2023 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-funke-frommeyer-shelley",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "24",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Shelley Funke Frommeyer",
+   "last": "Funke Frommeyer",
+   "d": "24",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=124",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate124.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 290",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "shelley.funkefrommeyer@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "Senate 2023 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-girdler-rick",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "15",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Rick Girdler",
+   "last": "Girdler",
+   "d": "15",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=115",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate115.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 252",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Rick.Girdler@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "Senate 2017 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-givens-david",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "9",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "David P. Givens",
+   "last": "Givens",
+   "d": "9",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=109",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate109.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 236",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-3120",
+   "email": "David.Givens@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "Senate 2009 - Present",
+   "role": "President Pro Tempore",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-herron-keturah",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "35",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Keturah J. Herron",
+   "last": "Herron",
+   "d": "35",
+   "party": "D",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=135",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate135.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 255",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "keturah.herron@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2022 - 24, Senate 2025 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-higdon-jimmy",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "14",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Jimmy Higdon",
+   "last": "Higdon",
+   "d": "14",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=114",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate114.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 204",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Jimmy.Higdon@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2003 - 09, Senate 2009 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-howell-jason",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "1",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Jason Howell",
+   "last": "Howell",
+   "d": "1",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=101",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate101.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 290",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Jason.Howell@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "Senate 2021 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-madon-scott",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "29",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Scott Madon",
+   "last": "Madon",
+   "d": "29",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=129",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate129.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 215",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "scott.madon@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "Senate 2025 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-mays-bledsoe-amanda",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "12",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Amanda Mays Bledsoe",
+   "last": "Mays Bledsoe",
+   "d": "12",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=112",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate112.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 203",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "amanda.maysbledsoe@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "Senate 2023 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-mcdaniel-christian",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "23",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Christian McDaniel",
+   "last": "McDaniel",
+   "d": "23",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=123",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate123.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 203",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Chris.McDaniel@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "Senate 2013 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-meredith-stephen",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "5",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Stephen Meredith",
+   "last": "Meredith",
+   "d": "5",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=105",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate105.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 252",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Stephen.Meredith@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "Senate 2017 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-mills-robby",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "4",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Robby Mills",
+   "last": "Mills",
+   "d": "4",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=104",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate104.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 242",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-3120",
+   "email": "Robby.Mills@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2017 - 18, Senate 2019 - Present",
+   "role": "Majority Caucus Chair",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-neal-gerald",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "33",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Gerald A. Neal",
+   "last": "Neal",
+   "d": "33",
+   "party": "D",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=133",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate133.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 254",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Gerald.Neal@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "Senate 1989 - Present",
+   "role": "Minority Floor Leader",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-nemes-michael",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "38",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Michael J. Nemes",
+   "last": "Nemes",
+   "d": "38",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=138",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate138.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 252",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Mike.Nemes@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2011 - 12, Senate 2020 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-nunn-matt",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "17",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Matt Nunn",
+   "last": "Nunn",
+   "d": "17",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=117",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate117.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 290",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "matt.nunn@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "Senate 2025 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-raque-adams-julie",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "36",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Julie Raque Adams",
+   "last": "Raque Adams",
+   "d": "36",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=136",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate136.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 283",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Julie.Adams@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2011 - 14, Senate 2015 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-rawlings-steve",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "11",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Steve Rawlings",
+   "last": "Rawlings",
+   "d": "11",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=111",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate111.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 290",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "steve.rawlings@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2023 - 24, Senate 2025 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-reed-aaron",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "7",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Aaron Reed",
+   "last": "Reed",
+   "d": "7",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=107",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate107.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 209B",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "aaron.reed@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "Senate 2025 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-richardson-craig",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "3",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Craig Richardson",
+   "last": "Richardson",
+   "d": "3",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=103",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate103.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 228",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "craig.richardson@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "Senate 2025 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-smith-brandon",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "30",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Brandon Smith",
+   "last": "Smith",
+   "d": "30",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=130",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate130.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 252",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Brandon.Smith@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 2001 - 08, Senate 2008 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-stivers-robert",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "25",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Robert Stivers",
+   "last": "Stivers",
+   "d": "25",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=125",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate125.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 236",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-3120",
+   "email": "Robert.Stivers@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "Senate 1997 - Present",
+   "role": "Senate President",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-storm-brandon",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "21",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Brandon J. Storm",
+   "last": "Storm",
+   "d": "21",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=121",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate121.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 204",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Brandon.Storm@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "Senate 2021 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-thomas-reginald",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "13",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Reginald L. Thomas",
+   "last": "Thomas",
+   "d": "13",
+   "party": "D",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=113",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate113.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 254",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-2470",
+   "email": "Reginald.Thomas@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "Senate 2014 - Present",
+   "role": "Minority Caucus Chair",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-tichenor-lindsey",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "6",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Lindsey Tichenor",
+   "last": "Tichenor",
+   "d": "6",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=106",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate106.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 290",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "lindsey.tichenor@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "Senate 2023 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-webb-robin",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "18",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Robin L. Webb",
+   "last": "Webb",
+   "d": "18",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=118",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate118.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 253",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Robin.Webb@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 1999 - 09, Senate 2009 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-west-stephen",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "27",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Stephen West",
+   "last": "West",
+   "d": "27",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=127",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate127.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 228",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Steve.West@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "Senate 2015 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-wheeler-phillip",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "31",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Phillip Wheeler",
+   "last": "Wheeler",
+   "d": "31",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=131",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate131.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 215",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "Phillip.Wheeler@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "Senate 2019 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-williams-gex",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "20",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Gex Williams",
+   "last": "Williams",
+   "d": "20",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=120",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate120.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 284",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-8100",
+   "email": "gex.williams@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "House 1991 - 92, Senate 1993 - 98, Senate 2023 - Present",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-wilson-mike",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "32",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Mike Wilson",
+   "last": "Wilson",
+   "d": "32",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=132",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate132.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 242",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-2450",
+   "email": "Mike.Wilson@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "Senate 2011 - Present",
+   "role": "Majority Whip",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-wise-max",
+   "ch": "s",
+   "terms": [
+    {
+     "d": "16",
+     "from": "2025-01-01",
+     "to": null
+    }
+   ],
+   "first_seen": "2026-12-30",
+   "name": "Max Wise",
+   "last": "Wise",
+   "d": "16",
+   "party": "R",
+   "url": "https://legislature.ky.gov/Legislators/Pages/Legislator-Profile.aspx?DistrictNumber=116",
+   "photo_src": "https://legislature.ky.gov/Legislators%20Thumbnail%20Images/senate116.jpg",
+   "current": true,
+   "since": "2025-01-01",
+   "since_exact": false,
+   "office": [
+    "702 Capital Ave",
+    "Annex Room 242",
+    "Frankfort, KY 40601"
+   ],
+   "phone": "502-564-2450",
+   "email": "Max.Wise@kylegislature.gov",
+   "read": "2026-12-30",
+   "service": "Senate 2015 - Present",
+   "role": "Majority Floor Leader",
+   "photo_saved": "2026-12"
+  },
+  {
+   "id": "s-yates-david",
+   "ch": "s",
+   "name": "David Yates",
+   "last": "Yates",
+   "party": "D",
+   "d": "37",
+   "url": "https://legislature.ky.gov/Legislators/senate",
+   "current": false,
+   "terms": [
+    {
+     "d": "37",
+     "from": "2025-01-01",
+     "to": "2025-10-15"
+    }
+   ],
+   "since": "2025-01-01",
+   "since_exact": false,
+   "left": "2025-10-15",
+   "first_seen": "2026-12-30"
+  }
+ ]
+}
