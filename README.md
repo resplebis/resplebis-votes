@@ -249,6 +249,17 @@ Ohio sources (no key; www.legislature.ohio.gov and its data service search-prod.
 | Photos | the House and Senate member directories (`ohiohouse.gov/members/directory`, `ohiosenate.gov/members/directory`), matched by district and last name |
 | Map, lookup | Census TIGERweb House and Senate layers, `make_state_map.py OH --separate`; Census geocoder |
 
+Kentucky sources (no key; apps.legislature.ky.gov and legislature.ky.gov, 3 seconds between requests; robots.txt closes only `/_Layouts/`, `/SiteAssets/`, `/Lists/`, `/_catalogs/` and `/WorkflowTasks/`, which are never read):
+
+| What | Source |
+|---|---|
+| Votes | `/record/26rs/hb1/vote_history.pdf`: every floor roll call on a bill, one to a page, with every member's name. House numbers follow "RCS#", Senate numbers "RSN#". Ids: `2026rs-h-134`. |
+| Bills, check on each vote | `/record/26rs/hb1.html`: title, official summary, index headings, and a dated list of actions with the totals of each passage vote. Read again when the bill moves between the session's lists (`passed_one_house.html`, `vetoed.html`, `law.html` ...), when a chamber's daily proceedings name it, and every 4 days while it can still change. Pages and roll calls are kept in `raw/{session}.json`. |
+| Changed votes | `/record/26rs/senate_votes/item_vote_mod.pdf`: senators who asked afterward to be recorded another way (shown in a note) |
+| Members | `legislature.ky.gov/Legislators/house-of-representatives` and `/senate`; each member's own page once a week. Members who joined or left between elections: `CHANGES` and `FORMER` in `state_ky.py`. |
+| Photos | the portraits on the members' own pages |
+| Map, lookup | Census TIGERweb House and Senate layers, `make_state_map.py KY --separate`; Census geocoder |
+
 Adding a state: write `pipeline/state_<st>.py` with a `CONFIG` and `update()` like Maryland's
 or Virginia's (plus `parse_bill`, `bill_label`, and optionally `bill_url`, `area_key`,
 `public_config`, `KEY_STEP`, `AMEND`), add it to `pipeline/state_connectors.py`, run

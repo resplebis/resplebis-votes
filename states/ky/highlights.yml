@@ -1,0 +1,33 @@
+# KENTUCKY EDITOR'S HIGHLIGHTS (votes.resplebis.com/states/kentucky)
+#
+# Works like the Congress highlights.yml. These lead the Kentucky page, newest first. Each
+# highlight follows a bill through every floor roll call on it, in both chambers. When a new
+# roll call happens on a tracked bill, it is added automatically the next morning.
+#
+# How to edit on GitHub.com: open this file, click the pencil icon, make the change, then
+# click "Commit changes". The site updates within a few minutes. Full instructions: EDITING.md
+#
+# Fields:
+#   headline   (required) what readers see as the card title
+#   short      (optional) a short name used in vote lists
+#   topic      (optional) one topic id from states/ky/topics.yml, e.g. ice, budget, energy
+#   track      (required, unless you list votes) the bill number(s), e.g. HB 1 or SB 25.
+#              Resolutions work too: HJR 50, SJR 23, HCR 12, SCR 9. Kentucky starts its numbers
+#              again every year.
+#   session    (optional) the year of the regular session the bill belongs to, e.g. 2026, or
+#              2027s1 for a special session of 2027. Defaults to the year in "added".
+#   votes      (optional) single roll calls, as chamber, year and number: House 2026 #134 or
+#              Senate 2026 #3863 (the number printed after "RCS#" or "RSN#")
+#   summary    (optional) your plain-English summary. Shown as "Res Plebis summary".
+#   note       (optional) a short factual note shown under the summary
+#   added      (required) the date you added it, YYYY-MM-DD
+#   hide       (optional) set to true to take a highlight off the page without deleting it
+#
+# Example (delete the # signs to use it):
+#
+# - headline: Changes to Medicaid rules
+#   short: Medicaid
+#   topic: health
+#   track: [HB 2]
+#   session: 2026
+#   added: 2027-01-05

@@ -747,6 +747,45 @@ Differences worth knowing:
   members once the Legislature's data lists them; the 2025-2026 votes stay on the page.
 - codes.ohio.gov asks automated readers to stay out, and the update never reads it.
 
+**Kentucky** (https://votes.resplebis.com/states/kentucky) has its own
+https://github.com/resplebis/resplebis-votes/blob/main/states/ky/highlights.yml and
+https://github.com/resplebis/resplebis-votes/blob/main/states/ky/topics.yml (same topic ids).
+Differences worth knowing:
+
+- The 100 House and 38 Senate districts are numbered separately and do not nest, so the map shows one
+  chamber at a time.
+- Kentucky starts its bill numbers again every year. Bills are written like `track: [HB 1]` with
+  `session: 2026`. Joint and concurrent resolutions work too: `HJR 50`, `SCR 9`. A special session is
+  written `2027s1`. Single votes are listed like `votes: [House 2026 #134]` or
+  `[Senate 2026 #3863]`: the number printed after "RCS#" (House) or "RSN#" (Senate).
+- Votes come from the vote history the General Assembly publishes with each bill, which names every
+  member on every roll call. Each vote links to it. Committee votes and voice votes are not included.
+  Nor are the Senate's confirmations of appointments. One chamber's own resolutions are read too when they
+  are not ceremonial: in 2026 the House took recorded votes on HR 124 (articles of impeachment) and
+  HR 141 (a censure).
+- In 2025 the House printed votes to override a veto as "Final Passage". The page calls them veto
+  overrides, because the bill's page says the veto was overridden with the same count that day.
+- A vote is shown only when every printed name matches one member serving that day, no one is listed
+  twice, and the names add up to the printed totals. Passage votes are then compared with the list of
+  actions on the bill's page. Anything that does not agree is held back and listed at the bottom of the
+  page.
+- Two votes from 2025 cannot be shown by member: the Senate's agreement to House changes on SB 1 (37 to 0,
+  March 14) and SB 4 (33 to 4, March 13). The bills' pages give the counts, but the published vote histories
+  leave those roll calls out. They stay listed at the bottom of the page.
+- "Final passage" is the vote on a bill after a chamber agreed to the other chamber's changes, or to a
+  conference report. The record prints no outcome for motions; the page gives one only when the totals
+  settle it.
+- Senators can ask afterward to be recorded another way. The Senate publishes a list of those requests;
+  the page shows them in a note under the vote, and the vote itself stays as it was taken.
+- Titles are the official ones and are often short, so the page also shows the General Assembly's own
+  summary of each bill, and topics go mostly by its index headings.
+- Photos are the official portraits on the General Assembly's website.
+- **Seat changes:** when a member list shows someone new or stops showing someone, the update reports a
+  problem and counts them from or to that day until Claude adds the right date to CHANGES in
+  pipeline/state_ky.py.
+- **New terms** begin on Jan. 1 after each election. The page switches when the General Assembly's
+  member lists do; until then a line at the top says so.
+
 ## 4. Run an update right now
 
 Go to https://github.com/resplebis/resplebis-votes/actions/workflows/update.yml, click

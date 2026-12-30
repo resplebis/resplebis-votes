@@ -1,0 +1,330 @@
+# KENTUCKY TOPIC WATCHLIST
+#
+# Works like the Congress topics.yml. Every morning, each new Kentucky floor vote is checked
+# against these topics. A vote is tagged when any of a topic's words appear in the bill's official
+# title, or when the General Assembly's own index files the bill under one of the topic's subjects.
+# (Kentucky's titles are often short, such as "An act relating to insurance", so the subjects do
+# most of the work.) Tagged passage and enactment votes show up as "Watchlist" cards for 45 days and
+# go into the morning watchlist email, in its Kentucky section.
+#
+# How to edit (on GitHub.com: open this file, click the pencil icon, then "Commit changes"):
+#   words:       matched anywhere, capitals ignored ("deport" also matches "deportation")
+#   exact_case:  matched only with these exact capitals, as whole words (use for ICE, KEES)
+#   subjects:    index headings, exactly as listed on the bill's page or at
+#                apps.legislature.ky.gov/record/26rs/index_headings.html
+#   exclude:     a vote is NOT tagged if its text contains one of these
+#   (A bill that is missed can be added in states/ky/highlights.yml.)
+#
+# The "id" is used in links and in states/ky/highlights.yml. Keep it short, lowercase, no
+# spaces, and don't change it once in use. Topics appear on the site in this order.
+
+- id: ice
+  name: Immigration & ICE
+  words:
+    - immigra
+    - deport
+    - 287(g)
+    - detainer
+    - sanctuar
+    - asylum
+    - refugee
+    - migrant
+    - unauthorized alien
+    - illegal alien
+    - border protection
+  exact_case: [ICE]
+  subjects:
+    - Immigration
+  exclude: [ice cream, forcible]
+
+- id: budget
+  name: Budget & taxes
+  words:
+    - budget
+    - appropriation
+    - taxation
+    - property tax
+    - fuel tax
+    - sales tax
+    - income tax
+    - sales and use tax
+    - tax exemption
+    - tax credit
+    - tax relief
+    - tax rate
+    - internal revenue code
+    - revenue measure
+    - road plan
+    - fiscal matters
+  subjects:
+    - Appropriations
+    - Budget And Financial Administration
+    - Taxation
+    - "Taxation, Income--Corporate"
+    - "Taxation, Income--Individual"
+    - "Taxation, Inheritance And Estate"
+    - "Taxation, Property"
+    - "Taxation, Sales And Use"
+    - "Taxation, Severance"
+
+- id: energy
+  name: Energy & utilities
+  words:
+    - energy
+    - renewable
+    - electric
+    - nuclear
+    - solar
+    - natural gas
+    - oil and gas
+    - coal
+    - data center
+    - public service commission
+    - ratepayer
+    - utilities
+    - utility service
+    - utility rate
+  subjects:
+    - Energy
+    - Nuclear Energy
+    - Coal
+    - Oil And Natural Gas
+    - Public Utilities
+  exclude: [electric bicycle, electrician]
+
+- id: environment
+  name: Environment
+  words:
+    - environment
+    - pfas
+    - pollut
+    - stormwater
+    - wastewater
+    - sewage
+    - climate
+    - wildlife
+    - endangered species
+    - natural resources
+    - drinking water
+    - water quality
+    - flood
+    - forest
+    - landfill
+    - solid waste
+    - waste management
+    - recycling
+    - reclamation
+  subjects:
+    - Environment And Conservation
+    - Pollution
+    - Waste Management
+    - Water Supply
+    - Hazardous Materials
+    - Forests And Forestry
+    - Flood Control And Flooding
+    - Surface Mining
+  exclude: [learning environment]
+
+- id: health
+  name: Health care
+  words:
+    - medicaid
+    - health care
+    - healthcare
+    - health insurance
+    - health benefit
+    - mental health
+    - behavioral health
+    - public health
+    - health services
+    - hospital
+    - prescription
+    - pharmac
+    - physician
+    - nurse
+    - nursing
+    - medical
+    - medicine
+    - patient
+    - opioid
+    - abortion
+    - pregnan
+    - unborn
+    - maternal
+    - cancer
+    - diabetes
+    - alzheimer
+    - dementia
+    - dental
+    - vaccin
+    - immuniz
+    - substance use
+  subjects:
+    - Medicaid
+    - Health And Medical Services
+    - Health Care Professionals
+    - Hospitals And Health Facilities
+    - "Insurance, Health"
+    - Mental Health
+    - Public Health
+    - Reproductive Issues
+    - Drugs And Medicines
+    - Nurses
+    - Physicians
+    - Pharmacists
+    - Opioids
+    - Substance Use
+    - Health Benefit Plan Mandate
+    - Emergency Medical Services
+  exclude: [veterinar, medical examiner]
+
+- id: housing
+  name: Housing
+  words:
+    - housing
+    - eviction
+    - tenant
+    - landlord
+    - homeowner
+    - condominium
+    - residential
+    - zoning
+    - land use
+    - planning and zoning
+    - short-term rental
+    - homeless
+    - squat
+  exact_case: [HOA]
+  subjects:
+    - "Housing, Building, And Construction"
+    - Landlord And Tenant
+    - Planning And Zoning
+    - Land Use
+
+- id: education
+  name: Education
+  words:
+    - school
+    - education
+    - educator
+    - teacher
+    - student
+    - classroom
+    - kindergarten
+    - child care
+    - college
+    - university
+    - universities
+    - scholarship
+    - literacy
+    - postsecondary
+  exact_case: [KEES]
+  subjects:
+    - "Education, Elementary And Secondary"
+    - "Education, Finance"
+    - "Education, Higher"
+    - "Education, Vocational"
+    - Teachers
+    - Universities And Colleges
+  exclude: [continuing education, driver education]
+
+- id: elections
+  name: Elections
+  words:
+    - election
+    - voter
+    - voting
+    - ballot
+    - polling
+    - campaign finance
+    - candidate
+    - redistrict
+    - congressional district
+    - amend the constitution
+    - amendment to the constitution
+    - absentee
+  subjects:
+    - Elections And Voting
+    - Campaign Finance
+    - Redistricting
+    - "Constitution, Ky."
+  exclude: [selection]
+
+- id: safety
+  name: Public safety & courts
+  words:
+    - criminal
+    - crime
+    - felon
+    - misdemeanor
+    - offense
+    - offender
+    - firearm
+    - weapon
+    - police
+    - law enforcement
+    - peace officer
+    - sentenc
+    - parole
+    - probation
+    - pretrial
+    - bail
+    - prison
+    - inmate
+    - jail
+    - corrections
+    - correctional
+    - court
+    - juvenile justice
+    - death penalty
+    - trafficking
+    - domestic violence
+    - controlled substance
+    - fentanyl
+    - search warrant
+    - public safety
+    - terroris
+  subjects:
+    - Crimes And Punishments
+    - Criminal Procedure
+    - Courts
+    - "Courts, Family"
+    - Court Of Appeals
+    - "Court, Supreme"
+    - "Corrections And Correctional Facilities, State"
+    - Jails And Jailers
+    - Firearms And Weapons
+    - Peace Officers And Law Enforcement
+    - Probation And Parole
+    - Crime Victims
+    - Bail And Pretrial Release
+    - Judges And Court Commissioners
+    - Prosecutors
+
+- id: labor
+  name: Labor & jobs
+  words:
+    - minimum wage
+    - paid leave
+    - sick leave
+    - unemployment
+    - workforce
+    - workplace
+    - workers' comp
+    - workers’ comp
+    - workers compensation
+    - apprentice
+    - collective bargaining
+    - labor organization
+    - employee
+    - employment
+    - wages
+  subjects:
+    - Labor And Industry
+    - Wages And Hours
+    - Unemployment Compensation
+    - Workers Compensation
+    - Workforce
+    - Collective Bargaining
+    - Occupational Safety And Health
+    - Personnel And Employment
