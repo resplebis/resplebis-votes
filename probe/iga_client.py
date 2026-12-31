@@ -51,13 +51,13 @@ def get(path: str, accept: str = "application/json"):
                 time.sleep(PAUSE)
                 continue
             if e.code >= 500 and n < 2:
-                time.sleep(10 * (n + 1))
+                time.sleep(90)
                 continue
             raise ApiError(f"HTTP {e.code} for {path.split('?')[0]}") from None
         except (urllib.error.URLError, TimeoutError, ConnectionError, ValueError) as e:
             if n == 2:
                 raise ApiError(f"{type(e).__name__} for {path.split('?')[0]}") from None
-            time.sleep(10 * (n + 1))
+            time.sleep(90)
         finally:
             _last = time.monotonic()
     raise ApiError(f"no answer for {path.split('?')[0]}")
