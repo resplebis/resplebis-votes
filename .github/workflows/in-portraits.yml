@@ -1,6 +1,6 @@
 # One-time slow reading of Indiana's data service, to build and test the reader. Publishes nothing: the result is locked with a
 # one-time key before it is stored, kept one day, and deleted once it has been picked up.
-name: Indiana data service, one-time reading
+name: Indiana data service, one-time portraits
 on:
   push:
     branches: [indiana-probe]
@@ -9,15 +9,15 @@ permissions:
 jobs:
   read:
     runs-on: ubuntu-latest
-    timeout-minutes: 200
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with: {python-version: "3.12"}
-      - run: pip install -q pypdf
+      - run: pip install -q pillow
       - env:
           IN_API_KEY: ${{ secrets.IN_API_KEY }}   # sent only to api.iga.in.gov
-        run: python probe/harvest.py
+        run: python probe/portraits.py
       - if: always()
         run: |
           tar czf h.tgz harvest
