@@ -5,6 +5,9 @@
   },
   "2026": {
    "asked": "2026-12-30"
+  },
+  "2027": {
+   "asked": "2027-01-01"
   }
  },
  "held": {
@@ -25,6 +28,6 @@
    "why": "the General Assembly’s vote history does not include this roll call, so how each member voted is not known"
   }
  },
- "last_checked": "2026-12-31T18:24:06+00:00",
+ "last_checked": "2027-01-01T18:42:51+00:00",
  "problems": []
 }

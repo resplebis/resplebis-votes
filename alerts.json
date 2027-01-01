@@ -1,11 +1,13 @@
 {
  "sources": {
-  "Congress": {
-   "since": "2026-12-31",
+  "Ohio": {
+   "since": "2027-01-01",
    "days": 1,
-   "last": "2026-12-31",
+   "last": "2027-01-01",
    "problems": [
-    "Senate votes 119-1: HTTP 403 for https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_1.xml"
+    "the page and the official member list do not agree: Cindy Abrams (House of Representatives District 29) is on the page but not on the list; Juanita O. Brent (House of Representatives District 18) is on the page but not on the list; Jamie Callender (House of Representatives District 57) is on the page but not on the list; Steve Demetriou (House of Representatives District 35) is on the page but not on the list; and 30 more. Please check",
+    "the page shows 41 Senate members, more than the 33 seats. Please check",
+    "the page shows 125 House of Representatives members, more than the 99 seats. Please check"
    ]
   }
  },
@@ -104,6 +106,11 @@
     "since": "2026-12-22",
     "label": "Senate roll call 62, May 14, 2026",
     "told": true
+   },
+   "2027rs-s-1": {
+    "since": "2027-01-01",
+    "label": "Senate roll call 1, Dec. 2, 2026",
+    "told": false
    }
   },
   "West Virginia": {
@@ -163,5 +170,9 @@
    }
   }
  },
- "told": {}
+ "told": {
+  "Ohio: the page and the official member list do not agree: Cindy Abrams (House of Representatives District 29) is on the page but not on the list; Juanita O. Brent (House of Representatives District 18) is on the page but not on the list; Jamie Callender (House of Representatives District 57) is on the page but not on the list; Steve Demetriou (House of Representatives District 35) is on the page but not on the list; and 30 more. Please check": "2027-01-01",
+  "Ohio: the page shows 41 Senate members, more than the 33 seats. Please check": "2027-01-01",
+  "Ohio: the page shows 125 House of Representatives members, more than the 99 seats. Please check": "2027-01-01"
+ }
 }

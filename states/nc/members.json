@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31",
+ "checked": "2027-01-01",
  "members": [
   {
    "id": "h744",
@@ -18,10 +18,16 @@
      "d": "1",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "1",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Goodwin"
+    "2025rs": "Goodwin",
+    "2027rs": "Goodwin"
    },
    "phone": "919-733-0010",
    "room": "Rm. 2217",
@@ -31,8 +37,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture and Environment",
     "Appropriations (Vice Chairman)",
@@ -60,10 +66,16 @@
      "d": "2",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "2",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Jeffers"
+    "2025rs": "Jeffers",
+    "2027rs": "Jeffers"
    },
    "phone": "919-715-0850",
    "room": "Rm. 1319",
@@ -73,8 +85,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture and Environment",
     "Appropriations",
@@ -105,10 +117,16 @@
      "d": "3",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "3",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Tyson"
+    "2025rs": "Tyson",
+    "2027rs": "Tyson"
    },
    "phone": "919-733-5853",
    "room": "Rm. 634",
@@ -118,8 +136,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Alcoholic Beverage Control (Vice Chairman)",
     "Appropriations (Vice Chairman)",
@@ -150,10 +168,16 @@
      "d": "4",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "4",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Dixon"
+    "2025rs": "Dixon",
+    "2027rs": "Dixon"
    },
    "phone": "919-715-3021",
    "room": "Rm. 2226",
@@ -163,8 +187,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture and Environment (Senior Chairman)",
     "Appropriations (Vice Chairman)",
@@ -183,6 +207,36 @@
    "details_checked": "2026-12-29"
   },
   {
+   "id": "h1013",
+   "ch": "h",
+   "first_seen": "2027-01-01",
+   "pid": "1013",
+   "name": "Sam Davis III",
+   "last": "Davis",
+   "d": "5",
+   "party": "D",
+   "county": "Camden, Gates, Hertford, Pasquotank counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/1013",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "5",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "Davis"
+   },
+   "phone": "919-733-5780",
+   "leader": null,
+   "role": "",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
+  },
+  {
    "id": "h816",
    "ch": "h",
    "first_seen": "2026-12-08",
@@ -193,7 +247,7 @@
    "party": "R",
    "county": "Camden, Gates, Hertford, Pasquotank counties",
    "url": "https://www.ncleg.gov/Members/Biography/H/816",
-   "current": true,
+   "current": false,
    "terms": {
     "2025rs": {
      "d": "5",
@@ -224,7 +278,8 @@
     "Joint Legislative Oversight Committee on Justice and Public Safety",
     "Joint Legislative Elections Oversight Committee"
    ],
-   "details_checked": "2026-12-29"
+   "details_checked": "2026-12-29",
+   "left": "2027-01-01"
   },
   {
    "id": "h808",
@@ -243,10 +298,16 @@
      "d": "6",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "6",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Pike"
+    "2025rs": "Pike",
+    "2027rs": "Pike"
    },
    "phone": "919-733-5906",
    "room": "Rm. 542",
@@ -256,8 +317,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Alcoholic Beverage Control",
     "Finance",
@@ -267,6 +328,36 @@
     "Joint Legislative Oversight Committee on General Government"
    ],
    "details_checked": "2026-12-29"
+  },
+  {
+   "id": "h1030",
+   "ch": "h",
+   "first_seen": "2027-01-01",
+   "pid": "1030",
+   "name": "Mark Speed",
+   "last": "Speed",
+   "d": "7",
+   "party": "D",
+   "county": "Franklin, Vance counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/1030",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "7",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "Speed"
+   },
+   "phone": "919-715-3032",
+   "leader": null,
+   "role": "",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
   },
   {
    "id": "h776",
@@ -279,7 +370,7 @@
    "party": "R",
    "county": "Franklin, Vance counties",
    "url": "https://www.ncleg.gov/Members/Biography/H/776",
-   "current": true,
+   "current": false,
    "terms": {
     "2025rs": {
      "d": "7",
@@ -314,7 +405,8 @@
     "Joint Legislative Commission on Energy Policy",
     "Joint Legislative Oversight Committee on Capital Improvements (Vice Chair)"
    ],
-   "details_checked": "2026-12-29"
+   "details_checked": "2026-12-29",
+   "left": "2027-01-01"
   },
   {
    "id": "h794",
@@ -333,10 +425,16 @@
      "d": "8",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "8",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "G. Brown"
+    "2025rs": "G. Brown",
+    "2027rs": "G. Brown"
    },
    "phone": "919-715-3023",
    "room": "Rm. 403",
@@ -346,8 +444,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations",
     "Appropriations, Agriculture and Natural and Economic Resources",
@@ -357,6 +455,36 @@
     "Joint Legislative Oversight Committee on the North Carolina State Lottery"
    ],
    "details_checked": "2026-12-29"
+  },
+  {
+   "id": "h1019",
+   "ch": "h",
+   "first_seen": "2027-01-01",
+   "pid": "1019",
+   "name": "Claire Kempner",
+   "last": "Kempner",
+   "d": "9",
+   "party": "D",
+   "county": "Pitt County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/1019",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "9",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "Kempner"
+   },
+   "phone": "919-733-5757",
+   "leader": null,
+   "role": "",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
   },
   {
    "id": "h811",
@@ -369,7 +497,7 @@
    "party": "R",
    "county": "Pitt County",
    "url": "https://www.ncleg.gov/Members/Biography/H/811",
-   "current": true,
+   "current": false,
    "terms": {
     "2025rs": {
      "d": "9",
@@ -401,14 +529,15 @@
     "Oversight",
     "Joint Legislative Oversight Committee on Health and Human Services"
    ],
-   "details_checked": "2026-12-29"
+   "details_checked": "2026-12-29",
+   "left": "2027-01-01"
   },
   {
    "id": "h661",
    "ch": "h",
    "first_seen": "2026-12-08",
    "pid": "661",
-   "name": "John R. Bell, IV",
+   "name": "John R. Bell IV",
    "last": "Bell",
    "d": "10",
    "party": "R",
@@ -420,10 +549,16 @@
      "d": "10",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "10",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Bell"
+    "2025rs": "Bell",
+    "2027rs": "Bell"
    },
    "phone": "919-715-3017",
    "room": "Rm. 2301",
@@ -433,8 +568,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations",
     "House Select Committee on Helene Recovery (Chairman)",
@@ -464,10 +599,16 @@
      "d": "11",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "11",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Dahle"
+    "2025rs": "Dahle",
+    "2027rs": "Dahle"
    },
    "phone": "919-733-5755",
    "room": "Rm. 1217",
@@ -477,8 +618,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Alcoholic Beverage Control",
     "Appropriations",
@@ -516,10 +657,16 @@
      "d": "12",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "12",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Humphrey"
+    "2025rs": "Humphrey",
+    "2027rs": "Humphrey"
    },
    "phone": "919-733-5995",
    "room": "Rm. 638",
@@ -529,8 +676,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture and Environment",
     "Appropriations",
@@ -561,10 +708,16 @@
      "d": "13",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "13",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Cairns"
+    "2025rs": "Cairns",
+    "2027rs": "Cairns"
    },
    "phone": "919-733-6275",
    "room": "Rm. 530",
@@ -574,8 +727,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Alcoholic Beverage Control (Chairman)",
     "Appropriations",
@@ -606,10 +759,16 @@
      "d": "14",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "14",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Gable"
+    "2025rs": "Gable",
+    "2027rs": "Gable"
    },
    "phone": "919-715-6707",
    "room": "Rm. 609",
@@ -619,8 +778,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations",
     "Appropriations, Education",
@@ -649,10 +808,16 @@
      "d": "15",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "15",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Shepard"
+    "2025rs": "Shepard",
+    "2027rs": "Shepard"
    },
    "phone": "919-715-9644",
    "room": "Rm. 534",
@@ -662,8 +827,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations (Vice Chairman)",
     "Appropriations, Transportation (Chairman)",
@@ -697,10 +862,16 @@
      "d": "16",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "16",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Carson Smith"
+    "2025rs": "Carson Smith",
+    "2027rs": "Carson Smith"
    },
    "phone": "919-715-9664",
    "room": "Rm. 410",
@@ -710,8 +881,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations (Vice Chairman)",
     "Appropriations, Justice and Public Safety (Chairman)",
@@ -742,10 +913,16 @@
      "d": "17",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "17",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Iler"
+    "2025rs": "Iler",
+    "2027rs": "Iler"
    },
    "phone": "919-301-1450",
    "room": "Rm. 639",
@@ -755,8 +932,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations (Vice Chairman)",
     "Appropriations, Transportation (Chairman)",
@@ -788,10 +965,16 @@
      "d": "18",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "18",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Butler"
+    "2025rs": "Butler",
+    "2027rs": "Butler"
    },
    "phone": "919-733-5754",
    "room": "Rm. 1010",
@@ -801,8 +984,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture and Environment",
     "Finance",
@@ -829,10 +1012,16 @@
      "d": "19",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "19",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Miller"
+    "2025rs": "Miller",
+    "2027rs": "Miller"
    },
    "phone": "919-733-5830",
    "room": "Rm. 417B",
@@ -842,8 +1031,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Alcoholic Beverage Control",
     "Appropriations (Vice Chairman)",
@@ -877,7 +1066,7 @@
    "party": "R",
    "county": "New Hanover County",
    "url": "https://www.ncleg.gov/Members/Biography/H/637",
-   "current": true,
+   "current": false,
    "terms": {
     "2025rs": {
      "d": "20",
@@ -915,7 +1104,38 @@
     "Joint Legislative Oversight Committee on Justice and Public Safety (Co-Chair)",
     "Joint Legislative Economic Development and Global Engagement Oversight Committee"
    ],
-   "details_checked": "2026-12-29"
+   "details_checked": "2026-12-29",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "h1021",
+   "ch": "h",
+   "first_seen": "2027-01-01",
+   "pid": "1021",
+   "name": "Tim Merrick, DC",
+   "last": "Merrick",
+   "d": "20",
+   "party": "D",
+   "county": "New Hanover County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/1021",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "20",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "Merrick"
+   },
+   "phone": "919-733-5786",
+   "leader": null,
+   "role": "",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
   },
   {
    "id": "h806",
@@ -934,10 +1154,16 @@
      "d": "21",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "21",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Liu"
+    "2025rs": "Liu",
+    "2027rs": "Liu"
    },
    "phone": "919-733-5863",
    "room": "Rm. 404",
@@ -947,8 +1173,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations",
     "Appropriations, Health and Human Services",
@@ -971,7 +1197,7 @@
    "party": "R",
    "county": "Bladen, Sampson counties",
    "url": "https://www.ncleg.gov/Members/Biography/H/558",
-   "current": true,
+   "current": false,
    "terms": {
     "2025rs": {
      "d": "22",
@@ -1005,7 +1231,68 @@
     "Joint Legislative Oversight Committee on Health and Human Services",
     "Joint Legislative Oversight Committee on Medicaid"
    ],
-   "details_checked": "2026-12-29"
+   "details_checked": "2026-12-29",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "h1018",
+   "ch": "h",
+   "first_seen": "2027-01-01",
+   "pid": "1018",
+   "name": "Wellie Jackson",
+   "last": "Jackson",
+   "d": "22",
+   "party": "R",
+   "county": "Bladen, Sampson counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/1018",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "22",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "W. Jackson"
+   },
+   "phone": "919-733-5772",
+   "leader": null,
+   "role": "",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
+  },
+  {
+   "id": "h1028",
+   "ch": "h",
+   "first_seen": "2027-01-01",
+   "pid": "1028",
+   "name": "Patricia Smith",
+   "last": "Smith",
+   "d": "23",
+   "party": "D",
+   "county": "Bertie, Edgecombe, Martin counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/1028",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "23",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "P. Smith"
+   },
+   "phone": "919-715-3024",
+   "leader": null,
+   "role": "",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
   },
   {
    "id": "h700",
@@ -1018,7 +1305,7 @@
    "party": "D",
    "county": "Bertie, Edgecombe, Martin counties",
    "url": "https://www.ncleg.gov/Members/Biography/H/700",
-   "current": true,
+   "current": false,
    "terms": {
     "2025rs": {
      "d": "23",
@@ -1062,7 +1349,8 @@
     "Joint Legislative Committee on Local Government",
     "Governmental Operations, Subcommittee on Hurricane Response and Recovery"
    ],
-   "details_checked": "2026-12-29"
+   "details_checked": "2026-12-29",
+   "left": "2027-01-01"
   },
   {
    "id": "h839",
@@ -1081,10 +1369,16 @@
      "d": "24",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "24",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Pittman"
+    "2025rs": "Pittman",
+    "2027rs": "Pittman"
    },
    "phone": "919-733-5898",
    "room": "Rm. 1311",
@@ -1094,8 +1388,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations",
     "Appropriations, Capital and Information Technology",
@@ -1115,7 +1409,7 @@
    "party": "R",
    "county": "Nash County",
    "url": "https://www.ncleg.gov/Members/Biography/H/799",
-   "current": true,
+   "current": false,
    "terms": {
     "2025rs": {
      "d": "25",
@@ -1150,7 +1444,68 @@
     "Joint Legislative Oversight Committee on Capital Improvements",
     "Governmental Operations, Subcommittee on Prisons"
    ],
-   "details_checked": "2026-12-29"
+   "details_checked": "2026-12-29",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "h1033",
+   "ch": "h",
+   "first_seen": "2027-01-01",
+   "pid": "1033",
+   "name": "Lorenza M. Wilkins",
+   "last": "Wilkins",
+   "d": "25",
+   "party": "D",
+   "county": "Nash County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/1033",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "25",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "Wilkins"
+   },
+   "phone": "919-733-5802",
+   "leader": null,
+   "role": "",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
+  },
+  {
+   "id": "h1029",
+   "ch": "h",
+   "first_seen": "2027-01-01",
+   "pid": "1029",
+   "name": "L'Bertrice Montgomery Solomon, DLP, MPH, MMSc",
+   "last": "Solomon",
+   "d": "26",
+   "party": "D",
+   "county": "Johnston County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/1029",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "26",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "Solomon"
+   },
+   "phone": "919-733-5605",
+   "leader": null,
+   "role": "",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
   },
   {
    "id": "h728",
@@ -1163,7 +1518,7 @@
    "party": "R",
    "county": "Johnston County",
    "url": "https://www.ncleg.gov/Members/Biography/H/728",
-   "current": true,
+   "current": false,
    "terms": {
     "2025rs": {
      "d": "26",
@@ -1196,7 +1551,8 @@
     "Joint Legislative Oversight Committee on Health and Human Services",
     "Joint Legislative Oversight Committee on Medicaid (Co-Chair)"
    ],
-   "details_checked": "2026-12-29"
+   "details_checked": "2026-12-29",
+   "left": "2027-01-01"
   },
   {
    "id": "h838",
@@ -1215,10 +1571,16 @@
      "d": "27",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "27",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "R. Pierce"
+    "2025rs": "R. Pierce",
+    "2027rs": "R. Pierce"
    },
    "phone": "919-733-5662",
    "room": "Rm. 1421",
@@ -1228,8 +1590,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations",
     "Appropriations, General Government",
@@ -1255,10 +1617,16 @@
      "d": "28",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "28",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Strickland"
+    "2025rs": "Strickland",
+    "2027rs": "Strickland"
    },
    "phone": "919-733-5849",
    "room": "Rm. 304",
@@ -1268,8 +1636,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture and Environment",
     "Appropriations (Senior Chairman)",
@@ -1299,10 +1667,16 @@
      "d": "29",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "29",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Alston"
+    "2025rs": "Alston",
+    "2027rs": "Alston"
    },
    "phone": "919-733-5872",
    "room": "Rm. 505",
@@ -1312,8 +1686,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture and Environment",
     "Appropriations",
@@ -1345,10 +1719,16 @@
      "d": "30",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "30",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Morey"
+    "2025rs": "Morey",
+    "2027rs": "Morey"
    },
    "phone": "919-733-7663",
    "room": "Rm. 1220",
@@ -1358,8 +1738,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations",
     "Appropriations, Justice and Public Safety",
@@ -1387,10 +1767,16 @@
      "d": "31",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "31",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Hawkins"
+    "2025rs": "Hawkins",
+    "2027rs": "Hawkins"
    },
    "phone": "919-715-2528",
    "room": "Rm. 1307",
@@ -1400,8 +1786,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations",
     "Appropriations, Education",
@@ -1434,10 +1820,16 @@
      "d": "32",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "32",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Cohn"
+    "2025rs": "Cohn",
+    "2027rs": "Cohn"
    },
    "phone": "919-733-5824",
    "room": "Rm. 1211",
@@ -1447,8 +1839,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Alcoholic Beverage Control",
     "Appropriations",
@@ -1474,10 +1866,16 @@
      "d": "33",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "33",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Johnson-Hostler"
+    "2025rs": "Johnson-Hostler",
+    "2027rs": "Johnson-Hostler"
    },
    "phone": "919-733-5880",
    "room": "Rm. 2221",
@@ -1487,8 +1885,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations",
     "Appropriations, Education",
@@ -1514,10 +1912,16 @@
      "d": "34",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "34",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Longest"
+    "2025rs": "Longest",
+    "2027rs": "Longest"
    },
    "phone": "919-733-5773",
    "room": "Rm. 1315",
@@ -1527,8 +1931,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Finance",
     "Higher Education",
@@ -1537,6 +1941,36 @@
     "Joint Legislative Administrative Procedure Oversight Committee"
    ],
    "details_checked": "2026-12-30"
+  },
+  {
+   "id": "h1017",
+   "ch": "h",
+   "first_seen": "2027-01-01",
+   "pid": "1017",
+   "name": "Evonne Hopkins",
+   "last": "Hopkins",
+   "d": "35",
+   "party": "D",
+   "county": "Wake County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/1017",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "35",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "Hopkins"
+   },
+   "phone": "919-715-3010",
+   "leader": null,
+   "role": "",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
   },
   {
    "id": "h840",
@@ -1604,10 +2038,16 @@
      "d": "36",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "36",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "von Haefen"
+    "2025rs": "von Haefen",
+    "2027rs": "von Haefen"
    },
    "phone": "919-715-0795",
    "room": "Rm. 1002",
@@ -1617,8 +2057,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations",
     "Appropriations, Health and Human Services",
@@ -1627,6 +2067,36 @@
     "Homeland Security and Military and Veterans Affairs"
    ],
    "details_checked": "2026-12-30"
+  },
+  {
+   "id": "h1014",
+   "ch": "h",
+   "first_seen": "2027-01-01",
+   "pid": "1014",
+   "name": "Winn Decker",
+   "last": "Decker",
+   "d": "37",
+   "party": "D",
+   "county": "Wake County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/1014",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "37",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "Decker"
+   },
+   "phone": "919-733-2962",
+   "leader": null,
+   "role": "",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
   },
   {
    "id": "h770",
@@ -1639,7 +2109,7 @@
    "party": "R",
    "county": "Wake County",
    "url": "https://www.ncleg.gov/Members/Biography/H/770",
-   "current": true,
+   "current": false,
    "terms": {
     "2025rs": {
      "d": "37",
@@ -1675,7 +2145,8 @@
     "Joint Legislative Transportation Oversight Committee (Advisory Member)",
     "Joint Legislative Economic Development and Global Engagement Oversight Committee (Co-Chair)"
    ],
-   "details_checked": "2026-12-30"
+   "details_checked": "2026-12-30",
+   "left": "2027-01-01"
   },
   {
    "id": "h780",
@@ -1694,10 +2165,16 @@
      "d": "38",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "38",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "A. Jones"
+    "2025rs": "A. Jones",
+    "2027rs": "A. Jones"
    },
    "phone": "919-733-5758",
    "room": "Rm. 1219",
@@ -1707,8 +2184,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations",
     "Appropriations, Justice and Public Safety",
@@ -1738,10 +2215,16 @@
      "d": "39",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "39",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Roberson"
+    "2025rs": "Roberson",
+    "2027rs": "Roberson"
    },
    "phone": "919-733-5974",
    "room": "Rm. 511",
@@ -1751,8 +2234,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations",
     "Appropriations, Agriculture and Natural and Economic Resources",
@@ -1817,10 +2300,16 @@
      "d": "40",
      "from": "2025-01-29",
      "to": ""
+    },
+    "2027rs": {
+     "d": "40",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Rubin"
+    "2025rs": "Rubin",
+    "2027rs": "Rubin"
    },
    "phone": "919-733-5530",
    "room": "Rm. 1013",
@@ -1830,8 +2319,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations",
     "Appropriations, General Government",
@@ -1858,10 +2347,16 @@
      "d": "41",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "41",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Cervania"
+    "2025rs": "Cervania",
+    "2027rs": "Cervania"
    },
    "phone": "919-733-5602",
    "room": "Rm. 1209",
@@ -1871,8 +2366,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations",
     "Appropriations, Health and Human Services",
@@ -1902,10 +2397,16 @@
      "d": "42",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "42",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Colvin"
+    "2025rs": "Colvin",
+    "2027rs": "Colvin"
    },
    "phone": "919-733-5775",
    "room": "Rm. 1023",
@@ -1915,14 +2416,44 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Alcoholic Beverage Control",
     "Finance",
     "Homeland Security and Military and Veterans Affairs"
    ],
    "details_checked": "2026-12-30"
+  },
+  {
+   "id": "h1005",
+   "ch": "h",
+   "first_seen": "2027-01-01",
+   "pid": "1005",
+   "name": "Janene Ackles",
+   "last": "Ackles",
+   "d": "43",
+   "party": "D",
+   "county": "Cumberland County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/1005",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "43",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "Ackles"
+   },
+   "phone": "919-733-5959",
+   "leader": null,
+   "role": "",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
   },
   {
    "id": "h785",
@@ -1935,7 +2466,7 @@
    "party": "R",
    "county": "Cumberland County",
    "url": "https://www.ncleg.gov/Members/Biography/H/785",
-   "current": true,
+   "current": false,
    "terms": {
     "2025rs": {
      "d": "43",
@@ -1968,7 +2499,8 @@
     "Pensions and Retirement (Chairman)",
     "Joint Legislative Education Oversight Committee"
    ],
-   "details_checked": "2026-12-30"
+   "details_checked": "2026-12-30",
+   "left": "2027-01-01"
   },
   {
    "id": "h813",
@@ -1987,10 +2519,16 @@
      "d": "44",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "44",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Charles Smith"
+    "2025rs": "Charles Smith",
+    "2027rs": "Charles Smith"
    },
    "phone": "919-733-5601",
    "room": "Rm. 2123",
@@ -2000,8 +2538,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations",
     "Appropriations, Justice and Public Safety",
@@ -2033,10 +2571,16 @@
      "d": "45",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "45",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "F. Jackson"
+    "2025rs": "F. Jackson",
+    "2027rs": "F. Jackson"
    },
    "phone": "919-733-9892",
    "room": "Rm. 1017",
@@ -2046,8 +2590,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Finance",
     "Homeland Security and Military and Veterans Affairs",
@@ -2077,10 +2621,16 @@
      "d": "46",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "46",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "B. Jones"
+    "2025rs": "B. Jones",
+    "2027rs": "B. Jones"
    },
    "phone": "919-733-5821",
    "room": "Rm. 301F",
@@ -2090,8 +2640,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations",
     "House Select Committee on Oversight and Reform (Chairman)",
@@ -2124,31 +2674,32 @@
      "d": "47",
      "from": "2025-10-13",
      "to": ""
+    },
+    "2027rs": {
+     "d": "47",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "John Lowery"
+    "2025rs": "John Lowery",
+    "2027rs": "Lowery"
    },
    "phone": "919-715-0875",
-   "room": "Rm. 306B2",
+   "room": "306B2",
    "office": [
-    "300 N. Salisbury Street, Rm. 306B2",
+    "300 N. Salisbury Street, 306B2",
     "Raleigh, NC 27603-5925"
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
-    "Agriculture and Environment",
-    "Emergency Management and Disaster Recovery",
-    "Federal Relations and American Indian Affairs (Vice Chairman)",
-    "Finance",
-    "Pensions and Retirement",
     "Joint Legislative Economic Development and Global Engagement Oversight Committee",
     "Joint Legislative Oversight Committee on the North Carolina State Lottery"
    ],
-   "details_checked": "2026-12-31"
+   "details_checked": "2027-01-01"
   },
   {
    "id": "h807",
@@ -2199,10 +2750,16 @@
      "d": "48",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "48",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "G. Pierce"
+    "2025rs": "G. Pierce",
+    "2027rs": "G. Pierce"
    },
    "phone": "919-733-5803",
    "room": "Rm. 1204",
@@ -2212,8 +2769,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations",
     "Appropriations, Justice and Public Safety",
@@ -2249,10 +2806,16 @@
      "d": "49",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "49",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Ball"
+    "2025rs": "Ball",
+    "2027rs": "Ball"
    },
    "phone": "919-733-5860",
    "room": "Rm. 1004",
@@ -2262,8 +2825,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations",
     "Appropriations, Education",
@@ -2293,10 +2856,16 @@
      "d": "50",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "50",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Price"
+    "2025rs": "Price",
+    "2027rs": "Price"
    },
    "phone": "919-715-3019",
    "room": "Rm. 1321",
@@ -2306,8 +2875,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations",
     "Appropriations, Agriculture and Natural and Economic Resources",
@@ -2320,6 +2889,36 @@
    "details_checked": "2026-12-30"
   },
   {
+   "id": "h1023",
+   "ch": "h",
+   "first_seen": "2027-01-01",
+   "pid": "1023",
+   "name": "April Montgomery",
+   "last": "Montgomery",
+   "d": "51",
+   "party": "U",
+   "county": "Lee, Moore counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/1023",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "51",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "Montgomery"
+   },
+   "phone": "919-715-3026",
+   "leader": null,
+   "role": "",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
+  },
+  {
    "id": "h393",
    "ch": "h",
    "first_seen": "2026-12-08",
@@ -2330,7 +2929,7 @@
    "party": "R",
    "county": "Lee, Moore counties",
    "url": "https://www.ncleg.gov/Members/Biography/H/393",
-   "current": true,
+   "current": false,
    "terms": {
     "2025rs": {
      "d": "51",
@@ -2358,14 +2957,15 @@
     "Finance",
     "Higher Education"
    ],
-   "details_checked": "2026-12-30"
+   "details_checked": "2026-12-30",
+   "left": "2027-01-01"
   },
   {
    "id": "h784",
    "ch": "h",
    "first_seen": "2026-12-08",
    "pid": "784",
-   "name": "Ben T. Moss, Jr.",
+   "name": "Ben T. Moss Jr.",
    "last": "Moss",
    "d": "52",
    "party": "R",
@@ -2377,10 +2977,16 @@
      "d": "52",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "52",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Moss"
+    "2025rs": "Moss",
+    "2027rs": "Moss"
    },
    "phone": "919-733-5903",
    "room": "Rm. 306A3",
@@ -2390,8 +2996,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture and Environment (Vice Chairman)",
     "Appropriations",
@@ -2409,7 +3015,7 @@
    "ch": "h",
    "first_seen": "2026-12-08",
    "pid": "768",
-   "name": "Howard Penny, Jr.",
+   "name": "Howard Penny Jr.",
    "last": "Penny",
    "d": "53",
    "party": "R",
@@ -2421,10 +3027,16 @@
      "d": "53",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "53",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Penny"
+    "2025rs": "Penny",
+    "2027rs": "Penny"
    },
    "phone": "919-715-3015",
    "room": "Rm. 418C",
@@ -2434,8 +3046,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture and Environment (Chairman)",
     "Appropriations",
@@ -2456,7 +3068,7 @@
    "ch": "h",
    "first_seen": "2026-12-08",
    "pid": "684",
-   "name": "Robert T. Reives, II",
+   "name": "Robert T. Reives II",
    "last": "Reives",
    "d": "54",
    "party": "D",
@@ -2468,10 +3080,16 @@
      "d": "54",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "54",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Reives"
+    "2025rs": "Reives",
+    "2027rs": "Reives"
    },
    "phone": "919-733-0057",
    "room": "Rm. 506",
@@ -2481,8 +3099,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture and Environment",
     "Appropriations (Vice Chairman)",
@@ -2498,6 +3116,36 @@
    "details_checked": "2026-12-30"
   },
   {
+   "id": "h1009",
+   "ch": "h",
+   "first_seen": "2027-01-01",
+   "pid": "1009",
+   "name": "Clancy Baucom",
+   "last": "Baucom",
+   "d": "55",
+   "party": "R",
+   "county": "Anson, Union counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/1009",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "55",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "Baucom"
+   },
+   "phone": "919-715-3029",
+   "leader": null,
+   "role": "",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
+  },
+  {
    "id": "h663",
    "ch": "h",
    "first_seen": "2026-12-08",
@@ -2508,7 +3156,7 @@
    "party": "R",
    "county": "Anson, Union counties",
    "url": "https://www.ncleg.gov/Members/Biography/H/663",
-   "current": true,
+   "current": false,
    "terms": {
     "2025rs": {
      "d": "55",
@@ -2541,7 +3189,8 @@
     "Joint Legislative Committee on Local Government",
     "Joint Legislative Oversight Committee on Unemployment Insurance"
    ],
-   "details_checked": "2026-12-30"
+   "details_checked": "2026-12-30",
+   "left": "2027-01-01"
   },
   {
    "id": "h790",
@@ -2560,10 +3209,16 @@
      "d": "56",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "56",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Buansi"
+    "2025rs": "Buansi",
+    "2027rs": "Buansi"
    },
    "phone": "919-733-7208",
    "room": "Rm. 514",
@@ -2573,8 +3228,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations",
     "Appropriations, Health and Human Services",
@@ -2604,10 +3259,16 @@
      "d": "57",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "57",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Clark"
+    "2025rs": "Clark",
+    "2027rs": "Clark"
    },
    "phone": "919-733-5781",
    "room": "Rm. 1213",
@@ -2617,8 +3278,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations",
     "Appropriations, Transportation",
@@ -2633,7 +3294,7 @@
    "ch": "h",
    "first_seen": "2026-12-08",
    "pid": "725",
-   "name": "Amos L. Quick, III",
+   "name": "Amos L. Quick III",
    "last": "Quick",
    "d": "58",
    "party": "D",
@@ -2645,10 +3306,16 @@
      "d": "58",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "58",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Quick"
+    "2025rs": "Quick",
+    "2027rs": "Quick"
    },
    "phone": "919-733-5902",
    "room": "Rm. 510",
@@ -2658,8 +3325,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture and Environment",
     "Appropriations",
@@ -2683,7 +3350,7 @@
    "party": "R",
    "county": "Guilford County",
    "url": "https://www.ncleg.gov/Members/Biography/H/821",
-   "current": true,
+   "current": false,
    "terms": {
     "2025rs": {
      "d": "59",
@@ -2715,7 +3382,38 @@
     "Transportation (Vice Chairman)",
     "Joint Legislative Economic Development and Global Engagement Oversight Committee"
    ],
-   "details_checked": "2026-12-30"
+   "details_checked": "2026-12-30",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "h1016",
+   "ch": "h",
+   "first_seen": "2027-01-01",
+   "pid": "1016",
+   "name": "Elma Hairston, HonD",
+   "last": "Hairston",
+   "d": "59",
+   "party": "D",
+   "county": "Guilford County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/1016",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "59",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "Hairston"
+   },
+   "phone": "919-733-5191",
+   "leader": null,
+   "role": "",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
   },
   {
    "id": "h691",
@@ -2766,10 +3464,16 @@
      "d": "60",
      "from": "2025-11-18",
      "to": ""
+    },
+    "2027rs": {
+     "d": "60",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Cook"
+    "2025rs": "Cook",
+    "2027rs": "Cook"
    },
    "phone": "919-733-5825",
    "room": "Rm. 2223",
@@ -2779,8 +3483,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture and Environment",
     "Appropriations",
@@ -2807,10 +3511,16 @@
      "d": "61",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "61",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Harrison"
+    "2025rs": "Harrison",
+    "2027rs": "Harrison"
    },
    "phone": "919-733-5771",
    "room": "Rm. 1218",
@@ -2820,8 +3530,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture and Environment",
     "Appropriations",
@@ -2850,7 +3560,7 @@
    "party": "R",
    "county": "Guilford County",
    "url": "https://www.ncleg.gov/Members/Biography/H/234",
-   "current": true,
+   "current": false,
    "terms": {
     "2025rs": {
      "d": "62",
@@ -2881,7 +3591,68 @@
     "Transportation",
     "Revenue Laws Study Committee"
    ],
-   "details_checked": "2026-12-31"
+   "details_checked": "2026-12-31",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "h1035",
+   "ch": "h",
+   "first_seen": "2027-01-01",
+   "pid": "1035",
+   "name": "Shelly Kates Headen",
+   "last": "Headen",
+   "d": "62",
+   "party": "D",
+   "county": "Guilford County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/1035",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "62",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "Headen"
+   },
+   "phone": "919-733-5877",
+   "leader": null,
+   "role": "",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
+  },
+  {
+   "id": "h1007",
+   "ch": "h",
+   "first_seen": "2027-01-01",
+   "pid": "1007",
+   "name": "Ian Baltutis",
+   "last": "Baltutis",
+   "d": "63",
+   "party": "D",
+   "county": "Alamance County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/1007",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "63",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "Baltutis"
+   },
+   "phone": "919-733-5820",
+   "leader": null,
+   "role": "",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
   },
   {
    "id": "h812",
@@ -2894,7 +3665,7 @@
    "party": "R",
    "county": "Alamance County",
    "url": "https://www.ncleg.gov/Members/Biography/H/812",
-   "current": true,
+   "current": false,
    "terms": {
     "2025rs": {
      "d": "63",
@@ -2929,7 +3700,38 @@
     "Joint Legislative Economic Development and Global Engagement Oversight Committee (Co-Chair)",
     "Governmental Operations, Subcommittee on Hurricane Response and Recovery"
    ],
-   "details_checked": "2026-12-31"
+   "details_checked": "2026-12-31",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "h1008",
+   "ch": "h",
+   "first_seen": "2027-01-01",
+   "pid": "1008",
+   "name": "LeVon \"Coach\" Barnes",
+   "last": "Barnes",
+   "d": "64",
+   "party": "D",
+   "county": "Alamance County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/1008",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "64",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "Barnes"
+   },
+   "phone": "919-733-5905",
+   "leader": null,
+   "role": "",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
   },
   {
    "id": "h665",
@@ -2942,7 +3744,7 @@
    "party": "R",
    "county": "Alamance County",
    "url": "https://www.ncleg.gov/Members/Biography/H/665",
-   "current": true,
+   "current": false,
    "terms": {
     "2025rs": {
      "d": "64",
@@ -2977,7 +3779,8 @@
     "Joint Legislative Oversight Committee on General Government (Co-Chair)",
     "Joint Legislative Oversight Committee on Agriculture and Natural and Economic Resources (Advisory Member)"
    ],
-   "details_checked": "2026-12-31"
+   "details_checked": "2026-12-31",
+   "left": "2027-01-01"
   },
   {
    "id": "h787",
@@ -2990,7 +3793,7 @@
    "party": "R",
    "county": "Rockingham County",
    "url": "https://www.ncleg.gov/Members/Biography/H/787",
-   "current": true,
+   "current": false,
    "terms": {
     "2025rs": {
      "d": "65",
@@ -3028,7 +3831,38 @@
     "Joint Legislative Oversight Committee on Information Technology",
     "Joint Legislative Oversight Committee on the North Carolina State Lottery (Co-Chair)"
    ],
-   "details_checked": "2026-12-31"
+   "details_checked": "2026-12-31",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "h1034",
+   "ch": "h",
+   "first_seen": "2027-01-01",
+   "pid": "1034",
+   "name": "Seth M. Woodall",
+   "last": "Woodall",
+   "d": "65",
+   "party": "R",
+   "county": "Rockingham County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/1034",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "65",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "Woodall"
+   },
+   "phone": "919-733-5779",
+   "leader": null,
+   "role": "",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
   },
   {
    "id": "h800",
@@ -3047,10 +3881,16 @@
      "d": "66",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "66",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Crawford"
+    "2025rs": "Crawford",
+    "2027rs": "Crawford"
    },
    "phone": "919-733-5823",
    "room": "Rm. 1323",
@@ -3060,8 +3900,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture and Environment",
     "Appropriations",
@@ -3089,10 +3929,16 @@
      "d": "67",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "67",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Huneycutt"
+    "2025rs": "Huneycutt",
+    "2027rs": "Huneycutt"
    },
    "phone": "919-733-5908",
    "room": "Rm. 537",
@@ -3102,8 +3948,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture and Environment",
     "Appropriations",
@@ -3133,10 +3979,16 @@
      "d": "68",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "68",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Willis"
+    "2025rs": "Willis",
+    "2027rs": "Willis"
    },
    "phone": "919-733-2406",
    "room": "Rm. 420",
@@ -3146,8 +3998,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Alcoholic Beverage Control (Vice Chairman)",
     "Appropriations (Vice Chairman)",
@@ -3179,10 +4031,16 @@
      "d": "69",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "69",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Arp"
+    "2025rs": "Arp",
+    "2027rs": "Arp"
    },
    "phone": "919-715-3007",
    "room": "Rm. 307A",
@@ -3192,8 +4050,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations (Senior Chairman)",
     "Appropriations, Capital and Information Technology (Vice Chairman)",
@@ -3227,10 +4085,16 @@
      "d": "70",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "70",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Biggs"
+    "2025rs": "Biggs",
+    "2027rs": "Biggs"
    },
    "phone": "919-733-5865",
    "room": "Rm. 416A",
@@ -3240,8 +4104,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture and Environment",
     "Appropriations (Vice Chairman)",
@@ -3271,10 +4135,16 @@
      "d": "71",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "71",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "K. Brown"
+    "2025rs": "K. Brown",
+    "2027rs": "K. Brown"
    },
    "phone": "919-733-5777",
    "room": "Rm. 1317",
@@ -3284,8 +4154,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture and Environment",
     "Alcoholic Beverage Control",
@@ -3313,10 +4183,16 @@
      "d": "72",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "72",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Baker"
+    "2025rs": "Baker",
+    "2027rs": "Baker"
    },
    "phone": "919-733-5829",
    "room": "Rm. 1006",
@@ -3326,8 +4202,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Election Law",
     "Federal Relations and American Indian Affairs",
@@ -3351,7 +4227,7 @@
    "party": "R",
    "county": "Cabarrus County",
    "url": "https://www.ncleg.gov/Members/Biography/H/843",
-   "current": true,
+   "current": false,
    "terms": {
     "2025rs": {
      "d": "73",
@@ -3381,7 +4257,68 @@
     "Judiciary 3",
     "Regulatory Reform"
    ],
-   "details_checked": "2026-12-31"
+   "details_checked": "2026-12-31",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "h1022",
+   "ch": "h",
+   "first_seen": "2027-01-01",
+   "pid": "1022",
+   "name": "Thomas J. Monks",
+   "last": "Monks",
+   "d": "73",
+   "party": "D",
+   "county": "Cabarrus County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/1022",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "73",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "Monks"
+   },
+   "phone": "919-715-8361",
+   "leader": null,
+   "role": "",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
+  },
+  {
+   "id": "h1036",
+   "ch": "h",
+   "first_seen": "2027-01-01",
+   "pid": "1036",
+   "name": "Amy Taylor North",
+   "last": "Taylor North",
+   "d": "74",
+   "party": "D",
+   "county": "Forsyth County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/1036",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "74",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "Taylor North"
+   },
+   "phone": "919-733-5787",
+   "leader": null,
+   "role": "",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
   },
   {
    "id": "h775",
@@ -3394,7 +4331,7 @@
    "party": "R",
    "county": "Forsyth County",
    "url": "https://www.ncleg.gov/Members/Biography/H/775",
-   "current": true,
+   "current": false,
    "terms": {
     "2025rs": {
      "d": "74",
@@ -3426,7 +4363,8 @@
     "Joint Legislative Administrative Procedure Oversight Committee",
     "Joint Legislative Elections Oversight Committee"
    ],
-   "details_checked": "2026-12-31"
+   "details_checked": "2026-12-31",
+   "left": "2027-01-01"
   },
   {
    "id": "h646",
@@ -3439,7 +4377,7 @@
    "party": "R",
    "county": "Forsyth County",
    "url": "https://www.ncleg.gov/Members/Biography/H/646",
-   "current": true,
+   "current": false,
    "terms": {
     "2025rs": {
      "d": "75",
@@ -3473,7 +4411,68 @@
     "Joint Legislative Oversight Committee on Health and Human Services (Co-Chair)",
     "Joint Legislative Oversight Committee on Medicaid (Co-Chair)"
    ],
-   "details_checked": "2026-12-31"
+   "details_checked": "2026-12-31",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "h1032",
+   "ch": "h",
+   "first_seen": "2027-01-01",
+   "pid": "1032",
+   "name": "Jen Wiles",
+   "last": "Wiles",
+   "d": "75",
+   "party": "D",
+   "county": "Forsyth County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/1032",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "75",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "Wiles"
+   },
+   "phone": "919-733-5747",
+   "leader": null,
+   "role": "",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
+  },
+  {
+   "id": "h1015",
+   "ch": "h",
+   "first_seen": "2027-01-01",
+   "pid": "1015",
+   "name": "Greg Edds",
+   "last": "Edds",
+   "d": "76",
+   "party": "R",
+   "county": "Rowan County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/1015",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "76",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "Edds"
+   },
+   "phone": "919-733-5784",
+   "leader": null,
+   "role": "",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
   },
   {
    "id": "h630",
@@ -3486,7 +4485,7 @@
    "party": "R",
    "county": "Rowan County",
    "url": "https://www.ncleg.gov/Members/Biography/H/630",
-   "current": true,
+   "current": false,
    "terms": {
     "2025rs": {
      "d": "76",
@@ -3525,7 +4524,8 @@
     "Joint Legislative Oversight Committee on Unemployment Insurance (Vice Chair)",
     "Joint Legislative Oversight Committee on the North Carolina State Lottery"
    ],
-   "details_checked": "2026-12-31"
+   "details_checked": "2026-12-31",
+   "left": "2027-01-01"
   },
   {
    "id": "h53",
@@ -3544,10 +4544,16 @@
      "d": "77",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "77",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Howard"
+    "2025rs": "Howard",
+    "2027rs": "Howard"
    },
    "phone": "919-733-5904",
    "room": "Rm. 302",
@@ -3557,8 +4563,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Energy and Public Utilities",
     "Finance (Senior Chairman)",
@@ -3589,10 +4595,16 @@
      "d": "78",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "78",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "N. Jackson"
+    "2025rs": "N. Jackson",
+    "2027rs": "N. Jackson"
    },
    "phone": "919-715-4946",
    "room": "Rm. 406",
@@ -3602,8 +4614,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture and Environment",
     "Energy and Public Utilities (Vice Chairman)",
@@ -3618,6 +4630,36 @@
    "details_checked": "2026-12-31"
   },
   {
+   "id": "h1006",
+   "ch": "h",
+   "first_seen": "2027-01-01",
+   "pid": "1006",
+   "name": "Darren Armstrong",
+   "last": "Armstrong",
+   "d": "79",
+   "party": "R",
+   "county": "Beaufort, Dare, Hyde, Pamlico counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/1006",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "79",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "Armstrong"
+   },
+   "phone": "919-733-5881",
+   "leader": null,
+   "role": "",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
+  },
+  {
    "id": "h749",
    "ch": "h",
    "first_seen": "2026-12-08",
@@ -3628,7 +4670,7 @@
    "party": "R",
    "county": "Beaufort, Dare, Hyde, Pamlico counties",
    "url": "https://www.ncleg.gov/Members/Biography/H/749",
-   "current": true,
+   "current": false,
    "terms": {
     "2025rs": {
      "d": "79",
@@ -3662,7 +4704,8 @@
     "Joint Legislative Oversight Committee on Justice and Public Safety",
     "Revenue Laws Study Committee (Vice Chair)"
    ],
-   "details_checked": "2026-12-31"
+   "details_checked": "2026-12-31",
+   "left": "2027-01-01"
   },
   {
    "id": "h687",
@@ -3681,10 +4724,16 @@
      "d": "80",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "80",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Watford"
+    "2025rs": "Watford",
+    "2027rs": "Watford"
    },
    "phone": "919-715-2526",
    "room": "Rm. 632",
@@ -3694,8 +4743,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture and Environment",
     "Energy and Public Utilities",
@@ -3726,10 +4775,16 @@
      "d": "81",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "81",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Potts"
+    "2025rs": "Potts",
+    "2027rs": "Potts"
    },
    "phone": "919-715-0873",
    "room": "Rm. 307B1",
@@ -3739,8 +4794,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations (Vice Chairman)",
     "Appropriations, Health and Human Services (Chairman)",
@@ -3758,6 +4813,36 @@
    "details_checked": "2026-12-31"
   },
   {
+   "id": "h1010",
+   "ch": "h",
+   "first_seen": "2027-01-01",
+   "pid": "1010",
+   "name": "Christopher A. Bishopp",
+   "last": "Bishopp",
+   "d": "82",
+   "party": "D",
+   "county": "Cabarrus County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/1010",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "82",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "Bishopp"
+   },
+   "phone": "919-733-5861",
+   "leader": null,
+   "role": "",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
+  },
+  {
    "id": "h828",
    "ch": "h",
    "first_seen": "2026-12-08",
@@ -3768,7 +4853,7 @@
    "party": "R",
    "county": "Cabarrus County",
    "url": "https://www.ncleg.gov/Members/Biography/H/828",
-   "current": true,
+   "current": false,
    "terms": {
     "2025rs": {
      "d": "82",
@@ -3799,7 +4884,8 @@
     "Regulatory Reform",
     "Transportation"
    ],
-   "details_checked": "2026-12-31"
+   "details_checked": "2026-12-31",
+   "left": "2027-01-01"
   },
   {
    "id": "h830",
@@ -3818,10 +4904,16 @@
      "d": "83",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "83",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Campbell"
+    "2025rs": "Campbell",
+    "2027rs": "Campbell"
    },
    "phone": "919-715-2009",
    "room": "Rm. 306C",
@@ -3831,8 +4923,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations",
     "Appropriations, Health and Human Services",
@@ -3865,10 +4957,16 @@
      "d": "84",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "84",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "McNeely"
+    "2025rs": "McNeely",
+    "2027rs": "McNeely"
    },
    "phone": "919-733-5661",
    "room": "Rm. 606",
@@ -3878,8 +4976,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture and Environment (Chairman)",
     "Appropriations",
@@ -3912,10 +5010,16 @@
      "d": "85",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "85",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Greene"
+    "2025rs": "Greene",
+    "2027rs": "Greene"
    },
    "phone": "919-733-5862",
    "room": "Rm. 306B1",
@@ -3925,8 +5029,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations (Vice Chairman)",
     "Appropriations, Justice and Public Safety (Chairman)",
@@ -3956,10 +5060,16 @@
      "d": "86",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "86",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Blackwell"
+    "2025rs": "Blackwell",
+    "2027rs": "Blackwell"
    },
    "phone": "919-733-5805",
    "room": "Rm. 541",
@@ -3969,8 +5079,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations (Chairman)",
     "Appropriations, Education (Vice Chairman)",
@@ -4006,12 +5116,18 @@
      "d": "87",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "87",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "D. Hall"
+    "2025rs": "D. Hall",
+    "2027rs": "D. Hall"
    },
-   "phone": "919-733-3451",
+   "phone": "919-733-5931",
    "room": "Rm. 2304",
    "office": [
     "16 West Jones Street, Rm. 2304",
@@ -4019,8 +5135,8 @@
    ],
    "leader": "h",
    "role": "Speaker of the House",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Joint Legislative Commission on Governmental Operations (Co-Chair)",
     "Legislative Research Commission (Co-Chair)",
@@ -4046,10 +5162,16 @@
      "d": "88",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "88",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Belk"
+    "2025rs": "Belk",
+    "2027rs": "Belk"
    },
    "phone": "919-733-5607",
    "room": "Rm. 1313",
@@ -4059,8 +5181,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations",
     "Appropriations, Transportation",
@@ -4090,10 +5212,16 @@
      "d": "89",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "89",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Setzer"
+    "2025rs": "Setzer",
+    "2027rs": "Setzer"
    },
    "phone": "919-733-4948",
    "room": "Rm. 2204",
@@ -4103,8 +5231,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Energy and Public Utilities",
     "Ethics",
@@ -4136,10 +5264,16 @@
      "d": "90",
      "from": "2026-06-23",
      "to": ""
+    },
+    "2027rs": {
+     "d": "90",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Kiger"
+    "2025rs": "Kiger",
+    "2027rs": "Kiger"
    },
    "phone": "919-715-1883",
    "room": "Rm. 418A",
@@ -4149,8 +5283,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [],
    "details_checked": "2026-12-24"
   },
@@ -4203,10 +5337,16 @@
      "d": "91",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "91",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "K. Hall"
+    "2025rs": "K. Hall",
+    "2027rs": "K. Hall"
    },
    "phone": "919-733-5609",
    "room": "Rm. 305",
@@ -4216,8 +5356,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture and Environment",
     "Appropriations (Senior Chairman)",
@@ -4251,10 +5391,16 @@
      "d": "92",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "92",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "T. Brown"
+    "2025rs": "T. Brown",
+    "2027rs": "T. Brown"
    },
    "phone": "919-733-5654",
    "room": "Rm. 509",
@@ -4264,8 +5410,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations",
     "Appropriations, Transportation",
@@ -4288,7 +5434,7 @@
    "party": "R",
    "county": "Alleghany, Ashe, Watauga counties",
    "url": "https://www.ncleg.gov/Members/Biography/H/772",
-   "current": true,
+   "current": false,
    "terms": {
     "2025rs": {
      "d": "93",
@@ -4323,7 +5469,38 @@
     "Joint Legislative Transportation Oversight Committee (Advisory Member)",
     "Joint Legislative Oversight Committee on Information Technology"
    ],
-   "details_checked": "2026-12-25"
+   "details_checked": "2026-12-25",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "h1031",
+   "ch": "h",
+   "first_seen": "2027-01-01",
+   "pid": "1031",
+   "name": "Charlie Wallin",
+   "last": "Wallin",
+   "d": "93",
+   "party": "D",
+   "county": "Alleghany, Ashe, Watauga counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/1031",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "93",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "Wallin"
+   },
+   "phone": "919-733-7727",
+   "leader": null,
+   "role": "",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
   },
   {
    "id": "h825",
@@ -4342,10 +5519,16 @@
      "d": "94",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "94",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Eddins"
+    "2025rs": "Eddins",
+    "2027rs": "Eddins"
    },
    "phone": "919-733-5935",
    "room": "Rm. 2219",
@@ -4355,8 +5538,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture and Environment",
     "Appropriations",
@@ -4386,10 +5569,16 @@
      "d": "95",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "95",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Carver"
+    "2025rs": "Carver",
+    "2027rs": "T. Carver"
    },
    "phone": "919-733-5741",
    "room": "Rm. 603",
@@ -4399,8 +5588,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Finance",
     "Higher Education",
@@ -4427,10 +5616,16 @@
      "d": "96",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "96",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Adams"
+    "2025rs": "Adams",
+    "2027rs": "Adams"
    },
    "phone": "919-733-5988",
    "room": "Rm. 2207",
@@ -4440,8 +5635,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations",
     "Appropriations, Transportation",
@@ -4474,10 +5669,16 @@
      "d": "97",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "97",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Rhyne"
+    "2025rs": "Rhyne",
+    "2027rs": "Rhyne"
    },
    "phone": "919-733-5782",
    "room": "Rm. 531",
@@ -4487,8 +5688,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations",
     "Appropriations, Health and Human Services",
@@ -4520,10 +5721,16 @@
      "d": "98",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "98",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Helfrich"
+    "2025rs": "Helfrich",
+    "2027rs": "Helfrich"
    },
    "phone": "919-733-5828",
    "room": "Rm. 1019",
@@ -4533,8 +5740,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations",
     "Appropriations, Transportation",
@@ -4542,6 +5749,36 @@
     "Homeland Security and Military and Veterans Affairs"
    ],
    "details_checked": "2026-12-25"
+  },
+  {
+   "id": "h1020",
+   "ch": "h",
+   "first_seen": "2027-01-01",
+   "pid": "1020",
+   "name": "Veleria M. Levy",
+   "last": "Levy",
+   "d": "99",
+   "party": "D",
+   "county": "Mecklenburg County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/1020",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "99",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "Levy"
+   },
+   "phone": "919-733-5606",
+   "leader": null,
+   "role": "",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
   },
   {
    "id": "h752",
@@ -4554,7 +5791,7 @@
    "party": "U",
    "county": "Mecklenburg County",
    "url": "https://www.ncleg.gov/Members/Biography/H/752",
-   "current": true,
+   "current": false,
    "terms": {
     "2025rs": {
      "d": "99",
@@ -4586,7 +5823,8 @@
     "Insurance",
     "Joint Legislative Oversight Committee on Capital Improvements"
    ],
-   "details_checked": "2026-12-25"
+   "details_checked": "2026-12-25",
+   "left": "2027-01-01"
   },
   {
    "id": "h829",
@@ -4605,10 +5843,16 @@
      "d": "100",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "100",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Greenfield"
+    "2025rs": "Greenfield",
+    "2027rs": "Greenfield"
    },
    "phone": "919-715-0706",
    "room": "Rm. 2121",
@@ -4618,8 +5862,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture and Environment",
     "Appropriations",
@@ -4645,10 +5889,16 @@
      "d": "101",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "101",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Logan"
+    "2025rs": "Logan",
+    "2027rs": "Logan"
    },
    "phone": "919-715-2530",
    "room": "Rm. 503",
@@ -4658,8 +5908,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations",
     "Appropriations, Capital and Information Technology",
@@ -4689,10 +5939,16 @@
      "d": "102",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "102",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Carney"
+    "2025rs": "Carney",
+    "2027rs": "Carney"
    },
    "phone": "919-733-5827",
    "room": "Rm. 1221",
@@ -4702,8 +5958,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Energy and Public Utilities",
     "Ethics",
@@ -4740,10 +5996,16 @@
      "d": "103",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "103",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Budd"
+    "2025rs": "Budd",
+    "2027rs": "Budd"
    },
    "phone": "919-733-5800",
    "room": "Rm. 1015",
@@ -4753,8 +6015,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations",
     "Appropriations, Transportation",
@@ -4783,10 +6045,16 @@
      "d": "104",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "104",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Lofton"
+    "2025rs": "Lofton",
+    "2027rs": "Lofton"
    },
    "phone": "919-715-3009",
    "room": "Rm. 1309",
@@ -4796,8 +6064,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture and Environment",
     "Commerce and Economic Development",
@@ -4821,7 +6089,7 @@
    "party": "R",
    "county": "Mecklenburg County",
    "url": "https://www.ncleg.gov/Members/Biography/H/817",
-   "current": true,
+   "current": false,
    "terms": {
     "2025rs": {
      "d": "105",
@@ -4855,7 +6123,38 @@
     "Rules, Calendar, and Operations of the House (Vice Chairman)",
     "Joint Legislative Education Oversight Committee (Co-Chair)"
    ],
-   "details_checked": "2026-12-25"
+   "details_checked": "2026-12-25",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "h1037",
+   "ch": "h",
+   "first_seen": "2027-01-01",
+   "pid": "1037",
+   "name": "Ken McCool",
+   "last": "McCool",
+   "d": "105",
+   "party": "D",
+   "county": "Mecklenburg County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/1037",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "105",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "McCool"
+   },
+   "phone": "919-733-5886",
+   "leader": null,
+   "role": "",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
   },
   {
    "id": "h642",
@@ -4868,7 +6167,7 @@
    "party": "U",
    "county": "Mecklenburg County",
    "url": "https://www.ncleg.gov/Members/Biography/H/642",
-   "current": true,
+   "current": false,
    "terms": {
     "2025rs": {
      "d": "106",
@@ -4911,7 +6210,38 @@
     "Joint Legislative Oversight Committee on Health and Human Services (Co-Chair)",
     "Joint Legislative Oversight Committee on Medicaid"
    ],
-   "details_checked": "2026-12-25"
+   "details_checked": "2026-12-25",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "h1027",
+   "ch": "h",
+   "first_seen": "2027-01-01",
+   "pid": "1027",
+   "name": "Rodney Sadler, PhD",
+   "last": "Sadler",
+   "d": "106",
+   "party": "D",
+   "county": "Mecklenburg County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/1027",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "106",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "Sadler"
+   },
+   "phone": "919-733-5807",
+   "leader": null,
+   "role": "",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
   },
   {
    "id": "h836",
@@ -4930,10 +6260,16 @@
      "d": "107",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "107",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Dew"
+    "2025rs": "Dew",
+    "2027rs": "Dew"
    },
    "phone": "919-733-5778",
    "room": "Rm. 1021",
@@ -4943,8 +6279,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Education - K-12",
     "Finance",
@@ -4971,10 +6307,16 @@
      "d": "108",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "108",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Torbett"
+    "2025rs": "Torbett",
+    "2027rs": "Torbett"
    },
    "phone": "919-733-5868",
    "room": "Rm. 538",
@@ -4984,8 +6326,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations (Vice Chairman)",
     "Appropriations, General Government (Chairman)",
@@ -5002,6 +6344,36 @@
    "details_checked": "2026-12-25"
   },
   {
+   "id": "h1012",
+   "ch": "h",
+   "first_seen": "2027-01-01",
+   "pid": "1012",
+   "name": "Mark D. Carver",
+   "last": "Carver",
+   "d": "109",
+   "party": "D",
+   "county": "Gaston County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/1012",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "109",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "M. Carver"
+   },
+   "phone": "919-733-5809",
+   "leader": null,
+   "role": "",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
+  },
+  {
    "id": "h788",
    "ch": "h",
    "first_seen": "2026-12-08",
@@ -5012,7 +6384,7 @@
    "party": "R",
    "county": "Gaston County",
    "url": "https://www.ncleg.gov/Members/Biography/H/788",
-   "current": true,
+   "current": false,
    "terms": {
     "2025rs": {
      "d": "109",
@@ -5045,7 +6417,8 @@
     "North Carolina Child Fatality Task Force",
     "Joint Legislative Oversight Committee on General Government (Co-Chair)"
    ],
-   "details_checked": "2026-12-25"
+   "details_checked": "2026-12-25",
+   "left": "2027-01-01"
   },
   {
    "id": "h618",
@@ -5058,7 +6431,7 @@
    "party": "R",
    "county": "Cleveland, Gaston counties",
    "url": "https://www.ncleg.gov/Members/Biography/H/618",
-   "current": true,
+   "current": false,
    "terms": {
     "2025rs": {
      "d": "110",
@@ -5089,7 +6462,38 @@
     "Joint Legislative Commission on Governmental Operations",
     "Joint Legislative Oversight Committee on Capital Improvements (Co-Chair)"
    ],
-   "details_checked": "2026-12-25"
+   "details_checked": "2026-12-25",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "h1024",
+   "ch": "h",
+   "first_seen": "2027-01-01",
+   "pid": "1024",
+   "name": "Caroline Eason Rhoten",
+   "last": "Rhoten",
+   "d": "110",
+   "party": "R",
+   "county": "Cleveland, Gaston counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/1024",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "110",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "Rhoten"
+   },
+   "phone": "919-715-2002",
+   "leader": null,
+   "role": "",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
   },
   {
    "id": "h841",
@@ -5108,10 +6512,16 @@
      "d": "111",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "111",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Scott"
+    "2025rs": "Scott",
+    "2027rs": "Scott"
    },
    "phone": "919-733-4838",
    "room": "Rm. 610",
@@ -5121,8 +6531,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Alcoholic Beverage Control",
     "Federal Relations and American Indian Affairs",
@@ -5153,10 +6563,16 @@
      "d": "112",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "112",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Lopez"
+    "2025rs": "Lopez",
+    "2027rs": "Lopez"
    },
    "phone": "919-733-5749",
    "room": "Rm. 1325",
@@ -5166,8 +6582,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Finance",
     "Housing and Development",
@@ -5192,10 +6608,16 @@
      "d": "113",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "113",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Johnson"
+    "2025rs": "Johnson",
+    "2027rs": "Johnson"
    },
    "phone": "919-715-4466",
    "room": "Rm. 529",
@@ -5205,8 +6627,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations (Vice Chairman)",
     "Appropriations, Capital and Information Technology (Chairman)",
@@ -5241,10 +6663,16 @@
      "d": "114",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "114",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Ager"
+    "2025rs": "Ager",
+    "2027rs": "Ager"
    },
    "phone": "919-715-2013",
    "room": "Rm. 504",
@@ -5254,8 +6682,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture and Environment",
     "Emergency Management and Disaster Recovery",
@@ -5287,10 +6715,16 @@
      "d": "115",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "115",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Prather"
+    "2025rs": "Prather",
+    "2027rs": "Prather"
    },
    "phone": "919-733-5746",
    "room": "Rm. 1301",
@@ -5300,8 +6734,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations",
     "Appropriations, Education",
@@ -5330,10 +6764,16 @@
      "d": "116",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "116",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Turner"
+    "2025rs": "Turner",
+    "2027rs": "Turner"
    },
    "phone": "919-715-3012",
    "room": "Rm. 1303",
@@ -5343,8 +6783,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Alcoholic Beverage Control",
     "Appropriations",
@@ -5368,7 +6808,7 @@
    "party": "R",
    "county": "Henderson County",
    "url": "https://www.ncleg.gov/Members/Biography/H/820",
-   "current": true,
+   "current": false,
    "terms": {
     "2025rs": {
      "d": "117",
@@ -5400,7 +6840,38 @@
     "Joint Legislative Commission on Governmental Operations",
     "Joint Legislative Oversight Committee on Capital Improvements"
    ],
-   "details_checked": "2026-12-25"
+   "details_checked": "2026-12-25",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "h1026",
+   "ch": "h",
+   "first_seen": "2027-01-01",
+   "pid": "1026",
+   "name": "Lynne Russo",
+   "last": "Russo",
+   "d": "117",
+   "party": "D",
+   "county": "Henderson County",
+   "url": "https://www.ncleg.gov/Members/Biography/H/1026",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "117",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "Russo"
+   },
+   "phone": "919-733-5956",
+   "leader": null,
+   "role": "",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
   },
   {
    "id": "h773",
@@ -5413,7 +6884,7 @@
    "party": "R",
    "county": "Haywood, Madison counties",
    "url": "https://www.ncleg.gov/Members/Biography/H/773",
-   "current": true,
+   "current": false,
    "terms": {
     "2025rs": {
      "d": "118",
@@ -5446,7 +6917,68 @@
     "Joint Legislative Emergency Management Oversight Committee (Co-Chair)",
     "Governmental Operations, Subcommittee on Hurricane Response and Recovery"
    ],
-   "details_checked": "2026-12-25"
+   "details_checked": "2026-12-25",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "h1025",
+   "ch": "h",
+   "first_seen": "2027-01-01",
+   "pid": "1025",
+   "name": "Jimmy Rogers",
+   "last": "Rogers",
+   "d": "118",
+   "party": "R",
+   "county": "Haywood, Madison counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/1025",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "118",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "Rogers"
+   },
+   "phone": "919-733-5732",
+   "leader": null,
+   "role": "",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
+  },
+  {
+   "id": "h1011",
+   "ch": "h",
+   "first_seen": "2027-01-01",
+   "pid": "1011",
+   "name": "Mark R. Burrows",
+   "last": "Burrows",
+   "d": "119",
+   "party": "D",
+   "county": "Jackson, Swain, Transylvania counties",
+   "url": "https://www.ncleg.gov/Members/Biography/H/1011",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "119",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "Burrows"
+   },
+   "phone": "919-715-3005",
+   "leader": null,
+   "role": "",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
   },
   {
    "id": "h715",
@@ -5491,7 +7023,7 @@
    "party": "R",
    "county": "Jackson, Swain, Transylvania counties",
    "url": "https://www.ncleg.gov/Members/Biography/H/1003",
-   "current": true,
+   "current": false,
    "terms": {
     "2025rs": {
      "d": "119",
@@ -5520,7 +7052,8 @@
     "Health",
     "Higher Education"
    ],
-   "details_checked": "2026-12-25"
+   "details_checked": "2026-12-25",
+   "left": "2027-01-01"
   },
   {
    "id": "h771",
@@ -5539,10 +7072,16 @@
      "d": "120",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "120",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Gillespie"
+    "2025rs": "Gillespie",
+    "2027rs": "Gillespie"
    },
    "phone": "919-733-5859",
    "room": "Rm. 1227",
@@ -5552,8 +7091,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture and Environment (Chairman)",
     "Appropriations (Vice Chairman)",
@@ -5622,10 +7161,16 @@
      "d": "1",
      "from": "2026-09-03",
      "to": ""
+    },
+    "2027rs": {
+     "d": "1",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Tillett"
+    "2025rs": "Tillett",
+    "2027rs": "Tillett"
    },
    "phone": "(919) 715-8293",
    "room": "Rm. 629",
@@ -5635,8 +7180,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [],
    "details_checked": "2026-12-26"
   },
@@ -5657,10 +7202,16 @@
      "d": "2",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "2",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Sanderson"
+    "2025rs": "Sanderson",
+    "2027rs": "Sanderson"
    },
    "phone": "(919) 733-5706",
    "room": "Rm. 309",
@@ -5670,8 +7221,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture, Energy, and Environment (Chairman)",
     "Appropriations on Agriculture, Natural, and Economic Resources (Chairman)",
@@ -5708,10 +7259,16 @@
      "d": "3",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "3",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Brinson"
+    "2025rs": "Brinson",
+    "2027rs": "Brinson"
    },
    "phone": "(919) 733-5621",
    "room": "Rm. 2115",
@@ -5721,8 +7278,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture, Energy, and Environment",
     "Appropriations on Agriculture, Natural, and Economic Resources",
@@ -5787,6 +7344,33 @@
    "left": "2026-12-16"
   },
   {
+   "id": "s1005",
+   "ch": "s",
+   "first_seen": "2027-01-01",
+   "pid": "1005",
+   "name": "Jess Rivera",
+   "last": "Rivera",
+   "d": "4",
+   "party": "D",
+   "county": "Greene, Wayne, Wilson counties",
+   "url": "https://www.ncleg.gov/Members/Biography/S/1005",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "4",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "Rivera"
+   },
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
+  },
+  {
    "id": "s447",
    "ch": "s",
    "first_seen": "2026-12-08",
@@ -5803,10 +7387,16 @@
      "d": "5",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "5",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Smith"
+    "2025rs": "Smith",
+    "2027rs": "Smith"
    },
    "phone": "(919) 715-8363",
    "room": "Rm. 1113",
@@ -5816,8 +7406,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture, Energy, and Environment",
     "Appropriations on Agriculture, Natural, and Economic Resources",
@@ -5848,10 +7438,16 @@
      "d": "6",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "6",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Lazzara"
+    "2025rs": "Lazzara",
+    "2027rs": "Lazzara"
    },
    "phone": "(919) 715-3034",
    "room": "Rm. 300-C",
@@ -5861,8 +7457,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations on Department of Transportation (Chairman)",
     "Finance",
@@ -5881,6 +7477,34 @@
    "details_checked": "2026-12-26"
   },
   {
+   "id": "s1006",
+   "ch": "s",
+   "first_seen": "2027-01-01",
+   "pid": "1006",
+   "name": "Jessica Bichler",
+   "last": "Bichler",
+   "d": "7",
+   "party": "D",
+   "county": "New Hanover County",
+   "url": "https://www.ncleg.gov/Members/Biography/S/1006",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "7",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "Bichler"
+   },
+   "phone": "(919) 715-2525",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
+  },
+  {
    "id": "s387",
    "ch": "s",
    "first_seen": "2026-12-08",
@@ -5891,7 +7515,7 @@
    "party": "R",
    "county": "New Hanover County",
    "url": "https://www.ncleg.gov/Members/Biography/S/387",
-   "current": true,
+   "current": false,
    "terms": {
     "2025rs": {
      "d": "7",
@@ -5928,7 +7552,8 @@
     "Joint Legislative Oversight Committee on the North Carolina State Lottery (Co-Chair)",
     "Joint Legislative Oversight Committee on Capital Improvements"
    ],
-   "details_checked": "2026-12-26"
+   "details_checked": "2026-12-26",
+   "left": "2027-01-01"
   },
   {
    "id": "s303",
@@ -5947,10 +7572,16 @@
      "d": "8",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "8",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Rabon"
+    "2025rs": "Rabon",
+    "2027rs": "Rabon"
    },
    "phone": "(919) 733-5963",
    "room": "Rm. 2010",
@@ -5960,8 +7591,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture, Energy, and Environment",
     "Appropriations on Department of Transportation (Chairman)",
@@ -5998,10 +7629,16 @@
      "d": "9",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "9",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Jackson"
+    "2025rs": "Jackson",
+    "2027rs": "Jackson"
    },
    "phone": "(919) 733-5705",
    "room": "Rm. 2022",
@@ -6011,8 +7648,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture, Energy, and Environment (Chairman)",
     "Appropriations/Base Budget (Chairman)",
@@ -6052,10 +7689,16 @@
      "d": "10",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "10",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Sawrey"
+    "2025rs": "Sawrey",
+    "2027rs": "Sawrey"
    },
    "phone": "(919) 715-3040",
    "room": "Rm. 521",
@@ -6065,8 +7708,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations on Health and Human Services (Chairman)",
     "Appropriations/Base Budget",
@@ -6093,7 +7736,7 @@
    "party": "R",
    "county": "Franklin, Nash, Vance counties",
    "url": "https://www.ncleg.gov/Members/Biography/S/427",
-   "current": true,
+   "current": false,
    "terms": {
     "2025rs": {
      "d": "11",
@@ -6131,7 +7774,36 @@
     "Joint Legislative Oversight Committee on Agriculture and Natural and Economic Resources (Vice Chair)",
     "Governmental Operations, Subcommittee on Prisons"
    ],
-   "details_checked": "2026-12-26"
+   "details_checked": "2026-12-26",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "s1004",
+   "ch": "s",
+   "first_seen": "2027-01-01",
+   "pid": "1004",
+   "name": "James D. Gailliard",
+   "last": "Gailliard",
+   "d": "11",
+   "party": "D",
+   "county": "Franklin, Nash, Vance counties",
+   "url": "https://www.ncleg.gov/Members/Biography/S/1004",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "11",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "Gailliard"
+   },
+   "phone": "(919) 715-3030",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
   },
   {
    "id": "s412",
@@ -6150,10 +7822,16 @@
      "d": "12",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "12",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Burgin"
+    "2025rs": "Burgin",
+    "2027rs": "Burgin"
    },
    "phone": "(919) 733-5748",
    "room": "Rm. 620",
@@ -6163,8 +7841,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture, Energy, and Environment",
     "Appropriations on Health and Human Services (Chairman)",
@@ -6200,10 +7878,16 @@
      "d": "13",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "13",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Grafstein"
+    "2025rs": "Grafstein",
+    "2027rs": "Grafstein"
    },
    "phone": "(919) 733-9349",
    "room": "Rm. 1119",
@@ -6213,8 +7897,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture, Energy, and Environment",
     "Appropriations on Justice and Public Safety",
@@ -6245,10 +7929,16 @@
      "d": "14",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "14",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Blue"
+    "2025rs": "Blue",
+    "2027rs": "Blue"
    },
    "phone": "(919) 733-5752",
    "room": "Rm. 1129",
@@ -6258,8 +7948,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations on Health and Human Services",
     "Appropriations/Base Budget",
@@ -6293,10 +7983,16 @@
      "d": "15",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "15",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Chaudhuri"
+    "2025rs": "Chaudhuri",
+    "2027rs": "Chaudhuri"
    },
    "phone": "(919) 715-6400",
    "room": "Rm. 1117",
@@ -6306,8 +8002,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture, Energy, and Environment",
     "Appropriations on Education/Higher Education",
@@ -6338,10 +8034,16 @@
      "d": "16",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "16",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Adcock"
+    "2025rs": "Adcock",
+    "2027rs": "Adcock"
    },
    "phone": "(919) 715-3036",
    "room": "Rm. 1104",
@@ -6351,8 +8053,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations on Health and Human Services",
     "Commerce and Insurance",
@@ -6384,10 +8086,16 @@
      "d": "17",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "17",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Batch"
+    "2025rs": "Batch",
+    "2027rs": "Batch"
    },
    "phone": "(919) 733-5653",
    "room": "Rm. 1026",
@@ -6397,8 +8105,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations on Justice and Public Safety",
     "Appropriations/Base Budget",
@@ -6464,10 +8172,16 @@
      "d": "18",
      "from": "2026-05-21",
      "to": ""
+    },
+    "2027rs": {
+     "d": "18",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Fatmi"
+    "2025rs": "Fatmi",
+    "2027rs": "Fatmi"
    },
    "phone": "(919) 733-5850",
    "room": "Rm. 1419",
@@ -6477,8 +8191,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations on General Government and Information Technology",
     "Judiciary",
@@ -6504,10 +8218,16 @@
      "d": "19",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "19",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Applewhite"
+    "2025rs": "Applewhite",
+    "2027rs": "Applewhite"
    },
    "phone": "(919) 733-5776",
    "room": "Rm. 516",
@@ -6517,8 +8237,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations on Education/Higher Education",
     "Appropriations/Base Budget",
@@ -6548,10 +8268,16 @@
      "d": "20",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "20",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Murdock"
+    "2025rs": "Murdock",
+    "2027rs": "Murdock"
    },
    "phone": "(919) 733-4599",
    "room": "Rm. 1118",
@@ -6561,8 +8287,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture, Energy, and Environment",
     "Appropriations on Department of Transportation",
@@ -6592,10 +8318,16 @@
      "d": "21",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "21",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "McInnis"
+    "2025rs": "McInnis",
+    "2027rs": "McInnis"
    },
    "phone": "(919) 733-5953",
    "room": "Rm. 314",
@@ -6605,8 +8337,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture, Energy, and Environment",
     "Commerce and Insurance",
@@ -6642,10 +8374,16 @@
      "d": "22",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "22",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Chitlik"
+    "2025rs": "Chitlik",
+    "2027rs": "Chitlik"
    },
    "phone": "(919) 733-4809",
    "room": "Rm. 1111",
@@ -6655,8 +8393,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations on Education/Higher Education",
     "Education/Higher Education",
@@ -6684,10 +8422,16 @@
      "d": "23",
      "from": "2026-04-10",
      "to": ""
+    },
+    "2027rs": {
+     "d": "23",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Garson"
+    "2025rs": "Garson",
+    "2027rs": "Garson"
    },
    "phone": "(919) 733-5804",
    "room": "Rm. 1121",
@@ -6697,8 +8441,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations on General Government and Information Technology",
     "Commerce and Insurance",
@@ -6756,10 +8500,16 @@
      "d": "24",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "24",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Britt"
+    "2025rs": "Britt",
+    "2027rs": "Britt"
    },
    "phone": "(919) 733-5651",
    "room": "Rm. 523",
@@ -6769,8 +8519,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations on Justice and Public Safety (Chairman)",
     "Appropriations/Base Budget",
@@ -6806,10 +8556,16 @@
      "d": "25",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "25",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Galey"
+    "2025rs": "Galey",
+    "2027rs": "Galey"
    },
    "phone": "(919) 301-1446",
    "room": "Rm. 311",
@@ -6819,8 +8575,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations on Health and Human Services (Chairman)",
     "Appropriations/Base Budget",
@@ -6852,7 +8608,7 @@
    "party": "R",
    "county": "Guilford, Rockingham counties",
    "url": "https://www.ncleg.gov/Members/Biography/S/64",
-   "current": true,
+   "current": false,
    "terms": {
     "2025rs": {
      "d": "26",
@@ -6869,8 +8625,8 @@
     "16 West Jones Street, Rm. 2007",
     "Raleigh, NC 27601"
    ],
-   "leader": "s",
-   "role": "President Pro Tempore of the Senate",
+   "leader": null,
+   "role": "",
    "last_seen": "2026-12-31",
    "photo_for": "2025rs",
    "committees": [
@@ -6878,7 +8634,36 @@
     "Legislative Research Commission (Ex Officio)",
     "Legislative Services Commission"
    ],
-   "details_checked": "2026-12-26"
+   "details_checked": "2026-12-26",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "s1007",
+   "ch": "s",
+   "first_seen": "2027-01-01",
+   "pid": "1007",
+   "name": "Sam Page",
+   "last": "Page",
+   "d": "26",
+   "party": "R",
+   "county": "Guilford, Rockingham counties",
+   "url": "https://www.ncleg.gov/Members/Biography/S/1007",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "26",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "Page"
+   },
+   "phone": "(919) 733-5708",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
   },
   {
    "id": "s414",
@@ -6897,10 +8682,16 @@
      "d": "27",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "27",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Garrett"
+    "2025rs": "Garrett",
+    "2027rs": "Garrett"
    },
    "phone": "(919) 733-5856",
    "room": "Rm. 1109",
@@ -6910,8 +8701,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture, Energy, and Environment",
     "Appropriations on Department of Transportation",
@@ -6942,10 +8733,16 @@
      "d": "28",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "28",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Robinson"
+    "2025rs": "Robinson",
+    "2027rs": "Robinson"
    },
    "phone": "(919) 715-3042",
    "room": "Rm. 1028",
@@ -6955,8 +8752,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations on Health and Human Services",
     "Appropriations/Base Budget",
@@ -6991,10 +8788,16 @@
      "d": "29",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "29",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Craven"
+    "2025rs": "Craven",
+    "2027rs": "Craven"
    },
    "phone": "(919) 733-5870",
    "room": "Rm. 2108",
@@ -7004,8 +8807,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture, Energy, and Environment",
     "Appropriations on Education/Higher Education",
@@ -7040,10 +8843,16 @@
      "d": "30",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "30",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Jarvis"
+    "2025rs": "Jarvis",
+    "2027rs": "Jarvis"
    },
    "phone": "(919) 733-5743",
    "room": "Rm. 525",
@@ -7053,8 +8862,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture, Energy, and Environment",
     "Appropriations on General Government and Information Technology",
@@ -7090,10 +8899,16 @@
      "d": "31",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "31",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Jones"
+    "2025rs": "Jones",
+    "2027rs": "Jones"
    },
    "phone": "(919) 733-7850",
    "room": "Rm. 2113",
@@ -7103,8 +8918,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations on Education/Higher Education",
     "Education/Higher Education",
@@ -7134,10 +8949,16 @@
      "d": "32",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "32",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Lowe"
+    "2025rs": "Lowe",
+    "2027rs": "Lowe"
    },
    "phone": "(919) 733-5620",
    "room": "Rm. 1127",
@@ -7147,8 +8968,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations on Agriculture, Natural, and Economic Resources",
     "Appropriations/Base Budget",
@@ -7180,10 +9001,16 @@
      "d": "33",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "33",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Ford"
+    "2025rs": "Ford",
+    "2027rs": "Ford"
    },
    "phone": "(919) 733-5665",
    "room": "Rm. 625",
@@ -7193,8 +9020,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations on General Government and Information Technology (Chairman)",
     "Appropriations/Base Budget",
@@ -7213,6 +9040,34 @@
    "details_checked": "2026-12-27"
   },
   {
+   "id": "s1008",
+   "ch": "s",
+   "first_seen": "2027-01-01",
+   "pid": "1008",
+   "name": "April Cook",
+   "last": "Cook",
+   "d": "34",
+   "party": "D",
+   "county": "Cabarrus County",
+   "url": "https://www.ncleg.gov/Members/Biography/S/1008",
+   "current": true,
+   "terms": {
+    "2027rs": {
+     "d": "34",
+     "from": "",
+     "to": ""
+    }
+   },
+   "short": {
+    "2027rs": "Cook"
+   },
+   "phone": "(919) 733-7223",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
+   "committees": [],
+   "details_checked": "2027-01-01"
+  },
+  {
    "id": "s455",
    "ch": "s",
    "first_seen": "2026-12-08",
@@ -7223,7 +9078,7 @@
    "party": "R",
    "county": "Cabarrus County",
    "url": "https://www.ncleg.gov/Members/Biography/S/455",
-   "current": true,
+   "current": false,
    "terms": {
     "2025rs": {
      "d": "34",
@@ -7253,7 +9108,8 @@
     "Joint Legislative Committee on Local Government",
     "Joint Legislative Oversight Committee on General Government"
    ],
-   "details_checked": "2026-12-27"
+   "details_checked": "2026-12-27",
+   "left": "2027-01-01"
   },
   {
    "id": "s402",
@@ -7304,10 +9160,16 @@
      "d": "35",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "35",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Johnson"
+    "2025rs": "Johnson",
+    "2027rs": "Johnson"
    },
    "phone": "(919) 733-7659",
    "room": "Rm. 310",
@@ -7317,8 +9179,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations on Agriculture, Natural, and Economic Resources (Chairman)",
     "Commerce and Insurance (Chairman)",
@@ -7353,10 +9215,16 @@
      "d": "36",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "36",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Settle"
+    "2025rs": "Settle",
+    "2027rs": "Settle"
    },
    "phone": "(919) 733-5742",
    "room": "Rm. 2117",
@@ -7366,8 +9234,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture, Energy, and Environment",
     "Appropriations on Agriculture, Natural, and Economic Resources",
@@ -7400,10 +9268,16 @@
      "d": "37",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "37",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Sawyer"
+    "2025rs": "Sawyer",
+    "2027rs": "Sawyer"
    },
    "phone": "(919) 715-3038",
    "room": "Rm. 312",
@@ -7413,8 +9287,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations on Department of Transportation (Chairman)",
     "Appropriations/Base Budget",
@@ -7448,10 +9322,16 @@
      "d": "38",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "38",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Mohammed"
+    "2025rs": "Mohammed",
+    "2027rs": "Mohammed"
    },
    "phone": "(919) 733-5955",
    "room": "Rm. 517",
@@ -7461,8 +9341,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations on Justice and Public Safety",
     "Elections",
@@ -7495,10 +9375,16 @@
      "d": "39",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "39",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Salvador"
+    "2025rs": "Salvador",
+    "2027rs": "Salvador"
    },
    "phone": "(919) 733-5655",
    "room": "Rm. 1120",
@@ -7508,8 +9394,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture, Energy, and Environment",
     "Appropriations on Agriculture, Natural, and Economic Resources",
@@ -7539,10 +9425,16 @@
      "d": "40",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "40",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Waddell"
+    "2025rs": "Waddell",
+    "2027rs": "Waddell"
    },
    "phone": "(919) 733-5650",
    "room": "Rm. 1106",
@@ -7552,8 +9444,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations on Education/Higher Education",
     "Appropriations/Base Budget",
@@ -7586,10 +9478,16 @@
      "d": "41",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "41",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Theodros"
+    "2025rs": "Theodros",
+    "2027rs": "Theodros"
    },
    "phone": "(919) 715-3050",
    "room": "Rm. 515",
@@ -7599,8 +9497,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations on Department of Transportation",
     "Education/Higher Education",
@@ -7629,10 +9527,16 @@
      "d": "42",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "42",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Bradley"
+    "2025rs": "Bradley",
+    "2027rs": "Bradley"
    },
    "phone": "(919) 715-8331",
    "room": "Rm. 518",
@@ -7642,8 +9546,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations on General Government and Information Technology",
     "Education/Higher Education",
@@ -7672,10 +9576,16 @@
      "d": "43",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "43",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Overcash"
+    "2025rs": "Overcash",
+    "2027rs": "Overcash"
    },
    "phone": "(919) 733-5734",
    "room": "Rm. 526",
@@ -7685,8 +9595,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations on Education/Higher Education (Chairman)",
     "Commerce and Insurance",
@@ -7718,10 +9628,16 @@
      "d": "44",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "44",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Alexander"
+    "2025rs": "Alexander",
+    "2027rs": "Alexander"
    },
    "phone": "(919) 715-0690",
    "room": "Rm. 621",
@@ -7731,8 +9647,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations on General Government and Information Technology (Chairman)",
     "Appropriations/Base Budget",
@@ -7768,10 +9684,16 @@
      "d": "45",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "45",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Hollo"
+    "2025rs": "Hollo",
+    "2027rs": "Hollo"
    },
    "phone": "(919) 733-5876",
    "room": "Rm. 2119",
@@ -7781,8 +9703,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations on Department of Transportation",
     "Commerce and Insurance",
@@ -7812,10 +9734,16 @@
      "d": "46",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "46",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Daniel"
+    "2025rs": "Daniel",
+    "2027rs": "Daniel"
    },
    "phone": "(919) 715-7823",
    "room": "Rm. 627",
@@ -7825,8 +9753,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations on Justice and Public Safety (Chairman)",
     "Appropriations/Base Budget",
@@ -7864,10 +9792,16 @@
      "d": "47",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "47",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Hise"
+    "2025rs": "Hise",
+    "2027rs": "Hise"
    },
    "phone": "(919) 733-3460",
    "room": "Rm. 300-A",
@@ -7877,8 +9811,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations/Base Budget (Chairman)",
     "Elections (Chairman)",
@@ -7916,10 +9850,16 @@
      "d": "48",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "48",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Moffitt"
+    "2025rs": "Moffitt",
+    "2027rs": "Moffitt"
    },
    "phone": "(919) 733-5745",
    "room": "Rm. 520",
@@ -7929,8 +9869,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations on Agriculture, Natural, and Economic Resources",
     "Commerce and Insurance",
@@ -7964,10 +9904,16 @@
      "d": "49",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "49",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Mayfield"
+    "2025rs": "Mayfield",
+    "2027rs": "Mayfield"
    },
    "phone": "(919) 715-3001",
    "room": "Rm. 1025",
@@ -7977,8 +9923,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Agriculture, Energy, and Environment",
     "Appropriations on Agriculture, Natural, and Economic Resources",
@@ -8010,10 +9956,16 @@
      "d": "50",
      "from": "",
      "to": ""
+    },
+    "2027rs": {
+     "d": "50",
+     "from": "",
+     "to": ""
     }
    },
    "short": {
-    "2025rs": "Corbin"
+    "2025rs": "Corbin",
+    "2027rs": "Corbin"
    },
    "phone": "(919) 733-5875",
    "room": "Rm. 623",
@@ -8023,8 +9975,8 @@
    ],
    "leader": null,
    "role": "",
-   "last_seen": "2026-12-31",
-   "photo_for": "2025rs",
+   "last_seen": "2027-01-01",
+   "photo_for": "2027rs",
    "committees": [
     "Appropriations on Education/Higher Education (Chairman)",
     "Appropriations on Health and Human Services",

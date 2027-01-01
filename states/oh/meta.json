@@ -412,7 +412,8 @@
    "house:2026-06-10:1527785",
    "senate:2026-12-28:1527850",
    "senate:2026-12-30:1527851"
-  ]
+  ],
+  "137": []
  },
  "held": {
   "2025rs-s-hb519-20260930": {
@@ -424,7 +425,7 @@
    "label": "Senate vote on HB 519, Sept. 30, 2026"
   }
  },
- "members_ga": 136,
+ "members_ga": 137,
  "dnames": {
   "h1": "House District 1",
   "h10": "House District 10",
@@ -559,7 +560,7 @@
   "s8": "Senate District 8",
   "s9": "Senate District 9"
  },
- "last_checked": "2026-12-31T18:22:44+00:00",
+ "last_checked": "2027-01-01T18:41:08+00:00",
  "problems": [],
- "photos_checked": "2026-12-31"
+ "photos_checked": "2027-01-01"
 }

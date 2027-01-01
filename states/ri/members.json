@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31",
+ "checked": "2027-01-01",
  "members": [
   {
    "id": "h-edith-ajello",
@@ -622,17 +622,17 @@
    "contact": "",
    "role": "",
    "leader": null,
-   "url": "https://www.rilegislature.gov/representatives/baginski/Pages/Biography.aspx",
+   "url": "https://www.rilegislature.gov/representatives/default.aspx",
    "bio": "https://www.rilegislature.gov/representatives/baginski/Pages/Biography.aspx",
    "photo_file": "jacquelyn_baginski.jpg",
    "since": "2025-01-07",
    "since_exact": false,
-   "current": true,
+   "current": false,
    "terms": [
     {
      "d": "17",
      "from": "2025-01-07",
-     "to": null
+     "to": "2026-12-31"
     }
    ],
    "committees": [
@@ -642,7 +642,46 @@
    ],
    "details_checked": "2026-12-23",
    "details_v": 2,
-   "photo_for": "2025-01-07"
+   "photo_for": "2025-01-07",
+   "left": "2026-12-31"
+  },
+  {
+   "id": "h-jacquelyn-francis",
+   "ch": "h",
+   "first_seen": "2027-01-01",
+   "name": "Jacquelyn M. Francis",
+   "last": "Francis",
+   "first": "Jacquelyn",
+   "d": "17",
+   "party": "D",
+   "county": "Communities: Cranston",
+   "office": [],
+   "phone": "(401) 310-0009",
+   "email": "rep-francis@rilegislature.gov",
+   "contact": "",
+   "role": "",
+   "leader": null,
+   "url": "https://www.rilegislature.gov/representatives/francis/Pages/Biography.aspx",
+   "bio": "https://www.rilegislature.gov/representatives/francis/Pages/Biography.aspx",
+   "photo_file": "jacquelyn_baginski.jpg",
+   "since": "2027-01-01",
+   "since_exact": false,
+   "current": true,
+   "terms": [
+    {
+     "d": "17",
+     "from": "2027-01-01",
+     "to": null
+    }
+   ],
+   "committees": [
+    "Innovation and Technology (chair)",
+    "Finance",
+    "State Government and Elections"
+   ],
+   "details_checked": "2027-01-01",
+   "details_v": 2,
+   "photo_for": "2027-01-01"
   },
   {
    "id": "h-arthur-handy",
@@ -1546,7 +1585,7 @@
     "Municipal Government and Housing",
     "Special Legislation"
    ],
-   "details_checked": "2026-12-24",
+   "details_checked": "2027-01-01",
    "details_v": 2,
    "photo_for": "2025-01-07"
   },
@@ -1584,7 +1623,7 @@
     "Labor",
     "Municipal Government and Housing"
    ],
-   "details_checked": "2026-12-25",
+   "details_checked": "2027-01-01",
    "details_v": 2,
    "photo_for": "2025-01-07"
   },
@@ -1623,7 +1662,7 @@
     "Labor",
     "Oversight"
    ],
-   "details_checked": "2026-12-25",
+   "details_checked": "2027-01-01",
    "details_v": 2,
    "photo_for": "2025-01-07"
   },
@@ -1657,7 +1696,7 @@
     }
    ],
    "committees": [],
-   "details_checked": "2026-12-25",
+   "details_checked": "2027-01-01",
    "details_v": 2,
    "photo_for": "2025-01-07"
   },
@@ -1695,7 +1734,7 @@
     "Health and Human Services",
     "Veterans' Affairs"
    ],
-   "details_checked": "2026-12-25",
+   "details_checked": "2027-01-01",
    "details_v": 2,
    "photo_for": "2025-01-07"
   },
@@ -1734,7 +1773,7 @@
     "Education",
     "Oversight"
    ],
-   "details_checked": "2026-12-25",
+   "details_checked": "2027-01-01",
    "details_v": 2,
    "photo_for": "2025-01-07"
   },
@@ -1773,7 +1812,7 @@
     "Health and Human Services",
     "Oversight"
    ],
-   "details_checked": "2026-12-25",
+   "details_checked": "2027-01-01",
    "details_v": 2,
    "photo_for": "2025-01-07"
   },
@@ -1812,7 +1851,7 @@
     "State Government and Elections",
     "Conduct"
    ],
-   "details_checked": "2026-12-25",
+   "details_checked": "2027-01-01",
    "details_v": 2,
    "photo_for": "2025-01-07"
   },
@@ -1850,7 +1889,7 @@
     "Oversight",
     "State Government and Elections"
    ],
-   "details_checked": "2026-12-25",
+   "details_checked": "2027-01-01",
    "details_v": 2,
    "photo_for": "2025-01-07"
   },
@@ -1889,7 +1928,7 @@
     "Labor",
     "Special Legislation"
    ],
-   "details_checked": "2026-12-25",
+   "details_checked": "2027-01-01",
    "details_v": 2,
    "photo_for": "2025-01-07"
   },
@@ -1929,7 +1968,7 @@
     "Rules",
     "Small Business"
    ],
-   "details_checked": "2026-12-25",
+   "details_checked": "2027-01-01",
    "details_v": 2,
    "photo_for": "2025-01-07"
   },
@@ -1966,7 +2005,7 @@
     "Finance (second vice chair)",
     "Rules"
    ],
-   "details_checked": "2026-12-25",
+   "details_checked": "2027-01-01",
    "details_v": 2,
    "photo_for": "2025-01-07"
   },
@@ -2006,7 +2045,7 @@
     "Veterans' Affairs",
     "Conduct"
    ],
-   "details_checked": "2026-12-25",
+   "details_checked": "2027-01-01",
    "details_v": 2,
    "photo_for": "2025-01-07"
   },
@@ -2045,7 +2084,7 @@
     "Rules (first vice chair)",
     "Finance"
    ],
-   "details_checked": "2026-12-25",
+   "details_checked": "2027-01-01",
    "details_v": 2,
    "photo_for": "2025-01-07"
   },
@@ -2084,7 +2123,7 @@
     "Judiciary",
     "Rules"
    ],
-   "details_checked": "2026-12-25",
+   "details_checked": "2027-01-01",
    "details_v": 2,
    "photo_for": "2025-01-07"
   },
@@ -2123,7 +2162,7 @@
     "Special Legislation",
     "Veterans' Affairs"
    ],
-   "details_checked": "2026-12-25",
+   "details_checked": "2027-01-01",
    "details_v": 2,
    "photo_for": "2025-01-07"
   },
@@ -2161,7 +2200,7 @@
     "Corporations",
     "Education"
    ],
-   "details_checked": "2026-12-25",
+   "details_checked": "2027-01-01",
    "details_v": 2,
    "photo_for": "2025-01-07"
   },
@@ -2199,7 +2238,7 @@
     "Municipal Government and Housing",
     "Special Legislation"
    ],
-   "details_checked": "2026-12-25",
+   "details_checked": "2027-01-01",
    "details_v": 2,
    "photo_for": "2025-01-07"
   },
@@ -2237,7 +2276,7 @@
     "Innovation and Technology",
     "State Government and Elections"
    ],
-   "details_checked": "2026-12-25",
+   "details_checked": "2027-01-01",
    "details_v": 2,
    "photo_for": "2025-01-07"
   },

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31",
+ "checked": "2027-01-01",
  "members": [
   {
    "id": "h1553",
@@ -24,7 +24,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/001/headshot/001.jpg"
   },
@@ -51,7 +52,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/002/headshot/002.jpg"
   },
@@ -66,7 +68,7 @@
    "shorts": [
     "DESTEFANO"
    ],
-   "current": true,
+   "current": false,
    "url": "https://nyassembly.gov/mem/Joe-DeStefano",
    "email": "destefanoj@nyassembly.gov",
    "office": [
@@ -79,6 +81,34 @@
    "role": "",
    "sessions": [
     2025
+   ],
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/003/headshot/003.jpg",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "h1593",
+   "first_seen": "2027-01-01",
+   "ch": "h",
+   "name": "Joshua Slaughter",
+   "last": "Slaughter",
+   "d": "3",
+   "party": "",
+   "shorts": [
+    "SLAUGHTER"
+   ],
+   "current": true,
+   "url": "https://nyassembly.gov/mem/Josh-Slaughter",
+   "email": "slaughterj@nyassembly.gov",
+   "office": [
+    "LOB",
+    "Albany, NY 12248"
+   ],
+   "phone": "518-455-4901",
+   "photo_url": "https://nyassembly.gov/write/upload/member_files/003/headshot/003.jpg",
+   "leader": null,
+   "role": "",
+   "sessions": [
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/003/headshot/003.jpg"
   },
@@ -105,7 +135,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/004/headshot/004.jpg"
   },
@@ -132,7 +163,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/005/headshot/005.jpg"
   },
@@ -159,7 +191,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/006/headshot/006.jpg"
   },
@@ -174,7 +207,7 @@
    "shorts": [
     "GANDOLFO"
    ],
-   "current": true,
+   "current": false,
    "url": "https://nyassembly.gov/mem/Jarett-Gandolfo",
    "email": "gandolfoj@nyassembly.gov",
    "office": [
@@ -187,6 +220,34 @@
    "role": "",
    "sessions": [
     2025
+   ],
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/007/headshot/007.jpg",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "h1594",
+   "first_seen": "2027-01-01",
+   "ch": "h",
+   "name": "DawnMarie Kuhn",
+   "last": "Kuhn",
+   "d": "7",
+   "party": "",
+   "shorts": [
+    "KUHN"
+   ],
+   "current": true,
+   "url": "https://nyassembly.gov/mem/DawnMarie-Kuhn",
+   "email": "",
+   "office": [
+    "LOB",
+    "Albany, NY 12248"
+   ],
+   "phone": "518-455-4611",
+   "photo_url": "https://nyassembly.gov/write/upload/member_files/007/headshot/007.jpg",
+   "leader": null,
+   "role": "",
+   "sessions": [
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/007/headshot/007.jpg"
   },
@@ -213,7 +274,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/008/headshot/008.jpg"
   },
@@ -240,7 +302,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/009/headshot/009.jpg"
   },
@@ -267,7 +330,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/010/headshot/010.jpg"
   },
@@ -294,7 +358,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/011/headshot/011.jpg"
   },
@@ -309,7 +374,7 @@
    "shorts": [
     "BROWN K"
    ],
-   "current": true,
+   "current": false,
    "url": "https://nyassembly.gov/mem/Keith-P-Brown",
    "email": "brownk@nyassembly.gov",
    "office": [
@@ -322,6 +387,34 @@
    "role": "",
    "sessions": [
     2025
+   ],
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/012/headshot/012.jpg",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "h1595",
+   "first_seen": "2027-01-01",
+   "ch": "h",
+   "name": "Craig Herskowitz",
+   "last": "Herskowitz",
+   "d": "12",
+   "party": "",
+   "shorts": [
+    "HERSKOWITZ"
+   ],
+   "current": true,
+   "url": "https://nyassembly.gov/mem/Craig-Herskowitz",
+   "email": "herskowitzc@nyassembly.gov",
+   "office": [
+    "LOB",
+    "Albany, NY 12248"
+   ],
+   "phone": "518-455-5952",
+   "photo_url": "https://nyassembly.gov/write/upload/member_files/012/headshot/012.jpg",
+   "leader": null,
+   "role": "",
+   "sessions": [
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/012/headshot/012.jpg"
   },
@@ -348,9 +441,37 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/013/headshot/013.jpg"
+  },
+  {
+   "id": "h1596",
+   "first_seen": "2027-01-01",
+   "ch": "h",
+   "name": "Shannon Fredericks",
+   "last": "Fredericks",
+   "d": "14",
+   "party": "",
+   "shorts": [
+    "FREDERICKS"
+   ],
+   "current": true,
+   "url": "https://nyassembly.gov/mem/Shannon-R-Fredericks",
+   "email": "",
+   "office": [
+    "LOB",
+    "Albany, NY 12248"
+   ],
+   "phone": "518-455-4633",
+   "photo_url": "https://nyassembly.gov/write/upload/member_files/014/headshot/014.jpg",
+   "leader": null,
+   "role": "",
+   "sessions": [
+    2027
+   ],
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/014/headshot/014.jpg"
   },
   {
    "id": "h480",
@@ -363,7 +484,7 @@
    "shorts": [
     "MCDONOUGH"
    ],
-   "current": true,
+   "current": false,
    "url": "https://nyassembly.gov/mem/David-G-McDonough",
    "email": "mcdonoughd@nyassembly.gov",
    "office": [
@@ -377,7 +498,8 @@
    "sessions": [
     2025
    ],
-   "photo_from": "https://nyassembly.gov/write/upload/member_files/014/headshot/014.jpg"
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/014/headshot/014.jpg",
+   "left": "2027-01-01"
   },
   {
    "id": "h1511",
@@ -390,7 +512,7 @@
    "shorts": [
     "BLUMENCRANZ"
    ],
-   "current": true,
+   "current": false,
    "url": "https://nyassembly.gov/mem/Jake-Blumencranz",
    "email": "blumencranzj@nyassembly.gov",
    "office": [
@@ -404,7 +526,62 @@
    "sessions": [
     2025
    ],
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/015/headshot/015.jpg",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "h1597",
+   "first_seen": "2027-01-01",
+   "ch": "h",
+   "name": "Paulo Pironi",
+   "last": "Pironi",
+   "d": "15",
+   "party": "",
+   "shorts": [
+    "PIRONI"
+   ],
+   "current": true,
+   "url": "https://nyassembly.gov/mem/Paolo-A-Pironi",
+   "email": "",
+   "office": [
+    "LOB",
+    "Albany, NY 12248"
+   ],
+   "phone": "518-455-4684",
+   "photo_url": "https://nyassembly.gov/write/upload/member_files/015/headshot/015.jpg",
+   "leader": null,
+   "role": "",
+   "sessions": [
+    2027
+   ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/015/headshot/015.jpg"
+  },
+  {
+   "id": "h1598",
+   "first_seen": "2027-01-01",
+   "ch": "h",
+   "name": "Kim Keiserman",
+   "last": "Keiserman",
+   "d": "16",
+   "party": "",
+   "shorts": [
+    "KEISERMAN"
+   ],
+   "current": true,
+   "url": "https://nyassembly.gov/mem/Kim-Keiserman",
+   "email": "keisermank@nyassembly.gov",
+   "office": [
+    "LOB",
+    "Albany, NY 12248"
+   ],
+   "phone": "518-455-5192",
+   "photo_url": "https://nyassembly.gov/write/upload/member_files/016/headshot/016.jpg",
+   "leader": null,
+   "role": "",
+   "sessions": [
+    2027
+   ],
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/016/headshot/016.jpg"
   },
   {
    "id": "h1556",
@@ -417,7 +594,7 @@
    "shorts": [
     "NORBER"
    ],
-   "current": true,
+   "current": false,
    "url": "https://nyassembly.gov/mem/Daniel-J-Norber",
    "email": "norberd@nyassembly.gov",
    "office": [
@@ -431,7 +608,8 @@
    "sessions": [
     2025
    ],
-   "photo_from": "https://nyassembly.gov/write/upload/member_files/016/headshot/016.jpg"
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/016/headshot/016.jpg",
+   "left": "2027-01-01"
   },
   {
    "id": "h1150",
@@ -456,7 +634,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/017/headshot/017.jpg"
   },
@@ -483,7 +662,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/018/headshot/018.jpg"
   },
@@ -510,7 +690,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/019/headshot/019.jpg"
   },
@@ -537,7 +718,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/020/headshot/020.jpg"
   },
@@ -564,7 +746,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/021/headshot/021.jpg"
   },
@@ -591,9 +774,37 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/022/headshot/022.jpg"
+  },
+  {
+   "id": "h1599",
+   "first_seen": "2027-01-01",
+   "ch": "h",
+   "name": "Pesach Osina",
+   "last": "Osina",
+   "d": "23",
+   "party": "",
+   "shorts": [
+    "OSINA"
+   ],
+   "current": true,
+   "url": "https://nyassembly.gov/mem/Pesach-Osina",
+   "email": "osinap@nyassembly.gov",
+   "office": [
+    "LOB",
+    "Albany, NY 12248"
+   ],
+   "phone": "518-455-4292",
+   "photo_url": "https://nyassembly.gov/write/upload/member_files/023/headshot/023.jpg",
+   "leader": null,
+   "role": "",
+   "sessions": [
+    2027
+   ],
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/023/headshot/023.jpg"
   },
   {
    "id": "h1131",
@@ -606,7 +817,7 @@
    "shorts": [
     "PHEFFER AMATO"
    ],
-   "current": true,
+   "current": false,
    "url": "https://nyassembly.gov/mem/Stacey-Pheffer-Amato",
    "email": "amatos@nyassembly.gov",
    "office": [
@@ -620,7 +831,8 @@
    "sessions": [
     2025
    ],
-   "photo_from": "https://nyassembly.gov/write/upload/member_files/023/headshot/023.jpg"
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/023/headshot/023.jpg",
+   "left": "2027-01-01"
   },
   {
    "id": "h484",
@@ -645,7 +857,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/024/headshot/024.jpg"
   },
@@ -672,7 +885,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/025/headshot/025.jpg"
   },
@@ -699,7 +913,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/026/headshot/026.jpg"
   },
@@ -726,7 +941,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/027/headshot/027.jpg"
   },
@@ -753,7 +969,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/028/headshot/028.jpg"
   },
@@ -780,9 +997,37 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/029/headshot/029.jpg"
+  },
+  {
+   "id": "h1600",
+   "first_seen": "2027-01-01",
+   "ch": "h",
+   "name": "Patrick Martinez",
+   "last": "Martinez",
+   "d": "30",
+   "party": "",
+   "shorts": [
+    "MARTINEZ"
+   ],
+   "current": true,
+   "url": "https://nyassembly.gov/mem/Patrick-Martinez",
+   "email": "",
+   "office": [
+    "LOB",
+    "Albany, NY 12248"
+   ],
+   "phone": "518-455-4755",
+   "photo_url": "https://nyassembly.gov/write/upload/member_files/030/headshot/030.jpg",
+   "leader": null,
+   "role": "",
+   "sessions": [
+    2027
+   ],
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/030/headshot/030.jpg"
   },
   {
    "id": "h1525",
@@ -795,7 +1040,7 @@
    "shorts": [
     "RAGA"
    ],
-   "current": true,
+   "current": false,
    "url": "https://nyassembly.gov/mem/Steven-Raga",
    "email": "ragas@nyassembly.gov",
    "office": [
@@ -809,7 +1054,8 @@
    "sessions": [
     2025
    ],
-   "photo_from": "https://nyassembly.gov/write/upload/member_files/030/headshot/030.jpg"
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/030/headshot/030.jpg",
+   "left": "2027-01-01"
   },
   {
    "id": "h1459",
@@ -834,7 +1080,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/031/headshot/031.jpg"
   },
@@ -849,7 +1096,7 @@
    "shorts": [
     "COOK"
    ],
-   "current": true,
+   "current": false,
    "url": "https://nyassembly.gov/mem/Vivian-E-Cook",
    "email": "CookV@nyassembly.gov",
    "office": [
@@ -862,6 +1109,34 @@
    "role": "",
    "sessions": [
     2025
+   ],
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/032/headshot/032.jpg",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "h1601",
+   "first_seen": "2027-01-01",
+   "ch": "h",
+   "name": "Nathaniel Hezekiah",
+   "last": "Hezekiah",
+   "d": "32",
+   "party": "",
+   "shorts": [
+    "HEZEKIAH"
+   ],
+   "current": true,
+   "url": "https://nyassembly.gov/mem/Nathaniel-Hezekiah",
+   "email": "",
+   "office": [
+    "LOB",
+    "Albany, NY 12248"
+   ],
+   "phone": "518-455-4203",
+   "photo_url": "https://nyassembly.gov/write/upload/member_files/032/headshot/032.jpg",
+   "leader": null,
+   "role": "",
+   "sessions": [
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/032/headshot/032.jpg"
   },
@@ -888,7 +1163,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/033/headshot/033.jpg"
   },
@@ -903,7 +1179,7 @@
    "shorts": [
     "GONZALEZ-ROJAS"
    ],
-   "current": true,
+   "current": false,
    "url": "https://nyassembly.gov/mem/Jessica-Gonzalez-Rojas",
    "email": "gonzalezrojasj@nyassembly.gov",
    "office": [
@@ -916,6 +1192,34 @@
    "role": "",
    "sessions": [
     2025
+   ],
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/034/headshot/034.jpg",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "h1602",
+   "first_seen": "2027-01-01",
+   "ch": "h",
+   "name": "Brian Romero",
+   "last": "Romero",
+   "d": "34",
+   "party": "",
+   "shorts": [
+    "ROMERO B"
+   ],
+   "current": true,
+   "url": "https://nyassembly.gov/mem/Brian-Romero",
+   "email": "romerob@nyassembly.gov",
+   "office": [
+    "LOB",
+    "Albany, NY 12248"
+   ],
+   "phone": "518-455-4545",
+   "photo_url": "https://nyassembly.gov/write/upload/member_files/034/headshot/034.jpg",
+   "leader": null,
+   "role": "",
+   "sessions": [
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/034/headshot/034.jpg"
   },
@@ -942,7 +1246,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/035/headshot/035.jpg"
   },
@@ -992,9 +1297,37 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/036/headshot/036.jpg"
+  },
+  {
+   "id": "h1603",
+   "first_seen": "2027-01-01",
+   "ch": "h",
+   "name": "Samantha Kattan",
+   "last": "Kattan",
+   "d": "37",
+   "party": "",
+   "shorts": [
+    "KATTAN"
+   ],
+   "current": true,
+   "url": "https://nyassembly.gov/mem/Samantha-Kattan",
+   "email": "kattans@nyassembly.gov",
+   "office": [
+    "LOB",
+    "Albany, NY 12248"
+   ],
+   "phone": "518-455-4851",
+   "photo_url": "https://nyassembly.gov/write/upload/member_files/037/headshot/037.jpg",
+   "leader": null,
+   "role": "",
+   "sessions": [
+    2027
+   ],
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/037/headshot/037.jpg"
   },
   {
    "id": "h1559",
@@ -1007,7 +1340,7 @@
    "shorts": [
     "VALDEZ"
    ],
-   "current": true,
+   "current": false,
    "url": "https://nyassembly.gov/mem/Claire-Valdez",
    "email": "valdezc@nyassembly.gov",
    "office": [
@@ -1021,7 +1354,35 @@
    "sessions": [
     2025
    ],
-   "photo_from": "https://nyassembly.gov/write/upload/member_files/037/headshot/037.jpg"
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/037/headshot/037.jpg",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "h1604",
+   "first_seen": "2027-01-01",
+   "ch": "h",
+   "name": "David Orkin",
+   "last": "Orkin",
+   "d": "38",
+   "party": "",
+   "shorts": [
+    "ORKIN"
+   ],
+   "current": true,
+   "url": "https://nyassembly.gov/mem/David-A-Orkin",
+   "email": "",
+   "office": [
+    "LOB",
+    "Albany, NY 12248"
+   ],
+   "phone": "518-455-4621",
+   "photo_url": "https://nyassembly.gov/write/upload/member_files/038/headshot/038.jpg",
+   "leader": null,
+   "role": "",
+   "sessions": [
+    2027
+   ],
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/038/headshot/038.jpg"
   },
   {
    "id": "h1470",
@@ -1034,7 +1395,7 @@
    "shorts": [
     "RAJKUMAR"
    ],
-   "current": true,
+   "current": false,
    "url": "https://nyassembly.gov/mem/Jenifer-Rajkumar",
    "email": "rajkumarj@nyassembly.gov",
    "office": [
@@ -1048,7 +1409,8 @@
    "sessions": [
     2025
    ],
-   "photo_from": "https://nyassembly.gov/write/upload/member_files/038/headshot/038.jpg"
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/038/headshot/038.jpg",
+   "left": "2027-01-01"
   },
   {
    "id": "h1242",
@@ -1073,7 +1435,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/039/headshot/039.jpg"
   },
@@ -1100,7 +1463,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/040/headshot/040.jpg"
   },
@@ -1127,7 +1491,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/041/headshot/041.jpg"
   },
@@ -1154,7 +1519,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/042/headshot/042.jpg"
   },
@@ -1181,7 +1547,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/043/headshot/043.jpg"
   },
@@ -1208,9 +1575,33 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/044/headshot/044.jpg"
+  },
+  {
+   "id": "h1605",
+   "first_seen": "2027-01-01",
+   "ch": "h",
+   "name": "Joey Cohen-Saban",
+   "last": "Cohen-Saban",
+   "d": "45",
+   "party": "",
+   "shorts": [
+    "COHEN-SABAN"
+   ],
+   "current": true,
+   "url": "https://nyassembly.gov/mem/",
+   "email": "",
+   "office": [],
+   "phone": "",
+   "photo_url": "",
+   "leader": null,
+   "role": "",
+   "sessions": [
+    2027
+   ]
   },
   {
    "id": "h1527",
@@ -1223,7 +1614,7 @@
    "shorts": [
     "NOVAKHOV"
    ],
-   "current": true,
+   "current": false,
    "url": "https://nyassembly.gov/mem/Michael-Novakhov",
    "email": "novakhovm@nyassembly.gov",
    "office": [
@@ -1237,7 +1628,8 @@
    "sessions": [
     2025
    ],
-   "photo_from": "https://nyassembly.gov/write/upload/member_files/045/headshot/045.jpg"
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/045/headshot/045.jpg",
+   "left": "2027-01-01"
   },
   {
    "id": "h499",
@@ -1250,7 +1642,7 @@
    "shorts": [
     "BROOK-KRASNY"
    ],
-   "current": true,
+   "current": false,
    "url": "https://nyassembly.gov/mem/Alec-Brook-Krasny",
    "email": "brook-krasnya@nyassembly.gov",
    "office": [
@@ -1263,6 +1655,34 @@
    "role": "",
    "sessions": [
     2025
+   ],
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/046/headshot/046.jpg",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "h1606",
+   "first_seen": "2027-01-01",
+   "ch": "h",
+   "name": "Chris McCreight",
+   "last": "McCreight",
+   "d": "46",
+   "party": "",
+   "shorts": [
+    "MCCREIGHT"
+   ],
+   "current": true,
+   "url": "https://nyassembly.gov/mem/Chris-McCreight",
+   "email": "mccreightc@nyassembly.gov",
+   "office": [
+    "LOB",
+    "Albany, NY 12248"
+   ],
+   "phone": "518-455-5434",
+   "photo_url": "https://nyassembly.gov/write/upload/member_files/046/headshot/046.jpg",
+   "leader": null,
+   "role": "",
+   "sessions": [
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/046/headshot/046.jpg"
   },
@@ -1289,7 +1709,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/047/headshot/047.jpg"
   },
@@ -1316,7 +1737,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/048/headshot/048.jpg"
   },
@@ -1331,7 +1753,7 @@
    "shorts": [
     "CHANG"
    ],
-   "current": true,
+   "current": false,
    "url": "https://nyassembly.gov/mem/Lester-Chang",
    "email": "changl@nyassembly.gov",
    "office": [
@@ -1344,6 +1766,34 @@
    "role": "",
    "sessions": [
     2025
+   ],
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/049/headshot/049.jpg",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "h1607",
+   "first_seen": "2027-01-01",
+   "ch": "h",
+   "name": "Joyce Xie",
+   "last": "Xie",
+   "d": "49",
+   "party": "",
+   "shorts": [
+    "XIE"
+   ],
+   "current": true,
+   "url": "https://nyassembly.gov/mem/Joyce-Xie",
+   "email": "xiej@nyassembly.gov",
+   "office": [
+    "LOB",
+    "Albany, NY 12248"
+   ],
+   "phone": "518-455-3060",
+   "photo_url": "https://nyassembly.gov/write/upload/member_files/049/headshot/049.jpg",
+   "leader": null,
+   "role": "",
+   "sessions": [
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/049/headshot/049.jpg"
   },
@@ -1370,7 +1820,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/050/headshot/050.jpg"
   },
@@ -1397,7 +1848,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/051/headshot/051.jpg"
   },
@@ -1424,7 +1876,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/052/headshot/052.jpg"
   },
@@ -1451,9 +1904,37 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/053/headshot/053.jpg"
+  },
+  {
+   "id": "h1608",
+   "first_seen": "2027-01-01",
+   "ch": "h",
+   "name": "Christian Celeste Tate",
+   "last": "Celeste Tate",
+   "d": "54",
+   "party": "",
+   "shorts": [
+    "CELESTE TATE"
+   ],
+   "current": true,
+   "url": "https://nyassembly.gov/mem/Christian-Celeste-Tate",
+   "email": "celestetatec@nyassembly.gov",
+   "office": [
+    "LOB",
+    "Albany, NY 12248"
+   ],
+   "phone": "518-455-5821",
+   "photo_url": "https://nyassembly.gov/write/upload/member_files/054/headshot/054.jpg",
+   "leader": null,
+   "role": "",
+   "sessions": [
+    2027
+   ],
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/054/headshot/054.jpg"
   },
   {
    "id": "h900",
@@ -1466,7 +1947,7 @@
    "shorts": [
     "DILAN"
    ],
-   "current": true,
+   "current": false,
    "url": "https://nyassembly.gov/mem/Erik-M-Dilan",
    "email": "DilanE@nyassembly.gov",
    "office": [
@@ -1480,7 +1961,8 @@
    "sessions": [
     2025
    ],
-   "photo_from": "https://nyassembly.gov/write/upload/member_files/054/headshot/054.jpg"
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/054/headshot/054.jpg",
+   "left": "2027-01-01"
   },
   {
    "id": "h896",
@@ -1505,9 +1987,37 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/055/headshot/055.jpg"
+  },
+  {
+   "id": "h1609",
+   "first_seen": "2027-01-01",
+   "ch": "h",
+   "name": "Eon Huntley",
+   "last": "Huntley",
+   "d": "56",
+   "party": "",
+   "shorts": [
+    "HUNTLEY"
+   ],
+   "current": true,
+   "url": "https://nyassembly.gov/mem/Eon-Huntley",
+   "email": "huntleye@nyassembly.gov",
+   "office": [
+    "LOB",
+    "Albany, NY 12248"
+   ],
+   "phone": "518-455-5474",
+   "photo_url": "https://nyassembly.gov/write/upload/member_files/056/headshot/056.jpg",
+   "leader": null,
+   "role": "",
+   "sessions": [
+    2027
+   ],
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/056/headshot/056.jpg"
   },
   {
    "id": "h1473",
@@ -1520,7 +2030,7 @@
    "shorts": [
     "ZINERMAN"
    ],
-   "current": true,
+   "current": false,
    "url": "https://nyassembly.gov/mem/Stefani-Zinerman",
    "email": "zinermans@nyassembly.gov",
    "office": [
@@ -1534,7 +2044,8 @@
    "sessions": [
     2025
    ],
-   "photo_from": "https://nyassembly.gov/write/upload/member_files/056/headshot/056.jpg"
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/056/headshot/056.jpg",
+   "left": "2027-01-01"
   },
   {
    "id": "h1474",
@@ -1559,7 +2070,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/057/headshot/057.jpg"
   },
@@ -1586,7 +2098,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/058/headshot/058.jpg"
   },
@@ -1613,7 +2126,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/059/headshot/059.jpg"
   },
@@ -1640,7 +2154,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/060/headshot/060.jpg"
   },
@@ -1667,7 +2182,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/061/headshot/061.jpg"
   },
@@ -1694,7 +2210,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/062/headshot/062.jpg"
   },
@@ -1721,7 +2238,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/063/headshot/063.jpg"
   },
@@ -1748,7 +2266,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/064/headshot/064.jpg"
   },
@@ -1763,7 +2282,7 @@
    "shorts": [
     "LEE"
    ],
-   "current": true,
+   "current": false,
    "url": "https://nyassembly.gov/mem/Grace-Lee",
    "email": "leeg@nyassembly.gov",
    "office": [
@@ -1776,6 +2295,34 @@
    "role": "",
    "sessions": [
     2025
+   ],
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/065/headshot/065.jpg",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "h1610",
+   "first_seen": "2027-01-01",
+   "ch": "h",
+   "name": "Illapa Sairitupac",
+   "last": "Sairitupac",
+   "d": "65",
+   "party": "",
+   "shorts": [
+    "SAIRITUPAC"
+   ],
+   "current": true,
+   "url": "https://nyassembly.gov/mem/Illapa-Sairitupac",
+   "email": "",
+   "office": [
+    "LOB",
+    "Albany, NY 12248"
+   ],
+   "phone": "518-455-3640",
+   "photo_url": "https://nyassembly.gov/write/upload/member_files/065/headshot/065.jpg",
+   "leader": null,
+   "role": "",
+   "sessions": [
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/065/headshot/065.jpg"
   },
@@ -1790,7 +2337,7 @@
    "shorts": [
     "GLICK"
    ],
-   "current": true,
+   "current": false,
    "url": "https://nyassembly.gov/mem/Deborah-J-Glick",
    "email": "GlickD@nyassembly.gov",
    "office": [
@@ -1803,6 +2350,34 @@
    "role": "",
    "sessions": [
     2025
+   ],
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/066/headshot/066.jpg",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "h1611",
+   "first_seen": "2027-01-01",
+   "ch": "h",
+   "name": "David Siffert",
+   "last": "Siffert",
+   "d": "66",
+   "party": "",
+   "shorts": [
+    "SIFFERT"
+   ],
+   "current": true,
+   "url": "https://nyassembly.gov/mem/David-Alfasi-Siffert",
+   "email": "",
+   "office": [
+    "LOB",
+    "Albany, NY 12248"
+   ],
+   "phone": "518-455-4841",
+   "photo_url": "https://nyassembly.gov/write/upload/member_files/066/headshot/066.jpg",
+   "leader": null,
+   "role": "",
+   "sessions": [
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/066/headshot/066.jpg"
   },
@@ -1829,9 +2404,37 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/067/headshot/067.jpg"
+  },
+  {
+   "id": "h1612",
+   "first_seen": "2027-01-01",
+   "ch": "h",
+   "name": "Diana Ayala",
+   "last": "Ayala",
+   "d": "68",
+   "party": "",
+   "shorts": [
+    "AYALA"
+   ],
+   "current": true,
+   "url": "https://nyassembly.gov/mem/Diana-Ayala",
+   "email": "ayalad@nyassembly.gov",
+   "office": [
+    "LOB",
+    "Albany, NY 12248"
+   ],
+   "phone": "518-455-4781",
+   "photo_url": "https://nyassembly.gov/write/upload/member_files/068/headshot/068.jpg",
+   "leader": null,
+   "role": "",
+   "sessions": [
+    2027
+   ],
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/068/headshot/068.jpg"
   },
   {
    "id": "h1505",
@@ -1844,7 +2447,7 @@
    "shorts": [
     "GIBBS"
    ],
-   "current": true,
+   "current": false,
    "url": "https://nyassembly.gov/mem/Edward-Gibbs",
    "email": "gibbse@nyassembly.gov",
    "office": [
@@ -1858,7 +2461,8 @@
    "sessions": [
     2025
    ],
-   "photo_from": "https://nyassembly.gov/write/upload/member_files/068/headshot/068.jpg"
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/068/headshot/068.jpg",
+   "left": "2027-01-01"
   },
   {
    "id": "h1561",
@@ -1871,7 +2475,7 @@
    "shorts": [
     "LASHER"
    ],
-   "current": true,
+   "current": false,
    "url": "https://nyassembly.gov/mem/Micah-C-Lasher",
    "email": "lasherm@nyassembly.gov",
    "office": [
@@ -1884,6 +2488,34 @@
    "role": "",
    "sessions": [
     2025
+   ],
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/069/headshot/069.jpg",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "h1613",
+   "first_seen": "2027-01-01",
+   "ch": "h",
+   "name": "Eli Northrup",
+   "last": "Northrup",
+   "d": "69",
+   "party": "",
+   "shorts": [
+    "NORTHRUP"
+   ],
+   "current": true,
+   "url": "https://nyassembly.gov/mem/Eli-C-Northrup",
+   "email": "northrupe@nyassembly.gov",
+   "office": [
+    "LOB",
+    "Albany, NY 12248"
+   ],
+   "phone": "518-455-5603",
+   "photo_url": "https://nyassembly.gov/write/upload/member_files/069/headshot/069.jpg",
+   "leader": null,
+   "role": "",
+   "sessions": [
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/069/headshot/069.jpg"
   },
@@ -1910,7 +2542,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/070/headshot/070.jpg"
   },
@@ -1937,7 +2570,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/071/headshot/071.jpg"
   },
@@ -1964,9 +2598,34 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/072/headshot/072.jpg"
+  },
+  {
+   "id": "h1614",
+   "first_seen": "2027-01-01",
+   "ch": "h",
+   "name": "Vanessa Aronson",
+   "last": "Aronson",
+   "d": "73",
+   "party": "",
+   "shorts": [
+    "ARONSON"
+   ],
+   "current": true,
+   "url": "https://nyassembly.gov/mem/Vanessa-Aronson",
+   "email": "aronsonv@nyassembly.gov",
+   "office": [],
+   "phone": "",
+   "photo_url": "https://nyassembly.gov/write/upload/member_files/073/headshot/073.jpg",
+   "leader": null,
+   "role": "",
+   "sessions": [
+    2027
+   ],
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/073/headshot/073.jpg"
   },
   {
    "id": "h1531",
@@ -1979,7 +2638,7 @@
    "shorts": [
     "BORES"
    ],
-   "current": true,
+   "current": false,
    "url": "https://nyassembly.gov/mem/Alex-Bores",
    "email": "boresa@nyassembly.gov",
    "office": [],
@@ -1990,7 +2649,8 @@
    "sessions": [
     2025
    ],
-   "photo_from": "https://nyassembly.gov/write/upload/member_files/073/headshot/073.jpg"
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/073/headshot/073.jpg",
+   "left": "2027-01-01"
   },
   {
    "id": "h1144",
@@ -2038,7 +2698,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/074/headshot/074.jpg"
   },
@@ -2065,7 +2726,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/075/headshot/075.jpg"
   },
@@ -2092,7 +2754,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/076/headshot/076.jpg"
   },
@@ -2119,7 +2782,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/077/headshot/077.jpg"
   },
@@ -2146,7 +2810,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/078/headshot/078.jpg"
   },
@@ -2173,7 +2838,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/079/headshot/079.jpg"
   },
@@ -2200,7 +2866,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/080/headshot/080.jpg"
   },
@@ -2227,7 +2894,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/081/headshot/081.jpg"
   },
@@ -2254,7 +2922,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/082/headshot/082.jpg"
   },
@@ -2281,7 +2950,8 @@
    "leader": "h",
    "role": "Speaker of the Assembly",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/083/headshot/083.jpg"
   },
@@ -2308,7 +2978,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/084/headshot/084.jpg"
   },
@@ -2335,7 +3006,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/085/headshot/085.jpg"
   },
@@ -2362,7 +3034,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/086/headshot/086.jpg"
   },
@@ -2389,7 +3062,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/087/headshot/087.jpg"
   },
@@ -2416,7 +3090,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/088/headshot/088.jpg"
   },
@@ -2443,13 +3118,14 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/089/headshot/089.jpg"
   },
   {
-   "id": "hdir90-jereis",
-   "first_seen": "2026-12-03",
+   "id": "h1579",
+   "first_seen": "2027-01-01",
    "ch": "h",
    "name": "Frank Jereis",
    "last": "Jereis",
@@ -2459,8 +3135,6 @@
     "JEREIS"
    ],
    "current": true,
-   "leader": null,
-   "role": "",
    "url": "https://nyassembly.gov/mem/Frank-Jereis",
    "email": "jereisf@nyassembly.gov",
    "office": [
@@ -2469,9 +3143,10 @@
    ],
    "phone": "518-455-3662",
    "photo_url": "https://nyassembly.gov/write/upload/member_files/090/headshot/090.jpg",
-   "source": "Assembly directory",
+   "leader": null,
+   "role": "",
    "sessions": [
-    2025
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/090/headshot/090.jpg"
   },
@@ -2521,7 +3196,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/091/headshot/091.jpg"
   },
@@ -2548,7 +3224,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/092/headshot/092.jpg"
   },
@@ -2575,7 +3252,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/093/headshot/093.jpg"
   },
@@ -2602,7 +3280,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/094/headshot/094.jpg"
   },
@@ -2629,7 +3308,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/095/headshot/095.jpg"
   },
@@ -2656,7 +3336,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/096/headshot/096.jpg"
   },
@@ -2683,7 +3364,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/097/headshot/097.jpg"
   },
@@ -2710,7 +3392,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/098/headshot/098.jpg"
   },
@@ -2737,7 +3420,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/099/headshot/099.jpg"
   },
@@ -2764,7 +3448,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/100/headshot/100.jpg"
   },
@@ -2791,9 +3476,37 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/101/headshot/101.jpg"
+  },
+  {
+   "id": "h553",
+   "first_seen": "2027-01-01",
+   "ch": "h",
+   "name": "Marcus Molinaro",
+   "last": "Molinaro",
+   "d": "102",
+   "party": "",
+   "shorts": [
+    "MOLINARO"
+   ],
+   "current": true,
+   "url": "https://nyassembly.gov/mem/Marc-Molinaro",
+   "email": "molinarom@nyassembly.gov",
+   "office": [
+    "LOB",
+    "Albany, NY 12248"
+   ],
+   "phone": "518-455-5363",
+   "photo_url": "https://nyassembly.gov/write/upload/member_files/102/headshot/102.jpg",
+   "leader": null,
+   "role": "",
+   "sessions": [
+    2027
+   ],
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/102/headshot/102.jpg"
   },
   {
    "id": "h1152",
@@ -2806,7 +3519,7 @@
    "shorts": [
     "TAGUE"
    ],
-   "current": true,
+   "current": false,
    "url": "https://nyassembly.gov/mem/Chris-Tague",
    "email": "taguec@nyassembly.gov",
    "office": [
@@ -2820,7 +3533,8 @@
    "sessions": [
     2025
    ],
-   "photo_from": "https://nyassembly.gov/write/upload/member_files/102/headshot/102.jpg"
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/102/headshot/102.jpg",
+   "left": "2027-01-01"
   },
   {
    "id": "h1541",
@@ -2845,7 +3559,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/103/headshot/103.jpg"
   },
@@ -2872,7 +3587,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/104/headshot/104.jpg"
   },
@@ -2899,7 +3615,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/105/headshot/105.jpg"
   },
@@ -2926,7 +3643,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/106/headshot/106.jpg"
   },
@@ -2941,7 +3659,7 @@
    "shorts": [
     "BENDETT"
    ],
-   "current": true,
+   "current": false,
    "url": "https://nyassembly.gov/mem/Scott-Bendett",
    "email": "bendetts@nyassembly.gov",
    "office": [
@@ -2954,6 +3672,34 @@
    "role": "",
    "sessions": [
     2025
+   ],
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/107/headshot/107.jpg",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "h1615",
+   "first_seen": "2027-01-01",
+   "ch": "h",
+   "name": "Chloe Pierce",
+   "last": "Pierce",
+   "d": "107",
+   "party": "",
+   "shorts": [
+    "PIERCE"
+   ],
+   "current": true,
+   "url": "https://nyassembly.gov/mem/Chloe-Pierce",
+   "email": "",
+   "office": [
+    "LOB",
+    "Albany, NY 12248"
+   ],
+   "phone": "518-455-5777",
+   "photo_url": "https://nyassembly.gov/write/upload/member_files/107/headshot/107.jpg",
+   "leader": null,
+   "role": "",
+   "sessions": [
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/107/headshot/107.jpg"
   },
@@ -2980,7 +3726,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/108/headshot/108.jpg"
   },
@@ -2993,7 +3740,6 @@
    "d": "109",
    "party": "",
    "shorts": [
-    "ROMERO",
     "ROMERO G"
    ],
    "current": true,
@@ -3008,7 +3754,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/109/headshot/109.jpg"
   },
@@ -3035,7 +3782,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/110/headshot/110.jpg"
   },
@@ -3062,7 +3810,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/111/headshot/111.jpg"
   },
@@ -3089,7 +3838,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/112/headshot/112.jpg"
   },
@@ -3116,7 +3866,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/113/headshot/113.jpg"
   },
@@ -3143,7 +3894,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/114/headshot/114.jpg"
   },
@@ -3170,7 +3922,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/115/headshot/115.jpg"
   },
@@ -3220,7 +3973,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/116/headshot/116.jpg"
   },
@@ -3235,7 +3989,7 @@
    "shorts": [
     "BLANKENBUSH"
    ],
-   "current": true,
+   "current": false,
    "url": "https://nyassembly.gov/mem/Ken-Blankenbush",
    "email": "blankenbushk@nyassembly.gov",
    "office": [
@@ -3249,7 +4003,62 @@
    "sessions": [
     2025
    ],
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/117/headshot/117.jpg",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "h1616",
+   "first_seen": "2027-01-01",
+   "ch": "h",
+   "name": "Tammy Nabywaniec",
+   "last": "Nabywaniec",
+   "d": "117",
+   "party": "",
+   "shorts": [
+    "NABYWANIEC"
+   ],
+   "current": true,
+   "url": "https://nyassembly.gov/mem/Tammie-Nabywaniec",
+   "email": "",
+   "office": [
+    "LOB",
+    "Albany, NY 12248"
+   ],
+   "phone": "518-455-5797",
+   "photo_url": "https://nyassembly.gov/write/upload/member_files/117/headshot/117.jpg",
+   "leader": null,
+   "role": "",
+   "sessions": [
+    2027
+   ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/117/headshot/117.jpg"
+  },
+  {
+   "id": "h1617",
+   "first_seen": "2027-01-01",
+   "ch": "h",
+   "name": "Heather Scribner",
+   "last": "Scribner",
+   "d": "118",
+   "party": "",
+   "shorts": [
+    "SCRIBNER"
+   ],
+   "current": true,
+   "url": "https://nyassembly.gov/mem/Heather-Scribner",
+   "email": "",
+   "office": [
+    "LOB",
+    "Albany, NY 12248"
+   ],
+   "phone": "518-455-5393",
+   "photo_url": "https://nyassembly.gov/write/upload/member_files/118/headshot/118.jpg",
+   "leader": null,
+   "role": "",
+   "sessions": [
+    2027
+   ],
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/118/headshot/118.jpg"
   },
   {
    "id": "h1248",
@@ -3262,7 +4071,7 @@
    "shorts": [
     "SMULLEN"
    ],
-   "current": true,
+   "current": false,
    "url": "https://nyassembly.gov/mem/Robert-Smullen",
    "email": "smullenr@nyassembly.gov",
    "office": [
@@ -3276,7 +4085,8 @@
    "sessions": [
     2025
    ],
-   "photo_from": "https://nyassembly.gov/write/upload/member_files/118/headshot/118.jpg"
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/118/headshot/118.jpg",
+   "left": "2027-01-01"
   },
   {
    "id": "h1249",
@@ -3289,7 +4099,7 @@
    "shorts": [
     "BUTTENSCHON"
    ],
-   "current": true,
+   "current": false,
    "url": "https://nyassembly.gov/mem/Marianne-Buttenschon",
    "email": "buttenschonm@nyassembly.gov",
    "office": [
@@ -3302,6 +4112,34 @@
    "role": "",
    "sessions": [
     2025
+   ],
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/119/headshot/119.jpg",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "h1618",
+   "first_seen": "2027-01-01",
+   "ch": "h",
+   "name": "Michael Gentile",
+   "last": "Gentile",
+   "d": "119",
+   "party": "",
+   "shorts": [
+    "GENTILE"
+   ],
+   "current": true,
+   "url": "https://nyassembly.gov/mem/Michael-Gentile",
+   "email": "",
+   "office": [
+    "LOB",
+    "Albany, NY 12248"
+   ],
+   "phone": "518-455-5454",
+   "photo_url": "https://nyassembly.gov/write/upload/member_files/119/headshot/119.jpg",
+   "leader": null,
+   "role": "",
+   "sessions": [
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/119/headshot/119.jpg"
   },
@@ -3316,7 +4154,7 @@
    "shorts": [
     "BARCLAY"
    ],
-   "current": true,
+   "current": false,
    "url": "https://nyassembly.gov/mem/William-A-Barclay",
    "email": "BarclayW@nyassembly.gov",
    "office": [
@@ -3329,6 +4167,34 @@
    "role": "",
    "sessions": [
     2025
+   ],
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/120/headshot/120.jpg",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "h1619",
+   "first_seen": "2027-01-01",
+   "ch": "h",
+   "name": "Jim Weatherup",
+   "last": "Weatherup",
+   "d": "120",
+   "party": "",
+   "shorts": [
+    "WEATHERUP"
+   ],
+   "current": true,
+   "url": "https://nyassembly.gov/mem/Jim-Weatherup",
+   "email": "",
+   "office": [
+    "LOB",
+    "Albany, NY 12248"
+   ],
+   "phone": "518-455-5841",
+   "photo_url": "https://nyassembly.gov/write/upload/member_files/120/headshot/120.jpg",
+   "leader": null,
+   "role": "",
+   "sessions": [
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/120/headshot/120.jpg"
   },
@@ -3355,7 +4221,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/121/headshot/121.jpg"
   },
@@ -3382,7 +4249,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/122/headshot/122.jpg"
   },
@@ -3397,7 +4265,7 @@
    "shorts": [
     "LUPARDO"
    ],
-   "current": true,
+   "current": false,
    "url": "https://nyassembly.gov/mem/Donna-A-Lupardo",
    "email": "LupardoD@nyassembly.gov",
    "office": [
@@ -3410,6 +4278,34 @@
    "role": "",
    "sessions": [
     2025
+   ],
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/123/headshot/123.jpg",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "h1620",
+   "first_seen": "2027-01-01",
+   "ch": "h",
+   "name": "Dan Norton",
+   "last": "Norton",
+   "d": "123",
+   "party": "",
+   "shorts": [
+    "NORTON"
+   ],
+   "current": true,
+   "url": "https://nyassembly.gov/mem/Dan-Norton",
+   "email": "",
+   "office": [
+    "LOB",
+    "Albany, NY 12248"
+   ],
+   "phone": "518-455-5431",
+   "photo_url": "https://nyassembly.gov/write/upload/member_files/123/headshot/123.jpg",
+   "leader": null,
+   "role": "",
+   "sessions": [
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/123/headshot/123.jpg"
   },
@@ -3436,7 +4332,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/124/headshot/124.jpg"
   },
@@ -3463,7 +4360,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/125/headshot/125.jpg"
   },
@@ -3478,7 +4376,7 @@
    "shorts": [
     "LEMONDES"
    ],
-   "current": true,
+   "current": false,
    "url": "https://nyassembly.gov/mem/John-Lemondes",
    "email": "lemondesj@nyassembly.gov",
    "office": [
@@ -3491,6 +4389,34 @@
    "role": "",
    "sessions": [
     2025
+   ],
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/126/headshot/126.jpg",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "h1621",
+   "first_seen": "2027-01-01",
+   "ch": "h",
+   "name": "Ian Phillips",
+   "last": "Phillips",
+   "d": "126",
+   "party": "",
+   "shorts": [
+    "PHILLIPS"
+   ],
+   "current": true,
+   "url": "https://nyassembly.gov/mem/Ian-J-Phillips",
+   "email": "phillipsi@nyassembly.gov",
+   "office": [
+    "LOB",
+    "Albany, NY 12248"
+   ],
+   "phone": "518-455-5878",
+   "photo_url": "https://nyassembly.gov/write/upload/member_files/126/headshot/126.jpg",
+   "leader": null,
+   "role": "",
+   "sessions": [
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/126/headshot/126.jpg"
   },
@@ -3517,7 +4443,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/127/headshot/127.jpg"
   },
@@ -3544,9 +4471,37 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/128/headshot/128.jpg"
+  },
+  {
+   "id": "h1622",
+   "first_seen": "2027-01-01",
+   "ch": "h",
+   "name": "Maurice Brown",
+   "last": "Brown",
+   "d": "129",
+   "party": "",
+   "shorts": [
+    "BROWN M"
+   ],
+   "current": true,
+   "url": "https://nyassembly.gov/mem/Maurice-Mo-Brown",
+   "email": "brownm@nyassembly.gov",
+   "office": [
+    "LOB",
+    "Albany, NY 12248"
+   ],
+   "phone": "518-455-4826",
+   "photo_url": "https://nyassembly.gov/write/upload/member_files/129/headshot/129.jpg",
+   "leader": null,
+   "role": "",
+   "sessions": [
+    2027
+   ],
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/129/headshot/129.jpg"
   },
   {
    "id": "h570",
@@ -3559,7 +4514,7 @@
    "shorts": [
     "MAGNARELLI"
    ],
-   "current": true,
+   "current": false,
    "url": "https://nyassembly.gov/mem/William-B-Magnarelli",
    "email": "MagnarW@nyassembly.gov",
    "office": [
@@ -3573,7 +4528,35 @@
    "sessions": [
     2025
    ],
-   "photo_from": "https://nyassembly.gov/write/upload/member_files/129/headshot/129.jpg"
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/129/headshot/129.jpg",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "h1623",
+   "first_seen": "2027-01-01",
+   "ch": "h",
+   "name": "George Dobbins",
+   "last": "Dobbins",
+   "d": "130",
+   "party": "",
+   "shorts": [
+    "DOBBINS"
+   ],
+   "current": true,
+   "url": "https://nyassembly.gov/mem/George-Dobbins",
+   "email": "",
+   "office": [
+    "LOB",
+    "Albany, NY 12248"
+   ],
+   "phone": "518-455-5655",
+   "photo_url": "https://nyassembly.gov/write/upload/member_files/130/headshot/130.jpg",
+   "leader": null,
+   "role": "",
+   "sessions": [
+    2027
+   ],
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/130/headshot/130.jpg"
   },
   {
    "id": "h1251",
@@ -3586,7 +4569,7 @@
    "shorts": [
     "MANKTELOW"
    ],
-   "current": true,
+   "current": false,
    "url": "https://nyassembly.gov/mem/Brian-Manktelow",
    "email": "manktelowb@nyassembly.gov",
    "office": [
@@ -3600,7 +4583,35 @@
    "sessions": [
     2025
    ],
-   "photo_from": "https://nyassembly.gov/write/upload/member_files/130/headshot/130.jpg"
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/130/headshot/130.jpg",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "h1624",
+   "first_seen": "2027-01-01",
+   "ch": "h",
+   "name": "Mark Benjamin",
+   "last": "Benjamin",
+   "d": "131",
+   "party": "",
+   "shorts": [
+    "BENJAMIN"
+   ],
+   "current": true,
+   "url": "https://nyassembly.gov/mem/Mark-Benjamin",
+   "email": "",
+   "office": [
+    "LOB",
+    "Albany, NY 12248"
+   ],
+   "phone": "518-455-3979",
+   "photo_url": "https://nyassembly.gov/write/upload/member_files/131/headshot/131.jpg",
+   "leader": null,
+   "role": "",
+   "sessions": [
+    2027
+   ],
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/131/headshot/131.jpg"
   },
   {
    "id": "h1484",
@@ -3613,7 +4624,7 @@
    "shorts": [
     "GALLAHAN"
    ],
-   "current": true,
+   "current": false,
    "url": "https://nyassembly.gov/mem/Jeff-Gallahan",
    "email": "gallahanj@nyassembly.gov",
    "office": [
@@ -3627,7 +4638,8 @@
    "sessions": [
     2025
    ],
-   "photo_from": "https://nyassembly.gov/write/upload/member_files/131/headshot/131.jpg"
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/131/headshot/131.jpg",
+   "left": "2027-01-01"
   },
   {
    "id": "h635",
@@ -3652,7 +4664,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/132/headshot/132.jpg"
   },
@@ -3679,7 +4692,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/133/headshot/133.jpg"
   },
@@ -3706,7 +4720,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/134/headshot/134.jpg"
   },
@@ -3733,7 +4748,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/135/headshot/135.jpg"
   },
@@ -3760,7 +4776,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/136/headshot/136.jpg"
   },
@@ -3787,7 +4804,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/137/headshot/137.jpg"
   },
@@ -3814,7 +4832,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/138/headshot/138.jpg"
   },
@@ -3841,7 +4860,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/139/headshot/139.jpg"
   },
@@ -3868,9 +4888,37 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/140/headshot/140.jpg"
+  },
+  {
+   "id": "h1625",
+   "first_seen": "2027-01-01",
+   "ch": "h",
+   "name": "Leah Halton-Pope",
+   "last": "Halton-Pope",
+   "d": "141",
+   "party": "",
+   "shorts": [
+    "HALTON-POPE"
+   ],
+   "current": true,
+   "url": "https://nyassembly.gov/mem/Leah-M-Halton-Pope",
+   "email": "halton-popel@nyassembly.gov",
+   "office": [
+    "LOB",
+    "Albany, NY 12248"
+   ],
+   "phone": "518-455-5005",
+   "photo_url": "https://nyassembly.gov/write/upload/member_files/141/headshot/141.jpg",
+   "leader": null,
+   "role": "",
+   "sessions": [
+    2027
+   ],
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/141/headshot/141.jpg"
   },
   {
    "id": "h591",
@@ -3883,7 +4931,7 @@
    "shorts": [
     "PEOPLES-STOKES"
    ],
-   "current": true,
+   "current": false,
    "url": "https://nyassembly.gov/mem/Crystal-D-Peoples-Stokes",
    "email": "PeopleC@nyassembly.gov",
    "office": [
@@ -3897,7 +4945,8 @@
    "sessions": [
     2025
    ],
-   "photo_from": "https://nyassembly.gov/write/upload/member_files/141/headshot/141.jpg"
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/141/headshot/141.jpg",
+   "left": "2027-01-01"
   },
   {
    "id": "h1254",
@@ -3922,7 +4971,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/142/headshot/142.jpg"
   },
@@ -3937,7 +4987,7 @@
    "shorts": [
     "CHLUDZINSKI"
    ],
-   "current": true,
+   "current": false,
    "url": "https://nyassembly.gov/mem/Patrick-J-Chludzinski",
    "email": "chludzinskip@nyassembly.gov",
    "office": [
@@ -3950,6 +5000,34 @@
    "role": "",
    "sessions": [
     2025
+   ],
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/143/headshot/143.jpg",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "h1626",
+   "first_seen": "2027-01-01",
+   "ch": "h",
+   "name": "Ryan Taughrin",
+   "last": "Taughrin",
+   "d": "143",
+   "party": "",
+   "shorts": [
+    "TAUGHRIN"
+   ],
+   "current": true,
+   "url": "https://nyassembly.gov/mem/Ryan-Taughrin",
+   "email": "taughrinr@nyassembly.gov",
+   "office": [
+    "LOB",
+    "Albany, NY 12248"
+   ],
+   "phone": "518-455-5921",
+   "photo_url": "https://nyassembly.gov/write/upload/member_files/143/headshot/143.jpg",
+   "leader": null,
+   "role": "",
+   "sessions": [
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/143/headshot/143.jpg"
   },
@@ -3976,7 +5054,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/144/headshot/144.jpg"
   },
@@ -3991,7 +5070,7 @@
    "shorts": [
     "MORINELLO"
    ],
-   "current": true,
+   "current": false,
    "url": "https://nyassembly.gov/mem/Angelo-J-Morinello",
    "email": "morinelloa@nyassembly.gov",
    "office": [
@@ -4004,6 +5083,34 @@
    "role": "",
    "sessions": [
     2025
+   ],
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/145/headshot/145.jpg",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "h1627",
+   "first_seen": "2027-01-01",
+   "ch": "h",
+   "name": "Becky Wydysh",
+   "last": "Wydysh",
+   "d": "145",
+   "party": "",
+   "shorts": [
+    "WYDYSH"
+   ],
+   "current": true,
+   "url": "https://nyassembly.gov/mem/Becky-Wydysh",
+   "email": "",
+   "office": [
+    "LOB",
+    "Albany, NY 12248"
+   ],
+   "phone": "518-455-5284",
+   "photo_url": "https://nyassembly.gov/write/upload/member_files/145/headshot/145.jpg",
+   "leader": null,
+   "role": "",
+   "sessions": [
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/145/headshot/145.jpg"
   },
@@ -4030,7 +5137,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/146/headshot/146.jpg"
   },
@@ -4057,7 +5165,8 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/147/headshot/147.jpg"
   },
@@ -4084,9 +5193,37 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/148/headshot/148.jpg"
+  },
+  {
+   "id": "h1628",
+   "first_seen": "2027-01-01",
+   "ch": "h",
+   "name": "Adam Bojak",
+   "last": "Bojak",
+   "d": "149",
+   "party": "",
+   "shorts": [
+    "BOJAK"
+   ],
+   "current": true,
+   "url": "https://nyassembly.gov/mem/Adam-L-Bojak",
+   "email": "bojaka@nyassembly.gov",
+   "office": [
+    "LOB",
+    "Albany, NY 12248"
+   ],
+   "phone": "518-455-4886",
+   "photo_url": "https://nyassembly.gov/write/upload/member_files/149/headshot/149.jpg",
+   "leader": null,
+   "role": "",
+   "sessions": [
+    2027
+   ],
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/149/headshot/149.jpg"
   },
   {
    "id": "h1488",
@@ -4099,7 +5236,7 @@
    "shorts": [
     "RIVERA"
    ],
-   "current": true,
+   "current": false,
    "url": "https://nyassembly.gov/mem/Jonathan-Rivera",
    "email": "riverajd@nyassembly.gov",
    "office": [
@@ -4113,7 +5250,8 @@
    "sessions": [
     2025
    ],
-   "photo_from": "https://nyassembly.gov/write/upload/member_files/149/headshot/149.jpg"
+   "photo_from": "https://nyassembly.gov/write/upload/member_files/149/headshot/149.jpg",
+   "left": "2027-01-01"
   },
   {
    "id": "h1570",
@@ -4138,9 +5276,31 @@
    "leader": null,
    "role": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://nyassembly.gov/write/upload/member_files/150/headshot/150.jpg"
+  },
+  {
+   "id": "s1586",
+   "first_seen": "2027-01-01",
+   "ch": "s",
+   "name": "Christopher Murray",
+   "last": "Murray",
+   "d": "1",
+   "party": "",
+   "shorts": [
+    "MURRAY C"
+   ],
+   "current": true,
+   "leader": null,
+   "role": "",
+   "url": "https://www.nysenate.gov/district/1",
+   "email": "",
+   "photo_url": "",
+   "sessions": [
+    2027
+   ]
   },
   {
    "id": "s1489",
@@ -4153,7 +5313,7 @@
    "shorts": [
     "PALUMBO"
    ],
-   "current": true,
+   "current": false,
    "leader": null,
    "role": "",
    "url": "https://www.nysenate.gov/district/1",
@@ -4162,7 +5322,8 @@
    "sessions": [
     2025
    ],
-   "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/666_anthony_h._palumbo.jpg"
+   "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/666_anthony_h._palumbo.jpg",
+   "left": "2027-01-01"
   },
   {
    "id": "s1492",
@@ -4182,7 +5343,8 @@
    "email": "",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1309_Mario_Mattera.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1309_Mario_Mattera.jpg"
   },
@@ -4195,7 +5357,6 @@
    "d": "3",
    "party": "",
    "shorts": [
-    "MURRAY",
     "MURRAY D"
    ],
    "current": true,
@@ -4205,7 +5366,8 @@
    "email": "",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/910_dean_murray.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/910_dean_murray.jpg"
   },
@@ -4227,7 +5389,8 @@
    "email": "",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1041_Monica_Martinez.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1041_Monica_Martinez.jpg"
   },
@@ -4249,7 +5412,8 @@
    "email": "",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1333_Steve_Rhoads.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1333_Steve_Rhoads.jpg"
   },
@@ -4271,7 +5435,29 @@
    "email": "",
    "photo_url": "",
    "sessions": [
-    2025
+    2025,
+    2027
+   ]
+  },
+  {
+   "id": "s1581",
+   "first_seen": "2027-01-01",
+   "ch": "s",
+   "name": "Jake Ryan Blumencranz",
+   "last": "Blumencranz",
+   "d": "7",
+   "party": "",
+   "shorts": [
+    "BLUMENCRANZ"
+   ],
+   "current": true,
+   "leader": null,
+   "role": "",
+   "url": "https://www.nysenate.gov/district/7",
+   "email": "",
+   "photo_url": "",
+   "sessions": [
+    2027
    ]
   },
   {
@@ -4285,7 +5471,7 @@
    "shorts": [
     "MARTINS"
    ],
-   "current": true,
+   "current": false,
    "leader": null,
    "role": "",
    "url": "https://www.nysenate.gov/district/7",
@@ -4294,7 +5480,29 @@
    "sessions": [
     2025
    ],
-   "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/397_jack_m._martins.jpg"
+   "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/397_jack_m._martins.jpg",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "s1580",
+   "first_seen": "2027-01-01",
+   "ch": "s",
+   "name": "Jarrett Gandolfo",
+   "last": "Gandolfo",
+   "d": "8",
+   "party": "",
+   "shorts": [
+    "GANDOLFO"
+   ],
+   "current": true,
+   "leader": null,
+   "role": "",
+   "url": "https://www.nysenate.gov/district/8",
+   "email": "",
+   "photo_url": "",
+   "sessions": [
+    2027
+   ]
   },
   {
    "id": "s1493",
@@ -4307,7 +5515,7 @@
    "shorts": [
     "WEIK"
    ],
-   "current": true,
+   "current": false,
    "leader": null,
    "role": "",
    "url": "https://www.nysenate.gov/district/8",
@@ -4316,7 +5524,8 @@
    "sessions": [
     2025
    ],
-   "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1310_Alexis_Weik.jpg"
+   "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1310_Alexis_Weik.jpg",
+   "left": "2027-01-01"
   },
   {
    "id": "s1517",
@@ -4329,7 +5538,7 @@
    "shorts": [
     "CANZONERI-FITZPATRICK"
    ],
-   "current": true,
+   "current": false,
    "leader": null,
    "role": "",
    "url": "https://www.nysenate.gov/district/9",
@@ -4338,7 +5547,29 @@
    "sessions": [
     2025
    ],
-   "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1334_Patricia_Canzoneri-Fitzpatrick.jpg"
+   "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1334_Patricia_Canzoneri-Fitzpatrick.jpg",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "s1587",
+   "first_seen": "2027-01-01",
+   "ch": "s",
+   "name": "Lisa M. Vider",
+   "last": "Vider",
+   "d": "9",
+   "party": "",
+   "shorts": [
+    "VIDER"
+   ],
+   "current": true,
+   "leader": null,
+   "role": "",
+   "url": "https://www.nysenate.gov/district/9",
+   "email": "",
+   "photo_url": "",
+   "sessions": [
+    2027
+   ]
   },
   {
    "id": "s432",
@@ -4358,7 +5589,8 @@
    "email": "sanders@nysenate.gov",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/432_james_sanders_jr.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/432_james_sanders_jr.jpg"
   },
@@ -4380,7 +5612,8 @@
    "email": "stavisky@senate.state.ny.us",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/400_toby_ann_stavisky.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/400_toby_ann_stavisky.jpg"
   },
@@ -4423,7 +5656,29 @@
    "email": "kawas@nysenate.gov",
    "photo_url": "",
    "sessions": [
-    2025
+    2025,
+    2027
+   ]
+  },
+  {
+   "id": "s1582",
+   "first_seen": "2027-01-01",
+   "ch": "s",
+   "name": "Jessica Gonzalez-Rojas",
+   "last": "Gonzalez-Rojas",
+   "d": "13",
+   "party": "",
+   "shorts": [
+    "GONZALEZ-ROJAS"
+   ],
+   "current": true,
+   "leader": null,
+   "role": "",
+   "url": "https://www.nysenate.gov/district/13",
+   "email": "",
+   "photo_url": "",
+   "sessions": [
+    2027
    ]
   },
   {
@@ -4437,7 +5692,7 @@
    "shorts": [
     "RAMOS"
    ],
-   "current": true,
+   "current": false,
    "leader": null,
    "role": "",
    "url": "https://www.nysenate.gov/district/13",
@@ -4446,7 +5701,8 @@
    "sessions": [
     2025
    ],
-   "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1046_Jessica_Ramos.jpg"
+   "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1046_Jessica_Ramos.jpg",
+   "left": "2027-01-01"
   },
   {
    "id": "s888",
@@ -4466,7 +5722,8 @@
    "email": "comrie@nysenate.gov",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/888_leroy_comrie.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/888_leroy_comrie.jpg"
   },
@@ -4488,7 +5745,8 @@
    "email": "addabbo@senate.state.ny.us",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/384_joseph_p._addabbo_jr.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/384_joseph_p._addabbo_jr.jpg"
   },
@@ -4510,7 +5768,8 @@
    "email": "",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1045_John_Liu.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1045_John_Liu.jpg"
   },
@@ -4525,7 +5784,7 @@
    "shorts": [
     "CHAN"
    ],
-   "current": true,
+   "current": false,
    "leader": null,
    "role": "",
    "url": "https://www.nysenate.gov/district/17",
@@ -4533,6 +5792,28 @@
    "photo_url": "",
    "sessions": [
     2025
+   ],
+   "left": "2027-01-01"
+  },
+  {
+   "id": "s1588",
+   "first_seen": "2027-01-01",
+   "ch": "s",
+   "name": "Larry He",
+   "last": "He",
+   "d": "17",
+   "party": "",
+   "shorts": [
+    "HE"
+   ],
+   "current": true,
+   "leader": null,
+   "role": "",
+   "url": "https://www.nysenate.gov/district/17",
+   "email": "",
+   "photo_url": "",
+   "sessions": [
+    2027
    ]
   },
   {
@@ -4553,7 +5834,8 @@
    "email": "",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1047_Julia_Salazar.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1047_Julia_Salazar.jpg"
   },
@@ -4575,7 +5857,8 @@
    "email": "persaud@nysenate.gov",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/736_Roxanne_Persaud.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/736_Roxanne_Persaud.jpg"
   },
@@ -4597,7 +5880,8 @@
    "email": "",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1048_Zellnor_Myrie.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1048_Zellnor_Myrie.jpg"
   },
@@ -4619,7 +5903,8 @@
    "email": "parker@senate.state.ny.us",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/416_kevin_s._parker.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/416_kevin_s._parker.jpg"
   },
@@ -4662,7 +5947,8 @@
    "email": "",
    "photo_url": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ]
   },
   {
@@ -4683,7 +5969,8 @@
    "email": "",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1329_Jessica_Scarcella-Spanton.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1329_Jessica_Scarcella-Spanton.jpg"
   },
@@ -4705,7 +5992,8 @@
    "email": "lanza@senate.state.ny.us",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/409_andrew_j_lanza.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/409_andrew_j_lanza.jpg"
   },
@@ -4727,7 +6015,8 @@
    "email": "",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1311_Jabari_Brisport.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1311_Jabari_Brisport.jpg"
   },
@@ -4749,7 +6038,8 @@
    "email": "",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1049_Andrew_Gounardes.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1049_Andrew_Gounardes.jpg"
   },
@@ -4764,7 +6054,7 @@
    "shorts": [
     "KAVANAGH"
    ],
-   "current": true,
+   "current": false,
    "leader": null,
    "role": "",
    "url": "https://www.nysenate.gov/district/27",
@@ -4773,7 +6063,29 @@
    "sessions": [
     2025
    ],
-   "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/526_brian_kavanagh.jpg"
+   "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/526_brian_kavanagh.jpg",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "s1583",
+   "first_seen": "2027-01-01",
+   "ch": "s",
+   "name": "Grace Lee",
+   "last": "Lee",
+   "d": "27",
+   "party": "",
+   "shorts": [
+    "LEE"
+   ],
+   "current": true,
+   "leader": null,
+   "role": "",
+   "url": "https://www.nysenate.gov/district/27",
+   "email": "",
+   "photo_url": "",
+   "sessions": [
+    2027
+   ]
   },
   {
    "id": "s401",
@@ -4793,7 +6105,8 @@
    "email": "lkrueger@senate.state.ny.us",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/401_liz_krueger.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/401_liz_krueger.jpg"
   },
@@ -4815,7 +6128,8 @@
    "email": "serrano@senate.state.ny.us",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/373_jose_m._serrano.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/373_jose_m._serrano.jpg"
   },
@@ -4837,7 +6151,8 @@
    "email": "",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/Cordell%20Cleare.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/Cordell%20Cleare.jpg"
   },
@@ -4859,7 +6174,8 @@
    "email": "",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1050_Robert_Jackson.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1050_Robert_Jackson.jpg"
   },
@@ -4881,7 +6197,8 @@
    "email": "",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/493_Luis_Sepulveda.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/493_Luis_Sepulveda.jpg"
   },
@@ -4894,7 +6211,6 @@
    "d": "33",
    "party": "",
    "shorts": [
-    "RIVERA",
     "RIVERA G"
    ],
    "current": true,
@@ -4904,7 +6220,8 @@
    "email": "grivera@nysenate.gov",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/377_gustavo_rivera.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/377_gustavo_rivera.jpg"
   },
@@ -4926,7 +6243,8 @@
    "email": "",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/966_Nathalia_Fernandez.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/966_Nathalia_Fernandez.jpg"
   },
@@ -4969,7 +6287,8 @@
    "email": "bailey@nysenate.gov",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/924_Jamaal_Bailey.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/924_Jamaal_Bailey.jpg"
   },
@@ -4991,9 +6310,31 @@
    "email": "",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/623_shelley_mayer.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/623_shelley_mayer.jpg"
+  },
+  {
+   "id": "s1589",
+   "first_seen": "2027-01-01",
+   "ch": "s",
+   "name": "Joe Rand",
+   "last": "Rand",
+   "d": "38",
+   "party": "",
+   "shorts": [
+    "RAND"
+   ],
+   "current": true,
+   "leader": null,
+   "role": "",
+   "url": "https://www.nysenate.gov/district/38",
+   "email": "",
+   "photo_url": "",
+   "sessions": [
+    2027
+   ]
   },
   {
    "id": "s1518",
@@ -5006,7 +6347,7 @@
    "shorts": [
     "WEBER"
    ],
-   "current": true,
+   "current": false,
    "leader": null,
    "role": "",
    "url": "https://www.nysenate.gov/district/38",
@@ -5015,7 +6356,29 @@
    "sessions": [
     2025
    ],
-   "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1335_William_Weber.jpg"
+   "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1335_William_Weber.jpg",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "s1590",
+   "first_seen": "2027-01-01",
+   "ch": "s",
+   "name": "Lisa Kaul",
+   "last": "Kaul",
+   "d": "39",
+   "party": "",
+   "shorts": [
+    "KAUL"
+   ],
+   "current": true,
+   "leader": null,
+   "role": "",
+   "url": "https://www.nysenate.gov/district/39",
+   "email": "",
+   "photo_url": "",
+   "sessions": [
+    2027
+   ]
   },
   {
    "id": "s1519",
@@ -5028,7 +6391,7 @@
    "shorts": [
     "ROLISON"
    ],
-   "current": true,
+   "current": false,
    "leader": null,
    "role": "",
    "url": "https://www.nysenate.gov/district/39",
@@ -5037,7 +6400,8 @@
    "sessions": [
     2025
    ],
-   "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1336_Robert_Rolison.jpg"
+   "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1336_Robert_Rolison.jpg",
+   "left": "2027-01-01"
   },
   {
    "id": "s1233",
@@ -5057,7 +6421,8 @@
    "email": "",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1053_Pete_Harckham.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1053_Pete_Harckham.jpg"
   },
@@ -5079,7 +6444,8 @@
    "email": "",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1314_Michelle_Hinchey.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1314_Michelle_Hinchey.jpg"
   },
@@ -5101,7 +6467,8 @@
    "email": "",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/672_james_skoufis.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/672_james_skoufis.jpg"
   },
@@ -5116,7 +6483,7 @@
    "shorts": [
     "ASHBY"
    ],
-   "current": true,
+   "current": false,
    "leader": null,
    "role": "",
    "url": "https://www.nysenate.gov/district/43",
@@ -5125,7 +6492,50 @@
    "sessions": [
     2025
    ],
-   "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/971_Jake_Ashby.jpg"
+   "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/971_Jake_Ashby.jpg",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "s1591",
+   "first_seen": "2027-01-01",
+   "ch": "s",
+   "name": "Devin Lander",
+   "last": "Lander",
+   "d": "43",
+   "party": "",
+   "shorts": [
+    "LANDER"
+   ],
+   "current": true,
+   "leader": null,
+   "role": "",
+   "url": "https://www.nysenate.gov/district/43",
+   "email": "",
+   "photo_url": "",
+   "sessions": [
+    2027
+   ]
+  },
+  {
+   "id": "s1592",
+   "first_seen": "2027-01-01",
+   "ch": "s",
+   "name": "Sarah Rogerson",
+   "last": "Rogerson",
+   "d": "44",
+   "party": "",
+   "shorts": [
+    "ROGERSON"
+   ],
+   "current": true,
+   "leader": null,
+   "role": "",
+   "url": "https://www.nysenate.gov/district/44",
+   "email": "",
+   "photo_url": "",
+   "sessions": [
+    2027
+   ]
   },
   {
    "id": "s1103",
@@ -5138,7 +6548,7 @@
    "shorts": [
     "TEDISCO"
    ],
-   "current": true,
+   "current": false,
    "leader": null,
    "role": "",
    "url": "https://www.nysenate.gov/district/44",
@@ -5147,7 +6557,8 @@
    "sessions": [
     2025
    ],
-   "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/925_James_Tedisco.jpg"
+   "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/925_James_Tedisco.jpg",
+   "left": "2027-01-01"
   },
   {
    "id": "s1490",
@@ -5167,7 +6578,8 @@
    "email": "",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/674_dan_stec.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/674_dan_stec.jpg"
   },
@@ -5189,7 +6601,8 @@
    "email": "",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/657_patricia_fahy.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/657_patricia_fahy.jpg"
   },
@@ -5211,7 +6624,8 @@
    "email": "",
    "photo_url": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ]
   },
   {
@@ -5253,7 +6667,8 @@
    "email": "",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1057_Rachel_May.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1057_Rachel_May.jpg"
   },
@@ -5275,7 +6690,8 @@
    "email": "",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1067_Mark_Walczyk.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1067_Mark_Walczyk.jpg"
   },
@@ -5288,8 +6704,7 @@
    "d": "50",
    "party": "",
    "shorts": [
-    "RYAN",
-    "RYAN C"
+    "RYAN"
    ],
    "current": true,
    "leader": null,
@@ -5298,7 +6713,8 @@
    "email": "",
    "photo_url": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ]
   },
   {
@@ -5312,7 +6728,7 @@
    "shorts": [
     "OBERACKER"
    ],
-   "current": true,
+   "current": false,
    "leader": null,
    "role": "",
    "url": "https://www.nysenate.gov/district/51",
@@ -5321,7 +6737,29 @@
    "sessions": [
     2025
    ],
-   "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1316_Peter_Oberacker.jpg"
+   "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1316_Peter_Oberacker.jpg",
+   "left": "2027-01-01"
+  },
+  {
+   "id": "s1584",
+   "first_seen": "2027-01-01",
+   "ch": "s",
+   "name": "Chris Tague",
+   "last": "Tague",
+   "d": "51",
+   "party": "",
+   "shorts": [
+    "TAGUE"
+   ],
+   "current": true,
+   "leader": null,
+   "role": "",
+   "url": "https://www.nysenate.gov/district/51",
+   "email": "",
+   "photo_url": "",
+   "sessions": [
+    2027
+   ]
   },
   {
    "id": "s1515",
@@ -5341,7 +6779,8 @@
    "email": "",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1332_Lea_Webb.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1332_Lea_Webb.jpg"
   },
@@ -5363,7 +6802,8 @@
    "email": "griffo@nysenate.gov",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/393_joseph_a._griffo.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/393_joseph_a._griffo.jpg"
   },
@@ -5385,7 +6825,8 @@
    "email": "Helming@nysenate.gov",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/773_Pamela_Helming.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/773_Pamela_Helming.jpg"
   },
@@ -5407,7 +6848,8 @@
    "email": "",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1317_Samra_Brouk.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1317_Samra_Brouk.jpg"
   },
@@ -5429,7 +6871,8 @@
    "email": "",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1318_Jeremy_Cooney.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1318_Jeremy_Cooney.jpg"
   },
@@ -5451,7 +6894,8 @@
    "email": "",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/57_george_borrello.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/57_george_borrello.jpg"
   },
@@ -5473,7 +6917,8 @@
    "email": "omara@nysenate.gov",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/415_thomas_f._o%27mara.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/415_thomas_f._o%27mara.jpg"
   },
@@ -5495,7 +6940,8 @@
    "email": "",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1330_Kristen_Gonzalez.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/1330_Kristen_Gonzalez.jpg"
   },
@@ -5517,9 +6963,31 @@
    "email": "gallivan@nysenate.gov",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/427_patrick_m._gallivan.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/427_patrick_m._gallivan.jpg"
+  },
+  {
+   "id": "s1585",
+   "first_seen": "2027-01-01",
+   "ch": "s",
+   "name": "Jonathan Rivera",
+   "last": "Rivera",
+   "d": "61",
+   "party": "",
+   "shorts": [
+    "RIVERA J"
+   ],
+   "current": true,
+   "leader": null,
+   "role": "",
+   "url": "https://www.nysenate.gov/district/61",
+   "email": "",
+   "photo_url": "",
+   "sessions": [
+    2027
+   ]
   },
   {
    "id": "s1491",
@@ -5553,7 +7021,7 @@
    "shorts": [
     "ZELLNER"
    ],
-   "current": true,
+   "current": false,
    "leader": null,
    "role": "",
    "url": "https://www.nysenate.gov/district/61",
@@ -5561,7 +7029,8 @@
    "photo_url": "",
    "sessions": [
     2025
-   ]
+   ],
+   "left": "2027-01-01"
   },
   {
    "id": "s885",
@@ -5581,7 +7050,8 @@
    "email": "",
    "photo_url": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/885_robert_ortt.jpg",
    "sessions": [
-    2025
+    2025,
+    2027
    ],
    "photo_from": "https://legislation.nysenate.gov/static/img/business_assets/members/mini/885_robert_ortt.jpg"
   },
@@ -5603,7 +7073,8 @@
    "email": "",
    "photo_url": "",
    "sessions": [
-    2025
+    2025,
+    2027
    ]
   }
  ]

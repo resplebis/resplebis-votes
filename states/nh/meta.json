@@ -1287,7 +1287,7 @@
   "s|Watters, David|4": "s-david-watters",
   "s|Webber, Kurt|2": "s-kurt-webber"
  },
- "not_yet_named": 215,
+ "not_yet_named": 206,
  "base": [
   "Belknap 01",
   "Belknap 02",
@@ -3156,7 +3156,8 @@
  "districts_read": "2026-12-10",
  "bills_read": {
   "2025": "2026-12-31",
-  "2026": "2026-12-31"
+  "2026": "2027-01-01",
+  "2027": "2027-01-01"
  },
  "bill_rcs": {
   "2025:HB1": [
@@ -3427,6 +3428,14 @@
    "url": "https://gc.nh.gov/bill_status/legacy/bs2016/Roll_calls/billstatus_rcdetails.aspx?vs=62&sy=2026&lb=S",
    "why": "the roll call shows no vote for Innis, Daniel (the cell is blank)",
    "label": "Senate roll call 62, May 14, 2026"
+  },
+  "2027rs-s-1": {
+   "session": "2027rs",
+   "ch": "s",
+   "seq": 1,
+   "url": "https://gc.nh.gov/bill_status/legacy/bs2016/Roll_calls/billstatus_rcdetails.aspx?vs=1&sy=2027&lb=S",
+   "why": "the roll call shows no vote for Rochefort, David (the cell is blank)",
+   "label": "Senate roll call 1, Dec. 2, 2026"
   }
  },
  "dnames": {
@@ -3658,7 +3667,7 @@
   "s8": "Senate District 8",
   "s9": "Senate District 9"
  },
- "last_checked": "2026-12-31T18:21:19+00:00",
+ "last_checked": "2027-01-01T18:39:09+00:00",
  "problems": [],
  "lists_failed": "2026-12-10"
 }
